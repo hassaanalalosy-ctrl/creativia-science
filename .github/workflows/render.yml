@@ -30,9 +30,17 @@ jobs:
       - run: npm ci
       # ffmpeg from a ready-made static build (apt mirrors on the runners can hang for many minutes)
       - name: Install ffmpeg
+        id: ffmpeg
+        continue-on-error: true
         uses: FedericoCarboni/setup-ffmpeg@v3
         with:
           ffmpeg-version: release
+      - name: Install ffmpeg (fallback static build)
+        if: steps.ffmpeg.outcome != 'success'
+        run: |
+          curl -sSL -o /tmp/ff.tar.xz https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+          mkdir -p /tmp/ff && tar -xf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
+          echo /tmp/ff >> "$GITHUB_PATH"
       - name: Render slides
         run: node engine/render.js ${{ github.event.inputs.post }}
       - name: Render reels
