@@ -21,7 +21,7 @@ channel's characters, logos, mascots, shots or music. Everything we make stays o
 ## Which style for which science shot
 | What the shot must show | Style |
 |---|---|
-| Something a camera can't film: sound, heat, gravity, magnetism, germs, air, light paths | **crayon** (built) |
+| Something a camera can't film: sound, heat, magnetism, germs, air | our cartoon world (toon sets), or mathspace for fields and waves |
 | How a mechanism works under the hood: forces, waves, energy landscapes, orbits, math | **mathspace** (built) |
 | Space and deep time: black holes, stars dying, planets forming, "4 billion years ago" | **deeptime** (built) |
 | How a machine or organ works (air through an engine, blood through the heart) | blueprint-grid (clay cutaway on blue grid) |
@@ -43,16 +43,10 @@ channel's characters, logos, mascots, shots or music. Everything we make stays o
 | A title card or chapter card | blue-editorial, swiss-grid, ink-wash, retro-crt |
 
 ## The styles
+The owner rejected the crayon/notebook look (Nov 2026): never use it.
+
 
 ### Built in the engine
-**crayon — Crayon Science.** Off-white notebook paper (#F7F7F5) with fine grain and lots of empty space; one crayon
-ground line (#9CC77C). People and objects in thin near-black ink (#1E1E1E, round ends, slight wobble) with flat fills
-(red roof #D4583F, orange shirt #F29B4B, yellow #F7C844). The invisible thing is soft crayon with ragged edges and paper
-grain showing through (sound = thick periwinkle arcs #7189C2; cloud grey-blue #BCC4D3; heat warm orange; gravity soft
-violet). Motion: the ink "boils" (redrawn with a tiny jitter every few frames), slow drift and push-in, the invisible
-thing travels from cause to effect, a small tag counts a number, the person reacts. Never: shading, gradients, glows,
-busy backgrounds, detailed faces, more than one idea on the page.
-
 **mathspace — Math Space.** Pure black, no texture. Thin crisp blue lines (#58C4DD) with a small dot at each grid
 crossing; low ground teal (#5CD0B3), high ridges pale blue (#9CDCEB); a near-black skin under the lines so surfaces
 read as solid. One pure yellow thing to follow (#FFFF00) and its trace; nothing else glows. No text in the picture.
