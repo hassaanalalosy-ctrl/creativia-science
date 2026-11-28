@@ -5,6 +5,27 @@ A library of motion looks we can use inside animated reels, written in our own w
 channel's characters, logos, mascots, shots or music. Everything we make stays original and carries our identity
 (Kreti hidden in the world, Arabic captions, Instagram safe zone, fact accuracy).
 
+## When to use a style shot (owner rule: never at random)
+A style shot is used only when its condition is true for the line being spoken. If no condition is true, the shot stays
+in our cartoon world. At most 2 style shots per reel, each 3 to 6 seconds, its key beat on the word that says the fact.
+| Style (built) | Use it only when the line… | Never for |
+|---|---|---|
+| `mathspace` | explains a mechanism whose shape IS the explanation: gravity bending space, an orbit, something rolling to the lowest energy, waves spreading | biology, chemistry, everyday stories, anything without a force or a field |
+| `claycity` | names a specific real place or facility: "in this observatory", "at CERN in Geneva", "this lab", "the launch site" (the gold block = that place, the gold label = its name) | general cities, imaginary places, more than once per reel |
+| `blueprint` | is about how an object or invention is built or designed, its parts or its size: a telescope, a rocket, a bulb, a microscope (measurements only with real numbers from the sources) | living things, ideas without an object, more than one object |
+| `deeptime` | is about space events or time scales beyond a human life: black holes, star birth, Earth forming, "4.6 billion years ago" | anything on Earth today |
+
+## Lessons from the collection (apply to EVERY animated shot, cartoon or style)
+1. Frame one is already moving. No still first frame, no fade from black.
+2. One camera move per shot, one direction, fastest at the start and easing to rest. No wobble, no re-aiming.
+3. One idea per shot, one accent colour for the thing that matters; everything else calm and muted.
+4. Nothing fades in. Things rise, spring (about 10% overshoot), draw on, drop and land with a small squash.
+5. Rhythm: beats staggered about a third of a second apart; hold the key moment long enough to read it twice.
+6. The action lands on the spoken word that says it.
+7. Readable on a phone: big simple shapes, few words, equal-width digits; a counter lands exactly on the true number.
+8. Depth: near layers move faster than far ones, with soft contact shadows.
+9. Every style has a "never" list; check it in the 20-frame check like the overlap rules.
+
 ## How to use
 - A reel is still a story (guide/ANIMATION.md). A style is chosen **per shot**: the toon world for the characters and
   the gags, and a style shot when the idea is better shown another way (an invisible force, a size, a mechanism, deep
@@ -25,12 +46,12 @@ channel's characters, logos, mascots, shots or music. Everything we make stays o
 | How a mechanism works under the hood: forces, waves, energy landscapes, orbits, math | **mathspace** (built) |
 | Space and deep time: black holes, stars dying, planets forming, "4 billion years ago" | **deeptime** (built) |
 | How a machine or organ works (air through an engine, blood through the heart) | blueprint-grid (clay cutaway on blue grid) |
-| An invention or a design: sketch becomes a technical drawing | pencil-blueprint |
+| An invention or a design: sketch becomes a technical drawing | **blueprint** (built) |
 | Size comparisons (cell → ant → human → whale → building) | scale-lineup |
 | Hidden layers ("what you see is the tip"): Earth's layers, ocean depths | iceberg |
 | An abstract idea as a place (immunity, a neural network, DNA) | glow-world |
 | Where on Earth something happened | red-relief (map) or globe-arcs (spread around the world) |
-| A place or a facility (an observatory, a lab, a launch site) | clay-city or hologram |
+| A place or a facility (an observatory, a lab, a launch site) | **claycity** (built) |
 | A process in steps (water cycle, digestion, recycling) | isometric-flow |
 | History of a discovery over years | timeline |
 | A number that changes over time (CO2, temperature, population) | stat-chart or ranking-bars |
@@ -61,6 +82,19 @@ and pushing in at frame one, dust drifting past the lens, the event happens once
 forming, a planet colliding) and settles into a slow spin. Never: any second colour, lens flares, light streaks, big
 titles, a globe with continents.
 
+**claycity — Clay City.** Endless matte grey clay blocks on a street grid (roofs #D2D2D1, pavements #8B8C8E, streets
+#646668, parks #989E95), low side sun, long soft shadows, haze in the distance. The only colour is gold (#F9CB21): one
+block rises with a small overshoot while a light line runs up its walls and turns them gold, the kerb lights, gold spills
+on the street, and the place name rises in gold above the roof. Camera: one arc round the block, one direction, slow push.
+Options: `label`, `event`, `seed`. Never: windows, cars, people, a second colour, a map, the camera changing direction.
+
+**blueprint — Pencil to Blueprint.** Graph paper (#ECECE6, grid #7FA3C4), graphite (#25262B); one object in side view
+on a ground line, label top-right in Arabic. The sketch goes down in a real order (construction lines, outlines, joints as
+circles, hatching), holds, then blueprint ink (#1C4C8F, tide line #143C76) floods out from inside with a wet edge and the
+lines turn white (#EEF4FB); measurements appear last. Options: `object` (rocket, telescope, bulb — add new objects as
+stroke lists in the file), `label`, `dims`, `sketch`. Never: a cut or crossfade between sketch and blueprint, glow on the
+lines, more than one object, invented measurements.
+
 ### Science-ready recipes (build when a reel needs them)
 **blueprint-grid — How it works on a blue grid.** Deep engineering blue (#1E5A9C pool → #0B417D → #042D61 edges) with
 a fine slightly uneven grid. Matte white clay model (#EAEEF2) with one quarter cut away (cut faces #BCC8D5), thin dark
@@ -68,7 +102,7 @@ panel lines. Glowing orange flow lines with bright tips run through it, turn red
 turning slowly; flow pours in from one side at ~1 s and travels the path. Never: exploding parts, real textures or
 brands, particle storms.
 
-**pencil-blueprint — Sketch to blueprint.** Graph paper (#ECECE6, grid #7FA3C4), graphite (#25262B). One object in
+**(built as `blueprint`) pencil-blueprint — Sketch to blueprint.** Graph paper (#ECECE6, grid #7FA3C4), graphite (#25262B). One object in
 side view on a ground line, label top-left. Motion: the sketch goes down in a real order (construction lines, outlines,
 joints as circles, hatching), holds a moment, then blueprint blue ink (#1C4C8F, tide line #143C76) floods out from
 inside with a wet edge and the lines turn white (#EEF4FB), measurements appear. Never: a cut or crossfade between the
@@ -100,7 +134,7 @@ draws to the next place. Never: a globe, satellite imagery, a second highlight c
 third of a second, land with a ripple and a pin, a number steps up. Never: neon halos, a flat map pretending to be a
 globe.
 
-**clay-city — A place.** Matte grey clay blocks on a street grid (roofs #D2D2D1, pavements #8B8C8E, streets #646668,
+**(built as `claycity`) clay-city — A place.** Matte grey clay blocks on a street grid (roofs #D2D2D1, pavements #8B8C8E, streets #646668,
 parks #989E95), one low side sun with long shadows; the only colour is one gold block (#F9CB21). Motion: one steady arc
 round the block with a slow push; the block pushes up and turns gold as a light line runs up its walls; the name rises
 letter by letter. Never: windows, cars, people, more than one colour, the camera changing direction.
