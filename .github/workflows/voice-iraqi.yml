@@ -1,0 +1,42 @@
+name: Voice Iraqi samples
+
+on:
+  workflow_dispatch:
+    inputs:
+      voices:
+        description: 'Space-separated voice ids'
+        required: true
+      text:
+        description: 'Text'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Search Iraqi voices and make samples
+        env:
+          XI_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          TEXT: ${{ github.event.inputs.text }}
+        run: |
+          mkdir -p test/voice/iraqi
+          curl -sS "https://api.elevenlabs.io/v1/shared-voices?language=ar&accent=iraqi&page_size=30" -H "xi-api-key: $XI_KEY" -o test/voice/iraqi/shared-iraqi.json
+          curl -sS "https://api.elevenlabs.io/v1/shared-voices?search=iraqi&page_size=30" -H "xi-api-key: $XI_KEY" -o test/voice/iraqi/shared-search.json
+          for v in ${{ github.event.inputs.voices }}; do
+            body=$(jq -n --arg t "$TEXT" '{text: $t, model_id: "eleven_v4"}')
+            code=$(curl -sS -o "test/voice/iraqi/$v.mp3" -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/text-to-speech/$v?output_format=mp3_44100_128" -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" -d "$body")
+            echo "$v $code" | tee -a test/voice/iraqi/status.txt
+            [ "$code" = "200" ] || mv "test/voice/iraqi/$v.mp3" "test/voice/iraqi/$v.err.txt"
+          done
+      - name: Commit
+        run: |
+          git config user.name "creativia-sci-bot"
+          git config user.email "creativia-sci-bot@users.noreply.github.com"
+          git add test/voice/iraqi
+          git commit -m "Iraqi voice samples" || exit 0
+          git pull --rebase origin main
+          git push
