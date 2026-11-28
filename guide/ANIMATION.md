@@ -40,6 +40,11 @@ Kreti is **never the main character** in animated reels. He is hidden in the wor
 
 - Keep every text, pop and label inside the Instagram safe zone (RUN.md "Instagram safe zone"): nothing at y < 40, nothing at x > 318 below y 420, nothing at y > 575.
 
+## Style shots (owner request, Nov 2026 — guide/STYLES.md)
+- Besides the cartoon world, a shot can use another look from the style library: `{"type": "style", "style": "<name>", "start", "end", ...}`. Read `guide/STYLES.md` and pick by what the shot must explain: an invisible force or sound → `crayon`; a mechanism, a force field, orbits, waves → `mathspace`; deep space and deep time → `deeptime`; and the other recipes there (size lineup, iceberg layers, blueprint, globe, relief map, timeline, stat chart…).
+- Use 1 or 2 style shots in a reel where they explain better than the cartoon, at most 3 different looks per reel, and move between looks with the usual transitions (flash, whip with motion blur). The story, the voice, the captions, the safe zone and Kreti's hidden appearance stay the same.
+- Built now: `crayon`, `mathspace`, `deeptime` (options at the top of each file in `engine/styles/`). If a reel needs a style from the library that is not built yet, build it in `engine/styles/<name>.js` with the same interface (a function `(localTime, shot, helpers)` returning a 360x640 SVG), following its look, motion and never-list, then check stills before using it.
+
 ## Voice, captions, sound
 - Narrator for animated reels: **Hamida — voice id `JjTirzdD7T3GMLkwdd3a`** (owner's choice). Story reels keep `fbIG6gEosVIM95R5qOna`.
 - `lines`: `[{"say": fully vowelled, "show": plain caption text, "gap": seconds before it}]`. Same number of words in say and show when possible (numbers like "2%" are fine in show). Proofread every show line (RUN.md "Language check").

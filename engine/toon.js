@@ -71,8 +71,11 @@ const strip = s => s.replace(/[ً-ْٰـ]/g, '').replace(/[،,.!؟?…:«»"]/g,
     jar: mark({ size: 240, gradient: true, cut: '#FFFDF7' }),
     mark: mark({ size: 240, gradient: true, cut: '#FFFDF7' })
   };
-  const fontCss = ['rubik/700', 'rubik/800', 'rubik/900'].map(f => `<link rel="stylesheet" href="file://${path.join(ROOT, 'node_modules/@fontsource', f)}.css">`).join('');
-  const lib = fs.readFileSync(path.join(__dirname, 'toon-lib.js'), 'utf8');
+  const fontCss = ['rubik/500', 'rubik/700', 'rubik/800', 'rubik/900', 'playpen-sans-arabic/400', 'playpen-sans-arabic/600'].map(f => `<link rel="stylesheet" href="file://${path.join(ROOT, 'node_modules/@fontsource', f)}.css">`).join('');
+  // style renderers (guide/STYLES.md) load before the library
+  const sdir = path.join(__dirname, 'styles');
+  const styles = fs.existsSync(sdir) ? fs.readdirSync(sdir).filter(n => n.endsWith('.js')).sort().map(n => fs.readFileSync(path.join(sdir, n), 'utf8')).join('\n') : '';
+  const lib = styles + '\n' + fs.readFileSync(path.join(__dirname, 'toon-lib.js'), 'utf8');
   const html = `<!doctype html><html lang="ar"><head><meta charset="utf-8">${fontCss}
 <style>body{margin:0;background:#000}#stage{position:relative;width:360px;height:640px;overflow:hidden;font-family:'Rubik',sans-serif}</style></head>
 <body><div id="stage"></div><script>window.TOON=${JSON.stringify(spec)};window.KRETI=${JSON.stringify(KRETI)};</script><script>${lib}</script></body></html>`;

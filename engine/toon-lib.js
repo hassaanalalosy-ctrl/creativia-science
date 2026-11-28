@@ -1399,9 +1399,19 @@
     return '';
   }
   window.__cam = function (t) { let sh = S.shots[0]; for (const q of S.shots) if (t >= q.start) sh = q; return Object.assign({ shot: S.shots.indexOf(sh) }, cameraAt(sh, t)); };
+  // style shots (guide/STYLES.md): a whole frame drawn by engine/styles/<name>.js
+  const STYLE_H = { f, hash, clamp: (x, a = 0, b = 1) => clamp(x, a, b), lerp, EASE, smooth, track, OUT };
   window.drawFrame = function (t) {
     let sh = S.shots[0];
     for (const q of S.shots) if (t >= q.start) sh = q;
+    if (sh.type === 'style') {
+      const fn = (window.TOON_STYLES || {})[sh.style];
+      if (!fn) throw new Error('style not built: ' + sh.style);
+      const fl = S.flash ? track(S.flash, t, 'v') || 0 : 0;
+      document.getElementById('stage').innerHTML = fn(t - sh.start, sh, STYLE_H)
+        + (fl > 0 ? `<div style="position:absolute;inset:0;background:#FFFBE0;opacity:${f(fl)}"></div>` : '') + captions(t);
+      return;
+    }
     const set = SETS[sh.set], dep = set.depth || { far: 0.78, air: 0.9, fg: 1.3 };
     const c = cameraAt(sh, t);
     const st = { glow: sh.glow ? track(sh.glow, t, 'v') || 0 : 0 };

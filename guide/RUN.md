@@ -8,7 +8,7 @@ Each run creates **at most one slot post (with its two stories) plus at most one
 
 ## 1. Setup
 - Attach `hassaanalalosy-ctrl/creativia-science` with push access (add_repo) and `git clone --depth 1` it to `/home/claude/creativia-science`.
-- Read `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `guide/ANIMATION.md`, `log/posted.md` and `log/schedule.json`.
+- Read `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `guide/ANIMATION.md`, `guide/STYLES.md`, `log/posted.md` and `log/schedule.json`.
 - Load the Metricool tools with ToolSearch (query "metricool"). Brand/blog id: **7909822** (the "Creativia Science" brand: Instagram @creativia.sci + its Facebook Page; never use 7656023, that is @creativia.mag), timezone Asia/Baghdad.
 
 ## 2. Pick the slot (or stop)
