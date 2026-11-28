@@ -3,7 +3,7 @@ name: Render slides
 on:
   push:
     branches: [main]
-    paths: ['posts/**/spec.json', 'posts/**/reel.json', 'posts/**/toon.json', 'posts/**/stories.json']
+    paths: ['posts/**/spec.json', 'posts/**/reel.json', 'posts/**/toon.json', 'posts/**/cine.json', 'posts/**/scene.js', 'posts/**/stories.json']
   workflow_dispatch:
     inputs:
       post:
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -71,6 +71,20 @@ jobs:
             fi
             node engine/toon.js "$id" || echo "{\"error\": \"toon render failed\"}" > "$d/render-error.json"
           done
+      - name: Render cine reels (engine 5)
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          for f in posts/*/cine.json; do
+            [ -e "$f" ] || continue
+            d=$(dirname "$f"); id=$(basename "$d")
+            [ -e "$d/reel-rendered.json" ] && continue
+            node engine/sfxgen.js "$id" || { echo "{\"error\": \"sound effects failed\"}" > "$d/render-error.json"; continue; }
+            if [ "$(jq -r '.voice // false' "$f")" = "true" ]; then
+              node engine/voice.js "$id" || { echo "{\"error\": \"voice failed\"}" > "$d/render-error.json"; continue; }
+            fi
+            node engine/cine.js "$id" || echo "{\"error\": \"cine render failed\"}" > "$d/render-error.json"
+          done
       - name: Render stories
         run: |
           for f in posts/*/stories.json; do
@@ -83,7 +97,7 @@ jobs:
         run: |
           git config user.name "creativia-sci-bot"
           git config user.email "creativia-sci-bot@users.noreply.github.com"
-          git add posts
+          git add posts assets/sfx/gen
           git diff --cached --quiet && exit 0
           git commit -m "Render slides"
           git pull --rebase origin main

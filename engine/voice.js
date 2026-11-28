@@ -12,8 +12,8 @@ const MODEL = 'eleven_v4';
 (async () => {
   const id = process.argv[2];
   const dir = path.join(ROOT, 'posts', id);
-  // story reels keep their spec in reel.json; animated (engine 4) reels in toon.json
-  const specFile = fs.existsSync(path.join(dir, 'reel.json')) ? 'reel.json' : 'toon.json';
+  // story reels keep their spec in reel.json; cine reels (engine 5) in cine.json; animated (engine 4) reels in toon.json
+  const specFile = ['reel.json', 'cine.json', 'toon.json'].find(f => fs.existsSync(path.join(dir, f)));
   const spec = JSON.parse(fs.readFileSync(path.join(dir, specFile), 'utf8'));
   if (!spec.voice) { console.log('no voice for', id); return; }
   const key = process.env.ELEVENLABS_API_KEY;

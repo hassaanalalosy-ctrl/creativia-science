@@ -1,0 +1,44 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "شلون تبرّد المبردة بلا غاز؟",
+  "lines": [
+    { "say": "المبرّدة ما بيها ولا غاز… لعد شلون تبرّد؟", "show": "المبردة ما بيها ولا غاز… لعد شلون {تبرد؟|cool}", "gap": 0.15 },
+    { "say": "السرّ كلّه بالماي اللي على القش.", "show": "السر كله {بالماي|water} اللي على القش.", "gap": 0.35 },
+    { "say": "كل قطرة تطير، تاخذ وياها شويّة حرارة من الهوا.", "show": "كل قطرة {تطير،|water} تاخذ وياها شوية {حرارة|heat} من الهوا.", "gap": 0.3 },
+    { "say": "فالهوا يطلع للبيت أبرد، وبالجو الناشف تنزل حرارته حوالي خمسطعش درجة!", "show": "فالهوا يطلع للبيت {أبرد،|cool} وبالجو {الناشف|heat} تنزل حرارته حوالي {15|cool} {درجة!|cool}", "gap": 0.3 },
+    { "say": "بس إذا الجو رطب… تقريباً ما تسوّي شي!", "show": "بس إذا الجو {رطب…|water} تقريباً ما تسوي شي!", "gap": 0.4 },
+    { "say": "حتى تبرّد أحسن، سوّي هالثلاث:", "show": "حتى تبرد {أحسن،|cool} سوي هالثلاث:", "gap": 0.35 },
+    { "say": "خلّي القش دايماً مبلول،", "show": "خلي القش دايماً {مبلول،|water}", "gap": 0.2 },
+    { "say": "افتح شبّاك شويّة حتى تطلع الرطوبة،", "show": "افتح شباك شوية حتى تطلع {الرطوبة،|water}", "gap": 0.2 },
+    { "say": "وبدّل القش كل صيف، وأكثر إذا توسّخ.", "show": "وبدل القش {كل|cool} {صيف،|cool} وأكثر إذا توسخ.", "gap": 0.2 },
+    { "say": "احفظ الفيديو للصيف الجاي، وتابعنا على كريتيفيا ساينس!", "show": "احفظ الفيديو للصيف الجاي، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}", "gap": 0.4 }
+  ],
+  "duration": "L9:end+1.8",
+  "coverAt": "L3:15+0.6",
+  "music": { "file": "leberch-ambient-cinematic-628167.mp3", "volume": 0.12 },
+  "sfxGen": [
+    { "name": "city-noon-heat", "prompt": "hot dry summer afternoon on a city rooftop, distant traffic hum, cicadas buzzing, faint dry wind, no music, no voices", "seconds": 10 },
+    { "name": "cooler-hum", "prompt": "old evaporative air cooler running, steady fan motor hum with water trickling through wet pads, close up, no music", "seconds": 10 },
+    { "name": "water-drop-slow", "prompt": "single water droplet in slow motion, deep reverberant drip and tiny splash, cinematic, quiet background", "seconds": 4 },
+    { "name": "air-deflate-sad", "prompt": "short comedic deflating air sound, a small sad descending whistle", "seconds": 2 }
+  ],
+  "sfx": [
+    { "file": "gen/city-noon-heat.mp3", "at": 0, "dur": 4.2, "vol": 0.55, "fadeOut": 0.8 },
+    { "file": "gen/cooler-hum.mp3", "at": 0.6, "dur": 9, "vol": 0.4, "fadeIn": 0.8, "fadeOut": 1.2 },
+    { "file": "asproductionmusic-whoosh-1-588295.mp3", "at": "L1-0.2", "vol": 0.55 },
+    { "file": "asproductionmusic-whoosh-1-588295.mp3", "at": "L2-0.2", "vol": 0.5 },
+    { "file": "gen/water-drop-slow.mp3", "at": "L2", "vol": 0.8 },
+    { "file": "asproductionmusic-whoosh-1-588295.mp3", "at": "L3-0.2", "vol": 0.5 },
+    { "file": "47313572-ui-pop-sound-316482.mp3", "at": "L3:15", "vol": 0.6 },
+    { "file": "asproductionmusic-whoosh-1-588295.mp3", "at": "L4-0.2", "vol": 0.5 },
+    { "file": "gen/air-deflate-sad.mp3", "at": "L4:شي", "vol": 0.55 },
+    { "file": "asproductionmusic-whoosh-1-588295.mp3", "at": "L5-0.2", "vol": 0.5 },
+    { "file": "universfield-soft-bell-ding-485895.mp3", "at": "L6", "vol": 0.45 },
+    { "file": "universfield-soft-bell-ding-485895.mp3", "at": "L7", "vol": 0.45 },
+    { "file": "universfield-soft-bell-ding-485895.mp3", "at": "L8", "vol": 0.45 },
+    { "file": "asproductionmusic-whoosh-1-588295.mp3", "at": "L9-0.2", "vol": 0.5 },
+    { "file": "universfield-soft-bell-ding-485895.mp3", "at": "L9:كريتيفيا", "vol": 0.55 }
+  ]
+}
