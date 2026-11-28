@@ -157,9 +157,9 @@
     // hot air being pulled into the louvres
     if (!opt.noWisps) {
       ctx.save(); ctx.lineCap = 'round';
-      for (let i = 0; i < 16; i++) {
-        const u = ((t * 0.45 + i / 16) % 1), y0 = top + 40 + (i * 53) % (h - 60), sx = x + w / 2 + 330 - u * 300;
-        ctx.strokeStyle = `rgba(255,150,60,${0.55 * Math.sin(u * Math.PI)})`; ctx.lineWidth = 5;
+      for (let i = 0; i < 22; i++) {
+        const sd2 = i % 2 ? 1 : -1, u = ((t * 0.45 + i / 22) % 1), y0 = top + 40 + (i * 53) % (h - 60), sx = sd2 > 0 ? x + w / 2 + 330 - u * 300 : x - w / 2 - 330 + u * 300 - 70;
+        ctx.strokeStyle = `rgba(255,130,50,${0.8 * Math.sin(u * Math.PI)})`; ctx.lineWidth = 7; ctx.shadowColor = '#FF8A3D'; ctx.shadowBlur = 14;
         ctx.beginPath(); ctx.moveTo(sx + 70, y0 + Math.sin(u * 6 + i) * 14); ctx.quadraticCurveTo(sx + 35, y0 + Math.sin(u * 6 + i + 1) * 14, sx, y0); ctx.stroke();
       }
       ctx.restore();
@@ -203,9 +203,9 @@
   const SCENES = [
     { t0: 0, t1: 4.5, draw(lt) { // 1 hook: the roof at noon
       const u = eOut(clamp(lt / 4.5));
-      roof(lt, { x: 560 - 30 * u, y: 1060, z: 1.0 + 0.06 * u });
+      roof(lt, { x: 720 - 40 * u, y: 1270, z: 1.32 + 0.08 * u });
       film(lt, true);
-      scientist(lt, { actor: actor('point', { eyes: 'open', brows: 'worried', mouth: 'o', sweat: true, lookX: 1, lookY: -0.2 }), x: 300, y: 1610, k: 2.3, filter: 'brightness(1.02) saturate(1.05) drop-shadow(0 0 30px rgba(255,190,110,.35))' });
+      scientist(lt, null);
       return caption(lt, [...Wd('المبردة ما بيها ولا غاز…'), ...Wd('لعد شلون'), { w: 'تبرّد؟', c: 'cool' }], 0);
     } },
     { t0: 4.5, t1: 9, draw(lt) { // 2 inside the cooler (cutaway)
@@ -227,13 +227,13 @@
         + label(150, 1640, 'حار', C.heat, 'r', '') + label(930, 1640, 'أبرد', C.cool, 'l', '');
     } },
     { t0: 13, t1: 18, draw(lt) { // 4 the number
-      roof(lt + 13, { x: 560, y: 1080, z: 1.04 });
+      roof(lt + 13, { x: 700, y: 900, z: 1.0 });
       ctx.fillStyle = 'rgba(6,10,20,.66)'; ctx.fillRect(0, 0, W, H);
       coolAir(lt);
       film(lt, false);
-      scientist(lt, { actor: actor('present', { eyes: 'happy', mouth: 'grin', lookX: 1 }), x: 250, y: 1640, k: 2.2, filter: 'drop-shadow(0 0 26px rgba(127,224,255,.25))' });
+      scientist(lt, null);
       const q = eOut(clamp((lt - 0.4) / 1.2)), n = Math.round(lerp(0, 15, q));
-      const therm = thermometer(865, 640, 520, lt);
+      const therm = thermometer(865, 640, 360, lt);
       return caption(lt, [...Wd('بالجو'), { w: 'الناشف،', c: 'heat' }, ...Wd('تنزّل الحرارة حوالي'), { w: num('15') + ' درجة', c: 'cool' }], 0)
         + `<div style="position:absolute;left:220px;width:560px;top:600px;text-align:center;font-weight:900;font-size:300px;line-height:1;color:${C.cool};text-shadow:0 0 60px rgba(127,224,255,.55)">${num('-' + n + '°')}</div>`
         + `<div style="position:absolute;left:220px;width:560px;top:930px;text-align:center;direction:rtl;font-weight:700;font-size:52px;color:rgba(255,255,255,.85)">أبرد من الهوا برّه</div>` + therm;
@@ -241,20 +241,20 @@
     { t0: 18, t1: 23, draw(lt) { // 5 the twist: dry vs humid
       split(lt);
       film(lt, false);
-      scientist(lt, { actor: actor('shrug', { eyes: 'open', brows: 'up', mouth: 'flat', lookX: 0 }), x: 540, y: 1700, k: 1.95, filter: 'drop-shadow(0 0 22px rgba(0,0,0,.5))' });
+      scientist(lt, null);
       return caption(lt, [...Wd('بس إذا الجو'), { w: 'رطب…', c: 'water' }, ...Wd('تقريباً ما تسوي شي!')], 0)
-        + `<div style="position:absolute;left:560px;width:500px;top:560px;text-align:center;direction:rtl;font-weight:800;font-size:54px;color:${C.heat}">جو ناشف</div>`
-        + `<div style="position:absolute;left:20px;width:500px;top:560px;text-align:center;direction:rtl;font-weight:800;font-size:54px;color:#A9C4DA">جو رطب</div>`
-        + `<div style="position:absolute;left:560px;width:500px;top:1015px;text-align:center;direction:rtl;font-weight:700;font-size:42px;color:rgba(255,255,255,.8)">رطوبة ${num('15%')}</div>`
-        + `<div style="position:absolute;left:20px;width:500px;top:1015px;text-align:center;direction:rtl;font-weight:700;font-size:42px;color:rgba(255,255,255,.8)">رطوبة ${num('85%')}</div>`
-        + `<div style="position:absolute;left:560px;width:500px;top:1080px;text-align:center;font-weight:900;font-size:150px;line-height:1;color:${C.cool};text-shadow:0 0 40px rgba(127,224,255,.5)">${num('-15°')}</div>`
-        + `<div style="position:absolute;left:20px;width:500px;top:1080px;text-align:center;font-weight:900;font-size:150px;line-height:1;color:#8C9BA8">${num('-2°')}</div>`;
+        + `<div style="position:absolute;left:560px;width:500px;top:720px;text-align:center;direction:rtl;font-weight:800;font-size:58px;color:${C.heat}">جو ناشف</div>`
+        + `<div style="position:absolute;left:20px;width:500px;top:720px;text-align:center;direction:rtl;font-weight:800;font-size:58px;color:#A9C4DA">جو رطب</div>`
+        + `<div style="position:absolute;left:560px;width:500px;top:1175px;text-align:center;direction:rtl;font-weight:700;font-size:42px;color:rgba(255,255,255,.8)">رطوبة ${num('15%')}</div>`
+        + `<div style="position:absolute;left:20px;width:500px;top:1175px;text-align:center;direction:rtl;font-weight:700;font-size:42px;color:rgba(255,255,255,.8)">رطوبة ${num('85%')}</div>`
+        + `<div style="position:absolute;left:560px;width:500px;top:1250px;text-align:center;font-weight:900;font-size:190px;line-height:1;color:${C.cool};text-shadow:0 0 40px rgba(127,224,255,.5)">${num('-15°')}</div>`
+        + `<div style="position:absolute;left:20px;width:500px;top:1250px;text-align:center;font-weight:900;font-size:190px;line-height:1;color:#8C9BA8">${num('-2°')}</div>`;
     } },
     { t0: 23, t1: 30, draw(lt) { // 6 the payoff: three tips
-      roof(lt + 23, { x: 600, y: 1120, z: 1.0 }, { gold: true });
+      roof(lt + 23, { x: 700, y: 900, z: 1.0 }, { gold: true });
       ctx.fillStyle = 'rgba(6,10,20,.58)'; ctx.fillRect(0, 0, W, H);
       film(lt, false);
-      scientist(lt, { actor: actor('holdUp', { eyes: 'open', mouth: 'talk', lookX: -0.2, lookY: -0.4 }), x: 260, y: 1660, k: 2.1, filter: 'drop-shadow(0 0 24px rgba(255,190,110,.3))' });
+      scientist(lt, null);
       const tips = [['drop', 'خلّي القش دايماً مبلول'], ['window', 'افتح شبّاك شوية تطلع الرطوبة'], ['swap', 'بدّل القش مرتين بالصيف']];
       let s = caption(lt, [...Wd('حتى تبرّد'), { w: 'أحسن،', c: 'cool' }, ...Wd('سوّي هالثلاث:')], 0);
       tips.forEach(([ic, tx], i) => {
@@ -366,7 +366,7 @@
   function coolAir(t) {
     ctx.save(); ctx.lineCap = 'round';
     for (let i = 0; i < 30; i++) {
-      const u = (t * 0.25 + i / 30) % 1, y = 1180 + (i * 41) % 420, x = 460 + u * 700;
+      const u = (t * 0.25 + i / 30) % 1, y = 1280 + (i * 41) % 420, x = 120 + u * 860;
       ctx.strokeStyle = `rgba(127,224,255,${0.35 * Math.sin(u * Math.PI)})`; ctx.lineWidth = 6;
       ctx.beginPath(); ctx.moveTo(x - 90, y + Math.sin(u * 7 + i) * 16); ctx.quadraticCurveTo(x - 45, y + Math.sin(u * 7 + i + 1) * 16, x, y); ctx.stroke();
     }
@@ -397,7 +397,7 @@
     ctx.fillStyle = 'rgba(6,10,20,.35)'; ctx.fillRect(0, 0, W, H);
     // gauges
     for (const [cx, val, col] of [[810, 0.15, C.heat], [270, 0.85, '#A9C4DA']]) {
-      const q = eOut(clamp((t - 0.3) / 1.1)), v = val * q, cy = 900, rr = 170;
+      const q = eOut(clamp((t - 0.3) / 1.1)), v = val * q, cy = 1060, rr = 180;
       ctx.lineWidth = 26; ctx.lineCap = 'round';
       ctx.strokeStyle = 'rgba(255,255,255,.14)'; ctx.beginPath(); ctx.arc(cx, cy, rr, Math.PI, 0); ctx.stroke();
       ctx.strokeStyle = col; ctx.beginPath(); ctx.arc(cx, cy, rr, Math.PI, Math.PI + Math.PI * v); ctx.stroke();
@@ -405,7 +405,7 @@
       ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a) * (rr - 40), cy + Math.sin(a) * (rr - 40)); ctx.stroke();
       ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(cx, cy, 14, 0, 7); ctx.fill();
     }
-    ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fillRect(538, 520, 4, 1060);
+    ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fillRect(538, 680, 4, 1000);
   }
 
   window.seek = function (t) {
