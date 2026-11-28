@@ -78,7 +78,7 @@ const strip = s => s.replace(/[ً-ْٰـ]/g, '').replace(/[،,.!؟?…:«»"]/g,
   const lib = styles + '\n' + fs.readFileSync(path.join(__dirname, 'toon-lib.js'), 'utf8');
   const html = `<!doctype html><html lang="ar"><head><meta charset="utf-8">${fontCss}
 <style>body{margin:0;background:#000}#stage{position:relative;width:360px;height:640px;overflow:hidden;font-family:'Rubik',sans-serif}</style></head>
-<body><div id="stage"></div><script>window.TOON=${JSON.stringify(spec)};window.KRETI=${JSON.stringify(KRETI)};</script><script>${lib}</script></body></html>`;
+<body><div id="stage"></div><script>window.TOON=${JSON.stringify(spec)};window.KRETI=${JSON.stringify(KRETI)};window.ICONS=${JSON.stringify(require('./slides').ICONS)};</script><script>${lib}</script></body></html>`;
   const tmp = path.join(__dirname, '_tmp'); fs.mkdirSync(tmp, { recursive: true });
   const file = path.join(tmp, 'toon.html'); fs.writeFileSync(file, html);
 

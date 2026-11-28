@@ -1390,11 +1390,36 @@
     return s;
   }
   // captions: the spoken words appear one by one (times from the voice)
+  // captions (owner, Nov 2026): short chunks of 1-4 words that replace each other, words appear as they are spoken,
+  // and a key word written as [[word|icon]] in "show" sits in a selection box with a small identity icon.
+  const ICONS = window.ICONS || {};
+  function chunks(words) {
+    const out = []; let cur = [];
+    words.forEach((w, i) => {
+      cur.push(w);
+      const end = /[،,.!؟?…:]$/.test(w.w.replace(/\]\]$/, '')) || cur.length >= 4 || (cur.length >= 3 && i + 1 < words.length && /^\[\[/.test(words[i + 1].w));
+      if (end) { out.push(cur); cur = []; }
+    });
+    if (cur.length) out.push(cur);
+    return out;
+  }
+  function wordHtml(w, on) {
+    const m = w.match(/^\[\[([^|\]]+)(?:\|([a-z]+))?\]\]([،,.!؟?…:]*)$/);
+    const op = on ? 1 : 0;
+    if (!m) return `<span style="opacity:${op}">${w}</span>`;
+    const ic = m[2] && ICONS[m[2]] ? `<svg width="18" height="18" viewBox="0 0 24 24" style="margin-inline-start:6px;vertical-align:-3px"><path d="${ICONS[m[2]]}" fill="none" stroke="#FFD166" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>` : '';
+    const h = `<span style="position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;border:1.5px solid #6E8BFF"></span>`;
+    return `<span style="opacity:${op};display:inline-flex;align-items:center">${ic}<span style="position:relative;display:inline-block;padding:0 7px;margin:0 2px;border:1.6px solid #6E8BFF;background:rgba(80,110,255,.32);border-radius:3px">${m[1]}${h.replace('absolute;', 'absolute;top:-4px;left:-4px;')}${h.replace('absolute;', 'absolute;bottom:-4px;right:-4px;')}</span>${m[3]}</span>`;
+  }
   function captions(t) {
     for (const c of S.captions || []) if (t >= c.t0 && t <= c.t1) {
-      const shown = c.words.filter(w => w.t <= t + 0.05).map(w => w.w);
-      if (!shown.length) return '';
-      return `<div style="position:absolute;left:20px;right:20px;top:64px;display:flex;justify-content:center"><div style="max-width:300px;padding:10px 18px;border-radius:22px;background:rgba(255,255,255,.6);border:1.5px solid rgba(255,255,255,.85);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(30,16,40,.18);text-align:center;direction:rtl;font-family:Rubik;font-weight:900;font-size:22px;line-height:1.35;color:${OUT}">${shown.join(' ')}</div></div>`;
+      const groups = chunks(c.words);
+      let g = null;
+      for (const q of groups) if (q[0].t <= t + 0.05) g = q;
+      if (!g) return '';
+      const html = g.map(w => wordHtml(w.w, w.t <= t + 0.05)).join(' ');
+      const pop = Math.min(1, (t - g[0].t + 0.05) / 0.12);
+      return `<div style="position:absolute;left:22px;right:22px;top:88px;text-align:center;direction:rtl;font-family:Rubik;font-weight:900;font-size:27px;line-height:1.45;color:#fff;text-shadow:0 2px 0 rgba(20,12,30,.55),0 0 18px rgba(20,12,30,.55);-webkit-text-stroke:.6px rgba(20,12,30,.5);transform:translateY(${f((1 - pop) * 6)}px);opacity:${f(0.4 + 0.6 * pop)}">${html}</div>`;
     }
     return '';
   }
