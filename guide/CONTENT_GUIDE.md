@@ -33,7 +33,7 @@ A topic qualifies only if ALL are true:
 Avoid: politics, religion debates, war imagery, gore and graphic medical images, nudity, gossip, pseudoscience, conspiracy theories, and AI-generated images presented as real.
 
 ## Voice
-- **Simple Modern Standard Arabic** (فصحى مبسطة) that every Arab reader understands. No dialect in slides, captions or reels.
+- **Simple Modern Standard Arabic** (فصحى مبسطة) in slides, post captions and stories. **Reels are in Iraqi dialect** (owner, 29 Nov 2026: `guide/CINE.md`), and a reel caption may keep the same friendly Iraqi tone.
 - Short sentences. One idea per slide. No filler, no exaggeration, no clickbait lies.
 - **All numbers are written with English digits** (2026, 500, 1 / 7). Units in Arabic (كغ، كم، درجة مئوية).
 - Scientific names and terms: Arabic first; add the English term in the caption only when it helps.

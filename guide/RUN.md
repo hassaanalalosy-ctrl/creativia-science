@@ -2,21 +2,21 @@
 
 This repository is for **@creativia.sci only**. Never touch the `creativia-content` repository or the @creativia.mag Metricool brand from this task.
 
-Goal: keep the next 7 days filled, **one feed post every day** at **21:00 Asia/Baghdad**, on Instagram AND Facebook.
-Monthly plan (owner, Nov 2026): **about 20 reels (about 15 animated, engine 4 — `guide/ANIMATION.md`; about 5 story reels, engine 3, only for topics that need real photos or direct information) + 10 posts (carousels and single posts)**, plus **2 stories every day**, plus an **extra post on the same day for a truly huge trend**.
-Each run creates **at most one slot post (with its two stories) plus at most one extra post** (see Extra posts). Do not edit or delete anything else in Metricool.
+Plan (owner, 29 Nov 2026, to grow the account fast): **two reels every day** at **15:00 and 21:00 Asia/Baghdad**, **two posts a week** (carousel or single, **Tuesday and Friday at 18:00**), **2 stories every day**, and an **extra post for a truly huge trend**. Everything goes to Instagram AND Facebook.
+Reels are **cine reels (engine 5, `guide/CINE.md`)**: Iraqi dialect, narrator Ali Al-Bazzaz, no presenter character. A story reel (engine 3, `guide/REELS.md`) only when the topic needs real photos or direct information (about 4 a month). The cartoon engine 4 (`guide/ANIMATION.md`) is retired.
+Each run creates **at most two reels + one post (with the day's two stories) plus at most one extra post**. Do not edit or delete anything else in Metricool.
 
 ## 1. Setup
 - Attach `hassaanalalosy-ctrl/creativia-science` with push access (add_repo) and `git clone --depth 1` it to `/home/claude/creativia-science`.
-- Read `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `guide/ANIMATION.md`, `guide/STYLES.md`, `log/posted.md` and `log/schedule.json`.
+- Read `guide/CINE.md` (and its reference reel `posts/2026-11-30-cooler-secret/`), `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `log/insights.md`, `log/posted.md` and `log/schedule.json`.
 - Load the Metricool tools with ToolSearch (query "metricool"). Brand/blog id: **7909822** (the "Creativia Science" brand: Instagram @creativia.sci + its Facebook Page; never use 7656023, that is @creativia.mag), timezone Asia/Baghdad.
 
-## 2. Pick the slot (or stop)
-- Slot days: every day.
-- Starting from tomorrow (Baghdad date), walk forward up to 7 days and take the first date that is not already a key in `log/schedule.json`.
-- If there is no such slot, stop: reply in one Arabic line "الجدول مكتمل حتى <last filled date>، لا جديد اليوم" and end the run without changes.
-- **Post days**: day-of-month 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 (10 per month). **Every other day is a reel day** (about 20 per month). On a reel day follow section 3R instead of 3, and in section 4 use the reel settings.
-- On a post day, the format comes from the content guide's rotation (8 carousels + 2 single posts per month).
+## 2. Pick the slots (or stop)
+Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with this key may be posts), `<date>@15` = the 15:00 reel, `<date>@post` = the 18:00 post (Tuesdays and Fridays only).
+- Starting from tomorrow (Baghdad date; today too if the slot is more than 4 hours away), walk forward up to 7 days and list the empty slot keys in time order.
+- Take the first **two empty reel slots** (section 3R for each, two different topics, ideally different categories) and, if a Tuesday or Friday `@post` slot in the next 7 days is empty, **one post** (section 3).
+- If nothing is empty, stop: reply in one Arabic line "الجدول مكتمل حتى <last filled date>، لا جديد اليوم" and end the run without changes.
+- Post format comes from the content guide's rotation (carousels mostly, a single post now and then).
 
 ## 3. Make the post
 - Research and choose a topic exactly as the content guide says (web search + page fetches; verify facts in 2 sources).
@@ -27,10 +27,11 @@ Each run creates **at most one slot post (with its two stories) plus at most one
 - Every post explains its idea with vector illustrations (`art`, see the content guide); real photos only for real, specific things.
 - Open every rendered slide image with the Read tool and check it: text not cut off, no overlapping elements, images loaded, numbers in English digits, credits present. If something is wrong, fix the spec and re-render (delete rendered.json, push).
 
-## 3R. Make a reel (reel days only)
-- **First decide the type** (`guide/ANIMATION.md`, "Which reels are animated"): animated (engine 4) by default, about 15 a month; a story reel (engine 3) only when the topic needs real photos or direct information, about 5 a month. For an animated reel write `posts/<id>/toon.json` as ANIMATION.md says (reference `posts/test-toon-2/toon.json`, narrator Hamida `JjTirzdD7T3GMLkwdd3a`), then continue with the same stories, render, polling, 20-frame check and Metricool steps below. Record `"engine": 4` or `3` in the `log/schedule.json` entry.
-- For a story reel:
-- Choose a topic as `guide/REELS.md` says, and write `posts/<id>/reel.json` as a **story reel, `"engine": 3`** (see REELS.md, reference `posts/test-tunnel-2/reel.json`), music from the library, `"voice": true`, `"voiceId": "fbIG6gEosVIM95R5qOna"`, and every beat with a fully vowelled `say` and a plain `show`.
+## 3R. Make a reel (two per run)
+- **Cine reel (default)**: follow `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Both reels of a run can be pushed together (one commit each) and rendered by one Action run.
+- Stories (section 3S) go with the 21:00 reel only.
+- For a story reel (only when real photos are needed):
+- Choose a topic as `guide/REELS.md` says, and write `posts/<id>/reel.json` as a **story reel, `"engine": 3`** (see REELS.md, reference `posts/test-tunnel-2/reel.json`), music from the library, `"voice": true`, `"voiceId": "7GuGTyc18I5wWanLbbNq"` (Ali Al-Bazzaz, Iraqi), and every beat with an Iraqi `say` and a plain `show`.
 - Also write `posts/<id>/stories.json` (section 3S) in the same commit.
 - Commit "Reel spec: <slug>" and push. The GitHub Action renders `reel.mp4` (with music, sound effects and voice) and `reel-cover.jpg`, then the stories (about 4 to 8 minutes).
 - Poll every 30 seconds for up to 45 minutes (GitHub sometimes queues the render job for 15 to 20 minutes before it starts; a story reel then takes about 8 to 10 minutes) until `posts/<id>/reel-rendered.json` or `posts/<id>/render-error.json` exists on origin/main, then `git reset --hard origin/main`.
@@ -48,7 +49,7 @@ Write `posts/<id>/stories.json` together with the post spec:
 - The Action renders `story-alert.png` (with the post cover) and `story-fact.png`. Open both with Read and check them.
 
 ## Language check (owner: very important — this is a science page)
-Before writing ANY spec, proofread every Arabic text that will appear on screen: reel `show` lines, labels, units, notes, counters, slide titles, bodies, points, tags, story alert and fact texts, and the caption. Correct Standard Arabic spelling and grammar only. Check:
+Before writing ANY spec, proofread every Arabic text that will appear on screen: reel `show` lines, labels, units, notes, counters, slide titles, bodies, points, tags, story alert and fact texts, and the caption. **Posts, carousels and stories: correct Standard Arabic. Reels (cine): Iraqi dialect as the owner chose (natural Iraqi spelling, no diacritics or shadda on screen); still check hamzas, ة/ه, ى/ي, إذاً and that every word is spelled one consistent way.** For Standard Arabic text check:
 - hamzas (أ إ ء ؤ ئ, همزة الوصل في اسم/ابن/امرأة), ta marbuta vs ha (ة/ه), alif maqsura vs ya (ى/ي);
 - tanween on accusatives (ضوءاً، تقريباً، جداً) and house spelling **إذاً** (never write إذن);
 - number agreement with the counted noun (3 قلوب، 8 دقائق، 243 يوماً، مئة فيل);
@@ -57,7 +58,7 @@ Before writing ANY spec, proofread every Arabic text that will appear on screen:
 Re-read the whole text once more after any edit. A `show` fix keeps the same word count as `say`; `say` is re-voiced only if a word in it is actually wrong (cost credits).
 
 ## Instagram safe zone (owner: very important)
-Instagram draws its own buttons over every reel. In screen units (360 x 640, the 1080 x 1920 video divided by 3) keep all text, numbers, labels, pops and important drawings out of:
+Instagram draws its own buttons over every reel. In screen units (360 x 640, the 1080 x 1920 video divided by 3; cine reels use 1080 units: y < 120, x > 954 below y 1260, y > 1725) keep all text, numbers, labels, pops and important drawings out of:
 - the top bar: y < 40 (the "Reels" title and camera button);
 - the action buttons on the right: x > 318 from y ≈ 420 down to the bottom (like, comment, share, save);
 - the name and caption at the bottom: y > 575.
@@ -67,13 +68,13 @@ The engines already place captions inside this area (story reels: captions `righ
 Nothing may sit on top of anything else in any slide, reel frame or story: no text over text, no Kreti over text, cards or images, no element over the handle or the badge, no button or handle inside or across another text, nothing cut off. Check every image/frame you open for this. If anything overlaps, shorten the text or fix the spec and re-render BEFORE scheduling. Story alert titles must be under 60 characters; fact titles under 40.
 
 ## 4. Put it in Metricool
-Call createScheduledPost with blogId 7909822, date `<slot>T21:00:00+03:00`, and info:
+Call createScheduledPost with blogId 7909822, date `<slot date>T<slot time>:00+03:00` (reels 15:00 and 21:00, posts 18:00), and info:
 - `media`: raw URLs pinned to the commit that holds the rendered files (`sha=$(git log -1 --format=%H -- posts/<id>)`): `https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/<sha>/posts/<id>/slides/NN.png` in order. Never use `main` in these URLs (it is cached and can serve an old version).
 - `providers`: `[{"network":"instagram"},{"network":"facebook"}]` — the same post goes to both.
 - `instagramData`: `{"type":"POST"}`; `facebookData`: `{"type":"POST"}`
-- `text`: the caption; `publicationDate`: `{"dateTime":"<slot>T21:00:00","timezone":"Asia/Baghdad"}`
+- `text`: the caption (reels: Arabic caption of 2–4 short lines with a question that invites comments, then 5–8 hashtags); `publicationDate`: `{"dateTime":"<slot date>T<slot time>:00","timezone":"Asia/Baghdad"}`
 - **Reels:** `media` = the pinned URL of `posts/<id>/reel.mp4`, `videoThumbnailUrl` = the pinned URL of `posts/<id>/reel-cover.jpg`, `instagramData` = `{"type":"REEL","showReelOnFeed":true}` (music is already inside the video; never send audioConfiguration), `facebookData` = `{"type":"REEL","title":"<reel title>"}`.
-- **Stories (two more createScheduledPost calls, same slot date):**
+- **Stories (two more createScheduledPost calls, with the 21:00 reel of that date):**
   - Quick fact at `<slot>T13:00:00+03:00`: `media` = pinned URL of `story-fact.png`, `providers` = instagram + facebook, `instagramData` = `{"type":"STORY"}`, `facebookData` = `{"type":"STORY"}`, no `text`, `"draft": false, "autoPublish": true`.
   - New-post alert at `<slot>T21:15:00+03:00`: same, with `story-alert.png`.
   - If the slot date is today and 13:00 has passed, skip the fact story for that day.
@@ -83,7 +84,7 @@ Call createScheduledPost with blogId 7909822, date `<slot>T21:00:00+03:00`, and 
 GitHub's raw links on `main` are cached for a few minutes, so after a re-render never reuse the `main` URL. Use the commit that holds the new image: `git log -1 --format=%H -- posts/<id>/slides/NN.png`, then `https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/<that sha>/posts/<id>/slides/NN.png`. Download it once and compare it with the local file before sending it to Metricool.
 
 ## 5. Record and clean up
-- Add `"<slot>": "<id>"` to `log/schedule.json` and a line to `log/posted.md`: `- <slot> · <category> · <Arabic one-line topic> · <id>`.
+- Add `"<slot key>": "<id>"` to `log/schedule.json` (keys as in section 2) and a line to `log/posted.md`: `- <slot> · <category> · <Arabic one-line topic> · <id>`.
 - Delete `posts/*/slides` folders of posts whose slot date is more than 30 days ago (Metricool keeps its own copy).
 - Commit "Schedule <id>" and push.
 
@@ -91,7 +92,7 @@ GitHub's raw links on `main` are cached for a few minutes, so after a re-render 
 Two or three lines in Arabic: the slot date, the topic, number of slides (or "ريل" and its length, music and whether it has voice), that the two stories are scheduled, and the Metricool planner link of the main post.
 
 ## Extra posts (huge trends, same day)
-Every run, before the slot work, check the last 24 hours of science and tech news. If something is a truly HUGE trend that everyone is talking about (owner's example: a flying car shown by a big company; also a landmark discovery, a major space mission moment, a Nobel science prize) and it is confirmed by reliable outlets, make ONE extra post about it **for today**: a `single` post or a short carousel (fast to make), scheduled today at 15:00 Asia/Baghdad, or at the next full hour if 15:00 has passed (never later than 19:00, to keep distance from the 21:00 post). On Instagram and Facebook like every post, no stories. Log it with key `<date>-extra`. Say clearly what is confirmed and what is only a claim or a prototype. At most 3 extra posts in any 7 days; skip if nothing is clearly huge (most days nothing is).
+Every run, before the slot work, check the last 24 hours of science and tech news. If something is a truly HUGE trend that everyone is talking about (owner's example: a flying car shown by a big company; also a landmark discovery, a major space mission moment, a Nobel science prize) and it is confirmed by reliable outlets, make ONE extra post about it **for today**: a `single` post or a short carousel (fast to make), scheduled today at 12:00 Asia/Baghdad, or at the next full hour if 12:00 has passed, never within an hour of another post or reel (15:00, 18:00 on post days, 21:00); skip it if no hour is free before 22:00. On Instagram and Facebook like every post, no stories. Log it with key `<date>-extra`. Say clearly what is confirmed and what is only a claim or a prototype. At most 3 extra posts in any 7 days; skip if nothing is clearly huge (most days nothing is).
 
 ## Results review (every 15 days)
 A separate scheduled task reviews the results every 15 days (`guide/REVIEW.md`) and writes `log/insights.md`. Read it before choosing topics, hooks and formats, and follow its "Do more" / "Do less" lines (they never override the plan, the voice or the identity).

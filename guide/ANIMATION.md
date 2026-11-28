@@ -1,4 +1,4 @@
-# Animated reels — engine 4 (APPROVED by the owner, Nov 2026)
+# Animated reels — engine 4 (RETIRED for new reels on 29 Nov 2026: the owner chose the cine style, `guide/CINE.md`. Kept for reference only.)
 
 Full 2D cartoon scenes: rigged characters, real sets, a moving camera, parallax depth, strong visual gags.
 Engine: `engine/toon.js` (driver, timing, audio) + `engine/toon-lib.js` (characters, poses, props, sets).
