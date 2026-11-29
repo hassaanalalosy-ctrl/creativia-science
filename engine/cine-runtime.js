@@ -68,6 +68,7 @@
   }
   // a camera for a scene: keys [{t, x, y, z}] in world units, one smooth eased move (fast start, easing to rest by default)
   function camera(keys, lt, ease = E.out) {
+    if (keys[0].t === undefined) keys[0] = Object.assign({ t: 0 }, keys[0]); // a first key without t starts at 0
     if (lt <= keys[0].t) return keys[0];
     for (let i = 1; i < keys.length; i++) { const a = keys[i - 1], b = keys[i]; if (lt <= b.t) { const u = (b.ease || ease)((lt - a.t) / (b.t - a.t)); return { x: lerp(a.x, b.x, u), y: lerp(a.y, b.y, u), z: Math.exp(lerp(Math.log(a.z), Math.log(b.z), u)) }; } }
     return keys[keys.length - 1];

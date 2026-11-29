@@ -71,6 +71,7 @@ After the first stills, before pushing the reel, run three reviewers as subagent
 2. **Motion designer**: each seam's transition (motivated, varied), each scene's camera move and the actions on the spoken words, sound fit and levels (reference `.claude/skills/hyperframes/references/motion.md`).
 3. **Iraqi script editor**: every `say` and `show` line for natural Baghdadi speech and consistency (`guide/IRAQI.md`), facts unchanged.
 Apply every fix that is right, render the stills again, look at all of them yourself, and only then push.
+Give each reviewer the timing of the lines, the stills of every scene and of transition mid-points, and the owner's past complaints (scenes that are text on diagrams, objects floating, overlaps, translucent text, repeated transitions, loud or unfitting sounds). Expect the first review to find 15–20 fixes; that is normal.
 
 ## Make, check, publish
 1. Write `cine.json` + `scene.js`. Check stills locally: `CHROME_PATH=<chromium> FRAMES="1.5,L1+1,L3:15+0.8,…" node engine/cine.js <id>` (timings are estimated without the voice; stills go to `posts/<id>/frames`, delete that folder before committing). Take stills of every scene and of transition mid-points. Then the review above.

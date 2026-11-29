@@ -74,3 +74,11 @@ Verbs and grammar:
 3. No Levantine, Egyptian or Gulf words (see the table).
 4. Facts stay exact: the dialect never changes a number or a medical statement.
 5. The script editor reviewer (guide/CINE.md "Review before render") reads the whole script for natural Iraqi and consistency.
+
+## Voice pronunciation (lessons from the dialect editor, 29 Nov 2026)
+Words the voice may read the Standard way: give them short vowels or a shadda in `say` only (never on screen).
+- ثْلَث (three), not ثُلُث (a third); هَمّ (also), not هُم (they); زُواع (vomiting); يعدّي (it spreads); الگحّة (cough); شِفِت if "شفت" comes out as شُفت.
+- رقبة stays with ق on screen (ركبة would read as "knee"); in `say` write ورگبة.
+- Put the topic word first when a line turns to a new idea ("وأحسن حماية اللقاح" after a list of symptoms, not "واللقاح أحسن حماية").
+- No translated tails: "بس أهم شي، انتبه للعلامات" is Baghdadi; "…، هذا أهم شي" is a translation.
+- In `show`, a colon after "تكول" or "يكولون" keeps the quote's caption chunk from leaving one word alone on a line.
