@@ -1,0 +1,210 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "الغاز اللي يطلع من الصوبة",
+  "lines": [
+    {
+      "say": "اكو غاز ما تشمه ولا تشوفه، وممكن يطلع من صوبتك… تعرف شنو هو؟",
+      "show": "اكو غاز ما تشمه ولا تشوفه، وممكن يطلع من {صوبتك…|heat} تعرف شنو هو؟",
+      "gap": 0.2
+    },
+    {
+      "say": "اسمه أوَّل أوكسيد الكاربون.",
+      "show": "اسمه {أول|bad} {أوكسيد|bad} {الكاربون.|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "يطلع من أي شي يحترگ: نفط، گاز، فحم، أو مولدة.",
+      "show": "يطلع من أي شي يحترق: {نفط،|heat} {غاز،|heat} {فحم،|heat} أو {مولدة.|heat}",
+      "gap": 0.3
+    },
+    {
+      "say": "من تتنفسه، ياخذ مكان الأوكسجين بدمك.",
+      "show": "من تتنفسه، ياخذ مكان {الأوكسجين|cool} بدمك.",
+      "gap": 0.3
+    },
+    {
+      "say": "ويصير عندك صداع، ودوخة، ولوعة نفس… تگول نَشلة.",
+      "show": "ويصير عندك {صداع،|bad} {ودوخة،|bad} {ولوعة|bad} {نفس…|bad} تكول نشلة.",
+      "gap": 0.35
+    },
+    {
+      "say": "وأخطر شي: إذا انت نايم، ممكن تختنق قبل ما تحس بشي.",
+      "show": "وأخطر شي: إذا انت {نايم،|bad} ممكن {تختنق|bad} قبل ما تحس بشي.",
+      "gap": 0.4
+    },
+    {
+      "say": "حتى تحمي بيتك، سوّي ثْلَث شغلات:",
+      "show": "حتى {تحمي|good} بيتك، سوي 3 شغلات:",
+      "gap": 0.3
+    },
+    {
+      "say": "لا تنام والصوبة شغالة بغرفة مسدودة،",
+      "show": "لا تنام والصوبة {شغالة|heat} بغرفة {مسدودة،|bad}",
+      "gap": 0.25
+    },
+    {
+      "say": "خلّي الشباك مفتوح شوية، والمولدة والمَنقَلة برّا البيت،",
+      "show": "خلي الشباك {مفتوح|cool} شوية، والمولدة والمنقلة {برا|good} {البيت،|good}",
+      "gap": 0.25
+    },
+    {
+      "say": "وإذا صار بيكم صداع ودوخة سوية، اطلعوا للهوا دغري واتصلوا بالإسعاف.",
+      "show": "وإذا صار بيكم صداع ودوخة سوية، اطلعوا {للهوا|cool} {دغري|good} واتصلوا {بالإسعاف.|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "دز الفيديو لأهلك، وتابعنا على كريتيفيا ساينس!",
+      "show": "دز الفيديو لأهلك، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.3
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L1:الكاربون+0.6",
+  "music": {
+    "file": "nastelbom-ambient-ambient-music-623746.mp3",
+    "volume": 0.09
+  },
+  "sfxGen": [
+    {
+      "name": "heater-flame-room",
+      "prompt": "quiet room at night with a kerosene space heater burning, soft steady flame hiss and faint metal ticking, wind outside the window, no music, no voices",
+      "seconds": 12
+    },
+    {
+      "name": "generator-distant",
+      "prompt": "small petrol electricity generator running outside in a yard at night, steady engine hum heard through a window, no music, no voices",
+      "seconds": 6
+    },
+    {
+      "name": "window-open-wind",
+      "prompt": "an old metal window sliding open, then cold winter wind blowing gently into a room, no music, no voices",
+      "seconds": 4
+    },
+    {
+      "name": "door-open-night",
+      "prompt": "a front door opening onto a quiet cold winter night outside, soft wind, distant dog, no music, no voices",
+      "seconds": 4
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": 0,
+      "dur": 5.9,
+      "vol": 0.16,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L1:الكاربون+0.3",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L2",
+      "dur": 3.6,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/generator-distant.mp3",
+      "at": "L2:مولدة-0.1",
+      "dur": 1.6,
+      "vol": 0.14,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/body-fluid-ambience.mp3",
+      "at": "L3",
+      "dur": 3.4,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/heartbeat-slow.mp3",
+      "at": "L4:صداع",
+      "dur": 2.2,
+      "vol": 0.14,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L4:ودوخة",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L4:ولوعة",
+      "vol": 0.1
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L5",
+      "dur": 4,
+      "vol": 0.12,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/heartbeat-slow.mp3",
+      "at": "L5:نايم",
+      "dur": 3,
+      "vol": 0.18,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L7",
+      "dur": 1.9,
+      "vol": 0.12,
+      "fadeOut": 0.9
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L7+0.1",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/window-open-wind.mp3",
+      "at": "L8:الشباك-0.2",
+      "vol": 0.18
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L8+0.1",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/door-open-night.mp3",
+      "at": "L9:اطلعوا-0.2",
+      "vol": 0.18
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L9:اطلعوا+0.15",
+      "vol": 0.16
+    },
+    {
+      "file": "universfield-mouse-click-351398.mp3",
+      "at": "L9:بالإسعاف",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/ambulance-night.mp3",
+      "at": "L9:بالإسعاف+0.5",
+      "dur": 2.0,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.2
+    }
+  ]
+}
