@@ -47,7 +47,7 @@ Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, or the voi
 | who | منو | من (Standard)، مين |
 | where | وين | أين، فين |
 | there is / there isn't | اكو / ماكو | يوجد / لا يوجد، فيه / مافيش |
-| very, a lot | كلش، هواية | جداً (in speech)، كتير، وايد، أوي |
+| very, a lot | كثير، جداً | كلش، هواية، كتير، وايد، أوي |
 | a little | شوية | قليلاً، شوي |
 | like this | هيج | هكذا، هيك، كذا |
 | so then / well then | لعد | إذن، طيب |
@@ -70,13 +70,13 @@ Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, or the voi
 | when (conjunction) | من (من تسوي…) | عندما |
 | so that … not | علمود لـ + verb (علمود لتصير مزعجة) | لكي لا |
 | thin | رفيع | رقيق |
-| stiff, dry | يابس | متيبس |
-| light | الضوه | الضوء (in speech) |
-| near | يم | قرب، بالقرب من |
-| straight away | دغري | فوراً (acceptable) |
-| child | جاهل، طفل | ولد صغير (Gulf) |
+| stiff | تيبس (Standard) | يابس |
+| light | الضوء | الضوه |
+| near | قرب | يم |
+| straight away | فوراً | دغري |
+| child | طفل | جاهل، ولد صغير |
 | within (time) | بـ، بحدود (بحدود أسبوع، بكم يوم) | خلال |
-| it spreads (illness) | يعدي | ينتقل (stiff) |
+| it spreads (illness) | ينتقل | يعدي |
 
 Verbs and grammar:
 - Present: يسوي، يصير، يطلع، ينطي (gives)، يحجي (talks)، يكعد (sits، written يكعد)، يمشي. Past: سوى، صار، طلع، نطى، حجى.
