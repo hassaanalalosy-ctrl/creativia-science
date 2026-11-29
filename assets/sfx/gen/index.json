@@ -166,5 +166,45 @@
     "seconds": 4,
     "made": "2026-11-29",
     "for": "2026-11-29-heater-gas"
+  },
+  {
+    "name": "car-cabin-drive",
+    "file": "gen/car-cabin-drive.mp3",
+    "prompt": "inside a car driving slowly on a quiet highway at dawn, soft engine hum and tyre rumble, muffled, no music, no voices",
+    "seconds": 12,
+    "made": "2026-11-29",
+    "for": "2026-12-01-fog-lights"
+  },
+  {
+    "name": "night-field-crickets",
+    "file": "gen/night-field-crickets.mp3",
+    "prompt": "cold clear night in an open field, soft crickets far away, very still air, quiet, no music, no voices",
+    "seconds": 6,
+    "made": "2026-11-29",
+    "for": "2026-12-01-fog-lights"
+  },
+  {
+    "name": "headlight-stalk-click",
+    "file": "gen/headlight-stalk-click.mp3",
+    "prompt": "a car headlight stalk switch clicking once, close, crisp, quiet, no music",
+    "seconds": 1,
+    "made": "2026-11-29",
+    "for": "2026-12-01-fog-lights"
+  },
+  {
+    "name": "hazard-lights-ticking",
+    "file": "gen/hazard-lights-ticking.mp3",
+    "prompt": "car hazard warning lights ticking steadily inside the car, close, quiet, no music, no voices",
+    "seconds": 5,
+    "made": "2026-11-29",
+    "for": "2026-12-01-fog-lights"
+  },
+  {
+    "name": "fog-road-passby",
+    "file": "gen/fog-road-passby.mp3",
+    "prompt": "outside on a foggy road at dawn, a car passing slowly, soft tyre hiss on damp asphalt, distant, muffled, no music, no voices",
+    "seconds": 8,
+    "made": "2026-11-29",
+    "for": "2026-12-01-fog-lights"
   }
 ]
