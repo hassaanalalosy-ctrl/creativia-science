@@ -1,0 +1,146 @@
+{
+ "id": "2026-12-01-cold-nose",
+ "topic": "Explainer: why the nose runs in cold weather (cold-induced rhinitis / skier's nose): the nose warms and humidifies dry cold air and makes more fluid, a nerve reflex drives the mucus glands, and warm exhaled breath condenses at the cold nose tip; harmless, a scarf over the nose helps",
+ "category": "جسم الإنسان",
+ "mode": "light",
+ "sources": [
+  "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-does-my-nose-run-when-its-cold-180958383/",
+  "https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses",
+  "https://wexnermedical.osu.edu/blog/is-the-cold-weather-causing-your-runny-nose",
+  "https://www.mentalfloss.com/article/73958/why-does-your-nose-run-when-its-cold-outside"
+ ],
+ "slides": [
+  {
+   "type": "coverImage",
+   "art": {
+    "row": [
+     {
+      "name": "thermometer"
+     },
+     "→",
+     {
+      "name": "drop",
+      "count": 3,
+      "cols": 3
+     }
+    ]
+   },
+   "title": "لماذا يسيل أنفك في البرد؟",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chips": [
+    {
+     "icon": "brain",
+     "label": "جسم الإنسان"
+    },
+    {
+     "icon": "spark",
+     "label": "شرح علمي"
+    }
+   ],
+   "kreti": false,
+   "badge": "سؤال الشتاء"
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "thermometer"
+     },
+     "→",
+     {
+      "name": "lungs"
+     }
+    ]
+   },
+   "title": "أنفك مكيف هواء صغير",
+   "body": "من أهم وظائف الأنف أن يدفئ الهواء الذي نتنفسه ويرطبه وينقيه قبل أن يصل إلى الرئتين.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "تدفئة وترطيب"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "drop",
+      "count": 6,
+      "cols": 3
+     }
+    ]
+   },
+   "title": "الهواء البارد جاف غالباً",
+   "body": "فيعمل الأنف بجهد أكبر، ويفرز سوائل ومخاطاً أكثر ليبقى نسيجه رطباً، فيفيض الزائد ويسيل.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "سوائل أكثر"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "brain"
+     },
+     "→",
+     {
+      "name": "drop"
+     }
+    ]
+   },
+   "title": "رد فعل عصبي",
+   "body": "يحفز الهواء البارد أعصاب الأنف، فتأمر الغدد بإفراز المخاط. ويسميه الأطباء «التهاب الأنف الناتج عن البرد».",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "bolt",
+    "label": "أعصاب الأنف"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "cloud"
+     },
+     "→",
+     {
+      "name": "drop"
+     }
+    ]
+   },
+   "title": "وبخار أنفاسك أيضاً",
+   "body": "حين يلامس هواء الزفير الدافئ طرف أنفك البارد، يتكثف بخار الماء فيه قطرات صغيرة تسيل.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "تكثف"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "تذكر 3 أشياء",
+   "tagIcon": "brain",
+   "title": "سيلان الأنف في البرد",
+   "points": [
+    "رد فعل طبيعي، وسائله رقيق غير مخاط الزكام",
+    "سببه ترطيب الهواء الجاف وتكثف بخار الزفير",
+    "غط أنفك بوشاح في البرد ليخف السيلان"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "لماذا يسيل أنفك في البرد مع أنك لست مريضاً؟ ✦\n\nأنفك مكيّف هواء صغير: يدفّئ الهواء الذي تتنفسه ويرطّبه قبل أن يصل إلى رئتيك. والهواء البارد جاف غالباً، فيفرز الأنف سوائل أكثر ليبقى رطباً، بأمر من أعصابه التي يحفّزها البرد. ويسمّي الأطباء ذلك «التهاب الأنف الناتج عن البرد» أو «أنف المتزلّج».\n\nوهناك سبب ثانٍ بسيط: حين يلامس نَفَسك الدافئ طرف أنفك البارد، يتكثّف بخار الماء فيه قطرات تسيل.\n\nإذاً هو رد فعل طبيعي، وسائله رقيق غير مخاط الزكام. وتغطية الأنف بوشاح في البرد تساعده على عمله. وإن رافقه حرارة أو ألم أو طال كثيراً، فاستشر طبيبك.\n\nهل يسيل أنفك أنت في البرد؟ اكتب «نعم» أو «لا» 👇\n\nالمصادر: Smithsonian · NPR (Johns Hopkins) · Ohio State Wexner Medical Center · Mental Floss\n\n#كريتيفيا_ساينس #علوم #جسم_الإنسان #معلومات #الشتاء #science #humanbody #winter"
+}
