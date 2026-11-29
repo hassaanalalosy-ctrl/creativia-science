@@ -1,0 +1,34 @@
+[
+  {
+    "name": "city-noon-heat",
+    "file": "gen/city-noon-heat.mp3",
+    "prompt": "hot dry summer afternoon on a city rooftop, distant traffic hum, cicadas buzzing, faint dry wind, no music, no voices",
+    "seconds": 10,
+    "made": "2026-11-28",
+    "for": "2026-11-30-cooler-secret"
+  },
+  {
+    "name": "cooler-hum",
+    "file": "gen/cooler-hum.mp3",
+    "prompt": "old evaporative air cooler running, steady fan motor hum with water trickling through wet pads, close up, no music",
+    "seconds": 10,
+    "made": "2026-11-28",
+    "for": "2026-11-30-cooler-secret"
+  },
+  {
+    "name": "water-drop-slow",
+    "file": "gen/water-drop-slow.mp3",
+    "prompt": "single water droplet in slow motion, deep reverberant drip and tiny splash, cinematic, quiet background",
+    "seconds": 4,
+    "made": "2026-11-28",
+    "for": "2026-11-30-cooler-secret"
+  },
+  {
+    "name": "air-deflate-sad",
+    "file": "gen/air-deflate-sad.mp3",
+    "prompt": "short comedic deflating air sound, a small sad descending whistle",
+    "seconds": 2,
+    "made": "2026-11-28",
+    "for": "2026-11-30-cooler-secret"
+  }
+]
