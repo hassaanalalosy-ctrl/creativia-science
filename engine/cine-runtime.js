@@ -157,7 +157,7 @@
   };
   const ring = (x, y, r, w, col, a) => { if (a <= 0.01 || r <= 0) return; vctx.save(); vctx.globalCompositeOperation = 'screen'; const g = vctx.createRadialGradient(x, y, Math.max(0, r - w), x, y, r + w * 0.3); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(0.7, col.replace('A', a)); g.addColorStop(1, 'rgba(0,0,0,0)'); vctx.fillStyle = g; vctx.fillRect(0, 0, W, H); vctx.restore(); };
   window.CINE = { W, H, ctx, rng, clamp, lerp, E, C, ICON, at, num, rise, label, layer, film, camera, applyCam, endCard, style, data: D, scenes: [], TL: window.__TOONLIB };
-  window.cineTransitions = () => { const S = window.CINE.scenes; return S.map(s => ({ t: at(s.from), type: (s.enter && s.enter.type) || 'cut', sound: !(s.enter && s.enter.sound === false) })); };
+  window.cineTransitions = () => { const S = window.CINE.scenes; return S.map(s => ({ t: at(s.from), type: (s.enter && s.enter.type) || 'cut', sound: !(s.enter && s.enter.sound === false), vol: s.enter && s.enter.vol })); };
   window.seek = function (t) {
     const S = window.CINE.scenes;
     if (!S._starts) S._starts = S.map(s => at(s.from));

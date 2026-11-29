@@ -78,7 +78,7 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   const el = await page.$('#stage');
   // every scene entry gets its own transition sound (made once by engine/sfxgen.js), quiet, unless the spec turns it off
   const TRS = { zoom: 'gen/tr-zoom.mp3', pull: 'gen/tr-pull.mp3', whipL: 'gen/tr-whip.mp3', whipR: 'gen/tr-whip.mp3', whipU: 'gen/tr-whip-up.mp3', whipD: 'gen/tr-whip.mp3', iris: 'gen/tr-iris.mp3', reveal: 'gen/tr-reveal.mp3', morph: 'gen/tr-morph.mp3', dip: 'gen/tr-dip.mp3' };
-  if (spec.transitionSounds !== false) for (const x of await page.evaluate(() => window.cineTransitions())) if (TRS[x.type] && x.t > 0.1) spec.sfx = (spec.sfx || []).concat({ file: TRS[x.type], at: x.t - (x.type === 'zoom' ? 0.35 : 0.12), vol: 0.22, auto: true });
+  if (spec.transitionSounds !== false) for (const x of await page.evaluate(() => window.cineTransitions())) if (TRS[x.type] && x.sound && x.t > 0.1) spec.sfx = (spec.sfx || []).concat({ file: TRS[x.type], at: x.t - (x.type === 'zoom' ? 0.35 : 0.12), vol: x.vol || 0.16, auto: true });
   if (process.env.FRAMES) {
     const out = path.join(dir, 'frames'); fs.mkdirSync(out, { recursive: true });
     for (const s of process.env.FRAMES.split(',')) { const x = anchor(isNaN(+s) ? s : +s); await page.evaluate(v => window.seek(v), x); await el.screenshot({ path: path.join(out, `f-${s.replace(/[^\w.-]/g, '_')}.jpg`), type: 'jpeg', quality: 88 }); }

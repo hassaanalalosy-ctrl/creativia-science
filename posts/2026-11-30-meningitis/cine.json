@@ -1,0 +1,208 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "شنو هي السحايا؟",
+  "lines": [
+    {
+      "say": "الكل هسه ديحجي عن السحايا… بس شنو هي أصلاً؟",
+      "show": "الكل هسه ديحجي عن {السحايا…|tissue} بس شنو هي أصلاً؟",
+      "gap": 0.15
+    },
+    {
+      "say": "اكو ثْلَث طبقات رفيعة ملفوفة على دماغك حتى تحميه.",
+      "show": "اكو {3|tissue} طبقات رفيعة ملفوفة على دماغك حتى {تحميه.|good}",
+      "gap": 0.35
+    },
+    {
+      "say": "هاي اسمها السحايا، ومو بس عالدماغ، هَمّ عالحبل الشوكي.",
+      "show": "هاي اسمها {السحايا،|tissue} ومو بس عالدماغ، هم عالحبل الشوكي.",
+      "gap": 0.25
+    },
+    {
+      "say": "وإذا التهبت، هذا اسمه التهاب السحايا.",
+      "show": "وإذا {التهبت،|bad} هذا اسمه التهاب السحايا.",
+      "gap": 0.3
+    },
+    {
+      "say": "أغلب الحالات سببها فايروس، وأغلب الناس يطيبون بحدود أسبوع لعشر تيام.",
+      "show": "أغلب الحالات سببها {فايروس،|germ} وأغلب الناس {يطيبون|good} بحدود أسبوع لعشر تيام.",
+      "gap": 0.35
+    },
+    {
+      "say": "بس اللي سببه بكتريا أخطر، ولازم يتعالج بسرعة.",
+      "show": "بس اللي سببه {بكتريا|bad} أخطر، ولازم يتعالج {بسرعة.|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "ويعدّي بالرذاذ، من العطسة والگحّة، ومن الگعدة يم المريض.",
+      "show": "ويعدي {بالرذاذ،|water} من العطسة والكحة، ومن الكعدة يم المريض.",
+      "gap": 0.3
+    },
+    {
+      "say": "انتبه لهاي العلامات: حرارة، وصداع قوي،",
+      "show": "انتبه لهاي العلامات: {حرارة،|heat} وصداع قوي،",
+      "gap": 0.35
+    },
+    {
+      "say": "ورگبة يابسة، والضوه يزعج عيونك، وزُواع.",
+      "show": "ورقبة يابسة، والضوه يزعج عيونك، وزواع.",
+      "gap": 0.15
+    },
+    {
+      "say": "والجاهل الزغير يصير نعسان هواية، وما يرضع زين.",
+      "show": "والجاهل الزغير يصير نعسان هواية، وما يرضع زين.",
+      "gap": 0.2
+    },
+    {
+      "say": "شفت هاي العلامات؟ روح للطوارئ دغري.",
+      "show": "شفت هاي العلامات؟ روح {للطوارئ|bad} {دغري.|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "وأحسن حماية اللقاح، واغسل إيدك، وگلاصك خليه إلك.",
+      "show": "وأحسن حماية {اللقاح،|good} واغسل إيدك، وكلاصك خليه إلك.",
+      "gap": 0.3
+    },
+    {
+      "say": "وزارة الصحة تگول الإصابات ضمن المعدلات المتوقعة، بس أهم شي، انتبه للعلامات.",
+      "show": "وزارة الصحة تكول: الإصابات ضمن {المعدلات|good} {المتوقعة،|good} بس أهم شي، انتبه للعلامات.",
+      "gap": 0.3
+    },
+    {
+      "say": "دز الفيديو لأهلك، وتابعنا على كريتيفيا ساينس!",
+      "show": "دز الفيديو لأهلك، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.3
+    }
+  ],
+  "duration": "L13:end+1.8",
+  "coverAt": "L2:السحايا+0.8",
+  "music": {
+    "file": "nastelbom-ambient-ambient-music-623746.mp3",
+    "volume": 0.09
+  },
+  "sfxGen": [
+    {
+      "name": "heartbeat-slow",
+      "prompt": "slow deep soft heartbeat at 60 beats per minute, muffled, cinematic, quiet, no music",
+      "seconds": 6
+    },
+    {
+      "name": "body-fluid-ambience",
+      "prompt": "deep soft underwater organic ambience, slow fluid movement inside the body, quiet, no music",
+      "seconds": 12
+    },
+    {
+      "name": "cells-multiply",
+      "prompt": "soft wet microscopic organic pops multiplying faster, quiet, no music",
+      "seconds": 4
+    },
+    {
+      "name": "sneeze-indoor",
+      "prompt": "a single adult man sneezing once indoors, natural, close, no music",
+      "seconds": 2
+    },
+    {
+      "name": "ambulance-night",
+      "prompt": "ambulance siren at night in the distance with light rain on the street, no music",
+      "seconds": 6
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/heartbeat-slow.mp3",
+      "at": 0,
+      "dur": 4.3,
+      "vol": 0.2,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/body-fluid-ambience.mp3",
+      "at": "L1",
+      "dur": 19.2,
+      "loop": true,
+      "vol": 0.12,
+      "fadeIn": 0.6,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/heartbeat-slow.mp3",
+      "at": "L3:التهبت-0.15",
+      "dur": 2.9,
+      "vol": 0.18,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/cells-multiply.mp3",
+      "at": "L5:بكتريا",
+      "vol": 0.16,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/sneeze-indoor.mp3",
+      "at": "L6:العطسة-0.25",
+      "vol": 0.25
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L7:حرارة",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:ورقبة",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:وزواع",
+      "vol": 0.1
+    },
+    {
+      "file": "11325622-clock-ticking-sound-effect-240503.mp3",
+      "at": "L9",
+      "dur": 3,
+      "vol": 0.07,
+      "fadeIn": 0.4,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/ambulance-night.mp3",
+      "at": "L10:روح-0.2",
+      "dur": 3,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 1
+    },
+    {
+      "file": "humordome-fairy-sparkle-451414.mp3",
+      "at": "L11:اللقاح+0.6",
+      "vol": 0.12
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L12+0.9",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L12+1.2",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L12+1.5",
+      "vol": 0.1
+    },
+    {
+      "file": "universfield-new-notification-017-352293.mp3",
+      "at": "L12:بس",
+      "vol": 0.12
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L13:كريتيفيا",
+      "vol": 0.22
+    }
+  ]
+}
