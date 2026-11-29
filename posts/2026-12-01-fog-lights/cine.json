@@ -1,0 +1,187 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "بالضباب لا تشغل الضوه العالي",
+  "lines": [
+    {
+      "say": "بالضباب تشغّل الضوه العالي حتى تشوف أحسن؟ هذا غلط!",
+      "show": "بالضباب تشغل {الضوه|light} {العالي|light} حتى تشوف أحسن؟ هذا {غلط!|bad}",
+      "gap": 0.15
+    },
+    {
+      "say": "الضباب أصلاً غيمة نازلة للگاع.",
+      "show": "الضباب أصلاً {غيمة|water} نازلة للكاع.",
+      "gap": 0.35
+    },
+    {
+      "say": "بالليل الصافي والجو راكد، الگاع تبرد، وتبرّد الهوا اللي فوگها.",
+      "show": "بالليل الصافي والجو راكد، الكاع {تبرد،|cool} وتبرد الهوا اللي فوكها.",
+      "gap": 0.3
+    },
+    {
+      "say": "والبخار اللي بيه يصير قطرات ماي زغيرة كلش.",
+      "show": "والبخار اللي بيه يصير {قطرات|water} {ماي|water} زغيرة كلش.",
+      "gap": 0.3
+    },
+    {
+      "say": "وكل قطرة، من يجيها الضوه، ترجّعه لكل صوب.",
+      "show": "وكل قطرة، من يجيها {الضوه،|light} ترجعه لكل صوب.",
+      "gap": 0.3
+    },
+    {
+      "say": "يعني الضوه العالي يرجعلك بعيونك، وتشوف حايط أبيض!",
+      "show": "يعني الضوه العالي يرجعلك {بعيونك،|bad} وتشوف حايط {أبيض!|light}",
+      "gap": 0.4
+    },
+    {
+      "say": "لعد شْتسوّي؟ ثْلَث شغلات:",
+      "show": "لعد شتسوي؟ 3 شغلات:",
+      "gap": 0.3
+    },
+    {
+      "say": "شغّل الضوه الواطي، أو ضوه الضباب،",
+      "show": "شغل الضوه {الواطي،|good} أو ضوه {الضباب،|good}",
+      "gap": 0.25
+    },
+    {
+      "say": "خفّف سرعتك، وخلّي مسافة أكبر بينك وبين اللي گدامك،",
+      "show": "خفف {سرعتك،|good} وخلي {مسافة|good} أكبر بينك وبين اللي كدامك،",
+      "gap": 0.25
+    },
+    {
+      "say": "وإذا ما دتشوف شي، طلّع سيارتك من الشارع، وشغّل الفلاشر.",
+      "show": "وإذا ما دتشوف شي، طلع سيارتك من {الشارع،|good} وشغل {الفلاشر.|heat}",
+      "gap": 0.3
+    },
+    {
+      "say": "دز الفيديو لكل واحد يسوق الصبح، وتابعنا على كريتيفيا ساينس!",
+      "show": "دز الفيديو لكل واحد يسوق الصبح، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.3
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L5:أبيض+0.3",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "car-cabin-drive",
+      "prompt": "inside a car driving slowly on a quiet highway at dawn, soft engine hum and tyre rumble, muffled, no music, no voices",
+      "seconds": 12
+    },
+    {
+      "name": "night-field-crickets",
+      "prompt": "cold clear night in an open field, soft crickets far away, very still air, quiet, no music, no voices",
+      "seconds": 6
+    },
+    {
+      "name": "headlight-stalk-click",
+      "prompt": "a car headlight stalk switch clicking once, close, crisp, quiet, no music",
+      "seconds": 1
+    },
+    {
+      "name": "hazard-lights-ticking",
+      "prompt": "car hazard warning lights ticking steadily inside the car, close, quiet, no music, no voices",
+      "seconds": 5
+    },
+    {
+      "name": "fog-road-passby",
+      "prompt": "outside on a foggy road at dawn, a car passing slowly, soft tyre hiss on damp asphalt, distant, muffled, no music, no voices",
+      "seconds": 8
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/car-cabin-drive.mp3",
+      "at": 0,
+      "dur": 4.3,
+      "vol": 0.16,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/headlight-stalk-click.mp3",
+      "at": "L0:العالي",
+      "vol": 0.25
+    },
+    {
+      "file": "gen/fog-road-passby.mp3",
+      "at": "L1",
+      "dur": 2.3,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/night-field-crickets.mp3",
+      "at": "L2",
+      "dur": 3.6,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/water-drop-slow.mp3",
+      "at": "L3:قطرات",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/car-cabin-drive.mp3",
+      "at": "L5",
+      "dur": 3.4,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/headlight-stalk-click.mp3",
+      "at": "L7-0.25",
+      "vol": 0.22
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L7+0.1",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/car-cabin-drive.mp3",
+      "at": "L7",
+      "dur": 2.7,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/fog-road-passby.mp3",
+      "at": "L8",
+      "dur": 5.6,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8+0.1",
+      "vol": 0.14
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L9+0.1",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/hazard-lights-ticking.mp3",
+      "at": "L9:الفلاشر-0.1",
+      "dur": 1.4,
+      "vol": 0.18,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    }
+  ]
+}
