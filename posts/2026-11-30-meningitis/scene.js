@@ -229,7 +229,7 @@
   function viral(lt, t) {
     const k0 = { t: 0, x: 600, y: 1060, z: 1 }, c = camera([k0, { t: 4.6, x: 500, y: 990, z: 1.2 }], lt);
     microBase(lt, false, c, k0);
-    const r = rng(9), tc = at('L4:يطيبون'), cure = clamp((t - tc + 0.3) / 1.2);
+    const r = rng(9), tc = at('L4:يتعافون'), cure = clamp((t - tc + 0.3) / 1.2);
     const pts = [];
     for (let i = 0; i < 9; i++) pts.push({ x: i === 0 ? 540 : 120 + r() * 840, y: i === 0 ? 900 : 600 + r() * 1050, s: i === 0 ? 120 : 40 + r() * 50, d: i === 0 ? 1 : 0.7 + r() * 0.25 });
     pts.forEach((p, i) => { const gone = clamp((cure - i * 0.07) * 1.6); withCam(camD(c, k0, p.d), () => virus(p.x + Math.sin(lt * 0.8 + i) * 14, p.y + Math.cos(lt * 0.7 + i) * 14, p.s * (1 - 0.5 * gone), lt * 0.25 + i, 1 - gone)); });
@@ -241,12 +241,12 @@
     return `<svg style="position:absolute;inset:0;opacity:${clamp((t - at('L4:فايروس')) / 0.15)}" width="${W}" height="${H}"><path d="M${hx + 130} ${hy + 40} L800 1080" stroke="${C.germ}" stroke-width="3"/></svg>`
       + label(830, 1110, 'فايروس', C.germ, (t - at('L4:فايروس')) / 0.4, 'c')
       + rise((t - tc) / 0.45, iconSvg('check', C.good, 150, 2.6), 'position:absolute;left:465px;top:1200px')
-      + label(540, 1420, 'يطيب بأسبوع لعشر تيام', C.good, (t - tc - 0.25) / 0.45, 'c');
+      + label(540, 1420, 'يتعافى خلال 7 لـ 10 أيام', C.good, (t - tc - 0.25) / 0.45, 'c');
   }
   function bacteria(lt, t) {
     const k0 = { t: 0, x: 540, y: 1000, z: 1.25 }, c = camera([k0, { t: 3.6, x: 560, y: 1040, z: 1 }], lt);
     microBase(lt, true, c, k0);
-    const tb = at('L5:بكتريا'), ts = at('L5:بسرعة');
+    const tb = at('L5:بكتيريا'), ts = at('L5:بسرعة');
     const n = Math.min(64, Math.pow(2, Math.floor(clamp((t - tb) / 1.9) * 6)));
     const r = rng(23), kill = clamp((t - ts - 0.2) / 1.0);
     withCam(c, () => {
@@ -278,12 +278,12 @@
     ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
     strands(c, k0, true);
     film(lt, false);
-    return label(540, 1560, `${num(n + '')} بكتريا`, C.bad, (t - tb - 0.2) / 0.4, 'c') + label(800, 800, 'علاج سريع', C.cool, (t - ts) / 0.4, 'c');
+    return label(540, 1560, `${num(n + '')} بكتيريا`, C.bad, (t - tb - 0.2) / 0.4, 'c') + label(800, 800, 'علاج سريع', C.cool, (t - ts) / 0.4, 'c');
   }
 
   // ---------------------------------------------------------------- 6. the living room: a sneeze in the window light
   function room(lt, t) {
-    const ts = at('L6:العطسة'), tsL = ts - at('L6');
+    const ts = at('L6:العطاس'), tsL = ts - at('L6');
     const k0 = { t: 0, x: 540, y: 1100, z: 1.0 };
     const c = camera([k0, { t: Math.max(0.5, tsL), x: 500, y: 1060, z: 1.08 }, { t: tsL + 0.35, x: 470, y: 1040, z: 1.2, ease: E.expo }, { t: tsL + 3, x: 460, y: 1030, z: 1.24 }], lt);
     ctx.fillStyle = '#120D0B'; ctx.fillRect(0, 0, W, H);
@@ -336,7 +336,7 @@
       const cloud = (t0, n, reach, seed) => { const q = clamp((t - t0) / 1.6); if (q <= 0) return; const r = rng(seed);
         for (let i = 0; i < n; i++) { const sp = 0.4 + r() * 0.9, an = (r() - 0.5) * 0.7, d = E.out(q) * reach * sp, x = 425 + Math.cos(an) * d, y = 1040 + Math.sin(an) * d + q * q * 120 * r();
           const lit = clamp(1 - Math.abs((x - 640) / 360)); ctx.fillStyle = `rgba(200,235,255,${(0.25 + 0.7 * lit) * (1 - q * 0.5)})`; ctx.beginPath(); ctx.arc(x, y, 1.6 + r() * 3.6, 0, TAU); ctx.fill(); } };
-      cloud(ts - 0.05, 260, 520, 55); cloud(at('L6:والكحة') - 0.05, 70, 300, 56);
+      cloud(ts - 0.05, 260, 520, 55); cloud(at('L6:والسعال') - 0.05, 70, 300, 56);
     });
     withCam(camD(c, k0, 1.6), () => { ctx.filter = 'blur(14px)'; ctx.fillStyle = '#0A0605'; rr(ctx, -260, 1500, 360, 700, 60); ctx.fill(); ctx.filter = 'none'; });
     withCam(camD(c, k0, 0.9), () => bokeh(90, 12, 'rgba(255,210,150,A)', lt, 5));
@@ -379,11 +379,11 @@
       ctx.beginPath(); ctx.moveTo(-100, 2200); ctx.lineTo(-80, 1740); ctx.quadraticCurveTo(400, 1660, 1000, 1720); ctx.lineTo(1100, 2200); ctx.fill();
       ctx.strokeStyle = 'rgba(255,255,255,.08)'; ctx.lineWidth = 6; for (let k = 0; k < 5; k++) { ctx.beginPath(); ctx.moveTo(40 + k * 190, 1730); ctx.quadraticCurveTo(80 + k * 190, 1880, 40 + k * 200, 2150); ctx.stroke(); }
       // markers on the body, each on its word
-      const marks = [['L7:حرارة', P(220, 100), C.heat], ['L7:صداع', P(330, 200), C.bad], ['L8:ورقبة', P(520, 640), C.tissue], ['L8:الضوه', P(152, 290), C.gold], ['L8:وزواع', P(110, 520), C.germ]];
+      const marks = [['L7:حرارة', P(220, 100), C.heat], ['L7:صداع', P(330, 200), C.bad], ['L8:بالرقبة', P(520, 640), C.tissue], ['L8:والضوء', P(152, 290), C.gold], ['L8:وتقيؤ', P(110, 520), C.germ]];
       marks.forEach(([a, [x, y], col]) => { const q = clamp((t - at(a)) / 0.3); if (q <= 0) return; const p = 0.6 + 0.4 * Math.sin(lt * 5 + x); glow(x, y, 90 * q, hexA(col), 0.55); ctx.fillStyle = col; ctx.globalAlpha = q; ctx.beginPath(); ctx.arc(x, y, 12 + 4 * p, 0, TAU); ctx.fill(); ctx.globalAlpha = 1; });
     });
     film(lt, true); scrim();
-    const cards = [['thermo', 'حرارة', C.heat, 'L7:حرارة'], ['head', 'صداع قوي', C.bad, 'L7:صداع'], ['neck', 'رقبة يابسة', C.tissue, 'L8:ورقبة'], ['sun', 'الضوه يزعج', C.gold, 'L8:الضوه'], ['sick', 'زواع', C.germ, 'L8:وزواع']];
+    const cards = [['thermo', 'حرارة', C.heat, 'L7:حرارة'], ['head', 'صداع قوي', C.bad, 'L7:صداع'], ['neck', 'تيبس الرقبة', C.tissue, 'L8:بالرقبة'], ['sun', 'الضوء يزعج', C.gold, 'L8:والضوء'], ['sick', 'تقيؤ', C.germ, 'L8:وتقيؤ']];
     let html = '';
     cards.forEach(([ic, tx, col, a], k) => {
       html += rise((t - at(a)) / 0.4, `<div style="display:flex;flex-direction:row-reverse;align-items:center;gap:22px;width:400px;height:112px;padding:0 24px;box-sizing:border-box;border-radius:28px;background:rgba(14,20,44,.9);border:3px solid ${col}">${iconSvg(ic, col, 58, 2.2)}<div style="direction:rtl;font-weight:800;font-size:46px;color:#fff;white-space:nowrap">${tx}</div></div>`, `position:absolute;left:60px;top:${560 + k * 134}px`);
@@ -417,7 +417,7 @@
     const pq = clamp((t - at('L10')) / 0.2) * (1 - clamp((t - at('L10') - 0.25) / 0.5));
     if (pq > 0) { const vg = ctx.createRadialGradient(W / 2, H / 2, H * 0.3, W / 2, H / 2, H * 0.7); vg.addColorStop(0, 'rgba(255,0,40,0)'); vg.addColorStop(1, `rgba(255,30,60,${0.45 * pq})`); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H); }
     film(lt, true); scrim();
-    return rise((t - at('L9:نعسان')) / 0.45, `<div style="display:flex;flex-direction:row-reverse;align-items:center;justify-content:center;gap:22px;width:888px;height:130px;padding:0 28px;box-sizing:border-box;border-radius:28px;background:rgba(14,20,44,.88);border:3px solid ${C.light}">${iconSvg('baby', C.light, 66, 2.2)}<div style="direction:rtl;font-weight:800;font-size:46px;color:#fff;white-space:nowrap">الجاهل الزغير: نعسان هواية وما يرضع زين</div></div>`, 'position:absolute;left:96px;top:600px');
+    return rise((t - at('L9:نعسان')) / 0.45, `<div style="display:flex;flex-direction:row-reverse;align-items:center;justify-content:center;gap:22px;width:888px;height:130px;padding:0 28px;box-sizing:border-box;border-radius:28px;background:rgba(14,20,44,.88);border:3px solid ${C.light}">${iconSvg('baby', C.light, 66, 2.2)}<div style="direction:rtl;font-weight:800;font-size:46px;color:#fff;white-space:nowrap">الطفل الصغير: نعسان كثير وما يرضع زين</div></div>`, 'position:absolute;left:96px;top:600px');
   }
 
   // ---------------------------------------------------------------- 9. the emergency entrance at night, rain on the street
@@ -450,8 +450,8 @@
       ctx.fillStyle = '#1A1F2C'; ctx.fillRect(900, 980, 16, 470); ctx.fillRect(860, 980, 60, 12);
       ctx.save(); ctx.globalCompositeOperation = 'screen'; const cn = ctx.createLinearGradient(0, 990, 0, 1460); cn.addColorStop(0, 'rgba(255,220,160,.35)'); cn.addColorStop(1, 'rgba(255,220,160,0)'); ctx.fillStyle = cn; ctx.beginPath(); ctx.moveTo(870, 992); ctx.lineTo(760, 1460); ctx.lineTo(1000, 1460); ctx.lineTo(900, 992); ctx.fill(); ctx.restore();
     });
-    // the ambulance drives in on the left foreground and stops on "دغري"
-    const qa = E.out(clamp((t - at('L10:روح') + 0.1) / Math.max(0.4, at('L10:دغري') - at('L10:روح') + 0.2)));
+    // the ambulance drives in on the left foreground and stops on "فوراً"
+    const qa = E.out(clamp((t - at('L10:روح') + 0.1) / Math.max(0.4, at('L10:فوراً') - at('L10:روح') + 0.2)));
     withCam(camD(c, k0, 1.25), () => {
       const ax = lerp(-620, 40, qa), ay = 1300, sw = Math.sin(lt * 9), red = sw > 0;
       ctx.fillStyle = 'rgba(0,0,0,.5)'; ctx.beginPath(); ctx.ellipse(ax + 210, ay + 188, 230, 20, 0, 0, TAU); ctx.fill();
@@ -499,7 +499,7 @@
       ctx.restore();
     });
     film(lt, false); scrim();
-    const items = [['syringe', 'لقاح', 'L11:اللقاح', 200, 700, null], ['drop', 'اغسل إيدك', 'L11:واغسل', 540, 640, WASH], ['cup', 'كلاصك إلك', 'L11:وكلاصك', 880, 700, CUP_OK]];
+    const items = [['syringe', 'لقاح', 'L11:اللقاح', 200, 700, null], ['drop', 'اغسل إيدك', 'L11:واغسل', 540, 640, WASH], ['cup', 'لا تشارك الكوب', 'L11:تشرب', 880, 700, CUP_OK]];
     let html = '';
     items.forEach(([ic, tx, a, x, y, path]) => {
       html += rise((t - at(a)) / 0.45, `<div style="width:150px;height:150px;border-radius:50%;background:rgba(10,30,20,.8);border:4px solid ${C.good};display:flex;align-items:center;justify-content:center;margin:0 auto">${iconSvg(ic, C.good, 78, 2, path)}</div><div style="direction:rtl;font-weight:800;font-size:44px;color:#fff;margin-top:14px;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.8)">${tx}</div>`, `position:absolute;left:${x - 160}px;top:${y - 75}px;width:320px;text-align:center`);
@@ -571,7 +571,7 @@
   CINE.scenes = [
     { from: 0, draw: hook },
     { from: 'L1', enter: { type: 'zoom', x: 614, y: 807 }, draw: (lt, t) => slice(lt, t, false) },
-    { from: 'L2:عالدماغ', enter: { type: 'whipD' }, draw: spine },
+    { from: 'L2:الدماغ', enter: { type: 'whipD' }, draw: spine },
     { from: 'L3:التهبت-0.15', enter: { type: 'reveal', x: 540, y: 700, color: 'rgba(255,70,90,A)' }, draw: (lt, t) => slice(lt, t, true) },
     { from: 'L4', enter: { type: 'pull', x: 540, y: 1000 }, draw: viral },
     { from: 'L5', enter: { type: 'morph', sound: false }, draw: bacteria },

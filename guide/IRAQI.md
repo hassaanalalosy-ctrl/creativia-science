@@ -3,6 +3,28 @@
 The narrator speaks like an educated young Baghdadi talking to a friend: warm, direct, clear. Not Standard Arabic with a few Iraqi
 words sprinkled in, and not another dialect. Every line must sound like something a real Iraqi would say out loud.
 
+## Light Iraqi, not heavy local slang (owner, 29 Nov 2026, 13:16 — this overrides the tables below)
+The voice is Iraqi in its rhythm and its everyday words (هسه، شنو، اكو، شلون، ليش، مو، هاي، بس، زين، حتى، لازم، يصير), but **every word that is very local or hard for the voice to say is replaced by its Standard Arabic word**. A viewer from anywhere in the Arab world must understand every word, and the voice must say every word cleanly.
+| Never (heavy local) | Use (Standard) |
+|---|---|
+| زواع | تقيؤ |
+| رقبة يابسة | تيبس بالرقبة |
+| الضوه | الضوء |
+| دغري | فوراً |
+| الجاهل الزغير | الطفل الصغير |
+| يم | قرب |
+| الكعدة / يكعد | الجلوس / يجلس |
+| گلاص / كلاص | كوب |
+| يطيبون | يتعافون |
+| يعدي | ينتقل |
+| العطسة والگحة | العطاس والسعال |
+| ديحجي | يتكلم |
+| تگول، يگول | تقول، يقول |
+| هواية، كلش | كثير، جداً |
+| دز | شارك |
+| تيام | أيام |
+Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, or the voice could stumble on it, use the Standard word. Words with گ / چ are a warning sign: usually choose a Standard word instead.
+
 ## The owner's corrections (never repeat these)
 - "المبردة ما بيها **ولا** غاز" is wrong. Say "المبردة ما بيها غاز". Do not translate Standard or other-dialect emphatic structures
   ("ولا شي من…", "أبداً على الإطلاق") into Iraqi; say it the plain Iraqi way.
