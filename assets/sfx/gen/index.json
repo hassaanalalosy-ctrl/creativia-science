@@ -134,5 +134,37 @@
     "seconds": 6,
     "made": "2026-11-29",
     "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "heater-flame-room",
+    "file": "gen/heater-flame-room.mp3",
+    "prompt": "quiet room at night with a kerosene space heater burning, soft steady flame hiss and faint metal ticking, wind outside the window, no music, no voices",
+    "seconds": 12,
+    "made": "2026-11-29",
+    "for": "2026-11-29-heater-gas"
+  },
+  {
+    "name": "generator-distant",
+    "file": "gen/generator-distant.mp3",
+    "prompt": "small petrol electricity generator running outside in a yard at night, steady engine hum heard through a window, no music, no voices",
+    "seconds": 6,
+    "made": "2026-11-29",
+    "for": "2026-11-29-heater-gas"
+  },
+  {
+    "name": "window-open-wind",
+    "file": "gen/window-open-wind.mp3",
+    "prompt": "an old metal window sliding open, then cold winter wind blowing gently into a room, no music, no voices",
+    "seconds": 4,
+    "made": "2026-11-29",
+    "for": "2026-11-29-heater-gas"
+  },
+  {
+    "name": "door-open-night",
+    "file": "gen/door-open-night.mp3",
+    "prompt": "a front door opening onto a quiet cold winter night outside, soft wind, distant dog, no music, no voices",
+    "seconds": 4,
+    "made": "2026-11-29",
+    "for": "2026-11-29-heater-gas"
   }
 ]
