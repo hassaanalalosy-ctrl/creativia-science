@@ -2,7 +2,7 @@
 // Use ONLY for an invention or an object's design: how a device is built, its parts, idea → object (a telescope, a rocket,
 // a light bulb, a microscope...). One object, side view.
 // Shot: {"type":"style","style":"blueprint","start","end",
-//   "object":"rocket"|"telescope"|"bulb", "label": short Arabic name (top-left, e.g. "تلسكوب جاليليو"),
+//   "object":"rocket"|"telescope"|"bulb"|"cooler", "label": short Arabic name (top-left, e.g. "تلسكوب جاليليو"),
 //   "dims": [{"text":"1.2 م","a":[x,y],"b":[x,y]}] optional measurement lines (screen units, only real numbers),
 //   "sketch": seconds for the sketch (default 2.2)}
 // Order: construction lines → outlines → joints as circles → hatching; hold ~0.35 s; ink floods out from inside with a wet
@@ -32,6 +32,18 @@ TOON_STYLES.blueprint = (function () {
       ['j', 'M286 252 m-6 0 a6 14 -21 1 0 12 0 a6 14 -21 1 0 -12 0'],
       ['h', 'M110 318 L118 304 M126 312 L134 298 M142 306 L150 292 M158 300 L166 286'],
       ['h', 'M136 470 L146 470 M140 440 L150 440 M222 470 L232 470 M218 440 L228 440']
+    ],
+    cooler: [ // evaporative (desert) cooler, front view with the panel open: pads, water pipe, fan, pump, duct
+      ['c', 'M60 520 L300 520'], ['c', 'M180 150 L180 520'], ['c', 'M80 210 L280 210'],
+      ['o', 'M82 190 L278 190 L278 440 L82 440 Z'], ['o', 'M82 190 L104 172 L300 172 L278 190 M278 440 L300 422 L300 172'],
+      ['o', 'M96 214 L118 214 L118 410 L96 410 Z'], ['o', 'M242 214 L264 214 L264 410 L242 410 Z'],
+      ['o', 'M92 202 L268 202'], ['j', 'M180 300 m-58 0 a58 58 0 1 0 116 0 a58 58 0 1 0 -116 0'], ['j', 'M180 300 m-14 0 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0'],
+      ['o', 'M180 242 L180 286 M180 314 L180 358 M122 300 L166 300 M194 300 L238 300 M139 259 L170 290 M190 310 L221 341 M221 259 L190 290 M170 310 L139 341'],
+      ['o', 'M96 418 L264 418 L264 436 L96 436 Z'], ['o', 'M214 404 L234 404 L234 418 L214 418 Z M224 404 L224 202'],
+      ['o', 'M150 440 L150 500 L210 500 L210 440'], ['o', 'M100 440 L100 520 M260 440 L260 520'],
+      ['h', 'M98 230 L116 248 M98 260 L116 278 M98 290 L116 308 M98 320 L116 338 M98 350 L116 368 M98 380 L116 398'],
+      ['h', 'M244 230 L262 248 M244 260 L262 278 M244 290 L262 308 M244 320 L262 338 M244 350 L262 368 M244 380 L262 398'],
+      ['h', 'M100 426 L110 426 M120 426 L130 426 M140 426 L150 426 M160 426 L170 426 M180 426 L190 426']
     ],
     bulb: [
       ['c', 'M180 150 L180 520'], ['c', 'M110 280 L250 280'], ['c', 'M60 520 L300 520'],

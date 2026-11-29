@@ -11,7 +11,18 @@ const ROOT = path.join(__dirname, '..');
   const gdir = path.join(ROOT, 'assets/sfx/gen'); fs.mkdirSync(gdir, { recursive: true });
   const ifile = path.join(gdir, 'index.json');
   const index = fs.existsSync(ifile) ? JSON.parse(fs.readFileSync(ifile, 'utf8')) : [];
-  for (const s of spec.sfxGen || []) {
+  // the engine's transition sounds (one per transition type), made once
+  const BASE = [
+    { name: 'tr-zoom', prompt: 'cinematic air rush whoosh accelerating forward into a tunnel, short, soft, no music', seconds: 1.2 },
+    { name: 'tr-pull', prompt: 'reverse whoosh pulling back and opening up into a wide space, soft airy, no music', seconds: 1.2 },
+    { name: 'tr-whip', prompt: 'very short fast camera whip pan swish, airy, soft, no music', seconds: 0.6 },
+    { name: 'tr-whip-up', prompt: 'short fast upward swish rising, airy, soft, no music', seconds: 0.7 },
+    { name: 'tr-iris', prompt: 'soft glassy shimmer opening, gentle bright sparkle sweep, no music', seconds: 1 },
+    { name: 'tr-reveal', prompt: 'soft warm light swell, gentle airy rise, no music', seconds: 1.2 },
+    { name: 'tr-morph', prompt: 'soft muffled blur swoosh, gentle low air, no music', seconds: 0.8 },
+    { name: 'tr-dip', prompt: 'soft low cinematic thud, subtle sub boom, no music', seconds: 0.8 }
+  ];
+  for (const s of [...BASE, ...(spec.sfxGen || [])]) {
     if (!/^[a-z0-9-]+$/.test(s.name)) throw new Error('bad sound name ' + s.name);
     const f = path.join(gdir, s.name + '.mp3');
     if (fs.existsSync(f)) continue;

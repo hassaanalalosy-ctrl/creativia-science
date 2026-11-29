@@ -8,24 +8,29 @@ Spec: `posts/<id>/cine.json` + the reel's own world in `posts/<id>/scene.js`.
 
 ## Owner rules for this style
 - **No fixed character, no presenter.** The topic itself is the hero (the object, the place, the phenomenon). Kreti appears only as a logo placed naturally in the world (a sticker on a device, a sign, a label, a patch) plus the end card.
-- **Iraqi dialect**, narrator **Ali Al-Bazzaz `7GuGTyc18I5wWanLbbNq`** (model eleven_v4). Write how Iraqis really speak (شلون، لعد، هسه، شوية، يعني، خلي، حتى). Numbers in `say` are spoken Iraqi words (خمسطعش، ميتين), in `show` they are digits.
+- **Iraqi dialect**, narrator **Ali Al-Bazzaz `7GuGTyc18I5wWanLbbNq`** (model eleven_v4). Follow `guide/IRAQI.md` exactly (natural Baghdadi speech, the owner's spelling). Numbers in `say` are spoken Iraqi words (خمسطعش، ميتين), in `show` they are digits.
 - **On-screen text has no diacritics and no shadda** (the font draws the shadda inside the letter: owner noticed). `say` may keep a shadda where it helps the voice.
 - Every element has its own space: nothing overlaps or touches text (no thermometer over a degree sign, no sun or object behind a number). Check every still.
 - Facts verified in 2 sources (CONTENT_GUIDE.md); safe zone (below); house spelling إذاً.
 
 ## Topics (owner: our topics did not get views)
-Trend first, relatable second, science always. Pick what Iraqis are living or talking about **this week**: the season (winter now: heaters, gas and kerosene safety, carbon monoxide, cold and flu, rain, fog, dry skin; summer: coolers, AC, generators, heat), daily life (generator, water tank, phone battery, tea, samoon, dates, cars), the body (what happens if…, myths people believe), food (what is really in it), viral news (a space mission, a weather event, a new phone feature), Arab and Iraqi heritage science. Each reel answers one question people actually ask. Check `log/posted.md` so no topic repeats.
+**Always search for what is trending in Iraq right now that has a science side** (web search in Arabic and English: Iraqi news of the last days, health warnings, weather, viral posts; example: meningitis in Nov 2026). Trend first, relatable second, science always. Pick what Iraqis are living or talking about **this week**: the season (winter now: heaters, gas and kerosene safety, carbon monoxide, cold and flu, rain, fog, dry skin; summer: coolers, AC, generators, heat), daily life (generator, water tank, phone battery, tea, samoon, dates, cars), the body (what happens if…, myths people believe), food (what is really in it), viral news (a space mission, a weather event, a new phone feature), Arab and Iraqi heritage science. Each reel answers one question people actually ask. Check `log/posted.md` so no topic repeats.
 
 ## Script (25–40 s, 7–11 lines)
-1. **Hook in the first 2 s**: a surprising claim + a question about something people own or do ("المبردة ما بيها ولا غاز… لعد شلون تبرد؟"). The first frame already moves and already shows the thing.
+1. **Hook in the first 2 s**: a surprising claim + a question about something people own or do ("المبردة ما بيها غاز… لعد شلون تبرد؟"). The first frame already moves and already shows the thing.
 2. **Question chain**: each line answers the last one and opens the next. Short sentences (4–9 words).
 3. **One twist** (an exception, a myth broken, a surprising number).
 4. **Practical payoff**: 2–3 tips or a check people can do: this is what makes them save and share.
 5. **End**: a save or share prompt + "وتابعنا على كريتيفيا ساينس!" (e.g. "احفظ الفيديو…", "دزه لواحد يحتاجه…").
 
+## Scenes (owner, 29 Nov 2026: the cooler reel had only 4 real scenes with text on them)
+- **8–12 real scenes** for a 35–50 s reel, a new world or a new camera position every 3–5 s. Each scene is a place or a view with its own depth, not a diagram with text on it.
+- **Foreground, midground, background always built properly**: things sit where they belong (windows inside walls, objects on surfaces with contact shadows), consistent light direction, parallax between layers.
+- **Style shots** from `guide/STYLES.md` add detail where they fit their rule (blueprint for how a device is built, mathspace for a mechanism's shape, deeptime for space/deep time, claycity for a place): `CINE.style(name, localTime, {start, end, ...options})` returns the full-screen layer for the scene's html. Add a new blueprint object to `engine/styles/blueprint.js` when needed.
+
 ## The world (`scene.js`)
 Each reel builds one world on the canvas, cinematic, not flat: a gradient sky or room, far / mid / near layers with parallax, real light (sun bloom and rays, lamp glow, lightning flashes, screen glow), atmosphere (dust, steam, rain, sparks, bubbles), film grain and vignette (`film`).
-- 4–7 scenes, each starting on a line (`from: "L3"` or `"L3:word"`); the runtime adds the transition (push in with blur, settle, soft flash).
+- Each scene starts on a line (`from: "L3"` or `"L3:word"`) and says how the camera enters it (`enter`, next section).
 - **Camera always moves**: one move per scene, one direction, fastest first, easing to rest. Punch in on the key moment.
 - **Inside views and macros** explain mechanisms: cut the object open, go down to the molecules, slow motion for the key instant.
 - **Infographic moments**: dim the world (0.6–0.7 black), then huge numbers (Rubik 900, 190–300 px, counting up with `E.expo` and landing exactly on the true number), labels with leader lines, gauges, thermometers, a split screen for comparisons, tip cards with icons.
@@ -36,21 +41,39 @@ Each reel builds one world on the canvas, cinematic, not flat: a gradient sky or
 ### Runtime API (`CINE`)
 `W`, `H` (1080 x 1920), `ctx` (draw the world here), `rng(seed)`, `clamp`, `lerp`, `E` (out, in, inout, back, expo), `C` (meaning colours), `ICON` (drop, window, swap, check, warn, clock, bolt, heart: 24-unit SVG paths), `at(anchor)` (seconds), `num(text)` (keeps numbers left-to-right), `rise(q, html, style)`, `label(x, y, text, colour, q, anchor 'r'|'l'|'c')`, `layer`, `film(t, warm)`, `endCard(q)`, `KRETI_IMG` (the logo as an image for the canvas). Scenes: `CINE.scenes = [{from, draw(localTime, t) { ...; return html }}]`; `noExit: true` on a scene turns off its exit push.
 
+## Transitions (owner: never the same transition again and again)
+Every scene declares `enter: {type, x, y}` = how the camera gets into it, caused by something on screen (motion craft: `.claude/skills/hyperframes/references/motion.md`, "Transitions with a cause"):
+- `zoom` through a point of the old scene (a door, a grill, the temple of a head, a drop): the camera flies in, the new world opens;
+- `pull` back out of a point of the new scene (from one germ to the whole micro world, from a window to the street);
+- `whipL` / `whipR` / `whipU` / `whipD`: a fast pan with a smear, matching the direction of motion on screen (look up to the sky = `whipU`);
+- `iris` from a point (a light, an eye, a phone screen); `reveal`: a soft light wipe from a point (light floods in, a colour spreads: the same place changing state);
+- `morph`: a blur swap on one stage (the same place, a different thing); `dip`: darken, then cut; `cut`: a hard cut on action; `none`: the same world continues.
+Rules: never the same type twice in a row; 4–6 kinds per reel; each one motivated by what is on screen. The engine adds a quiet sound made for each type.
+
 ## Captions (automatic)
-Karaoke at the top (y 300, Rubik 900 68 px): the chunk appears dim, every word lights up when it is spoken, marked words take their meaning colour. In `show` mark a word as `{word|cool}` (one word per mark; mark each word of a number and its unit). Chunks are cut at punctuation and at 5 words.
+At the top (y 300, Rubik 900 68 px): **words appear one by one as they are spoken** (each sharpens from a small blur), marked words take their meaning colour. Words not yet spoken are not drawn at all (no dim preview: translucent Arabic text shows its letter joins). In `show` mark a word as `{word|cool}` (one word per mark; mark each word of a number and its unit). Chunks are cut at punctuation and at 5 words.
 
 ## Layout (1080 x 1920 units)
 - Captions own y 300–480. Scene text from y 560 down.
 - Instagram safe zone: nothing at y < 120, nothing at x > 954 below y 1260, nothing at y > 1725.
 
 ## Sound
-- Every scene has its world sound. Make new effects with ElevenLabs through `"sfxGen": [{"name", "prompt" (English, say "no music, no voices"), "seconds"}]` and use them as `"file": "gen/<name>.mp3"`. **First check `assets/sfx/gen/index.json` and reuse what exists**; at most 3 new effects per reel (they cost credits).
-- Library sounds (`assets/sfx/library.json`): whoosh on every scene change (at the line minus 0.2 s), pop on a number landing, soft bell ding on each tip and on the page name.
+- **Quiet** (owner: the effects were too loud and annoying): ambience 0.10–0.18, actions 0.12–0.3, never above 0.45; music 0.08–0.12. The engine ducks music and effects under the voice.
+- **Each sound fits exactly what is on screen** (a heartbeat on a head, fluid under the skin, a sneeze on the sneeze, rain on a wet street). No generic whoosh library sound: the engine already adds a fitting quiet sound to each transition type.
+- Make new effects with ElevenLabs through `"sfxGen": [{"name", "prompt" (English, say "no music, no voices"), "seconds"}]` and use them as `"file": "gen/<name>.mp3"`. **First check `assets/sfx/gen/index.json` and reuse what exists**; at most 5 new effects per reel (they cost credits).
+- Library sounds (`assets/sfx/library.json`) only where they fit: a soft pop on a card or number landing, a soft bell on a tip or the page name.
 - Natural order: thunder after lightning, splash after the drop.
 - Music: an ambient or cinematic track from `assets/music` at volume 0.10–0.14. The engine mixes to -14 LUFS.
 
+## Review before render (owner rule)
+After the first stills, before pushing the reel, run three reviewers as subagents (Agent tool, in parallel, each reads the files and the stills and only reports):
+1. **Art director**: every scene's composition, foreground / midground / background, light, colour, typography size and contrast, overlaps, safe zone, richness of each world.
+2. **Motion designer**: each seam's transition (motivated, varied), each scene's camera move and the actions on the spoken words, sound fit and levels (reference `.claude/skills/hyperframes/references/motion.md`).
+3. **Iraqi script editor**: every `say` and `show` line for natural Baghdadi speech and consistency (`guide/IRAQI.md`), facts unchanged.
+Apply every fix that is right, render the stills again, look at all of them yourself, and only then push.
+
 ## Make, check, publish
-1. Write `cine.json` + `scene.js`. Check stills locally: `CHROME_PATH=<chromium> FRAMES="1.5,L1+1,L3:15+0.8,…" node engine/cine.js <id>` (timings are estimated without the voice; stills go to `posts/<id>/frames`, delete that folder before committing). Open them: overlaps, cut text, safe zone, spelling.
+1. Write `cine.json` + `scene.js`. Check stills locally: `CHROME_PATH=<chromium> FRAMES="1.5,L1+1,L3:15+0.8,…" node engine/cine.js <id>` (timings are estimated without the voice; stills go to `posts/<id>/frames`, delete that folder before committing). Take stills of every scene and of transition mid-points. Then the review above.
 2. Commit "Cine reel spec: <slug>" and push. The Action makes the sounds and the voice and renders `reel.mp4` + `reel-cover.jpg` (`coverAt` = the strongest frame).
 3. Poll up to 45 minutes for `reel-rendered.json` or `render-error.json`, then check 20 frames and the audio as RUN.md 3R says.
 4. Schedule it in Metricool (RUN.md section 4).

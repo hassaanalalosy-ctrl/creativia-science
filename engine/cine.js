@@ -51,13 +51,16 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   const total = anchor(spec.duration);
   console.log('lines', lines.map((l, k) => `L${k} ${l.start.toFixed(2)}-${l.end.toFixed(2)}${l.clip ? '' : ' (estimated)'}`).join(' | '), 'total', total.toFixed(2));
 
-  let lib = fs.readFileSync(path.join(__dirname, 'toon-lib.js'), 'utf8').replace(/\}\)\(\);\s*$/, 'window.__TOONLIB={actorAt,drawActor,charDefs,LOOKS,POSES};})();');
+  // style shots (engine/styles, guide/STYLES.md) load before the library, which exposes its drawing helpers to the runtime
+  const sdir = path.join(__dirname, 'styles');
+  const styles = fs.readdirSync(sdir).filter(n => n.endsWith('.js')).sort().map(n => fs.readFileSync(path.join(sdir, n), 'utf8')).join('\n');
+  const lib = styles + '\n' + fs.readFileSync(path.join(__dirname, 'toon-lib.js'), 'utf8').replace(/\}\)\(\);\s*$/, 'window.__TOONLIB={actorAt,drawActor,charDefs,LOOKS,POSES,STYLE_H};})();');
   const kreti = 'data:image/svg+xml;base64,' + Buffer.from(mark({ size: 240, gradient: true, cut: '#FFFDF7' }).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')).toString('base64');
   const fonts = ['rubik/500', 'rubik/700', 'rubik/800', 'rubik/900'].map(f => `<link rel="stylesheet" href="file://${path.join(ROOT, 'node_modules/@fontsource', f)}.css">`).join('');
   const data = { lines: lines.map(l => ({ start: l.start, end: l.end, words: l.words })), duration: total };
   const html = `<!doctype html><html lang="ar"><head><meta charset="utf-8">${fonts}
-<style>body{margin:0;background:#000}#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Rubik}#world,#ui,#cap{position:absolute;left:0;top:0;width:1080px;height:1920px}#ui{transform-origin:540px 960px}</style></head>
-<body><div id="stage"><canvas id="world" width="1080" height="1920"></canvas><div id="ui"></div><div id="cap"></div></div>
+<style>body{margin:0;background:#000}#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Rubik}#world,#uiA,#uiB,#cap{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}</style></head>
+<body><div id="stage"><canvas id="world" width="1080" height="1920"></canvas><div id="uiA"></div><div id="uiB"></div><div id="cap"></div></div>
 <script>window.TOON={shots:[]};window.KRETI={poster:'',jar:'',mark:''};window.CINE_DATA=${JSON.stringify(data)};window.KRETI_SRC=${JSON.stringify(kreti)};window.KRETI_IMG=new Image();window.KRETI_IMG.src=window.KRETI_SRC;</script>
 <script>${lib}</script><script>${fs.readFileSync(path.join(__dirname, 'cine-runtime.js'), 'utf8')}</script>
 <script>${fs.readFileSync(path.join(dir, 'scene.js'), 'utf8')}</script></body></html>`;
@@ -73,6 +76,9 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   await page.evaluateHandle('document.fonts.ready');
   await page.waitForFunction('window.KRETI_IMG.complete');
   const el = await page.$('#stage');
+  // every scene entry gets its own transition sound (made once by engine/sfxgen.js), quiet, unless the spec turns it off
+  const TRS = { zoom: 'gen/tr-zoom.mp3', pull: 'gen/tr-pull.mp3', whipL: 'gen/tr-whip.mp3', whipR: 'gen/tr-whip.mp3', whipU: 'gen/tr-whip-up.mp3', whipD: 'gen/tr-whip.mp3', iris: 'gen/tr-iris.mp3', reveal: 'gen/tr-reveal.mp3', morph: 'gen/tr-morph.mp3', dip: 'gen/tr-dip.mp3' };
+  if (spec.transitionSounds !== false) for (const x of await page.evaluate(() => window.cineTransitions())) if (TRS[x.type] && x.t > 0.1) spec.sfx = (spec.sfx || []).concat({ file: TRS[x.type], at: x.t - (x.type === 'zoom' ? 0.35 : 0.12), vol: 0.22, auto: true });
   if (process.env.FRAMES) {
     const out = path.join(dir, 'frames'); fs.mkdirSync(out, { recursive: true });
     for (const s of process.env.FRAMES.split(',')) { const x = anchor(isNaN(+s) ? s : +s); await page.evaluate(v => window.seek(v), x); await el.screenshot({ path: path.join(out, `f-${s.replace(/[^\w.-]/g, '_')}.jpg`), type: 'jpeg', quality: 88 }); }
@@ -94,18 +100,17 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   await el.screenshot({ path: path.join(dir, 'reel-cover.jpg'), type: 'jpeg', quality: 92 });
   await browser.close();
 
-  // ---- audio: voice lines on top, music bed far under it, sound effects (library or generated), then loudness to -14 LUFS
+  // ---- audio: voice on top; music and effects on their own bus, kept low and ducked under the voice; loudness -14 LUFS
   const args = ['-y', '-loglevel', 'error', '-i', silent];
-  const parts = []; let n = 1;
+  const vparts = [], fparts = []; let n = 1;
   for (const l of lines) if (l.clip) {
     args.push('-i', path.join(dir, 'voice', l.clip.file));
     const d = Math.round(l.start * 1000);
-    parts.push(`[${n}:a]volume=1.0,adelay=${d}|${d}[a${n}]`); n++;
+    vparts.push(`[${n}:a]volume=1.0,adelay=${d}|${d}[v${n}]`); n++;
   }
-  const hasVoice = n > 1;
   if (spec.music) {
     args.push('-i', path.join(ROOT, 'assets/music', spec.music.file));
-    parts.push(`[${n}:a]atrim=${spec.music.start || 0}:${(spec.music.start || 0) + total},asetpts=PTS-STARTPTS,volume=${Math.min(spec.music.volume || 0.12, hasVoice ? 0.16 : 0.3)},afade=t=in:d=0.8,afade=t=out:st=${Math.max(0, total - 1.5)}:d=1.5[a${n}]`); n++;
+    fparts.push(`[${n}:a]atrim=${spec.music.start || 0}:${(spec.music.start || 0) + total},asetpts=PTS-STARTPTS,volume=${Math.min(spec.music.volume || 0.1, 0.14)},afade=t=in:d=0.8,afade=t=out:st=${Math.max(0, total - 1.5)}:d=1.5[f${n}]`); n++;
   }
   for (const s of spec.sfx || []) {
     const f = path.join(ROOT, 'assets/sfx', s.file);
@@ -116,15 +121,20 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
     let fl = len ? `atrim=0:${len},` : '';
     if (s.fadeIn) fl += `afade=t=in:d=${s.fadeIn},`;
     if (s.fadeOut && len) fl += `afade=t=out:st=${Math.max(0, len - s.fadeOut)}:d=${s.fadeOut},`;
-    parts.push(`[${n}:a]${fl}volume=${s.vol || 1},adelay=${d}|${d}[a${n}]`); n++;
+    fparts.push(`[${n}:a]${fl}volume=${Math.min(s.vol || 0.2, 0.45)},adelay=${d}|${d}[f${n}]`); n++;
   }
   const out = path.join(dir, 'reel.mp4');
-  if (n === 1) fs.copyFileSync(silent, out);
+  const V = vparts.map(p => p.match(/\[(v\d+)\]$/)[1]), F = fparts.map(p => p.match(/\[(f\d+)\]$/)[1]);
+  if (!V.length && !F.length) fs.copyFileSync(silent, out);
   else {
-    const fc = parts.join(';') + ';' + Array.from({ length: n - 1 }, (_, i) => `[a${i + 1}]`).join('') + `amix=inputs=${n - 1}:normalize=0:duration=longest,atrim=0:${total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[out]`;
+    let fc = [...vparts, ...fparts].join(';') + ';';
+    const mix = (ids, name) => ids.map(x => `[${x}]`).join('') + `amix=inputs=${ids.length}:normalize=0:duration=longest[${name}]`;
+    if (V.length && F.length) fc += `${mix(V, 'vm')};${mix(F, 'fm')};[vm]asplit=2[vo][vk];[fm][vk]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=350[fd];[vo][fd]amix=inputs=2:normalize=0:duration=longest,atrim=0:${total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[out]`;
+    else fc += `${mix(V.length ? V : F, 'mm')};[mm]atrim=0:${total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[out]`;
     args.push('-filter_complex', fc, '-map', '0:v', '-map', '[out]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', out);
     execFileSync('ffmpeg', args, { stdio: 'inherit' });
   }
+  const hasVoice = V.length > 0;
   fs.writeFileSync(path.join(dir, 'reel-rendered.json'), JSON.stringify({ engine: 5, duration: total, voice: hasVoice, at: new Date().toISOString() }, null, 2));
   console.log('cine done', id);
 })().catch(e => { console.error(e); process.exit(1); });

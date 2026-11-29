@@ -1,0 +1,76 @@
+# Iraqi dialect for reels (owner rules, 29 Nov 2026)
+
+The narrator speaks like an educated young Baghdadi talking to a friend: warm, direct, clear. Not Standard Arabic with a few Iraqi
+words sprinkled in, and not another dialect. Every line must sound like something a real Iraqi would say out loud.
+
+## The owner's corrections (never repeat these)
+- "المبردة ما بيها **ولا** غاز" is wrong. Say "المبردة ما بيها غاز". Do not translate Standard or other-dialect emphatic structures
+  ("ولا شي من…", "أبداً على الإطلاق") into Iraqi; say it the plain Iraqi way.
+- Keep the whole script in one consistent register: one way of spelling a word, one way of saying a thing.
+
+## Spelling on screen (`show`): write the way the owner writes
+- No گ / چ / ڤ on screen: write ك and ج as the owner does (كاعد، هيج، جان، شكد). In `say` you may use گ / چ when it helps the voice
+  pronounce the word (گاعد، هيچ، چان).
+- No diacritics, no shadda on screen. Tanween only in the usual written forms (تقريباً، دايماً، فوراً).
+- Numbers are digits on screen (15، 3) and spoken Iraqi words in `say` (خمسطعش، ثلث، ميتين، ألفين).
+
+## Words and forms to use
+| Meaning | Iraqi | Never (other dialects / stiff Standard) |
+|---|---|---|
+| now | هسه | الآن، هلق، دلوقتي، الحين |
+| what | شنو | ماذا، شو، إيش، ايه |
+| how | شون، شلون (the owner writes شون) | كيف، كيفاش، إزاي |
+| why | ليش | لماذا، ليه |
+| how much / how many | شكد | كم (in speech)، أديش |
+| who | منو | من (Standard)، مين |
+| where | وين | أين، فين |
+| there is / there isn't | اكو / ماكو | يوجد / لا يوجد، فيه / مافيش |
+| very, a lot | كلش، هواية | جداً (in speech)، كتير، وايد، أوي |
+| a little | شوية | قليلاً، شوي |
+| like this | هيج | هكذا، هيك، كذا |
+| so then / well then | لعد | إذن، طيب |
+| for / in order to | علمود، حتى | لكي |
+| with | ويا | مع + noun to mean "along with" |
+| not (before nouns, adjectives) | مو | ليس، مش |
+| this / these | هذا، هاي، هذني | هذه، دول، هدول |
+| ongoing action | دـ / دا (دتشوف، دا يصير) | يقوم بـ، عم |
+| future | راح (راح يصير) | سوف، حـ |
+| of / belonging to | مال، مالت | تبع، بتاع |
+| to be able | يكدر | يستطيع، يقدر (Gulf) |
+| we | احنا | نحن |
+| you (plural) | انتو | أنتم |
+| they | همه | هم (Standard reading) |
+| also | هم | أيضاً |
+| still | بعد (بعده) | ما زال |
+| why not / come on | يلا | هيا |
+| send / share | دز | أرسل، ابعت |
+| I | اني | أنا (in speech) |
+| when (conjunction) | من (من تسوي…) | عندما |
+| so that … not | علمود لـ + verb (علمود لتصير مزعجة) | لكي لا |
+| thin | رفيع | رقيق |
+| stiff, dry | يابس | متيبس |
+| light | الضوه | الضوء (in speech) |
+| near | يم | قرب، بالقرب من |
+| straight away | دغري | فوراً (acceptable) |
+| child | جاهل، طفل | ولد صغير (Gulf) |
+| within (time) | بـ، بحدود (بحدود أسبوع، بكم يوم) | خلال |
+| it spreads (illness) | يعدي | ينتقل (stiff) |
+
+Verbs and grammar:
+- Present: يسوي، يصير، يطلع، ينطي (gives)، يحجي (talks)، يكعد (sits، written يكعد)، يمشي. Past: سوى، صار، طلع، نطى، حجى.
+- Negation: ما + verb (ما يفيد، ما يرضع)، مو + adjective or noun (مو خطر، مو كل الحالات).
+- Questions start with the question word, no "هل": "شنو هي السحايا؟"، "ليش تبرد؟".
+- Imperatives to the viewer: شوف، انتبه، روح، خلي، احفظ، دز، اسأل.
+- Progressive دـ is written joined on screen, as the owner writes it: دتشوف، ديحجي، ديصير.
+- Avoid translated patterns: "هذا هو…" (say "هذا اسمه…" or drop it), "فـ / فلا" as a connector (say "يعني"), "مع + noun" for "along with", a verb hanging at the end after a comma ("…، تحميه" → "حتى تحميه").
+- Loanwords and words Iraqis say with g: write گ in `say` (گلاص، گاز، گعدة، تگول) so the voice says them right; on screen they stay ك.
+- Hamzas stay correct on screen (أكثر، إذا، أصلاً) even though casual Iraqi typing drops them: this is a science page (RUN.md "Language check").
+- After any wording change, re-check the sound cues and the {word|colour} highlights that point at those words.
+- Short sentences, 4–9 words; the verb early; no long chains of "و".
+
+## Before writing `say`, check each line
+1. Would a Baghdadi friend say exactly this? Read it out loud in your head with an Iraqi accent.
+2. No Standard Arabic structures left (التي، الذي، لقد، سوف، لكي، إن + noun at the start, passive voice).
+3. No Levantine, Egyptian or Gulf words (see the table).
+4. Facts stay exact: the dialect never changes a number or a medical statement.
+5. The script editor reviewer (guide/CINE.md "Review before render") reads the whole script for natural Iraqi and consistency.
