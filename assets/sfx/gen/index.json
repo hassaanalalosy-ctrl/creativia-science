@@ -30,5 +30,109 @@
     "seconds": 2,
     "made": "2026-11-28",
     "for": "2026-11-30-cooler-secret"
+  },
+  {
+    "name": "tr-zoom",
+    "file": "gen/tr-zoom.mp3",
+    "prompt": "cinematic air rush whoosh accelerating forward into a tunnel, short, soft, no music",
+    "seconds": 1.2,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "tr-pull",
+    "file": "gen/tr-pull.mp3",
+    "prompt": "reverse whoosh pulling back and opening up into a wide space, soft airy, no music",
+    "seconds": 1.2,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "tr-whip",
+    "file": "gen/tr-whip.mp3",
+    "prompt": "very short fast camera whip pan swish, airy, soft, no music",
+    "seconds": 0.6,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "tr-whip-up",
+    "file": "gen/tr-whip-up.mp3",
+    "prompt": "short fast upward swish rising, airy, soft, no music",
+    "seconds": 0.7,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "tr-iris",
+    "file": "gen/tr-iris.mp3",
+    "prompt": "soft glassy shimmer opening, gentle bright sparkle sweep, no music",
+    "seconds": 1,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "tr-reveal",
+    "file": "gen/tr-reveal.mp3",
+    "prompt": "soft warm light swell, gentle airy rise, no music",
+    "seconds": 1.2,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "tr-morph",
+    "file": "gen/tr-morph.mp3",
+    "prompt": "soft muffled blur swoosh, gentle low air, no music",
+    "seconds": 0.8,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "tr-dip",
+    "file": "gen/tr-dip.mp3",
+    "prompt": "soft low cinematic thud, subtle sub boom, no music",
+    "seconds": 0.8,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "heartbeat-slow",
+    "file": "gen/heartbeat-slow.mp3",
+    "prompt": "slow deep soft heartbeat at 60 beats per minute, muffled, cinematic, quiet, no music",
+    "seconds": 6,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "body-fluid-ambience",
+    "file": "gen/body-fluid-ambience.mp3",
+    "prompt": "deep soft underwater organic ambience, slow fluid movement inside the body, quiet, no music",
+    "seconds": 12,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "cells-multiply",
+    "file": "gen/cells-multiply.mp3",
+    "prompt": "soft wet microscopic organic pops multiplying faster, quiet, no music",
+    "seconds": 4,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "sneeze-indoor",
+    "file": "gen/sneeze-indoor.mp3",
+    "prompt": "a single adult man sneezing once indoors, natural, close, no music",
+    "seconds": 2,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
+  },
+  {
+    "name": "ambulance-night",
+    "file": "gen/ambulance-night.mp3",
+    "prompt": "ambulance siren at night in the distance with light rain on the street, no music",
+    "seconds": 6,
+    "made": "2026-11-29",
+    "for": "2026-11-30-meningitis"
   }
 ]
