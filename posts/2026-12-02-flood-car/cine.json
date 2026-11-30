@@ -1,0 +1,187 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "30 سانتي ماي جاري ممكن تشيل سيارتك!",
+  "lines": [
+    {
+      "say": "ثلاثين سانتي بس من الماي الجاري، ممكن تشيل سيارتك! شلون؟",
+      "show": "{30|water} {سانتي|water} بس من الماي الجاري، ممكن تشيل {سيارتك!|bad} شلون؟",
+      "gap": 0.15
+    },
+    {
+      "say": "سيارتك وزنها أكثر من طن، بس الماي يرفعها.",
+      "show": "سيارتك وزنها أكثر من {طن،|heat} بس الماي {يرفعها.|water}",
+      "gap": 0.35
+    },
+    {
+      "say": "كل ما يصعد الماي، السيارة تخف، لحد ما تطوف.",
+      "show": "كل ما يصعد {الماي،|water} السيارة {تخف،|water} لحد ما {تطوف.|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "ومن تطوف، الماي الجاري يسحبها وياه.",
+      "show": "ومن تطوف، الماي {الجاري|water} {يسحبها|bad} وياه.",
+      "gap": 0.3
+    },
+    {
+      "say": "وانت؟ خمسطعش سانتي بس من الماي الجاري توقعك.",
+      "show": "وأنت؟ {15|water} {سانتي|water} بس من الماي الجاري {توقعك.|bad}",
+      "gap": 0.35
+    },
+    {
+      "say": "والماي أعمق مما يبين، والشارع تحته ممكن يكون منهار.",
+      "show": "والماي {أعمق|water} مما يبين، والشارع تحته ممكن يكون {منهار.|bad}",
+      "gap": 0.35
+    },
+    {
+      "say": "لعد شْنسوّي؟ ثْلَث شغلات:",
+      "show": "لعد شنسوي؟ 3 شغلات:",
+      "gap": 0.35
+    },
+    {
+      "say": "شارع غرقان بالماي؟ لا تدخله، ارجع ودوّر طريق ثاني.",
+      "show": "شارع {غرقان|water} بالماي؟ لا تدخله، {ارجع|good} ودور طريق ثاني.",
+      "gap": 0.25
+    },
+    {
+      "say": "لا تمشي بالماي، ممكن يكون بيه كهرباء من سلك ساقط.",
+      "show": "لا تمشي {بالماي،|water} ممكن يكون بيه {كهرباء|bad} من {سلك|bad} ساقط.",
+      "gap": 0.25
+    },
+    {
+      "say": "وإذا الماي دخل السيارة، اطلع على سطحها واتصل بالطوارئ.",
+      "show": "وإذا الماي دخل السيارة، اطلع على {سطحها|good} واتصل {بالطوارئ.|good}",
+      "gap": 0.25
+    },
+    {
+      "say": "شارك الفيديو ويا كل واحد يسوق بالمطر، وتابعنا على كريتيفيا ساينس!",
+      "show": "شارك الفيديو ويا كل واحد يسوق {بالمطر،|water} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.3
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L0:سيارتك+0.4",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "rain-street-night",
+      "prompt": "heavy rain falling on a city street at night, water running in the gutter, steady, no music, no voices",
+      "seconds": 12
+    },
+    {
+      "name": "flood-water-rush",
+      "prompt": "fast muddy floodwater rushing through a street, deep strong current, close, no music, no voices",
+      "seconds": 8
+    },
+    {
+      "name": "car-float-creak",
+      "prompt": "a car slowly lifted by floodwater, soft metal creaking and water sloshing against the doors, no music, no voices",
+      "seconds": 4
+    },
+    {
+      "name": "wire-spark-buzz",
+      "prompt": "an electric cable sparking and buzzing near water, short sharp crackles, no music, no voices",
+      "seconds": 3
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": 0,
+      "dur": 4.6,
+      "vol": 0.16,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/flood-water-rush.mp3",
+      "at": "L0:سيارتك-0.3",
+      "dur": 2.2,
+      "vol": 0.12,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/car-float-creak.mp3",
+      "at": "L1:يرفعها",
+      "vol": 0.2
+    },
+    {
+      "file": "gen/car-float-creak.mp3",
+      "at": "L2:تطوف-0.2",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/flood-water-rush.mp3",
+      "at": "L3",
+      "dur": 3.2,
+      "vol": 0.18,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/flood-water-rush.mp3",
+      "at": "L4",
+      "dur": 3.2,
+      "vol": 0.16,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L6:3",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L7",
+      "dur": 3.6,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L7+0.1",
+      "vol": 0.14
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8+0.1",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/wire-spark-buzz.mp3",
+      "at": "L8:كهرباء-0.1",
+      "vol": 0.16
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L9+0.1",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/ambulance-night.mp3",
+      "at": "L9:بالطوارئ-0.4",
+      "dur": 2.6,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.12,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    }
+  ]
+}
