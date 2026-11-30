@@ -1,0 +1,191 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "ريحة المطر الحلوة مو من المطر!",
+  "lines": [
+    {
+      "say": "ريحة المطر الحلوة، مو من المطر أصلاً! لعد منين؟",
+      "show": "ريحة {المطر|water} الحلوة، مو من المطر {أصلاً!|bad} لعد منين؟",
+      "gap": 0.15
+    },
+    {
+      "say": "من التراب! بالتراب اكو بكتيريا صغيرة جداً.",
+      "show": "من {التراب!|gold} بالتراب اكو {بكتيريا|good} صغيرة جداً.",
+      "gap": 0.35
+    },
+    {
+      "say": "تسوي مادة اسمها جيوسْمين، يعني ريحة الأرض.",
+      "show": "تسوي مادة اسمها {جيوسمين،|good} يعني {ريحة|gold} {الأرض.|gold}",
+      "gap": 0.3
+    },
+    {
+      "say": "وبالجو الناشف، تتجمع بين حبات التراب.",
+      "show": "وبالجو {الناشف،|heat} تتجمع بين {حبات|gold} {التراب.|gold}",
+      "gap": 0.3
+    },
+    {
+      "say": "ومن تضرب قطرة المطر التراب، تحبس فقاعات هوا صغيرة.",
+      "show": "ومن تضرب {قطرة|water} المطر التراب، تحبس {فقاعات|light} هوا صغيرة.",
+      "gap": 0.35
+    },
+    {
+      "say": "الفقاعات تطلع وتنفجر، وترش رذاذ ناعم بالهوا.",
+      "show": "الفقاعات تطلع {وتنفجر،|light} وترش {رذاذ|water} ناعم بالهوا.",
+      "gap": 0.25
+    },
+    {
+      "say": "والعلماء يعتقدون إنه هيج توصل الريحة لأنفك.",
+      "show": "والعلماء {يعتقدون|good} إنه هيج توصل الريحة {لأنفك.|gold}",
+      "gap": 0.25
+    },
+    {
+      "say": "والمطر الخفيف يطلّع رذاذ أكثر من المطر القوي!",
+      "show": "والمطر {الخفيف|water} يطلع رذاذ {أكثر|good} من المطر القوي!",
+      "gap": 0.35
+    },
+    {
+      "say": "ونفس المادة تخلي طعم بعض سمك النهر مثل الطين.",
+      "show": "ونفس المادة تخلي طعم بعض {سمك|water} النهر مثل {الطين.|gold}",
+      "gap": 0.4
+    },
+    {
+      "say": "الحل؟ شوية ليمون أو خل، لأن الحامض يكسرها.",
+      "show": "الحل؟ شوية {ليمون|good} أو {خل،|good} لأن الحامض {يكسرها.|good}",
+      "gap": 0.3
+    },
+    {
+      "say": "احفظ الفيديو للمطرة الجاية، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو للمطرة الجاية، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.35
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L0:أصلاً+0.3",
+  "music": {
+    "file": "nastelbom-ambient-ambient-music-623746.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "first-rain-drops",
+      "prompt": "first big raindrops falling on dry dusty ground in a quiet courtyard at dusk, sparse heavy drops, birds far away, no music, no voices",
+      "seconds": 10
+    },
+    {
+      "name": "soil-fizz",
+      "prompt": "tiny soft fizzing bubbles bursting, very close macro, delicate and quiet, no music",
+      "seconds": 3
+    },
+    {
+      "name": "light-rain-garden",
+      "prompt": "gentle light rain falling on a garden and leaves, calm and soft, no music, no voices",
+      "seconds": 8
+    },
+    {
+      "name": "river-evening",
+      "prompt": "calm river bank in the evening, gentle water lapping, distant birds, no music, no voices",
+      "seconds": 6
+    },
+    {
+      "name": "lemon-squeeze",
+      "prompt": "squeezing half a fresh lemon by hand, juicy squelch and a few drips, close, no music",
+      "seconds": 2
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/first-rain-drops.mp3",
+      "at": 0,
+      "dur": 4.4,
+      "vol": 0.18,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/water-drop-slow.mp3",
+      "at": "L4:تضرب",
+      "vol": 0.2
+    },
+    {
+      "file": "gen/soil-fizz.mp3",
+      "at": "L4:فقاعات",
+      "vol": 0.16
+    },
+    {
+      "file": "gen/soil-fizz.mp3",
+      "at": "L5:وتنفجر-0.1",
+      "vol": 0.2
+    },
+    {
+      "file": "gen/light-rain-garden.mp3",
+      "at": "L6",
+      "dur": 2.8,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/light-rain-garden.mp3",
+      "at": "L7",
+      "dur": 3.4,
+      "vol": 0.16,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/river-evening.mp3",
+      "at": "L8",
+      "dur": 3.4,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/lemon-squeeze.mp3",
+      "at": "L9:ليمون-0.1",
+      "vol": 0.22
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L9:يكسرها",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/first-rain-drops.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.12,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/first-rain-drops.mp3",
+      "at": "L1",
+      "dur": 3,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/city-noon-heat.mp3",
+      "at": "L3",
+      "dur": 2.6,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/first-rain-drops.mp3",
+      "at": "L7:القوي",
+      "dur": 2,
+      "vol": 0.12,
+      "fadeIn": 0.1,
+      "fadeOut": 0.4
+    }
+  ]
+}
