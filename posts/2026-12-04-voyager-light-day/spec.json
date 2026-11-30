@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-04-voyager-light-day",
+ "topic": "News: NASA's Voyager 1 reached one light-day from Earth (about 25.9 billion km) on 18 Nov 2026",
+ "category": "فضاء",
+ "mode": "dark",
+ "sources": [
+  "https://svs.gsfc.nasa.gov/15120",
+  "https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/",
+  "https://www.skyatnightmagazine.com/news/nasa-voyager-1-light-day",
+  "https://www.popsci.com/science/voyager-one-light-day-earth/"
+ ],
+ "slides": [
+  {"type": "cover", "badge": "خبر علمي", "title": "مركبة تبتعد عنا يوماً ضوئياً كاملاً!", "note": "مدهش!", "pose": "jump",
+   "chips": [{"icon": "planet", "label": "فضاء"}, {"icon": "rocket", "label": "رقم قياسي"}]},
+  {"type": "inner", "image": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/1LD%20Key%20Art_Orientation%203.jpeg",
+   "title": "فوياجر 1 تحطم الرقم", "body": "في 18 نوفمبر 2026 صارت مركبة فوياجر 1 أول جسم صنعه الإنسان يبعد عن الأرض يوماً ضوئياً: نحو 25.9 مليار كم.",
+   "credit": "الصورة: NASA SVS", "chip": {"icon": "clock", "label": "18 نوفمبر 2026"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"name": "earth"}, "→", {"parts": ["<ellipse cx='200' cy='112' rx='86' ry='30'/>", "<rect x='192' y='126' width='16' height='40' rx='6'/>", "<rect x='168' y='160' width='64' height='44' rx='10'/>"], "palette": "white", "box": [114, 82, 286, 204], "details": ["<path d='M232 182 L292 222' stroke='#14204A' stroke-width='6' stroke-linecap='round'/>", "<circle cx='200' cy='112' r='10' fill='#14204A'/>"], "gloss": "M134 104 C150 92 172 86 196 86"}]},
+   "title": "ما هو اليوم الضوئي؟", "body": "هو المسافة التي يقطعها الضوء في 24 ساعة. فالأمر الذي نرسله إلى المركبة يصلها بعد يوم كامل، وردّها يحتاج يوماً آخر.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "bolt", "label": "24 ساعة ذهاباً"}, "kreti": false},
+  {"type": "inner", "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg", "fit": "contain",
+   "title": "رحلة بدأت عام 1977", "body": "انطلقت في 5 سبتمبر 1977، وتحمل الأسطوانة الذهبية: رسالة من البشر فيها صور وأصوات من الأرض.",
+   "credit": "الصورة: NASA/JPL", "chip": {"icon": "rocket", "label": "منذ 49 عاماً"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"name": "sun", "h": 110}, "→", {"parts": ["<ellipse cx='200' cy='112' rx='86' ry='30'/>", "<rect x='192' y='126' width='16' height='40' rx='6'/>", "<rect x='168' y='160' width='64' height='44' rx='10'/>"], "palette": "white", "box": [114, 82, 286, 204], "details": ["<path d='M232 182 L292 222' stroke='#14204A' stroke-width='6' stroke-linecap='round'/>", "<circle cx='200' cy='112' r='10' fill='#14204A'/>"], "gloss": "M134 104 C150 92 172 86 196 86"}]},
+   "title": "بين النجوم منذ 2012", "body": "عبرت فوياجر 1 حدود فقاعة الشمس إلى الفضاء بين النجوم عام 2012، وتسير بنحو 17 كم في الثانية.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "trend", "label": "نحو 17 كم/ث"}, "kreti": true, "pose": "think"},
+  {"type": "text", "tag": "ماذا بعد؟", "tagIcon": "rocket", "title": "3 أشياء عن مستقبلها",
+   "points": ["طاقتها اليوم نحو نصف ما كانت عليه عند الإطلاق", "معظم أجهزتها متوقفة، وإشارتها ستضعف في ثلاثينيات هذا القرن", "لكنها ستواصل رحلتها بين النجوم حاملةً رسالتنا"],
+   "note": "احفظها!"},
+  {"type": "end"}
+ ],
+ "caption": "مركبة صنعها البشر تبتعد عنا الآن يوماً ضوئياً كاملاً! ✦\n\nفي 18 نوفمبر 2026 صارت مركبة فوياجر 1 (Voyager 1) التابعة لناسا على بعد نحو 25.9 مليار كم من الأرض، وهي المسافة التي يقطعها الضوء في 24 ساعة. لذلك يحتاج أي أمر يرسله المهندسون إليها يوماً كاملاً ليصل، ويوماً آخر ليعود ردّها.\n\nانطلقت المركبة في 5 سبتمبر 1977، وعبرت عام 2012 إلى الفضاء بين النجوم، وتحمل الأسطوانة الذهبية التي سجّل عليها البشر صوراً وأصواتاً من الأرض.\n\nطاقتها اليوم نحو نصف ما كانت عليه عند الإطلاق، ومعظم أجهزتها متوقفة، ويتوقع أن تضعف إشارتها في ثلاثينيات هذا القرن حتى لا تلتقطها هوائيات ناسا. لكنها ستواصل رحلتها بين النجوم.\n\nلو كان بإمكانك أن تضع شيئاً واحداً على الأسطوانة الذهبية، ماذا تختار؟ صوت، صورة، أم رسالة؟ 👇\n\nالمصادر: NASA · EarthSky · BBC Sky at Night · Popular Science\n\n#كريتيفيا_ساينس #علوم #فضاء #ناسا #فوياجر #science #space #Voyager1 #NASA"
+}
