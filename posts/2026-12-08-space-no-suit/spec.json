@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-08-space-no-suit",
+ "topic": "What happens if: a human exposed to the vacuum of space without a suit: about 10-15 s of consciousness, exhale (holding breath can rupture lungs), blood does not boil but saliva and tears do, tissues swell but the skin holds, no instant freezing, Jim LeBlanc 1966 NASA chamber accident (saliva boiling, repressurised in about 87 s, recovered), survival possible if repressurised within about 90 s, death likely after about 2 minutes",
+ "category": "فضاء",
+ "mode": "dark",
+ "sources": [
+  "https://www.livescience.com/space/space-exploration/how-long-could-a-person-survive-in-space-without-a-spacesuit",
+  "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible",
+  "https://aerospaceweb.org/question/atmosphere/q0291.shtml",
+  "https://guinnessworldrecords.com/world-records/447311-highest-equivalent-altitude-exposure-survived",
+  "https://engines.egr.uh.edu/episode/2691"
+ ],
+ "slides": [
+  {"type": "cover", "badge": "سؤال اليوم", "title": "ماذا لو خرجت إلى الفضاء بلا بدلة؟", "note": "هل تصدق؟", "pose": "think",
+   "chips": [{"icon": "planet", "label": "فضاء"}, {"icon": "brain", "label": "ماذا لو؟"}]},
+  {"type": "inner", "art": {"row": [{"name": "lungs"}, "→", {"name": "brain"}]}, "title": "15 ثانية تقريباً",
+   "body": "يخرج الهواء من رئتيك ويفقد دمك الأكسجين، فتبقى واعياً نحو 10 إلى 15 ثانية فقط.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "clock", "label": "أول ثوانٍ"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"name": "lungs"}]}, "title": "لا تحبس أنفاسك!",
+   "body": "إذا حبست الهواء في رئتيك، فقد يمزقهما فرق الضغط الكبير. لذلك ينصح الخبراء بالزفير.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "bolt", "label": "خطر"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"name": "drop"}, "→", {"name": "bubble"}]}, "title": "دمك لا يغلي",
+   "body": "تحفظ الأوعية الدموية ضغط الدم فلا يغلي، لكن اللعاب والدموع على سطح الجسم تغلي وتتبخر.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "drop", "label": "سوائل الجسم"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"name": "heart"}, "→", {"name": "bubble", "count": 3, "cols": 3}]}, "title": "تنتفخ ولا تنفجر",
+   "body": "يتحول بعض الماء في الأنسجة إلى بخار فينتفخ الجسم، لكن الجلد المرن يمسكه. ولا تتجمد فوراً.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "atom", "label": "انتفاخ"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"name": "brain"}, "→", {"name": "heart"}]}, "title": "حادثة حقيقية عام 1966",
+   "body": "تسرب الهواء من بدلة جيم ليبلانك في غرفة مفرغة لناسا، فشعر باللعاب يغلي على لسانه، ثم نجا.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "rocket", "label": "ناسا"}, "kreti": false},
+  {"type": "text", "tag": "الخلاصة", "tagIcon": "planet", "title": "كم تصمد بلا بدلة؟", "points": [
+    "تفقد الوعي بعد نحو 10 إلى 15 ثانية",
+    "النجاة ممكنة إذا أعيد الضغط خلال 90 ثانية تقريباً",
+    "بعد نحو دقيقتين يصبح الموت مرجحاً"], "note": "احفظها!"},
+  {"type": "end"}
+ ],
+ "caption": "ماذا لو خرجت إلى الفضاء بلا بدلة؟ لن تنفجر كما في الأفلام! ✦\n\nفي الفراغ يخرج الهواء من رئتيك ويفقد دمك الأكسجين، فتبقى واعياً نحو 10 إلى 15 ثانية فقط. ولا يغلي دمك لأن الأوعية تحفظ ضغطه، لكن اللعاب والدموع تغلي وتتبخر، وينتفخ الجسم بينما يمسكه الجلد المرن. ولا تتجمد فوراً، لأن الفراغ ينقل الحرارة ببطء.\n\nونعرف ذلك من تجارب على الحيوانات في الستينيات، ومن حادثة حقيقية: في 14 ديسمبر 1966 تسرب الهواء من بدلة الفني جيم ليبلانك داخل غرفة مفرغة في مركز ناسا بهيوستن، وآخر ما تذكره أن اللعاب بدأ يغلي على لسانه. أعيد الضغط خلال نحو 87 ثانية فنجا دون أذى دائم.\n\nإذاً النجاة ممكنة إذا أعيد الضغط خلال 90 ثانية تقريباً، وبعد نحو دقيقتين يصبح الموت مرجحاً.\n\nأي معلومة فاجأتك أكثر: اللعاب الذي يغلي أم أن الجسم لا ينفجر؟ 👇\n\nالمصادر: Live Science (ESA) · Scientific American · Aerospaceweb · Guinness World Records · University of Houston\n\n#كريتيفيا_ساينس #علوم #فضاء #معلومات #ماذا_لو #science #space #astronaut"
+}
