@@ -1,0 +1,193 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "ليش تضربك الكهرباء من تلمس باب السيارة؟",
+  "lines": [
+    {
+      "say": "تمسك باب السيارة… وطق! منين إجت هاي الكهرباء؟",
+      "show": "تمسك باب السيارة… {وطق!|light} منين إجت هاي {الكهرباء؟|light}",
+      "gap": 0.15
+    },
+    {
+      "say": "من جسمك انت! من تمشي على السجادة، أو تنزع ملابس الصوف.",
+      "show": "من {جسمك|brand} انت! من تمشي على {السجادة،|gold} أو تنزع ملابس {الصوف.|heat}",
+      "gap": 0.35
+    },
+    {
+      "say": "الاحتكاك ينقل إلكترونات، وجسمك يصير مشحون.",
+      "show": "{الاحتكاك|heat} ينقل {إلكترونات،|cool} وجسمك يصير {مشحون.|light}",
+      "gap": 0.3
+    },
+    {
+      "say": "ومن تقرب إيدك من المعدن، الشحنة تقفز… شرارة!",
+      "show": "ومن تقرب إيدك من {المعدن،|light} الشحنة تقفز… {شرارة!|light}",
+      "gap": 0.3
+    },
+    {
+      "say": "وهاي الشرارة ممكن توصل لأكثر من عشرين ألف فولت!",
+      "show": "وهاي الشرارة ممكن توصل لأكثر من {20|heat} {ألف|heat} {فولت!|heat}",
+      "gap": 0.35
+    },
+    {
+      "say": "بس لا تخاف، التيار ضعيف وسريع، وما يضر.",
+      "show": "بس لا تخاف، التيار {ضعيف|good} وسريع، وما {يضر.|good}",
+      "gap": 0.3
+    },
+    {
+      "say": "لعد ليش بالشتا أكثر؟ لأن هوا البيت ناشف.",
+      "show": "لعد ليش {بالشتا|cool} أكثر؟ لأن هوا البيت {ناشف.|heat}",
+      "gap": 0.35
+    },
+    {
+      "say": "الرطوبة تسحب الشحنة من جسمك، والهوا الناشف يخليها تتجمع.",
+      "show": "{الرطوبة|water} تسحب الشحنة من جسمك، والهوا {الناشف|heat} يخليها {تتجمع.|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "الحل؟ المس المعدن بالمفتاح أول، والشرارة تضرب المفتاح مو إصبعك.",
+      "show": "الحل؟ المس المعدن {بالمفتاح|good} أول، والشرارة تضرب المفتاح مو {إصبعك.|good}",
+      "gap": 0.4
+    },
+    {
+      "say": "البس قطن بدل الصوف والقماش الصناعي.",
+      "show": "البس {قطن|good} بدل {الصوف|bad} والقماش {الصناعي.|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "وانت نازل من السيارة، خلي إيدك على حديد الباب.",
+      "show": "وانت نازل من {السيارة،|light} خلي إيدك على {حديد|good} {الباب.|good}",
+      "gap": 0.3
+    },
+    {
+      "say": "شاركه ويا واحد تضربه الكهرباء كل يوم، وتابعنا على كريتيفيا ساينس!",
+      "show": "شاركه ويا واحد تضربه الكهرباء كل يوم، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.35
+    }
+  ],
+  "duration": "L11:end+1.8",
+  "coverAt": "L0:وطق+0.15",
+  "music": {
+    "file": "atlasaudio-ambient-background-625678.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "static-zap",
+      "prompt": "a single small static electricity shock spark, sharp tiny crackling snap, close up, no music, no voices",
+      "seconds": 1
+    },
+    {
+      "name": "carpet-shuffle",
+      "prompt": "feet in wool socks shuffling and sliding on a thick carpet in a quiet room, soft rhythmic, no music, no voices",
+      "seconds": 5
+    },
+    {
+      "name": "sweater-crackle",
+      "prompt": "pulling a wool sweater off over the head, soft fabric rustle with tiny static crackles, no music, no voices",
+      "seconds": 3
+    },
+    {
+      "name": "keys-jingle",
+      "prompt": "a bunch of car keys taken out of a pocket, short metal jingle, close, no music, no voices",
+      "seconds": 2
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": 0,
+      "dur": 4.6,
+      "vol": 0.12,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/static-zap.mp3",
+      "at": "L0:وطق-0.05",
+      "vol": 0.24
+    },
+    {
+      "file": "gen/carpet-shuffle.mp3",
+      "at": "L1:تمشي-0.2",
+      "dur": 2.4,
+      "vol": 0.12,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/sweater-crackle.mp3",
+      "at": "L1:تنزع-0.1",
+      "dur": 2,
+      "vol": 0.16,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/carpet-shuffle.mp3",
+      "at": "L2",
+      "dur": 2.6,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/static-zap.mp3",
+      "at": "L3:شرارة-0.05",
+      "vol": 0.22
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L4:فولت",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L6",
+      "dur": 3.2,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/keys-jingle.mp3",
+      "at": "L8:بالمفتاح-0.1",
+      "vol": 0.2
+    },
+    {
+      "file": "gen/static-zap.mp3",
+      "at": "L8:تضرب",
+      "vol": 0.18
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L9:قطن",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L10",
+      "dur": 3.4,
+      "vol": 0.12,
+      "fadeOut": 0.5,
+      "fadeIn": 0.3
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L11",
+      "dur": 4.5,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L11:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/sweater-crackle.mp3",
+      "at": "L9:الصوف",
+      "dur": 1.2,
+      "vol": 0.12,
+      "fadeOut": 0.3
+    }
+  ]
+}
