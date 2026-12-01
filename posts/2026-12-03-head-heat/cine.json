@@ -1,0 +1,191 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "أغلب حرارة جسمك تطلع من راسك؟ خرافة!",
+  "lines": [
+    {
+      "say": "يقولون أغلب حرارة جسمك تطلع من راسك… هاي خرافة!",
+      "show": "يقولون أغلب {حرارة|heat} جسمك تطلع من {راسك…|heat} هاي {خرافة!|bad}",
+      "gap": 0.15
+    },
+    {
+      "say": "لعد منين إجت؟ من تجارب عسكرية أمريكية بالخمسينات.",
+      "show": "لعد منين إجت؟ من تجارب {عسكرية|gold} أمريكية {بالخمسينات.|gold}",
+      "gap": 0.35
+    },
+    {
+      "say": "لبّسوا الجنود بدلات ثقيلة للبرد، وخلوا راسهم مكشوف!",
+      "show": "لبسوا الجنود بدلات {ثقيلة|cool} للبرد، وخلوا راسهم {مكشوف!|heat}",
+      "gap": 0.3
+    },
+    {
+      "say": "طبيعي الحرارة طلعت من المكان الوحيد المكشوف!",
+      "show": "طبيعي الحرارة طلعت من المكان {الوحيد|heat} {المكشوف!|heat}",
+      "gap": 0.3
+    },
+    {
+      "say": "والحقيقة؟ الراس يطلّع بس حوالي عشرة بالمية من حرارتك.",
+      "show": "والحقيقة؟ الراس يطلع بس حوالي {10%|good} من حرارتك.",
+      "gap": 0.4
+    },
+    {
+      "say": "كل جزء مكشوف يطلّع حرارة، حسب مساحته.",
+      "show": "كل جزء {مكشوف|heat} يطلع حرارة، حسب {مساحته.|gold}",
+      "gap": 0.3
+    },
+    {
+      "say": "بس اكو شي أخطر من الراس المكشوف: الهدوم المبلولة!",
+      "show": "بس اكو شي {أخطر|bad} من الراس المكشوف: الهدوم {المبلولة!|water}",
+      "gap": 0.35
+    },
+    {
+      "say": "الماي يسحب حرارة جسمك أسرع من الهوا، لحد خمسة وعشرين مرة!",
+      "show": "{الماي|water} يسحب حرارة جسمك أسرع من الهوا، لحد {25|bad} {مرة!|bad}",
+      "gap": 0.3
+    },
+    {
+      "say": "إذاً بالبرد، غطّي كل جلد مكشوف: راسك، وإيديك، ورجليك.",
+      "show": "إذاً بالبرد، غطي كل جلد {مكشوف:|heat} {راسك،|good} {وإيديك،|good} {ورجليك.|good}",
+      "gap": 0.4
+    },
+    {
+      "say": "وإذا تبللت هدومك بالمطر، بدّلها بسرعة.",
+      "show": "وإذا تبللت هدومك {بالمطر،|water} {بدلها|good} بسرعة.",
+      "gap": 0.3
+    },
+    {
+      "say": "احفظ الفيديو وشاركه ويا أهلك، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو وشاركه ويا أهلك، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.35
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L0:خرافة+0.4",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "thermal-camera-hum",
+      "prompt": "quiet low electronic hum of a thermal imaging camera, steady, no beeps, no music, no voices",
+      "seconds": 4
+    },
+    {
+      "name": "old-film-projector",
+      "prompt": "old 1950s film projector running, mechanical clicking reel and soft hiss, no music, no voices",
+      "seconds": 6
+    },
+    {
+      "name": "cold-wind-chamber",
+      "prompt": "soft low icy wind hiss inside a frozen metal chamber, faint frost crackle, gentle, no music, no voices",
+      "seconds": 6
+    },
+    {
+      "name": "wet-clothes-drip",
+      "prompt": "a soaked heavy jacket dripping water onto a tiled floor, slow drips, quiet room, no music, no voices",
+      "seconds": 4
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/thermal-camera-hum.mp3",
+      "at": 0,
+      "dur": 3.8,
+      "vol": 0.12,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/old-film-projector.mp3",
+      "at": "L1-0.1",
+      "dur": 5.6,
+      "vol": 0.14,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/cold-wind-chamber.mp3",
+      "at": "L2",
+      "dur": 3.4,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/thermal-camera-hum.mp3",
+      "at": "L3",
+      "dur": 3,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L4:10%+0.05",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L6",
+      "dur": 3.6,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/water-drop-slow.mp3",
+      "at": "L7:الماي",
+      "vol": 0.16
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L8:راسك",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/wet-clothes-drip.mp3",
+      "at": "L9-0.1",
+      "dur": 3,
+      "vol": 0.16,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L9",
+      "dur": 3,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/thermal-camera-hum.mp3",
+      "at": "L5",
+      "dur": 3,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/thermal-camera-hum.mp3",
+      "at": "L8",
+      "dur": 3,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4
+    }
+  ]
+}
