@@ -144,7 +144,7 @@
     });
     oldFilm(lt); film(lt, true); scrim(0.75);
     if (!phase) return label(540, 1640, 'الخمسينات', C.gold, (t - at('L1:بالخمسينات')) / 0.4, 'c');
-    return label(540, 1600, 'بدلة ثقيلة', C.cool, (t - at('L2:ثقيلة')) / 0.4, 'c');
+    return '';
   }
 
   // ---------------------------------------------------------------- 4. the same chamber through the thermal camera: only the head glows
@@ -158,7 +158,7 @@
     });
     hud(lt);
     film(lt, false); scrim(0.75);
-    return label(540, 1640, 'المكان الوحيد المكشوف', C.heat, (t - at('L3:الوحيد')) / 0.4, 'c');
+    return label(540, 660, 'المكان الوحيد المكشوف', C.heat, (t - at('L3:الوحيد')) / 0.4, 'c');
   }
 
   // ---------------------------------------------------------------- 5. infographic: the head is about 10% of the heat

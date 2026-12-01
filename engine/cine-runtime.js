@@ -53,9 +53,9 @@
     const u = clamp(q); if (u <= 0) return '';
     return `<div style="${style};opacity:${clamp(u * 4)};filter:blur(${((1 - clamp(u * 2.5)) * 6).toFixed(1)}px);transform:translateY(${(1 - E.out(u)) * 34}px) scale(${0.9 + 0.1 * E.back(u)})">${html}</div>`;
   }
-  // a label on a dark pill so it reads on any background (no diacritics on screen)
+  // a label on a dark pill so it reads on any background (no diacritics on screen; the usual written tanween fath stays: إذاً، تقريباً)
   function label(x, y, text, col, q, anchor = 'r', pill = true) {
-    return rise(q, String(text).replace(/[ً-ْٰ]/g, ''), (pill ? 'padding:8px 24px;border-radius:18px;background:rgba(10,8,16,.72);' : '') + `position:absolute;left:${x}px;top:${y}px;translate:${anchor === 'l' ? '-100%' : anchor === 'c' ? '-50%' : '0'} -50%;direction:rtl;font-weight:800;font-size:46px;color:${col};white-space:nowrap;text-shadow:0 0 22px ${col}66,0 3px 10px rgba(0,0,0,.75)`);
+    return rise(q, String(text).replace(/[ٌ-ْٰ]/g, ''), (pill ? 'padding:8px 24px;border-radius:18px;background:rgba(10,8,16,.72);' : '') + `position:absolute;left:${x}px;top:${y}px;translate:${anchor === 'l' ? '-100%' : anchor === 'c' ? '-50%' : '0'} -50%;direction:rtl;font-weight:800;font-size:46px;color:${col};white-space:nowrap;text-shadow:0 0 22px ${col}66,0 3px 10px rgba(0,0,0,.75)`);
   }
   function layer(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d')); return c; }
   function film(t, warm) {
@@ -107,7 +107,7 @@
     if (!g) return '';
     const out = clamp((t - (tEnd - 0.16)) / 0.16);
     const html = g.filter(w => w.t <= t + 0.04).map(w => {
-      const col = w.c ? C[w.c] : '#fff', ww = w.w.replace(/[ً-ْٰ]/g, ''), txt = /^[\d.,%°+\-×]+$/.test(bare(ww)) ? num(ww) : ww;
+      const col = w.c ? C[w.c] : '#fff', ww = w.w.replace(/[ٌ-ْٰ]/g, ''), txt = /^[\d.,%°+\-×]+$/.test(bare(ww)) ? num(ww) : ww;
       const b = (1 - clamp((t - w.t + 0.04) / 0.13)) * 7;
       return `<span style="display:inline-block;color:${col};filter:blur(${b.toFixed(1)}px);${w.c ? `text-shadow:0 0 30px ${col}99,0 4px 18px rgba(0,0,0,.6)` : ''}">${txt}</span>`;
     }).join(' ');
