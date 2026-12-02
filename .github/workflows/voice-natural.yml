@@ -1,0 +1,44 @@
+name: Voice naturalness test
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: 'Folder name under test/voice/natural'
+        required: true
+      text:
+        description: 'The whole script, read in one take'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: One-take samples with different settings
+        env:
+          XI_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          TEXT: ${{ github.event.inputs.text }}
+        run: |
+          d="test/voice/natural/${{ github.event.inputs.name }}"; mkdir -p "$d"
+          V=7GuGTyc18I5wWanLbbNq
+          make() { # name, model, settings json
+            body=$(jq -n --arg t "$TEXT" --arg m "$2" --argjson s "$3" '{text: $t, model_id: $m, voice_settings: $s}')
+            code=$(curl -sS -o "$d/$1.mp3" -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/text-to-speech/$V?output_format=mp3_44100_128" -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" -d "$body")
+            echo "$1 $2 $code" | tee -a "$d/status.txt"
+            [ "$code" = "200" ] || mv "$d/$1.mp3" "$d/$1.err.txt"
+          }
+          make a-steady eleven_v4 '{"stability":0.6,"similarity_boost":0.8}'
+          make b-loose  eleven_v4 '{"stability":0.3,"similarity_boost":0.8,"style":0.45,"use_speaker_boost":true,"speed":1.05}'
+          make c-v3     eleven_v3 '{"stability":0.5,"similarity_boost":0.8}'
+      - name: Commit
+        run: |
+          git config user.name "creativia-sci-bot"
+          git config user.email "creativia-sci-bot@users.noreply.github.com"
+          git add test/voice/natural
+          git commit -m "Voice naturalness samples" || exit 0
+          git pull --rebase origin main
+          git push
