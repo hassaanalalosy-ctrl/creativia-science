@@ -32,6 +32,8 @@ jobs:
           Q="${{ github.event.inputs.voice }}"
           if [ -n "$Q" ]; then
             if echo "$Q" | grep -qE '^[A-Za-z0-9]{20}$'; then V="$Q"; else
+              curl -sS -G "https://api.elevenlabs.io/v2/voices" --data-urlencode "page_size=100" --data-urlencode "voice_type=personal" -H "xi-api-key: $XI_KEY" -o "$d/all.json"
+              jq -r '.voices[] | "\(.voice_id) | \(.name) | \(.category)"' "$d/all.json" > "$d/all.txt" || true
               curl -sS -G "https://api.elevenlabs.io/v2/voices" --data-urlencode "search=$Q" -H "xi-api-key: $XI_KEY" -o "$d/search.json"
               V=$(jq -r '.voices[0].voice_id // empty' "$d/search.json"); jq -r '.voices[] | "\(.voice_id) \(.name) \(.category)"' "$d/search.json" | tee "$d/found.txt"
               [ -n "$V" ] || { echo "no voice found for $Q"; exit 0; }
