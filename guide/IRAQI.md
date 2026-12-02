@@ -23,6 +23,20 @@ The voice is Iraqi in its rhythm and its everyday words (هسه، شنو، اك�
 | هواية، كلش | كثير، جداً |
 | دز | شارك |
 | تيام | أيام |
+Owner corrections on the flood reel (2 Dec 2026):
+| Wrong | Right |
+|---|---|
+| ماي | مي |
+| سانتي | سانتيم |
+| تطوف | تتطوف |
+| وانت؟ خمسطعش سانتي… توقعك | بالنسبة للإنسان، خمسطعش سانتيم… ممكن يوقعك |
+| والماي أعمق مما يبين، والشارع تحته… | والمي العميق بيه مشكلة ثانية: ما يبين الشارع، وممكن يكون منهار |
+| لعد شنسوي؟ | زين، شنسوي؟ |
+| ثلث شغلات (ثْلَث) | ثلاث شغلات |
+| لا تدخله | لا تدخل بيه |
+| لا تمشي بالماي | لا تمشي بالمي برجليك |
+Write sentences the way the owner says them: a short frame first ("بالنسبة للإنسان"، "زين، شنسوي؟"), then the fact; prefer "بيه" constructions and plain verbs.
+
 Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, or the voice could stumble on it, use the Standard word. Words with گ / چ are a warning sign: usually choose a Standard word instead.
 
 ## The owner's corrections (never repeat these)
@@ -99,7 +113,7 @@ Verbs and grammar:
 
 ## Voice pronunciation (lessons from the dialect editor, 29 Nov 2026)
 Words the voice may read the Standard way: give them short vowels or a shadda in `say` only (never on screen).
-- ثْلَث (three), not ثُلُث (a third); هَمّ (also), not هُم (they); زُواع (vomiting); يعدّي (it spreads); الگحّة (cough); شِفِت if "شفت" comes out as شُفت.
+- ثلاث (three; the owner writes ثلاث, never ثلث); هَمّ (also), not هُم (they); زُواع (vomiting); يعدّي (it spreads); الگحّة (cough); شِفِت if "شفت" comes out as شُفت.
 - رقبة stays with ق on screen (ركبة would read as "knee"); in `say` write ورگبة.
 - Put the topic word first when a line turns to a new idea ("وأحسن حماية اللقاح" after a list of symptoms, not "واللقاح أحسن حماية").
 - No translated tails: "بس أهم شي، انتبه للعلامات" is Baghdadi; "…، هذا أهم شي" is a translation.
