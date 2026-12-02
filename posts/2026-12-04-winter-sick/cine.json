@@ -1,0 +1,236 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "ليش نمرض أكثر بالشتا؟ البرد مو السبب!",
+  "lines": [
+    {
+      "say": "تطلع بالبرد وتمرض؟ بس البرد بروحه ما يمرّضك!",
+      "show": "تطلع {بالبرد|cool} وتمرض؟ بس البرد بروحه {ما|good} {يمرضك!|good}",
+      "gap": 0.15
+    },
+    {
+      "say": "الزكام والإنفلونزا سببها فايروسات، مو البرد.",
+      "show": "{الزكام|bad} {والإنفلونزا|bad} سببها {فايروسات،|germ} مو البرد.",
+      "gap": 0.35
+    },
+    {
+      "say": "لعد ليش نمرض أكثر بالشتا؟ اكو ثْلَث أسباب.",
+      "show": "لعد ليش نمرض أكثر {بالشتا؟|cool} اكو {3|gold} {أسباب.|gold}",
+      "gap": 0.35
+    },
+    {
+      "say": "أول سبب: نتجمع بالبيوت والشبابيك مسدودة، والفايروس ينتقل بسهولة.",
+      "show": "أول سبب: نتجمع {بالبيوت|heat} والشبابيك {مسدودة،|bad} والفايروس {ينتقل|germ} بسهولة.",
+      "gap": 0.35
+    },
+    {
+      "say": "ثاني سبب: الهوا البارد يبرّد أنفك من جوه، حوالي خمس درجات.",
+      "show": "ثاني سبب: الهوا {البارد|cool} يبرد أنفك من جوه، حوالي {5|cool} {درجات.|cool}",
+      "gap": 0.3
+    },
+    {
+      "say": "وأنفك بيه فقاعات صغيرة تصيد الفايروسات.",
+      "show": "وأنفك بيه {فقاعات|good} صغيرة تصيد {الفايروسات.|germ}",
+      "gap": 0.3
+    },
+    {
+      "say": "بالبرد، هاي الفقاعات تقِلّ حوالي أربعين بالمية!",
+      "show": "{بالبرد،|cool} هاي الفقاعات تقل حوالي {40%|bad}",
+      "gap": 0.4
+    },
+    {
+      "say": "ثالث سبب: الهوا الناشف، وبتجارب الفئران طلع يضعّف تنظيف مجاري التنفس.",
+      "show": "ثالث سبب: الهوا {الناشف،|heat} وبتجارب {الفئران|gold} طلع يضعف تنظيف مجاري التنفس.",
+      "gap": 0.4
+    },
+    {
+      "say": "الحل؟ اغسل إيديك بالماي والصابون، وافتح الشباك شوية.",
+      "show": "الحل؟ اغسل إيديك {بالماي|water} {والصابون،|water} وافتح {الشباك|good} شوية.",
+      "gap": 0.3
+    },
+    {
+      "say": "واسأل طبيبك عن لقاح الإنفلونزا.",
+      "show": "واسأل {طبيبك|good} عن {لقاح|good} الإنفلونزا.",
+      "gap": 0.35
+    },
+    {
+      "say": "احفظ الفيديو وشاركه ويا أهلك، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو وشاركه ويا أهلك، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.35
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L6:40%+0.5",
+  "music": {
+    "file": "nastelbom-ambient-ambient-music-623746.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "cold-nose-inhale",
+      "prompt": "one person breathing in slowly through the nose in cold winter air outdoors, soft and close, then a gentle exhale, no music, no voices",
+      "seconds": 3
+    },
+    {
+      "name": "hands-wash-soap",
+      "prompt": "washing hands at a bathroom sink, tap water running and hands rubbing soap lather, close and gentle, no music, no voices",
+      "seconds": 5
+    },
+    {
+      "name": "lab-room-quiet",
+      "prompt": "quiet science laboratory room, soft steady ventilation hum and a faint fridge hum, very calm, no beeps, no music, no voices",
+      "seconds": 5
+    },
+    {
+      "name": "winter-street-dusk",
+      "prompt": "cold winter city street at dusk, light wind, distant traffic hum, soft footsteps on pavement, quiet, no music, no voices",
+      "seconds": 8
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/winter-street-dusk.mp3",
+      "at": 0,
+      "dur": 4.6,
+      "vol": 0.12,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/body-fluid-ambience.mp3",
+      "at": "L1-0.1",
+      "dur": 4.4,
+      "vol": 0.12,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/generator-distant.mp3",
+      "at": "L2",
+      "dur": 3.8,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L2:3-0.15",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L2:3+0.05",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L2:3+0.25",
+      "vol": 0.1
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L3-0.1",
+      "dur": 5.2,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/sneeze-indoor.mp3",
+      "at": "L3:ينتقل-0.75",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/cold-nose-inhale.mp3",
+      "at": "L4-0.1",
+      "dur": 0.8,
+      "vol": 0.12,
+      "fadeOut": 0.3
+    },
+    {
+      "file": "gen/cold-wind-chamber.mp3",
+      "at": "L4",
+      "dur": 4,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/cells-multiply.mp3",
+      "at": "L5",
+      "dur": 3.4,
+      "vol": 0.12,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/body-fluid-ambience.mp3",
+      "at": "L5",
+      "dur": 3.2,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/cold-wind-chamber.mp3",
+      "at": "L6-0.1",
+      "dur": 3.2,
+      "vol": 0.08,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L6:40%",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/lab-room-quiet.mp3",
+      "at": "L7",
+      "dur": 5,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/hands-wash-soap.mp3",
+      "at": "L8-0.05",
+      "dur": 2.1,
+      "vol": 0.16,
+      "fadeOut": 0.3
+    },
+    {
+      "file": "gen/window-open-wind.mp3",
+      "at": "L8:الشباك-0.2",
+      "dur": 3,
+      "vol": 0.14,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/lab-room-quiet.mp3",
+      "at": "L9",
+      "dur": 2.6,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L9:لقاح",
+      "vol": 0.12
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/winter-street-dusk.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    }
+  ]
+}
