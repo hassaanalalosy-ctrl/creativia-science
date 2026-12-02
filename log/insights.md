@@ -33,7 +33,7 @@ Comment texts are not available from Metricool, only counts.
 everest-boil 5,227 / 7 s / 29 · flamingo-pink 5,152 / 5 s / 30 · space-flame 1,083 / 6 s / 3 · blood-factory 480 · neutron-cube 385 · banana-berry 309 · apple-browning 285 · heater-gas 264 · brain-freeze 247 · cooler-secret 232 · iss-sunrises 224 · pruney-fingers 222 · meningitis 214 · fog-lights 211.
 
 ## Do more
-- **Iraqi-dialect cine reels on a useful, current topic (safety/health/weather in Iraq).** The 4 cine reels got 151 of the period's 243 reel likes, 41 of 53 shares and 20 of 29 saves on IG. The 3 that gave a practical warning (heater-gas, meningitis, fog-lights) took 47 shares and 18 saves; cooler-secret (curiosity, no warning) got 0 shares.
+- **Iraqi-dialect cine reels on a useful, current topic (safety/health/weather in Iraq).** The 4 cine reels got 151 of the period's 243 reel likes, 47 of 53 shares and 20 of 29 saves on IG. The 3 that gave a practical warning (heater-gas, meningitis, fog-lights) took 47 shares and 18 saves; cooler-secret (curiosity, no warning) got 0 shares.
 - **Hooks that correct something people do or believe** ("بالضباب تشغل الضوه العالي…؟ هذا غلط!", "اكو غاز ما تشمه… وممكن يطلع من صوبتك"): best watch time of the period (20.7 s, 13.4 s) and most saves.
 - **"Everyday thing + surprising place/twist" toon hooks**: everest-boil (14.3 s, 68.2%), flamingo-pink (14.0 s), neutron-cube (13.6 s) — top three toon watch times, and everest + flamingo were the only two items over 5,000 FB views.
 - **Comment prompts that offer a concrete pick between named options** — the only IG comments of the period came from space-flame («كرة» أو «أزرق», 3) and heater-gas (نفط / غاز / كهرباء, 2). Many yes/no prompts got 0, so ask for a named choice, not نعم/لا.
