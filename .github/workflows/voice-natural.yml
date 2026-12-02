@@ -9,6 +9,10 @@ on:
       text:
         description: 'The whole script, read in one take'
         required: true
+      model:
+        description: 'Model for a single-voice test (eleven_v4 or eleven_v3)'
+        required: false
+        default: 'eleven_v4'
       voice:
         description: 'Voice id, or a name to search in My Voices (empty = Ali Al-Bazzaz, all three samples)'
         required: false
@@ -39,9 +43,12 @@ jobs:
               [ -n "$V" ] || { echo "no voice found for $Q"; exit 0; }
             fi
             echo "voice $V" | tee -a "$d/status.txt"
-            body=$(jq -n --arg t "$TEXT" '{text: $t, model_id: "eleven_v4", voice_settings: {stability:0.3,similarity_boost:0.8,style:0.45,use_speaker_boost:true,speed:1.05}}')
-            code=$(curl -sS -o "$d/b-$V.mp3" -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/text-to-speech/$V?output_format=mp3_44100_128" -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" -d "$body")
-            echo "b-$V $code" | tee -a "$d/status.txt"; [ "$code" = "200" ] || mv "$d/b-$V.mp3" "$d/b-$V.err.txt"
+            M="${{ github.event.inputs.model }}"
+            if [ "$M" = "eleven_v3" ]; then SET='{"stability":0.5,"similarity_boost":0.8}'; else SET='{"stability":0.3,"similarity_boost":0.8,"style":0.45,"use_speaker_boost":true,"speed":1.05}'; fi
+            body=$(jq -n --arg t "$TEXT" --arg m "$M" --argjson s "$SET" '{text: $t, model_id: $m, voice_settings: $s}')
+            code=$(curl -sS -o "$d/ts.json" -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/text-to-speech/$V/with-timestamps?output_format=mp3_44100_128" -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" -d "$body")
+            echo "$M $V timestamps $code" | tee -a "$d/status.txt"
+            if [ "$code" = "200" ]; then jq -r '.audio_base64' "$d/ts.json" | base64 -d > "$d/$M-$V.mp3"; jq '.alignment | {characters, character_start_times_seconds}' "$d/ts.json" > "$d/alignment.json"; rm "$d/ts.json"; else mv "$d/ts.json" "$d/err.txt"; fi"
             exit 0
           fi
           make() { # name, model, settings json
