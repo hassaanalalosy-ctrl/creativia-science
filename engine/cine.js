@@ -24,6 +24,7 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   const vj = fs.existsSync(vfile) ? JSON.parse(fs.readFileSync(vfile, 'utf8')) : null;
   const lines = spec.lines;
   let cursor = 0;
+  const TAKE_LEAD = 0.15;
   lines.forEach((l, k) => {
     const clip = vj && vj.clips.find(c => c.scene === k && c.text === l.say);
     const show = l.show.split(/\s+/).filter(Boolean);
@@ -32,7 +33,8 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
       dur = clip.dur; const ns = clip.words.length;
       words = show.map((w, i) => ({ w, t: ns ? clip.words[Math.min(ns - 1, Math.round(i * (ns - 1) / Math.max(1, show.length - 1)))].t : 0 }));
     } else { const per = 0.38; dur = show.length * per + 0.3; words = show.map((w, i) => ({ w, t: i * per })); }
-    l.start = cursor + (l.gap !== undefined ? l.gap : (k ? 0.3 : 0.15));
+    // one-take voice: lines start where they are in the take (natural pauses); older per-line clips use the gaps
+    l.start = clip && clip.offset !== undefined ? TAKE_LEAD + clip.offset : cursor + (l.gap !== undefined ? l.gap : (k ? 0.3 : 0.15));
     l.dur = dur; l.end = l.start + dur; l.clip = clip;
     l.words = words.map(x => ({ w: x.w, t: l.start + x.t }));
     cursor = l.end;
@@ -103,7 +105,12 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   // ---- audio: voice on top; music and effects on their own bus, kept low and ducked under the voice; loudness -14 LUFS
   const args = ['-y', '-loglevel', 'error', '-i', silent];
   const vparts = [], fparts = []; let n = 1;
-  for (const l of lines) if (l.clip) {
+  const take = lines.find(l => l.clip && l.clip.offset !== undefined);
+  if (take) {
+    args.push('-i', path.join(dir, 'voice', 'take.mp3'));
+    const d = Math.round(TAKE_LEAD * 1000);
+    vparts.push(`[${n}:a]volume=1.0,adelay=${d}|${d}[v${n}]`); n++;
+  } else for (const l of lines) if (l.clip) {
     args.push('-i', path.join(dir, 'voice', l.clip.file));
     const d = Math.round(l.start * 1000);
     vparts.push(`[${n}:a]volume=1.0,adelay=${d}|${d}[v${n}]`); n++;

@@ -27,6 +27,32 @@ const MODEL = 'eleven_v4';
   const says = spec.lines ? spec.lines.map(l => l.say || '') : spec.shots ? spec.shots.flatMap(sh => sh.beats.map(b => b.say || '')) : spec.scenes.map(s => s.say || '');
   const clips = [];
   let chars = 0;
+  // cine reels (engine 5): the whole script in ONE take (owner, 2 Dec 2026: line-by-line clips sounded like separate
+  // announcements), with the looser settings the owner picked (sample "b"). Lines are cut from the take by its timestamps.
+  if (specFile === 'cine.json' && spec.take !== false) {
+    const SETTINGS = { stability: 0.3, similarity_boost: 0.8, style: 0.45, use_speaker_boost: true, speed: 1.05 };
+    const idx = says.map((t, k) => t ? k : -1).filter(k => k >= 0);
+    const text = idx.map(k => says[k].trim()).join(' ');
+    if (old.take && old.text === text && old.voiceId === voiceId && fs.existsSync(path.join(vdir, 'take.mp3'))) { console.log('voice cached', id); return; }
+    const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voiceId}/with-timestamps?output_format=mp3_44100_128`, { method: 'POST', headers: { 'xi-api-key': key, 'Content-Type': 'application/json' }, body: JSON.stringify({ text, model_id: MODEL, voice_settings: SETTINGS }) });
+    if (!res.ok) throw new Error(`ElevenLabs ${res.status}: ${(await res.text()).slice(0, 300)}`);
+    const j = await res.json();
+    fs.writeFileSync(path.join(vdir, 'take.mp3'), Buffer.from(j.audio_base64, 'base64'));
+    const al = j.alignment;
+    const st = al.character_start_times_seconds, en = al.character_end_times_seconds;
+    let pos = 0;
+    for (const k of idx) {
+      const t0 = says[k].trim(), a0 = pos, a1 = pos + t0.length - 1; pos += t0.length + 1;
+      const off = st[a0], end = en[Math.min(a1, en.length - 1)];
+      const words = []; let cur = '', start = null;
+      for (let i = a0; i <= a1; i++) { const ch = al.characters[i]; if (/\s/.test(ch)) { if (cur) words.push({ w: cur, t: start - off }); cur = ''; start = null; } else { if (start === null) start = st[i]; cur += ch; } }
+      if (cur) words.push({ w: cur, t: start - off });
+      clips.push({ scene: k, file: 'take.mp3', text: says[k], voiceId, offset: Math.round(off * 1000) / 1000, dur: Math.round((end - off) * 100) / 100, words });
+    }
+    fs.writeFileSync(path.join(vdir, 'voice.json'), JSON.stringify({ model: MODEL, voiceId, take: true, text, settings: SETTINGS, clips }, null, 2));
+    console.log('voice done (one take)', id, clips.length, 'lines,', text.length, 'characters');
+    return;
+  }
   for (let k = 0; k < says.length; k++) {
     if (!says[k]) continue;
     const file = String(k).padStart(2, '0') + '.mp3';

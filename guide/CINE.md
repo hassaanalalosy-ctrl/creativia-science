@@ -8,7 +8,7 @@ Spec: `posts/<id>/cine.json` + the reel's own world in `posts/<id>/scene.js`.
 
 ## Owner rules for this style
 - **No fixed character, no presenter.** The topic itself is the hero (the object, the place, the phenomenon). Kreti appears only as a logo placed naturally in the world (a sticker on a device, a sign, a label, a patch) plus the end card.
-- **Iraqi dialect**, narrator **Ali Al-Bazzaz `7GuGTyc18I5wWanLbbNq`** (model eleven_v4). Follow `guide/IRAQI.md` exactly (natural Baghdadi speech, the owner's spelling). Numbers in `say` are spoken Iraqi words (خمسطعش، ميتين), in `show` they are digits.
+- **Iraqi dialect**, narrator **Ali Al-Bazzaz `7GuGTyc18I5wWanLbbNq`** (model eleven_v4). Follow `guide/IRAQI.md` exactly (natural Baghdadi speech, the owner's spelling). Numbers in `say` are spoken Iraqi words (خمسطعش، ميتين), in `show` they are digits. **The voice is recorded in one take** for the whole script (owner, 2 Dec 2026: line-by-line clips sounded like an AI reading announcements) with looser settings (stability 0.3, style 0.45, speed 1.05); `engine/voice.js` does this for cine.json and cuts the lines from the take by its timestamps, so line `gap` values no longer apply. Write the script as one flowing talk: punctuation and "…" make the pauses.
 - **On-screen text has no diacritics and no shadda** (the font draws the shadda inside the letter: owner noticed). `say` may keep a shadda where it helps the voice.
 - Every element has its own space: nothing overlaps or touches text (no thermometer over a degree sign, no sun or object behind a number). Check every still.
 - Facts verified in 2 sources (CONTENT_GUIDE.md); safe zone (below); house spelling إذاً.
