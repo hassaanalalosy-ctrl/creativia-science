@@ -9,6 +9,10 @@ on:
       text:
         description: 'The whole script, read in one take'
         required: true
+      voice:
+        description: 'Voice id, or a name to search in My Voices (empty = Ali Al-Bazzaz, all three samples)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -25,6 +29,19 @@ jobs:
         run: |
           d="test/voice/natural/${{ github.event.inputs.name }}"; mkdir -p "$d"
           V=7GuGTyc18I5wWanLbbNq
+          Q="${{ github.event.inputs.voice }}"
+          if [ -n "$Q" ]; then
+            if echo "$Q" | grep -qE '^[A-Za-z0-9]{20}$'; then V="$Q"; else
+              curl -sS -G "https://api.elevenlabs.io/v2/voices" --data-urlencode "search=$Q" -H "xi-api-key: $XI_KEY" -o "$d/search.json"
+              V=$(jq -r '.voices[0].voice_id // empty' "$d/search.json"); jq -r '.voices[] | "\(.voice_id) \(.name) \(.category)"' "$d/search.json" | tee "$d/found.txt"
+              [ -n "$V" ] || { echo "no voice found for $Q"; exit 0; }
+            fi
+            echo "voice $V" | tee -a "$d/status.txt"
+            body=$(jq -n --arg t "$TEXT" '{text: $t, model_id: "eleven_v4", voice_settings: {stability:0.3,similarity_boost:0.8,style:0.45,use_speaker_boost:true,speed:1.05}}')
+            code=$(curl -sS -o "$d/b-$V.mp3" -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/text-to-speech/$V?output_format=mp3_44100_128" -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" -d "$body")
+            echo "b-$V $code" | tee -a "$d/status.txt"; [ "$code" = "200" ] || mv "$d/b-$V.mp3" "$d/b-$V.err.txt"
+            exit 0
+          fi
           make() { # name, model, settings json
             body=$(jq -n --arg t "$TEXT" --arg m "$2" --argjson s "$3" '{text: $t, model_id: $m, voice_settings: $s}')
             code=$(curl -sS -o "$d/$1.mp3" -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/text-to-speech/$V?output_format=mp3_44100_128" -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" -d "$body")
