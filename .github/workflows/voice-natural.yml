@@ -48,7 +48,7 @@ jobs:
             body=$(jq -n --arg t "$TEXT" --arg m "$M" --argjson s "$SET" '{text: $t, model_id: $m, voice_settings: $s}')
             code=$(curl -sS -o "$d/ts.json" -w "%{http_code}" -X POST "https://api.elevenlabs.io/v1/text-to-speech/$V/with-timestamps?output_format=mp3_44100_128" -H "xi-api-key: $XI_KEY" -H "Content-Type: application/json" -d "$body")
             echo "$M $V timestamps $code" | tee -a "$d/status.txt"
-            if [ "$code" = "200" ]; then jq -r '.audio_base64' "$d/ts.json" | base64 -d > "$d/$M-$V.mp3"; jq '.alignment | {characters, character_start_times_seconds}' "$d/ts.json" > "$d/alignment.json"; rm "$d/ts.json"; else mv "$d/ts.json" "$d/err.txt"; fi"
+            if [ "$code" = "200" ]; then jq -r '.audio_base64' "$d/ts.json" | base64 -d > "$d/$M-$V.mp3"; jq '.alignment | {characters, character_start_times_seconds}' "$d/ts.json" > "$d/alignment.json"; rm "$d/ts.json"; else mv "$d/ts.json" "$d/err.txt"; fi
             exit 0
           fi
           make() { # name, model, settings json
