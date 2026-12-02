@@ -63,6 +63,7 @@ At the top (y 300, Rubik 900 68 px): **words appear one by one as they are spoke
 - Make new effects with ElevenLabs through `"sfxGen": [{"name", "prompt" (English, say "no music, no voices"), "seconds"}]` and use them as `"file": "gen/<name>.mp3"`. **First check `assets/sfx/gen/index.json` and reuse what exists**; at most 5 new effects per reel (they cost credits).
 - Library sounds (`assets/sfx/library.json`) only where they fit: a soft pop on a card or number landing, a soft bell on a tip or the page name.
 - Natural order: thunder after lightning, splash after the drop.
+- **Never make the voice say a sound** (طق، بوم، طخ، ششش…): the real sound effect plays alone in a short pause, and the word may appear on screen as a big pop, not in the caption (owner, 3 Dec 2026: the real sound is stronger).
 - Music: an ambient or cinematic track from `assets/music` at volume 0.10–0.14. The engine mixes to -14 LUFS.
 
 ## Review before render (owner rule)
