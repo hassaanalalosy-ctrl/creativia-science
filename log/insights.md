@@ -1,75 +1,86 @@
-# Insights — 2026-11-16 (period 2026-11-01 → 2026-11-16)
+# Insights — 2026-12-02 (period 2026-11-17 → 2026-12-01)
 
-Source: Metricool brand 7909822 (Instagram @creativia.sci + Facebook Page). Account went live 2026-11-05/06, so the
-comparison period (2026-10-17 → 2026-10-31) is all zeros: **no before/after comparison is possible yet.**
-Data is small (7 IG reels, 3 IG carousels, 20 stories). Treat everything below as early signals; lines marked
-"tentative" rest on exactly 2 items.
+Source: Metricool brand 7909822 (Instagram @creativia.sci + Facebook Page). Compared with 2026-11-02 → 2026-11-16.
+Items: 14 IG/FB reels (10 toon in فصحى at 18:00, 4 cine in Iraqi dialect at 15:00), 5 carousels, 1 single post.
+The two 2026-12-01 reels (fog-lights, iss-sunrises) were less than 2 days old when read; their numbers will still grow.
+Comment texts are not available from Metricool, only counts.
 
 ## Period numbers (from Metricool, nothing estimated)
-- Instagram: followers 1 → 7 (last reading 2026-11-14). Account reach (sum of daily values) 5,361. Reel views (sum per reel) 6,134.
-- Facebook: reel video views (sum per reel) 14,993, of which 11,751 on one reel (blue-sky). Page followers reported 30 on 2026-11-15, but "followers acquired" sums to only 7 — the Metricool figures disagree, check in Meta.
-- Comments: **0 on every IG reel and carousel**. Saves: 3 total. Shares: 5 total. Story reach: Metricool reports 0 for all 20 stories (probably not reported, not necessarily zero).
+- Instagram: account views 21,425 (before 7,868, ×2.7); account reach 19,010 (before 6,651, ×2.9); reel views 22,199 (before 7,682).
+- Instagram followers 9 → 17 (last reading 2026-11-30). Reel saves 29 (before 5), reel shares 53 (before 4), reel comments 5 (before 0).
+- Facebook: reel views 14,535 (sum per reel; before 15,339, of which 11,815 on one reel). Page followers 32 → 55, but "followers acquired" sums to 14 — Metricool figures still disagree.
+- Carousels/single: IG reach 1–4 each, 0 comments, 0 saves, 0 shares (6 items). FB reach 0–4.
 
-### Instagram reels (sorted by views)
-| Date | Item | Category | Length | Views | Reach | Avg watch | View rate | Likes | Saves | Shares |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 11-14 | space-taller (toon) | فضاء | 31.6 s | 3,141 | 2,735 | 16.6 s | 74.1% | 48 | 1 | 1 |
-| 11-13 | blue-sky (toon) | فيزياء | 29.3 s | 1,595 | 1,414 | 10.1 s | 67.5% | 16 | 2 | 0 |
-| 11-11 | onion-tears (toon) | كيمياء الحياة اليومية | 31.9 s | 381 | 342 | 7.9 s | 49.3% | 1 | 0 | 0 |
-| 11-07 | cloud-weight (engine 3, light) | الأرض والطقس | 59.0 s | 307 | 262 | 7.2 s | 37.1% | 0 | 0 | 0 |
-| 11-06 | brain-energy (toon) | جسم الإنسان | 19.1 s | 281 | 243 | 10.3 s | 47.9% | 2 | 0 | 3 |
-| 11-10 | ocean-oxygen (toon) | الأرض والطبيعة | 29.5 s | 225 | 199 | 8.0 s | 52.6% | 4 | 0 | 0 |
-| 11-08 | closed-eye-lights (engine 3, dark) | جسم الإنسان | 64.7 s | 204 | 193 | 6.0 s | 38.4% | 2 | 0 | 0 |
+### Instagram reels
+| Date | Item | Style | Category | Length | Views | Avg watch | View rate | Likes | Com | Saves | Shares |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-01 15:00 | fog-lights | cine عراقي | طقس/سلامة | 49.2 s | 3,168 | 20.7 s | 64.3% | 64 | 0 | 7 | 6 |
+| 11-30 18:00 | meningitis | cine عراقي | صحة (ترند) | 68.7 s | 2,335 | 13.3 s | 56.9% | 44 | 0 | 7 | 36 |
+| 11-28 | everest-boil | toon | فيزياء | 37.3 s | 1,886 | 14.3 s | 68.2% | 15 | 0 | 2 | 0 |
+| 11-20 | space-flame | toon | فضاء | 35.8 s | 1,804 | 11.2 s | 54.6% | 11 | 3 | 0 | 0 |
+| 11-30 15:00 | cooler-secret | cine عراقي | فيزياء يومية | 42.5 s | 1,797 | 12.2 s | 52.9% | 13 | 0 | 2 | 0 |
+| 11-19 | apple-browning | toon | كيمياء يومية | 31.0 s | 1,767 | 12.2 s | 70.3% | 7 | 0 | 1 | 1 |
+| 11-26 | flamingo-pink | toon | حيوانات | 39.6 s | 1,758 | 14.0 s | 65.8% | 19 | 0 | 0 | 0 |
+| 11-29 15:00 | heater-gas | cine عراقي | صحة/سلامة | 51.1 s | 1,697 | 13.4 s | 59.6% | 30 | 2 | 4 | 5 |
+| 11-25 | neutron-cube | toon | فضاء | 35.2 s | 1,693 | 13.6 s | 63.6% | 10 | 0 | 0 | 0 |
+| 11-17 | brain-freeze | toon | جسم الإنسان | 38.3 s | 1,681 | 10.3 s | 66.7% | 9 | 0 | 2 | 0 |
+| 11-29 | blood-factory | toon | جسم الإنسان | 37.9 s | 1,462 | 9.7 s | 53.9% | 14 | 0 | 3 | 1 |
+| 11-22 | banana-berry | toon | نباتات | 38.2 s | 553 | 12.1 s | 68.0% | 1 | 0 | 0 | 4 |
+| 11-23 | pruney-fingers | toon | جسم الإنسان | 46.1 s | 377 | 10.8 s | 62.5% | 3 | 0 | 1 | 0 |
+| 12-01 | iss-sunrises | toon | فضاء | 34.3 s | 221 (hours old) | 9.6 s | 50.8% | 3 | 0 | 0 | 0 |
 
-### Instagram carousels
-| Date | Item | Category | Reach | Views | Likes |
-|---|---|---|---|---|---|
-| 11-09 | hubble-rescue (dark, news) | فضاء | 4 | 13 | 1 |
-| 11-12 | awake-24h (light, question) | جسم الإنسان | 3 | 9 | 0 |
-| 11-15 | animal-myths (dark, myth/fact) | حيوانات | 1 | 6 | 0 |
-
-### Facebook reels (views / avg watch)
-blue-sky 11,751 / 5 s · closed-eye-lights 1,008 / 4 s · brain-energy 875 / 3 s · space-taller 444 / 9 s · ocean-oxygen 338 / 4 s · onion-tears 330 / 3 s · cloud-weight 247 / 4 s. FB carousels/photos: reach 0–3 each.
+### Facebook reels (views / avg watch / likes)
+everest-boil 5,227 / 7 s / 29 · flamingo-pink 5,152 / 5 s / 30 · space-flame 1,083 / 6 s / 3 · blood-factory 480 · neutron-cube 385 · banana-berry 309 · apple-browning 285 · heater-gas 264 · brain-freeze 247 · cooler-secret 232 · iss-sunrises 224 · pruney-fingers 222 · meningitis 214 · fog-lights 211.
 
 ## Do more
-- **Reels.** All 7 reels reached 193–2,735 people; all 3 carousels reached 1–4 (only followers). Reels are what brings non-followers.
-- **Short toon reels (~20–35 s).** The two ~60 s engine-3 reels kept viewers only 9–12% of their length (6.0 s / 7.2 s) with view rates 37–38%; the toon reels kept 25–54% (e.g. 16.6 s of 31.6 s, 10.3 s of 19.1 s).
-- **Hooks built on a surprise or contradiction in the first line**: "astronauts get taller", "sky is blue although sunlight is white", "brain is 2% of weight but uses a fifth of energy". These 3 have the 3 best average watch times (16.6 s, 10.1 s, 10.3 s).
-- **Space angle (tentative, 2 items):** space-taller and brain-energy (the brain-in-space twist) are the two reels with the best watch ratio (>50%).
+- **Iraqi-dialect cine reels on a useful, current topic (safety/health/weather in Iraq).** The 4 cine reels got 151 of the period's 243 reel likes, 41 of 53 shares and 20 of 29 saves on IG. The 3 that gave a practical warning (heater-gas, meningitis, fog-lights) took 47 shares and 18 saves; cooler-secret (curiosity, no warning) got 0 shares.
+- **Hooks that correct something people do or believe** ("بالضباب تشغل الضوه العالي…؟ هذا غلط!", "اكو غاز ما تشمه… وممكن يطلع من صوبتك"): best watch time of the period (20.7 s, 13.4 s) and most saves.
+- **"Everyday thing + surprising place/twist" toon hooks**: everest-boil (14.3 s, 68.2%), flamingo-pink (14.0 s), neutron-cube (13.6 s) — top three toon watch times, and everest + flamingo were the only two items over 5,000 FB views.
+- **Comment prompts that offer a concrete pick between named options** — the only IG comments of the period came from space-flame («كرة» أو «أزرق», 3) and heater-gas (نفط / غاز / كهرباء, 2). Many yes/no prompts got 0, so ask for a named choice, not نعم/لا.
+- **Toon reels at ~31–40 s**: 9 of the 10 toon reels in this range had view rates 54–70%.
 
 ## Do less
-- **Plain "why does X happen?" about a familiar thing without a twist** — onion-tears (7.9 s), ocean-oxygen's soft opener (8.0 s): lower watch time and view rate ~50%.
-- **Long (~60 s) reels** — see above (2 items, both weakest on watch ratio and view rate).
-- **Expecting carousels to grow the account** — 3/3 carousels reached ≤4 people on IG and ≤3 on FB.
-- **Ending captions with a generic question as the only comment driver** — every item ended with a "👇" question and got 0 comments (10 items).
+- **Carousels and single posts expecting reach**: 6 of 6 reached ≤4 people on IG and FB, 0 saves/shares/comments, same as last period (now 9 of 9 over two periods).
+- **Yes/no comment prompts** ("اكتب «نعم» أو «لا»"): pruney-fingers, earth-tunnel, cold-nose — 0 comments.
+- **Toon reels over ~45 s**: pruney-fingers (46.1 s) was the weakest toon reel (377 views). Only 1 item this period, plus the 2 ~60 s reels last period — tentative.
+- **Plain "why does X?" without a twist** stays mid-table (brain-freeze 10.3 s, apple-browning 12.2 s, few likes/shares) — consistent with last period.
 
 ## Best hooks
-Top 3 (by IG views and watch time):
-1. «هل تعلم أن رواد الفضاء يصيرون أطول في الفضاء؟» — 3,141 views, 16.6 s avg watch, 74.1% view rate.
-2. «لماذا السماء زرقاء، مع أن ضوء الشمس أبيض؟» — 1,595 views, 10.1 s, 67.5% (and 11,751 FB views).
-3. «دماغك لا يتجاوز 2% من وزن جسمك…» — 281 views but 10.3 s of 19.1 s watched, 3 shares (most shares of any item).
+Top 3 (IG views + watch time):
+1. «بالضباب تشغّل الضوه العالي حتى تشوف أحسن؟ هذا غلط!» — 3,168 views in ~1 day, 20.7 s avg watch, 64 likes, 7 saves.
+2. «الكل هسه يتكلم عن السحايا… بس شنو هي أصلاً؟» — 2,335 views, 13.3 s, 36 shares (most shared item ever on the account).
+3. «على قمة إيفرست يغلي الماء، لكن البيضة لا تنضج جيداً!» — 1,886 IG views, 14.3 s, 68.2%; 5,227 FB views.
 
 Weakest 3:
-1. «ما هذه الأضواء التي تراها حين تغمض عينيك؟» — 204 views, 6.0 s of 64.7 s, 38.4%.
-2. «كم تزن هذه الغيمة؟» — 307 views, 7.2 s of 59.0 s, 37.1% (number question was fine; length likely the problem).
-3. «لماذا يبكيك البصل؟» — 381 views, 7.9 s, 49.3%.
+1. «تجاعيد أصابعك في الماء لا يصنعها الماء!» — 377 views, 10.8 s (46 s reel).
+2. «الموز من التوتيات… والفراولة ليست منها!» — 553 views, 1 like (though 4 shares).
+3. «كل ثانية، يصنع جسمك نحو مليوني كرية دم حمراء!» — 1,462 views, 9.7 s, 53.9% (lowest toon watch time; iss-sunrises excluded as too new).
 
-Common thread in winners: the first line states something that sounds wrong or impossible, then the reel resolves it.
+Common thread in winners: the first line either tells the viewer they are doing something wrong / are in danger, or puts a familiar thing in an impossible place (summit, space, neutron star).
 
 ## Topics people asked for
-- None yet: 0 comments in the period, and Metricool does not give comment texts here. Nothing to report.
+- Comment texts are not available from Metricool (only 5 comments in total), so no requested topics can be reported. Nothing invented.
+- Indirect signal: the most shared items are Iraq winter safety/health (heater gas, meningitis, fog).
+
+## Science categories
+- **Health/safety (Iraq trend)**: 2 items, 41 shares, 11 saves — strongest for shares and saves.
+- **Space**: 3 reels (space-flame, neutron-cube, iss-sunrises) — solid views, the only 3-comment reel, but 0 shares and 0 saves.
+- **Human body (toon)**: 3 reels (brain-freeze, blood-factory, pruney-fingers) — includes 2 of the 3 weakest; 6 saves total.
+- **Animals / plants / chemistry**: 1–2 items each, too few to conclude.
 
 ## Formats, mode, timing
-- Reels ≫ carousels (see above). Within reels, toon engine with ~30 s length > engine 3 at ~60 s.
-- Light vs dark: not enough data (engine-3 reels 1 light, 1 dark, both weak; carousels all near zero).
-- Weekdays: all items at ~18:00; reach rose steadily over the period (newest reels did best), so day-of-week effects cannot be separated from the account warming up. No conclusion.
-- Music: different track each reel; no pattern.
+- Reels ≫ carousels/single posts (two periods in a row).
+- Cine (Iraqi dialect) vs toon (فصحى): cine wins clearly on likes/shares/saves on IG; toon wins on Facebook views (everest, flamingo). FB gives the cine reels only 211–264 views.
+- Length: cine reels at 42–69 s still held 12–21 s of watch time; toon reels do best at ~31–40 s.
+- Light vs dark: only carousels have a mode and all are near zero — no conclusion.
+- Weekdays / 15:00 vs 18:00: the 15:00 cine slot started only on 11-29 (3 items); too early to separate time from format. No weekday conclusion.
 
 ## Suggestions for the owner (never applied automatically)
-- Consider shifting carousel slots to reels (or adding a reel on carousel days) — carousels currently reach only followers. This changes the plan/volume, so it is your call.
-- Comments are zero: consider a stronger, specific comment prompt (e.g. ask viewers to vote between two answers, or to pick next topic) — that is a voice/caption-style decision.
-- Check the Facebook follower count in Meta directly: Metricool shows 30 followers but only 7 acquired.
-- Facebook gave one reel 11,751 views while IG gave 1,595: Facebook may be worth watching as a growth channel.
+- The Iraqi-dialect cine reels are the account's best format for likes, shares and saves. Consider making them a bigger share of the plan (volume/voice decision — yours).
+- Carousels have reached ≤4 people in 9 of 9 cases over a month. Consider replacing carousel slots with reels.
+- Facebook favours the فصحى toon reels and ignores the Iraqi cine ones (≈5,000 vs ≈220 views). If FB growth matters, keep toon reels in the mix.
+- Facebook follower numbers in Metricool still disagree (55 shown, 14 acquired in the period) — check in Meta.
+- To learn what people ask about, comment texts need another source (Meta Business Suite) — Metricool only gives counts.
 
 ---
-Previous period (2026-10-17 → 2026-10-31): no activity, all metrics 0 (account not yet live).
+Previous period (2026-11-02 → 2026-11-16): IG views 7,868, reach 6,651, reel views 7,682, followers 1 → 9, 0 comments, 5 saves, 4 shares; FB reel views 15,339 (11,815 on blue-sky); carousels reached ≤4.
