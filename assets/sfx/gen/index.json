@@ -342,5 +342,69 @@
     "seconds": 2,
     "made": "2026-12-01",
     "for": "2026-12-03-static-shock"
+  },
+  {
+    "name": "phone-power-off",
+    "file": "gen/phone-power-off.mp3",
+    "prompt": "a smartphone shutting down, one soft short descending electronic tone and a faint click, quiet, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-02",
+    "for": "2026-12-04-phone-cold"
+  },
+  {
+    "name": "thick-liquid-slow",
+    "file": "gen/thick-liquid-slow.mp3",
+    "prompt": "slow thick viscous liquid gently bubbling and stretching, macro close up, quiet and soft, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-02",
+    "for": "2026-12-04-phone-cold"
+  },
+  {
+    "name": "ice-crystals-forming",
+    "file": "gen/ice-crystals-forming.mp3",
+    "prompt": "tiny ice crystals forming and crackling on glass in the cold, delicate close macro frost crackle, quiet, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-02",
+    "for": "2026-12-04-phone-cold"
+  },
+  {
+    "name": "phone-power-on",
+    "file": "gen/phone-power-on.mp3",
+    "prompt": "a smartphone turning on, one soft short rising electronic tone, quiet, no music, no voices",
+    "seconds": 1.2,
+    "made": "2026-12-02",
+    "for": "2026-12-04-phone-cold"
+  },
+  {
+    "name": "cold-nose-inhale",
+    "file": "gen/cold-nose-inhale.mp3",
+    "prompt": "one person breathing in slowly through the nose in cold winter air outdoors, soft and close, then a gentle exhale, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-02",
+    "for": "2026-12-04-winter-sick"
+  },
+  {
+    "name": "hands-wash-soap",
+    "file": "gen/hands-wash-soap.mp3",
+    "prompt": "washing hands at a bathroom sink, tap water running and hands rubbing soap lather, close and gentle, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-02",
+    "for": "2026-12-04-winter-sick"
+  },
+  {
+    "name": "lab-room-quiet",
+    "file": "gen/lab-room-quiet.mp3",
+    "prompt": "quiet science laboratory room, soft steady ventilation hum and a faint fridge hum, very calm, no beeps, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-02",
+    "for": "2026-12-04-winter-sick"
+  },
+  {
+    "name": "winter-street-dusk",
+    "file": "gen/winter-street-dusk.mp3",
+    "prompt": "cold winter city street at dusk, light wind, distant traffic hum, soft footsteps on pavement, quiet, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-02",
+    "for": "2026-12-04-winter-sick"
   }
 ]
