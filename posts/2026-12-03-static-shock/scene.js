@@ -120,7 +120,7 @@
   // ---------------------------------------------------------------- 1. hook: the hand reaches the handle, a blue spark
   function hook(lt, t) {
     const k0 = { x: 380, y: 1330, z: 1.0 }, c = camera([k0, { t: 4.2, x: 330, y: 1390, z: 1.3 }], lt);
-    const ts = at('L0:وطق'), qh = E.out(clamp(lt / (ts - 0.05))), qs = clamp((t - ts + 0.05) / 0.06) * (1 - clamp((t - ts - 0.25) / 0.35));
+    const ts = at('L0:منين-0.45'), qh = E.out(clamp(lt / (ts - 0.05))), qs = clamp((t - ts + 0.05) / 0.06) * (1 - clamp((t - ts - 0.25) / 0.35));
     carPark(lt, c, k0, { inner: () => {
       const fx = lerp(-260, 110, qh) - (t > ts ? E.out(clamp((t - ts) / 0.3)) * 60 : 0), fy = 1445;
       hand(fx, fy, 1.0, -0.05, {});
@@ -176,7 +176,7 @@
     });
     film(lt, true); scrim(0.7);
     const [lx, ly] = proj(c, 800, 1600);
-    return label(lx, Math.min(1640, ly), 'السجادة', C.gold, (t - at('L1:السجادة')) / 0.4, 'c');
+    return label(lx, Math.min(1640, ly), 'السجادة', C.gold, (t - at('L1:الزولية')) / 0.4, 'c');
   }
 
   // ---------------------------------------------------------------- 3. macro: rug fibres rub the sock, electrons hop across
@@ -291,7 +291,7 @@
       // warm shimmer rising (dry hot air)
       ctx.strokeStyle = 'rgba(255,162,67,.4)'; ctx.lineWidth = 5; for (let i = 0; i < 3; i++) { const u = (lt * 0.5 + i * 0.33) % 1; ctx.globalAlpha = Math.sin(u * Math.PI); ctx.beginPath(); for (let k = 0; k < 8; k++) ctx.lineTo(260 + i * 70 + Math.sin(k + lt * 4) * 10, 1240 - u * 220 - k * 20); ctx.stroke(); } ctx.globalAlpha = 1;
       // the hygrometer on the wall: needle swings from wet to dry on "ناشف"
-      const cx = 820, cy = 900, qd = E.out(clamp((t - at('L6:ناشف') + 0.6) / 1.2));
+      const cx = 820, cy = 900, qd = E.out(clamp((t - at('L6:جاف') + 0.6) / 1.2));
       ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.beginPath(); ctx.arc(cx + 10, cy + 16, 170, 0, TAU); ctx.fill();
       ctx.fillStyle = '#E8E0D0'; ctx.beginPath(); ctx.arc(cx, cy, 170, 0, TAU); ctx.fill(); ctx.strokeStyle = '#8A7A5A'; ctx.lineWidth = 14; ctx.stroke();
       ctx.lineWidth = 26; ctx.lineCap = 'butt'; ctx.strokeStyle = C.heat; ctx.beginPath(); ctx.arc(cx, cy, 120, Math.PI * 0.8, Math.PI * 1.3); ctx.stroke(); ctx.strokeStyle = C.good; ctx.beginPath(); ctx.arc(cx, cy, 120, Math.PI * 1.3, Math.PI * 1.7); ctx.stroke(); ctx.strokeStyle = C.water; ctx.beginPath(); ctx.arc(cx, cy, 120, Math.PI * 1.7, Math.PI * 2.2); ctx.stroke();
@@ -300,7 +300,7 @@
     });
     film(lt, true); scrim(0.75);
     const [lx, ly] = proj(c, 820, 1130);
-    return label(lx, ly, 'هوا ناشف', C.heat, (t - at('L6:ناشف')) / 0.4, 'c') + label(proj(c, 340, 1215)[0], proj(c, 340, 1215)[1], 'الشتا', C.cool, (t - at('L6:بالشتا')) / 0.4, 'c');
+    return label(lx, ly, 'هوا ناشف', C.heat, (t - at('L6:جاف')) / 0.4, 'c') + label(proj(c, 340, 1215)[0], proj(c, 340, 1215)[1], 'الشتا', C.cool, (t - at('L6:بالشتا')) / 0.4, 'c');
   }
   function ICONDROP(x, y) { ctx.fillStyle = C.water; ctx.beginPath(); ctx.moveTo(x, y - 22); ctx.quadraticCurveTo(x + 16, y, x + 14, y + 8); ctx.arc(x, y + 8, 14, 0, Math.PI); ctx.quadraticCurveTo(x - 16, y, x, y - 22); ctx.fill(); }
 
@@ -313,7 +313,7 @@
     ctx.restore();
   }
   function split(lt, t) {
-    const qw = E.out(clamp((t - at('L7:الرطوبة') + 0.2) / 1)), qd = E.out(clamp((t - at('L7:الناشف') + 0.2) / 1));
+    const qw = E.out(clamp((t - at('L7:الرطوبة') + 0.2) / 1)), qd = E.out(clamp((t - at('L7:الجاف') + 0.2) / 1));
     for (const side of [0, 1]) { // side 0 = right half (humid), side 1 = left half (dry)
       ctx.save(); ctx.beginPath(); ctx.rect(side ? 0 : 540, 0, 540, H); ctx.clip(); const cx = side ? 270 : 810;
       const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, side ? '#2A1A10' : '#0E1E30'); g.addColorStop(1, side ? '#120A06' : '#060C16'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -335,7 +335,7 @@
     }
     ctx.fillStyle = 'rgba(255,255,255,.45)'; ctx.fillRect(538, 560, 4, 1160);
     film(lt, false); scrim(0.75);
-    return label(810, 640, 'رطب', C.water, (t - at('L7:الرطوبة')) / 0.4, 'c') + label(270, 640, 'ناشف', C.heat, (t - at('L7:الناشف')) / 0.4, 'c')
+    return label(810, 640, 'رطب', C.water, (t - at('L7:الرطوبة')) / 0.4, 'c') + label(270, 640, 'ناشف', C.heat, (t - at('L7:الجاف')) / 0.4, 'c')
       + rise((t - at('L7:تتجمع')) / 0.4, badge(C.bad, ICON.warn), 'position:absolute;left:390px;top:720px');
   }
 

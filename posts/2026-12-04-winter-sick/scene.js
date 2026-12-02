@@ -109,7 +109,7 @@
     });
     withCam(camD(c, k0, 1.6), () => { ctx.save(); ctx.filter = 'blur(16px)'; ctx.fillStyle = '#06080E'; rr(ctx, 900, 1250, 400, 900, 60); ctx.fill(); ctx.restore(); }); // a dark wall edge in the near foreground
     film(lt, false); scrim(0.75);
-    const ts = at('L0:بالبرد'), tx = at('L0:يمرضك');
+    const ts = at('L0:بالبرد'), tx = at('L0:يخليك');
     const b = `<div style="position:relative;width:170px;height:170px;border-radius:50%;background:rgba(6,10,18,.9);border:4px solid ${C.cool};display:flex;align-items:center;justify-content:center">${iconSvg(C.cool, 104, SNOW, 2)}</div>`;
     return rise((t - ts) / 0.4, b, 'position:absolute;left:760px;top:600px')
       + rise((t - tx + 0.1) / 0.3, iconSvg(C.bad, 120, X, 2.8), 'position:absolute;left:785px;top:625px');
@@ -371,7 +371,7 @@
       const hx = 820, hy = 1330; ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.ellipse(hx, 1505, 100, 14, 0, 0, TAU); ctx.fill(); ctx.fillStyle = '#5A6270'; ctx.fillRect(hx - 14, hy + 80, 28, 100); rr(ctx, hx - 70, 1480, 140, 24, 8); ctx.fill();
       ctx.fillStyle = '#F4F4F0'; ctx.beginPath(); ctx.arc(hx, hy, 100, 0, TAU); ctx.fill(); ctx.strokeStyle = '#5A6270'; ctx.lineWidth = 12; ctx.stroke();
       ctx.lineWidth = 16; ctx.strokeStyle = C.heat; ctx.beginPath(); ctx.arc(hx, hy, 72, Math.PI * 0.8, Math.PI * 1.2); ctx.stroke(); ctx.strokeStyle = C.good; ctx.beginPath(); ctx.arc(hx, hy, 72, Math.PI * 1.25, Math.PI * 1.75); ctx.stroke(); ctx.strokeStyle = C.water; ctx.beginPath(); ctx.arc(hx, hy, 72, Math.PI * 1.8, Math.PI * 2.2); ctx.stroke();
-      const na = Math.PI * (1.5 - 0.42 * E.out(clamp((t - at('L7:الناشف') + 0.3) / 0.8))) + Math.sin(lt * 3) * 0.02; ctx.strokeStyle = '#20242C'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(hx + Math.cos(na) * 80, hy + Math.sin(na) * 80); ctx.stroke(); ctx.fillStyle = '#20242C'; ctx.beginPath(); ctx.arc(hx, hy, 10, 0, TAU); ctx.fill();
+      const na = Math.PI * (1.5 - 0.42 * E.out(clamp((t - at('L7:الجاف') + 0.3) / 0.8))) + Math.sin(lt * 3) * 0.02; ctx.strokeStyle = '#20242C'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(hx + Math.cos(na) * 80, hy + Math.sin(na) * 80); ctx.stroke(); ctx.fillStyle = '#20242C'; ctx.beginPath(); ctx.arc(hx, hy, 10, 0, TAU); ctx.fill();
     });
     const lx = 560, ly = 790, lr = 160, ql = E.back(clamp((t - at('L7:يضعف') + 0.4) / 0.6));
     if (ql > 0) {
@@ -388,7 +388,7 @@
     }
     film(lt, false); scrim(0.8);
     const [cb] = proj(c, 400, 1500), [gb, gy] = proj(c, 820, 1504), lead = (x1, y1, x2, y2, col, q) => q > 0 ? `<svg style="position:absolute;inset:0;opacity:${clamp(q * 3)}" width="${W}" height="${H}"><path d="M${x1} ${y1} L${x2} ${y2}" stroke="${col}" stroke-width="3"/><circle cx="${x2}" cy="${y2}" r="7" fill="${col}"/></svg>` : '';
-    const qf = (t - at('L7:الفئران')) / 0.4, qd = (t - at('L7:الناشف')) / 0.4;
+    const qf = (t - at('L7:الفئران')) / 0.4, qd = (t - at('L7:الجاف')) / 0.4;
     return lead(400, 1600, cb, gy - 30, C.gold, qf) + label(400, 1640, 'فئران', C.gold, qf, 'c')
       + lead(800, 1600, gb, gy + 6, C.heat, qd) + label(800, 1640, 'هوا ناشف', C.heat, qd, 'c')
       + label(620, 1065, 'تنظيف أضعف', C.bad, (t - tw - 0.1) / 0.4, 'c');

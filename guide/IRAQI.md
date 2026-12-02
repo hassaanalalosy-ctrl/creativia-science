@@ -35,6 +35,18 @@ Owner corrections on the flood reel (2 Dec 2026):
 | ثلث شغلات (ثْلَث) | ثلاث شغلات |
 | لا تدخله | لا تدخل بيه |
 | لا تمشي بالماي | لا تمشي بالمي برجليك |
+Owner corrections on the 3–4 Dec reels:
+| Wrong | Right |
+|---|---|
+| السجادة | الزولية |
+| ناشف (air) | جاف |
+| هوا | هوى (spelling) |
+| الهدوم | الملابس |
+| وتمرض / ما يمرضك | وتتمرض / مو هو اللي يخليك تتمرض |
+| من جوه (the nose inside) | من الداخل |
+| وبتجارب الفئران | وبتجارب سووها على الفئران |
+| الشحنة تقفز | الشحنة تنتقل |
+| ويا واحد تضربه الكهرباء كل يوم | ويا واحد يعاني من هاي المشكلة |
 Write sentences the way the owner says them: a short frame first ("بالنسبة للإنسان"، "زين، شنسوي؟"), then the fact; prefer "بيه" constructions and plain verbs.
 
 Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, use the Standard word.

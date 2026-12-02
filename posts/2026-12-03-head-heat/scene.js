@@ -226,7 +226,7 @@
 
   // ---------------------------------------------------------------- 8. split: air (right) vs water (left) pulling heat from an arm; 25 times
   function split(lt, t) {
-    const qa = E.out(clamp((t - at('L7:الهوا') + 0.3) / 0.8)), qw = E.out(clamp((t - at('L7:الماي') + 0.1) / 0.8)), q25 = clamp((t - at('L7:25') + 0.8) / 0.8);
+    const qa = E.out(clamp((t - at('L7:الهوى') + 0.3) / 0.8)), qw = E.out(clamp((t - at('L7:المي') + 0.1) / 0.8)), q25 = clamp((t - at('L7:25') + 0.8) / 0.8);
     for (const side of [0, 1]) { // side 0 = right (air), side 1 = left (water)
       ctx.save(); ctx.beginPath(); ctx.rect(side ? 0 : 540, 0, 540, H); ctx.clip(); const cx = side ? 270 : 810;
       const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, side ? '#0A2A4A' : '#1A2030'); g.addColorStop(1, side ? '#041426' : '#0A0C14'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
@@ -251,7 +251,7 @@
     if (q25 > 0) dim(0.45 * q25);
     film(lt, false); scrim(0.75);
     const v = Math.max(1, Math.round(25 * E.expo(q25)));
-    return label(810, 640, 'هوا', '#fff', (t - at('L7:الهوا')) / 0.4, 'c') + label(270, 640, 'ماي', C.water, (t - at('L7:الماي')) / 0.4, 'c')
+    return label(810, 640, 'هوا', '#fff', (t - at('L7:الهوى')) / 0.4, 'c') + label(270, 640, 'ماي', C.water, (t - at('L7:المي')) / 0.4, 'c')
       + (q25 > 0 ? `<div style="position:absolute;left:0;right:0;top:710px;text-align:center;direction:rtl;font-weight:900;font-size:140px;line-height:1;color:${C.bad};text-shadow:0 0 50px ${C.bad}88">${num('×' + v)}</div>` : '');
   }
 

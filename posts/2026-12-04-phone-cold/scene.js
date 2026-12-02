@@ -148,10 +148,10 @@
   function xray(lt, t) {
     const k0 = HOOK_END, c = camera([k0, { t: 4, x: 540, y: 1060, z: 1.3 }], lt);
     streetBg(lt, c, k0, 0.8); dim(0.55);
-    const q = E.out(clamp((t - at('L1:بعده') + 0.3) / 0.7));
+    const q = E.out(clamp((t - at('L1:البرد') + 0.3) / 0.7));
     withCam(c, () => { kerb(); handBack(540, 1080, 0.86); phone(540, 1080, 0.86, { pct: 0, on: 0, frost: 0.35, rot: -0.05, xray: clamp(lt / 0.5), fill: q }); handFront(540, 1080, 0.86); });
     film(lt, false); scrim(0.75);
-    return label(540, 1490, 'الشحن موجود', C.good, (t - at('L1:بعده') - 0.2) / 0.4, 'c');
+    return label(540, 1490, 'الشحن موجود', C.good, (t - at('L1:البرد') - 0.2) / 0.4, 'c');
   }
 
   // ---------------------------------------------------------------- 3-5. the phone cut open: the cell, two electrodes, the liquid, lithium ions
