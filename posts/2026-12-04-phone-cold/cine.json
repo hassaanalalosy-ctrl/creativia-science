@@ -1,0 +1,199 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "7GuGTyc18I5wWanLbbNq",
+  "title": "ليش موبايلك ينطفي بالبرد وهو بيه شحن؟",
+  "lines": [
+    {
+      "say": "موبايلك بالبرد بيه ثلاثين بالمية… وفجأة ينطفي!",
+      "show": "موبايلك {بالبرد|cool} بيه {30%|good} وفجأة {ينطفي!|bad}",
+      "gap": 0.15
+    },
+    {
+      "say": "يعني الشحن خلص؟ لا، الشحن بعده بالبطارية!",
+      "show": "يعني الشحن خلص؟ لا، الشحن {بعده|good} {بالبطارية!|good}",
+      "gap": 0.3
+    },
+    {
+      "say": "جوه البطارية، أيونات ليثيوم تسبح بسائل بين طرفين.",
+      "show": "جوه البطارية، {أيونات|light} {ليثيوم|light} تسبح {بسائل|water} بين طرفين.",
+      "gap": 0.3
+    },
+    {
+      "say": "ومن تمشي من طرف لطرف، تنطي الكهرباء لموبايلك.",
+      "show": "ومن تمشي من طرف لطرف، تنطي {الكهرباء|light} لموبايلك.",
+      "gap": 0.3
+    },
+    {
+      "say": "بالبرد، السائل يثخن، والأيونات تمشي ببطء.",
+      "show": "{بالبرد،|cool} السائل {يثخن،|cool} والأيونات تمشي {ببطء.|cool}",
+      "gap": 0.3
+    },
+    {
+      "say": "التيار يضعف، والموبايل ممكن ينطفي فجأة.",
+      "show": "التيار {يضعف،|bad} والموبايل ممكن {ينطفي|bad} فجأة.",
+      "gap": 0.4
+    },
+    {
+      "say": "بس الشي الحلو: هذا مؤقت! من يدفى، يرجع طبيعي.",
+      "show": "بس الشي الحلو: هذا {مؤقت!|good} من {يدفى،|heat} يرجع {طبيعي.|good}",
+      "gap": 0.4
+    },
+    {
+      "say": "وانتبه: إذا الجو تحت الصفر، لا تشحنه وهو بارد.",
+      "show": "وانتبه: إذا الجو تحت {الصفر،|cool} لا {تشحنه|bad} وهو بارد.",
+      "gap": 0.3
+    },
+    {
+      "say": "ولا تحطه على الصوبة! الحرارة تخرب البطارية نهائياً.",
+      "show": "ولا تحطه على {الصوبة!|bad} {الحرارة|heat} تخرب البطارية {نهائياً.|bad}",
+      "gap": 0.35
+    },
+    {
+      "say": "الأحسن: خليه بجيبك الداخلي، قرب جسمك.",
+      "show": "الأحسن: خليه بجيبك {الداخلي،|good} قرب {جسمك.|heat}",
+      "gap": 0.3
+    },
+    {
+      "say": "وإذا انطفى، خليه يدفى شوية شوية بالغرفة.",
+      "show": "وإذا {انطفى،|bad} خليه {يدفى|heat} شوية شوية {بالغرفة.|good}",
+      "gap": 0.35
+    },
+    {
+      "say": "احفظ الفيديو وشاركه ويا أهلك، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو وشاركه ويا أهلك، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}",
+      "gap": 0.35
+    }
+  ],
+  "duration": "L11:end+1.8",
+  "coverAt": "L0:ينطفي+0.1",
+  "music": {
+    "file": "atlasaudio-ambient-background-625678.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "phone-power-off",
+      "prompt": "a smartphone shutting down, one soft short descending electronic tone and a faint click, quiet, no music, no voices",
+      "seconds": 1.5
+    },
+    {
+      "name": "thick-liquid-slow",
+      "prompt": "slow thick viscous liquid gently bubbling and stretching, macro close up, quiet and soft, no music, no voices",
+      "seconds": 4
+    },
+    {
+      "name": "ice-crystals-forming",
+      "prompt": "tiny ice crystals forming and crackling on glass in the cold, delicate close macro frost crackle, quiet, no music, no voices",
+      "seconds": 3
+    },
+    {
+      "name": "phone-power-on",
+      "prompt": "a smartphone turning on, one soft short rising electronic tone, quiet, no music, no voices",
+      "seconds": 1.2
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/fog-road-passby.mp3",
+      "at": 0,
+      "dur": 3.2,
+      "vol": 0.12,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/phone-power-off.mp3",
+      "at": "L0:ينطفي",
+      "vol": 0.22
+    },
+    {
+      "file": "gen/body-fluid-ambience.mp3",
+      "at": "L2-0.1",
+      "dur": 7.2,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L3:الكهرباء",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/ice-crystals-forming.mp3",
+      "at": "L4",
+      "dur": 2.8,
+      "vol": 0.16,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/thick-liquid-slow.mp3",
+      "at": "L4:يثخن",
+      "dur": 3.5,
+      "vol": 0.14,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/phone-power-off.mp3",
+      "at": "L5:ينطفي",
+      "vol": 0.2
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L6:مؤقت",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/cold-wind-chamber.mp3",
+      "at": "L7",
+      "dur": 3.6,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L8",
+      "dur": 3.8,
+      "vol": 0.12,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/sweater-crackle.mp3",
+      "at": "L9:الداخلي-0.3",
+      "vol": 0.1
+    },
+    {
+      "file": "gen/heartbeat-slow.mp3",
+      "at": "L9:جسمك-0.2",
+      "dur": 2.4,
+      "vol": 0.1,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L10",
+      "dur": 3.6,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/phone-power-on.mp3",
+      "at": "L10:يدفى+0.9",
+      "vol": 0.18
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:شوية+0.1",
+      "vol": 0.1
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L11:كريتيفيا",
+      "vol": 0.16
+    }
+  ]
+}
