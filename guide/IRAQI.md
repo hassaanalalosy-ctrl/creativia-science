@@ -37,7 +37,8 @@ Owner corrections on the flood reel (2 Dec 2026):
 | لا تمشي بالماي | لا تمشي بالمي برجليك |
 Write sentences the way the owner says them: a short frame first ("بالنسبة للإنسان"، "زين، شنسوي؟"), then the fact; prefer "بيه" constructions and plain verbs.
 
-Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, or the voice could stumble on it, use the Standard word. Words with گ / چ are a warning sign: usually choose a Standard word instead.
+Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, use the Standard word.
+**Spelling in `say` (owner, 2 Dec 2026): write the Iraqi words exactly as they are said, with گ and چ**: اگلك، حچي، نحچي، صدگ، خل نسولف، يوگعك، غرگان، واگع، يسوگ، چاي، هيچ، چان. Without them the voice reads ق/ك the Standard way and sounds foreign. On screen (`show`) keep the owner's usual spelling (ك for گ) unless he asks otherwise.
 
 ## The owner's corrections (never repeat these)
 - "المبردة ما بيها **ولا** غاز" is wrong. Say "المبردة ما بيها غاز". Do not translate Standard or other-dialect emphatic structures
