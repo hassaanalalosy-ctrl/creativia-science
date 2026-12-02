@@ -70,7 +70,15 @@ At the top (y 300, Rubik 900 68 px): **words appear one by one as they are spoke
 After the first stills, before pushing the reel, run three reviewers as subagents (Agent tool, in parallel, each reads the files and the stills and only reports):
 1. **Art director**: every scene's composition, foreground / midground / background, light, colour, typography size and contrast, overlaps, safe zone, richness of each world.
 2. **Motion designer**: each seam's transition (motivated, varied), each scene's camera move and the actions on the spoken words, sound fit and levels (reference `.claude/skills/hyperframes/references/motion.md`).
-3. **Iraqi script editor**: every `say` and `show` line for natural Baghdadi speech and consistency (`guide/IRAQI.md`), facts unchanged.
+3. **Script editor** (dialect and writing, before the voice is made): every `say` and `show` line against `guide/IRAQI.md` and this checklist, facts unchanged:
+   - Does the first line stop the scroll by itself (a surprising claim + a question about something people own or do)?
+   - Is every line something a Baghdadi would say aloud to a friend? Read it aloud; cut any word that sounds written.
+   - No sound words spoken (طق، بوم، طخ…): the sound effect plays instead.
+   - The owner's corrections are all applied (the tables in IRAQI.md: مي، سانتيم، تْطوف، يسوق، اگُلك، گُل، الصُدُگ, light Iraqi, no heavy local words).
+   - Words the voice may misread have their vowels in `say`; nothing else gets vowels.
+   - Short lines (4–9 words), one idea each, a question chain, one twist, a practical payoff, total under about 45 seconds.
+   - The ending asks for a save or a share and ends with "وتابعنا على كريتيفيا ساينس!".
+   The editor returns the corrected lines; apply them before making the voice.
 Apply every fix that is right, render the stills again, look at all of them yourself, and only then push.
 Give each reviewer the timing of the lines, the stills of every scene and of transition mid-points, and the owner's past complaints (scenes that are text on diagrams, objects floating, overlaps, translucent text, repeated transitions, loud or unfitting sounds). Expect the first review to find 15–20 fixes; that is normal.
 
