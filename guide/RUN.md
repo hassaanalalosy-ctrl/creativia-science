@@ -3,7 +3,7 @@
 This repository is for **@creativia.sci only**. Never touch the `creativia-content` repository or the @creativia.mag Metricool brand from this task.
 
 Plan (owner, 29 Nov 2026, to grow the account fast): **two reels every day** at **15:00 and 21:00 Asia/Baghdad**, **two posts a week** (carousel or single, **Tuesday and Friday at 18:00**), **2 stories every day**, and an **extra post for a truly huge trend**. Everything goes to Instagram AND Facebook.
-Reels are **cine reels (engine 5, `guide/CINE.md`)**: Iraqi dialect, narrator Ali Al-Bazzaz, no presenter character. A story reel (engine 3, `guide/REELS.md`) only when the topic needs real photos or direct information (about 4 a month). The cartoon engine 4 (`guide/ANIMATION.md`) is retired.
+Reels are **cine reels (engine 5, `guide/CINE.md`)**: Iraqi dialect, narrator the owner's cloned voice "Hassaan", no presenter character. A story reel (engine 3, `guide/REELS.md`) only when the topic needs real photos or direct information (about 4 a month). The cartoon engine 4 (`guide/ANIMATION.md`) is retired.
 Each run creates **at most two reels + one post (with the day's two stories) plus at most one extra post**. Do not edit or delete anything else in Metricool.
 
 ## 1. Setup
@@ -31,7 +31,7 @@ Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with 
 - **Cine reel (default)**: follow `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Both reels of a run can be pushed together (one commit each) and rendered by one Action run.
 - Stories (section 3S) go with the 21:00 reel only.
 - For a story reel (only when real photos are needed):
-- Choose a topic as `guide/REELS.md` says, and write `posts/<id>/reel.json` as a **story reel, `"engine": 3`** (see REELS.md, reference `posts/test-tunnel-2/reel.json`), music from the library, `"voice": true`, `"voiceId": "7GuGTyc18I5wWanLbbNq"` (Ali Al-Bazzaz, Iraqi), and every beat with an Iraqi `say` and a plain `show`.
+- Choose a topic as `guide/REELS.md` says, and write `posts/<id>/reel.json` as a **story reel, `"engine": 3`** (see REELS.md, reference `posts/test-tunnel-2/reel.json`), music from the library, `"voice": true`, `"voiceId": "sF6WikvVDXayF64N9CRT"` (the owner's cloned voice "Hassaan", Iraqi), and every beat with an Iraqi `say` and a plain `show`.
 - Also write `posts/<id>/stories.json` (section 3S) in the same commit.
 - Commit "Reel spec: <slug>" and push. The GitHub Action renders `reel.mp4` (with music, sound effects and voice) and `reel-cover.jpg`, then the stories (about 4 to 8 minutes).
 - Poll every 30 seconds for up to 45 minutes (GitHub sometimes queues the render job for 15 to 20 minutes before it starts; a story reel then takes about 8 to 10 minutes) until `posts/<id>/reel-rendered.json` or `posts/<id>/render-error.json` exists on origin/main, then `git reset --hard origin/main`.

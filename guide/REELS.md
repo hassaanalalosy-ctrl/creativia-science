@@ -1,8 +1,8 @@
 # Reels
 
 About 20 reels per month: every day except the post days (3, 6, 9, 12, 15, 18, 21, 24, 27, 30), which are carousels or single posts. One feed post every day.
-Reel types (owner, 29 Nov 2026): **cine reels (engine 5, `guide/CINE.md`) for almost every reel** and **a few story reels (engine 3, this file, about 4 a month)** only for topics that need real photos or direct information. Narrator for both: Ali Al-Bazzaz `7GuGTyc18I5wWanLbbNq`, Iraqi dialect. Narration costs about 500 to 800 ElevenLabs credits per reel (about 10,000 to 16,000 a month), from the Starter plan's 30,000 shared with @creativia.mag.
-**Every reel has a voiceover** in Iraqi dialect (owner, 29 Nov 2026), narrator Ali Al-Bazzaz `7GuGTyc18I5wWanLbbNq` — see "Voice reels" below. Music plays under the voice.
+Reel types (owner, 29 Nov 2026): **cine reels (engine 5, `guide/CINE.md`) for almost every reel** and **a few story reels (engine 3, this file, about 4 a month)** only for topics that need real photos or direct information. Narrator for both: the owner's cloned voice "Hassaan" `sF6WikvVDXayF64N9CRT`, Iraqi dialect. Narration costs about 500 to 800 ElevenLabs credits per reel (about 10,000 to 16,000 a month), from the Starter plan's 30,000 shared with @creativia.mag.
+**Every reel has a voiceover** in Iraqi dialect (owner, 29 Nov 2026), narrator the owner's cloned voice "Hassaan" `sF6WikvVDXayF64N9CRT` — see "Voice reels" below. Music plays under the voice.
 
 ## Topics
 - Quick shocking facts (one surprising fact explained in 30 seconds).
@@ -63,7 +63,7 @@ Reference: `posts/test-tunnel-2/reel.json` (the approved test). Always `"engine"
 - **Anchors** (all times): a number of seconds in the shot, `"b1"` (start of beat 1), `"b1:end"`, `"b1:word"` (when that word is spoken), plus an offset like `"b3:ثمان-0.5"`. Tie every action to the word that announces it.
 - **Every beat has `say` and `show`**: `say` is the line FULLY VOWELLED (تشكيل كامل) so the voice pronounces every word correctly (e.g. "كَالبَنْدُولِ"); `show` is the same words without vowels for the captions. Same number of words in both. Check the Arabic grammar and wording of every line.
 - **Hook**: the opening beat is at most 8 to 10 words (this deep voice speaks slowly; 14 words took 9 seconds).
-- Voice: `"voiceId": "7GuGTyc18I5wWanLbbNq"` (Ali Al-Bazzaz, Iraqi). Mode dark for space and dramatic topics.
+- Voice: `"voiceId": "sF6WikvVDXayF64N9CRT"` (the owner's cloned voice "Hassaan", Iraqi). Mode dark for space and dramatic topics.
 - Check before scheduling: extract about 20 frames across the video and look at every one: no cut that resets the same picture, no stretched or distorted shapes, no overlaps, nothing in the bottom fifth, captions readable; `ffprobe` shows an audio stream.
 
 ### Motion variety and audio (owner rules, Nov 2026)
@@ -97,7 +97,7 @@ Music is mixed INTO the video from `assets/music/library.json`. Pick by mood: up
 
 ## Voice reels — every reel
 Set `"voice": true` on every reel and give every scene a `"say"` line.
-**Voice:** Ali Al-Bazzaz, Iraqi dialect, `7GuGTyc18I5wWanLbbNq` (set `voiceId` in every reel). Model `eleven_v4`.
+**Voice:** the owner's cloned voice "Hassaan", Iraqi dialect, `sF6WikvVDXayF64N9CRT` (set `voiceId` in every reel). Model `eleven_v4`.
 Rules:
 - **Iraqi dialect** (owner, 29 Nov 2026), warm and clear, no English words in the voice line; on-screen text without diacritics.
 - The on-screen text uses the same simple standard Arabic.
