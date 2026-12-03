@@ -1,0 +1,204 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "زجاج السيارة يتغبش بالشتا؟ الحل مو بإيدك!",
+  "lines": [
+    {
+      "say": "زجاج السيارة يتغبش بالشتا، وتمسحه بإيدك؟ هذا مو الحل!",
+      "show": "{زجاج|cool} السيارة {يتغبش|cool} بالشتا، وتمسحه بإيدك؟ هذا {مو|bad} {الحل!|bad}"
+    },
+    {
+      "say": "المسح يخلي خطوط، والغبشة ترجع بعد شوية.",
+      "show": "المسح يخلي {خطوط،|bad} والغبشة {ترجع|bad} بعد شوية."
+    },
+    {
+      "say": "ليش ترجع؟ لأنها جاية من داخل السيارة… من تنفسك انت!",
+      "show": "ليش ترجع؟ لأنها جاية من {داخل|heat} السيارة… من {تنفسك|water} انت!"
+    },
+    {
+      "say": "الهوى اللي تطَلّعه دافي، وبيه بخار مي ما تشوفه.",
+      "show": "الهوى اللي تطلعه {دافي،|heat} وبيه {بخار|water} {مي|water} ما تشوفه."
+    },
+    {
+      "say": "من يوصل للزجاج البارد، يبرد ويصير قطرات صغيرة جداً.",
+      "show": "من يوصل {للزجاج|cool} {البارد،|cool} يبرد ويصير {قطرات|water} صغيرة جداً."
+    },
+    {
+      "say": "زين، شنسوي؟ شغّل المكيف… حتى بالشتا!",
+      "show": "زين، شنسوي؟ شغل {المكيف…|good} حتى {بالشتا!|cool}"
+    },
+    {
+      "say": "المكيف يسحب الرطوبة من الهوى، ويطَلّعه جاف.",
+      "show": "المكيف {يسحب|good} {الرطوبة|water} من الهوى، ويطلعه {جاف.|good}"
+    },
+    {
+      "say": "وخلي الحرارة عالية، ووَجّه الهوى على الزجاج.",
+      "show": "وخلي {الحرارة|heat} {عالية،|heat} ووجه الهوى على {الزجاج.|cool}"
+    },
+    {
+      "say": "وطَفّي تدوير الهوى، وخلي يدخل هوى من برا… لأنه أجف.",
+      "show": "وطفي {تدوير|bad} الهوى، وخلي يدخل هوى من برا… لأنه {أجف.|good}"
+    },
+    {
+      "say": "ولا تسوق قبل ما يصفى الزجاج كله.",
+      "show": "ولا تسوق قبل ما {يصفى|good} الزجاج كله."
+    },
+    {
+      "say": "احفظ الفيديو وشاركه ويا كل واحد يسوق، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو وشاركه ويا كل واحد {يسوق،|good} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L0:مو+0.3",
+  "music": {
+    "file": "atlasaudio-ambient-background-625678.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "glass-wipe-hand",
+      "prompt": "a bare hand wiping a fogged-up car windshield from the inside, soft squeaky rubbing on glass, close, quiet, no music, no voices",
+      "seconds": 3
+    },
+    {
+      "name": "rain-car-roof-inside",
+      "prompt": "steady rain drumming softly on a car roof and windshield, heard from inside a parked car at night, calm, no music, no voices",
+      "seconds": 10
+    },
+    {
+      "name": "breath-exhale-car",
+      "prompt": "one adult slowly exhaling a warm breath inside a quiet parked car, soft and close, light rain outside, no music, no voices",
+      "seconds": 3
+    },
+    {
+      "name": "car-defrost-fan",
+      "prompt": "a car heater and air conditioning fan blowing steadily on the windshield defrost setting, soft airy whoosh, inside the car, no music, no voices",
+      "seconds": 8
+    },
+    {
+      "name": "wiper-sweep",
+      "prompt": "car windshield wipers sweeping on a wet windshield, soft rubber swish and thunk, from inside the car, steady, no music, no voices",
+      "seconds": 6
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/rain-car-roof-inside.mp3",
+      "at": 0,
+      "dur": 6,
+      "vol": 0.14,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/glass-wipe-hand.mp3",
+      "at": "L0:وتمسحه-0.2",
+      "dur": 1.8,
+      "vol": 0.2,
+      "fadeOut": 0.3
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L2",
+      "dur": 4,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/breath-exhale-car.mp3",
+      "at": "L2:تنفسك-0.3",
+      "dur": 2.2,
+      "vol": 0.18,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/breath-exhale-car.mp3",
+      "at": "L3",
+      "dur": 3,
+      "vol": 0.14,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/rain-car-roof-inside.mp3",
+      "at": "L4",
+      "dur": 3.6,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/cells-multiply.mp3",
+      "at": "L4:قطرات-0.2",
+      "dur": 2.2,
+      "vol": 0.14,
+      "fadeIn": 0.1,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/headlight-stalk-click.mp3",
+      "at": "L5:المكيف-0.05",
+      "vol": 0.22
+    },
+    {
+      "file": "gen/car-defrost-fan.mp3",
+      "at": "L5:المكيف",
+      "dur": 7.5,
+      "vol": 0.12,
+      "fadeIn": 0.4,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/water-drop-slow.mp3",
+      "at": "L6:الرطوبة",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/car-defrost-fan.mp3",
+      "at": "L7-0.1",
+      "dur": 4.2,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/headlight-stalk-click.mp3",
+      "at": "L8:وطفي",
+      "vol": 0.2
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:أجف",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/wiper-sweep.mp3",
+      "at": "L9",
+      "dur": 8,
+      "vol": 0.14,
+      "fadeIn": 0.2,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/car-cabin-drive.mp3",
+      "at": "L9:يصفى",
+      "dur": 7,
+      "vol": 0.12,
+      "fadeIn": 0.4,
+      "fadeOut": 1.5
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/rain-car-roof-inside.mp3",
+      "at": "L10",
+      "dur": 4.4,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    }
+  ]
+}
