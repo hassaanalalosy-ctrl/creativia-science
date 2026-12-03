@@ -406,5 +406,69 @@
     "seconds": 8,
     "made": "2026-12-02",
     "for": "2026-12-04-winter-sick"
+  },
+  {
+    "name": "glass-wipe-hand",
+    "file": "gen/glass-wipe-hand.mp3",
+    "prompt": "a bare hand wiping a fogged-up car windshield from the inside, soft squeaky rubbing on glass, close, quiet, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-03",
+    "for": "2026-12-05-car-fog"
+  },
+  {
+    "name": "rain-car-roof-inside",
+    "file": "gen/rain-car-roof-inside.mp3",
+    "prompt": "steady rain drumming softly on a car roof and windshield, heard from inside a parked car at night, calm, no music, no voices",
+    "seconds": 10,
+    "made": "2026-12-03",
+    "for": "2026-12-05-car-fog"
+  },
+  {
+    "name": "breath-exhale-car",
+    "file": "gen/breath-exhale-car.mp3",
+    "prompt": "one adult slowly exhaling a warm breath inside a quiet parked car, soft and close, light rain outside, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-03",
+    "for": "2026-12-05-car-fog"
+  },
+  {
+    "name": "car-defrost-fan",
+    "file": "gen/car-defrost-fan.mp3",
+    "prompt": "a car heater and air conditioning fan blowing steadily on the windshield defrost setting, soft airy whoosh, inside the car, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-03",
+    "for": "2026-12-05-car-fog"
+  },
+  {
+    "name": "wiper-sweep",
+    "file": "gen/wiper-sweep.mp3",
+    "prompt": "car windshield wipers sweeping on a wet windshield, soft rubber swish and thunk, from inside the car, steady, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-03",
+    "for": "2026-12-05-car-fog"
+  },
+  {
+    "name": "lips-lick",
+    "file": "gen/lips-lick.mp3",
+    "prompt": "a single soft close-up wet lip lick, a person moistening dry lips once with the tongue, subtle and quiet, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-03",
+    "for": "2026-12-05-lip-licking"
+  },
+  {
+    "name": "evaporation-hiss",
+    "file": "gen/evaporation-hiss.mp3",
+    "prompt": "a very soft gentle airy hiss of moisture evaporating into dry air, delicate and calm, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-03",
+    "for": "2026-12-05-lip-licking"
+  },
+  {
+    "name": "humidifier-mist",
+    "file": "gen/humidifier-mist.mp3",
+    "prompt": "a small ultrasonic room humidifier running at night, soft gentle mist hiss and a faint bubbling, quiet bedroom, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-03",
+    "for": "2026-12-05-lip-licking"
   }
 ]
