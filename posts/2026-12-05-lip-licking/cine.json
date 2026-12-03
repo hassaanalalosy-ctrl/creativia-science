@@ -1,0 +1,157 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "تلحس شفايفك بالبرد؟ هذا يزيد التشقق!",
+  "lines": [
+    {
+      "say": "شفايفك تتشقق بالبرد، وتلحسها حتى ترَطّبها؟ هذا يزيد التشقق!",
+      "show": "{شفايفك|tissue} {تتشقق|bad} {بالبرد،|cool} وتلحسها حتى ترطبها؟ هذا {يزيد|bad} {التشقق!|bad}"
+    },
+    {
+      "say": "الريق يتبخر بسرعة، وياخذ وياه رطوبة الشفايف.",
+      "show": "{الريق|water} {يتبخر|heat} بسرعة، وياخذ وياه {رطوبة|water} الشفايف."
+    },
+    {
+      "say": "وبيه إنزيمات هضم… تهَيّج جلدها الرفيع.",
+      "show": "وبيه {إنزيمات|gold} {هضم…|gold} {تهيج|bad} جلدها الرفيع."
+    },
+    {
+      "say": "ليش الشفايف بالذات؟ لأن غددها الدهنية قليلة جداً.",
+      "show": "ليش الشفايف بالذات؟ لأن {غددها|gold} {الدهنية|gold} {قليلة|bad} جداً."
+    },
+    {
+      "say": "وبالشتا، الهوى الجاف يسحب منها المي بسرعة.",
+      "show": "{وبالشتا،|cool} الهوى {الجاف|heat} {يسحب|bad} منها {المي|water} بسرعة."
+    },
+    {
+      "say": "زين، شنسوي؟ ثلاث شغلات.",
+      "show": "زين، شنسوي؟ {3|gold} {شغلات.|gold}"
+    },
+    {
+      "say": "أول شي: مرَطّب بيه فازلين، بلا عطر ولا نعناع.",
+      "show": "أول شي: مرطب بيه {فازلين،|good} بلا {عطر|bad} ولا {نعناع.|bad}"
+    },
+    {
+      "say": "ثاني شي: لا تقشّر الجلد بأسنانك، راح تجرحها أكثر.",
+      "show": "ثاني شي: {لا|bad} {تقشر|bad} الجلد بأسنانك، راح {تجرحها|bad} أكثر."
+    },
+    {
+      "say": "ثالث شي: اشرب مي، وإذا تگدر شغّل جهاز ترطيب.",
+      "show": "ثالث شي: اشرب {مي،|water} وإذا تكدر شغل {جهاز|good} {ترطيب.|good}"
+    },
+    {
+      "say": "وإذا ما صارت أحسن، راجع طبيب.",
+      "show": "وإذا ما صارت أحسن، راجع {طبيب.|good}"
+    },
+    {
+      "say": "احفظ الفيديو وشاركه ويا واحد يلحس شفايفه، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو وشاركه ويا واحد {يلحس|bad} شفايفه، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L0:التشقق+0.4",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "lips-lick",
+      "prompt": "a single soft close-up wet lip lick, a person moistening dry lips once with the tongue, subtle and quiet, no music, no voices",
+      "seconds": 1.5
+    },
+    {
+      "name": "evaporation-hiss",
+      "prompt": "a very soft gentle airy hiss of moisture evaporating into dry air, delicate and calm, no music, no voices",
+      "seconds": 3
+    },
+    {
+      "name": "humidifier-mist",
+      "prompt": "a small ultrasonic room humidifier running at night, soft gentle mist hiss and a faint bubbling, quiet bedroom, no music, no voices",
+      "seconds": 5
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/winter-street-dusk.mp3",
+      "at": 0,
+      "dur": 3.6,
+      "vol": 0.12,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/lips-lick.mp3",
+      "at": "L0:وتلحسها-0.1",
+      "vol": 0.22
+    },
+    {
+      "file": "gen/evaporation-hiss.mp3",
+      "at": "L1:يتبخر-0.2",
+      "dur": 2.8,
+      "vol": 0.12,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/cells-multiply.mp3",
+      "at": "L2:إنزيمات-0.1",
+      "dur": 2.8,
+      "vol": 0.14,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/thick-liquid-slow.mp3",
+      "at": "L3:غددها-0.2",
+      "dur": 2.5,
+      "vol": 0.14,
+      "fadeIn": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L4-0.1",
+      "dur": 3.6,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L5:3",
+      "vol": 0.12
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L6:فازلين",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/humidifier-mist.mp3",
+      "at": "L8:جهاز-0.1",
+      "dur": 3,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L9:طبيب",
+      "vol": 0.12
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/winter-street-dusk.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    }
+  ]
+}
