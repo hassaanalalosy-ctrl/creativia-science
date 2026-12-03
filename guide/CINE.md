@@ -31,7 +31,8 @@ Spec: `posts/<id>/cine.json` + the reel's own world in `posts/<id>/scene.js`.
 ## The world (`scene.js`)
 Each reel builds one world on the canvas, cinematic, not flat: a gradient sky or room, far / mid / near layers with parallax, real light (sun bloom and rays, lamp glow, lightning flashes, screen glow), atmosphere (dust, steam, rain, sparks, bubbles), film grain and vignette (`film`).
 - Each scene starts on a line (`from: "L3"` or `"L3:word"`) and says how the camera enters it (`enter`, next section).
-- **Camera always moves**: one move per scene, one direction, fastest first, easing to rest. Punch in on the key moment.
+- **Camera always moves, with more than one move per scene** (owner, 3 Dec 2026): chain 2–3 camera beats inside a scene, each motivated by the action: e.g. a push in, then a slow orbit-like parallax slide, then a punch-in on the key word; or a crane down, a pan to the next object, a pull back to reveal. Each beat eases in and out and flows into the next on one smooth curve (camera keys), never a jerk and never a still frame. A scene with only one slow push is not enough.
+- **Shots from the other engines**: when a moment explains better in another look, add a style shot (`engine/styles/`: blueprint for how a device is built, mathspace for forces and fields, deeptime for space and deep time, claycity for a place) or a ready block from the installed skills (HyperFrames registry, Remotion elements, GSAP), as long as the reel keeps one look overall.
 - **Inside views and macros** explain mechanisms: cut the object open, go down to the molecules, slow motion for the key instant.
 - **Infographic moments**: dim the world (0.6–0.7 black), then huge numbers (Rubik 900, 190–300 px, counting up with `E.expo` and landing exactly on the true number), labels with leader lines, gauges, thermometers, a split screen for comparisons, tip cards with icons.
 - **Meaning colours** (same in captions and graphics): heat `heat` amber, cold `cool` cyan, water `water` blue, light `light`, sound `sound`, brand `brand` purple, good `good` green, bad `bad` red.
@@ -40,6 +41,15 @@ Each reel builds one world on the canvas, cinematic, not flat: a gradient sky or
 
 ### Runtime API (`CINE`)
 `W`, `H` (1080 x 1920), `ctx` (draw the world here), `rng(seed)`, `clamp`, `lerp`, `E` (out, in, inout, back, expo), `C` (meaning colours), `ICON` (drop, window, swap, check, warn, clock, bolt, heart: 24-unit SVG paths), `at(anchor)` (seconds), `num(text)` (keeps numbers left-to-right), `rise(q, html, style)`, `label(x, y, text, colour, q, anchor 'r'|'l'|'c')`, `layer`, `film(t, warm)`, `endCard(q)`, `KRETI_IMG` (the logo as an image for the canvas). Scenes: `CINE.scenes = [{from, draw(localTime, t) { ...; return html }}]`; `noExit: true` on a scene turns off its exit push.
+
+## People: bodies and hands (owner, 3 Dec 2026)
+Keep the same flat illustrated style, but draw people with believable anatomy; the owner found the hands and bodies bad (a hand that was a blob with stubs, an arm like a tube):
+- **Hands**: a palm, four fingers and a thumb. Fingers have two visible joints, taper slightly, and are about as long as the palm; the thumb starts low at the side of the palm and opposes the fingers. A hand is about as long as the face. Knuckles show as a gentle line, nails as a lighter shape on the fingertips when seen from the back.
+- **Gripping an object** (phone, cup, door handle): the fingers wrap round it and disappear behind it, the thumb stays on the other side; the object sits inside the hand, never floating in front of a mitten.
+- **Arms**: a sleeve with folds, the forearm narrows towards the wrist, the elbow bends naturally; arms come from the shoulders. Skin keeps one tone with a darker shade on the side away from the light.
+- **Bodies**: real proportions (head about one seventh of the height), shoulders, a neck, clothes with seams and folds, a contact shadow on the ground.
+- Before drawing, look at the reference reels and frames in the repo and the style references (guide/STYLES.md) for how hands and bodies are drawn in this flat style, and copy the method, not the picture. Draw a hand once as a reusable function in the reel's `scene.js` (poses: grip, point, open, pinch) and check it big in a still before using it.
+- The art director checks every hand and body in the stills.
 
 ## Transitions (owner: never the same transition again and again)
 Every scene declares `enter: {type, x, y}` = how the camera gets into it, caused by something on screen (motion craft: `.claude/skills/hyperframes/references/motion.md`, "Transitions with a cause"):

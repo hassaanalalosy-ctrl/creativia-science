@@ -17,7 +17,7 @@ in our cartoon world. At most 2 style shots per reel, each 3 to 6 seconds, its k
 
 ## Lessons from the collection (apply to EVERY animated shot, cartoon or style)
 1. Frame one is already moving. No still first frame, no fade from black.
-2. One camera move per shot, one direction, fastest at the start and easing to rest. No wobble, no re-aiming.
+2. Camera moves are smooth and eased, no wobble; in cine reels a scene chains 2–3 motivated camera beats (owner, 3 Dec 2026, guide/CINE.md).
 3. One idea per shot, one accent colour for the thing that matters; everything else calm and muted.
 4. Nothing fades in. Things rise, spring (about 10% overshoot), draw on, drop and land with a small squash.
 5. Rhythm: beats staggered about a third of a second apart; hold the key moment long enough to read it twice.

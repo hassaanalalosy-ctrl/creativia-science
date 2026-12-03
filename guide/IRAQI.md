@@ -46,6 +46,7 @@ Owner corrections on the 3–4 Dec reels:
 | من جوه (the nose inside) | من الداخل |
 | وبتجارب الفئران | وبتجارب سووها على الفئران |
 | الشحنة تقفز | الشحنة تنتقل |
+| قرب جسمك | قريب من جسمك (قريب، not قرب) |
 | ويا واحد تضربه الكهرباء كل يوم | ويا واحد يعاني من هاي المشكلة |
 Write sentences the way the owner says them: a short frame first ("بالنسبة للإنسان"، "زين، شنسوي؟"), then the fact; prefer "بيه" constructions and plain verbs.
 
