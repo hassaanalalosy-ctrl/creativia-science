@@ -23,6 +23,8 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # a queued run starts from the latest main, so it never re-renders what the run before it finished
       - uses: actions/setup-node@v4
         with:
           node-version: 22
