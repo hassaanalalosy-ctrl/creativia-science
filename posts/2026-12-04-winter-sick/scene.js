@@ -285,7 +285,7 @@
     const v = Math.round(5 * E.expo(q5)), [cx, cy] = proj(c, 520, 1125), ql = clamp((t - at('L4:أنفك')) / 0.4);
     return (q5 > 0 ? rise(q5 * 1.6, `<div style="display:flex;align-items:center;gap:8px;direction:ltr">${iconSvg(C.cool, 96, ICON.thermo, 2.2)}<div style="font-weight:900;font-size:118px;line-height:1;color:${C.cool};text-shadow:0 0 44px ${C.cool}88">${num('↓' + v + '°')}</div></div>`, 'position:absolute;left:30px;top:700px') : '')
       + (ql > 0 ? `<svg style="position:absolute;inset:0;opacity:${clamp(ql * 3)}" width="${W}" height="${H}"><path d="M300 1290 L${cx} ${cy}" stroke="${C.tissue}" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="8" fill="${C.tissue}"/></svg>` : '')
-      + label(190, 1300, 'جوه الأنف', C.tissue, ql, 'c');
+      + label(190, 1300, 'داخل الأنف', C.tissue, ql, 'c');
   }
 
   // ---------------------------------------------------------------- 6 / 7. inside the nose: bubbles bud off the lining and catch viruses; then the cold: 40% fewer
@@ -390,7 +390,7 @@
     const [cb] = proj(c, 400, 1500), [gb, gy] = proj(c, 820, 1504), lead = (x1, y1, x2, y2, col, q) => q > 0 ? `<svg style="position:absolute;inset:0;opacity:${clamp(q * 3)}" width="${W}" height="${H}"><path d="M${x1} ${y1} L${x2} ${y2}" stroke="${col}" stroke-width="3"/><circle cx="${x2}" cy="${y2}" r="7" fill="${col}"/></svg>` : '';
     const qf = (t - at('L7:الفئران')) / 0.4, qd = (t - at('L7:الجاف')) / 0.4;
     return lead(400, 1600, cb, gy - 30, C.gold, qf) + label(400, 1640, 'فئران', C.gold, qf, 'c')
-      + lead(800, 1600, gb, gy + 6, C.heat, qd) + label(800, 1640, 'هوا ناشف', C.heat, qd, 'c')
+      + lead(800, 1600, gb, gy + 6, C.heat, qd) + label(800, 1640, 'هوى جاف', C.heat, qd, 'c')
       + label(620, 1065, 'تنظيف أضعف', C.bad, (t - tw - 0.1) / 0.4, 'c');
   }
 

@@ -176,7 +176,7 @@
     });
     film(lt, true); scrim(0.7);
     const [lx, ly] = proj(c, 800, 1600);
-    return label(lx, Math.min(1640, ly), 'السجادة', C.gold, (t - at('L1:الزولية')) / 0.4, 'c');
+    return label(lx, Math.min(1640, ly), 'الزولية', C.gold, (t - at('L1:الزولية')) / 0.4, 'c');
   }
 
   // ---------------------------------------------------------------- 3. macro: rug fibres rub the sock, electrons hop across
@@ -300,7 +300,7 @@
     });
     film(lt, true); scrim(0.75);
     const [lx, ly] = proj(c, 820, 1130);
-    return label(lx, ly, 'هوا ناشف', C.heat, (t - at('L6:جاف')) / 0.4, 'c') + label(proj(c, 340, 1215)[0], proj(c, 340, 1215)[1], 'الشتا', C.cool, (t - at('L6:بالشتا')) / 0.4, 'c');
+    return label(lx, ly, 'هوى جاف', C.heat, (t - at('L6:جاف')) / 0.4, 'c') + label(proj(c, 340, 1215)[0], proj(c, 340, 1215)[1], 'الشتا', C.cool, (t - at('L6:بالشتا')) / 0.4, 'c');
   }
   function ICONDROP(x, y) { ctx.fillStyle = C.water; ctx.beginPath(); ctx.moveTo(x, y - 22); ctx.quadraticCurveTo(x + 16, y, x + 14, y + 8); ctx.arc(x, y + 8, 14, 0, Math.PI); ctx.quadraticCurveTo(x - 16, y, x, y - 22); ctx.fill(); }
 
@@ -335,7 +335,7 @@
     }
     ctx.fillStyle = 'rgba(255,255,255,.45)'; ctx.fillRect(538, 560, 4, 1160);
     film(lt, false); scrim(0.75);
-    return label(810, 640, 'رطب', C.water, (t - at('L7:الرطوبة')) / 0.4, 'c') + label(270, 640, 'ناشف', C.heat, (t - at('L7:الجاف')) / 0.4, 'c')
+    return label(810, 640, 'رطب', C.water, (t - at('L7:الرطوبة')) / 0.4, 'c') + label(270, 640, 'جاف', C.heat, (t - at('L7:الجاف')) / 0.4, 'c')
       + rise((t - at('L7:تتجمع')) / 0.4, badge(C.bad, ICON.warn), 'position:absolute;left:390px;top:720px');
   }
 

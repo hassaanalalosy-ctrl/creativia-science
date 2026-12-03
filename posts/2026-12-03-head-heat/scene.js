@@ -221,7 +221,7 @@
     });
     rain(lt, 120, 0.4, 7, 2300, 90);
     film(lt, false); scrim(0.7);
-    return label(850, 620, 'هدوم مبلولة', C.water, (t - at('L6:المبلولة')) / 0.4, 'c');
+    return label(850, 620, 'ملابس مبلولة', C.water, (t - at('L6:المبلولة')) / 0.4, 'c');
   }
 
   // ---------------------------------------------------------------- 8. split: air (right) vs water (left) pulling heat from an arm; 25 times
@@ -251,7 +251,7 @@
     if (q25 > 0) dim(0.45 * q25);
     film(lt, false); scrim(0.75);
     const v = Math.max(1, Math.round(25 * E.expo(q25)));
-    return label(810, 640, 'هوا', '#fff', (t - at('L7:الهوى')) / 0.4, 'c') + label(270, 640, 'ماي', C.water, (t - at('L7:المي')) / 0.4, 'c')
+    return label(810, 640, 'هوى', '#fff', (t - at('L7:الهوى')) / 0.4, 'c') + label(270, 640, 'مي', C.water, (t - at('L7:المي')) / 0.4, 'c')
       + (q25 > 0 ? `<div style="position:absolute;left:0;right:0;top:710px;text-align:center;direction:rtl;font-weight:900;font-size:140px;line-height:1;color:${C.bad};text-shadow:0 0 50px ${C.bad}88">${num('×' + v)}</div>` : '');
   }
 
