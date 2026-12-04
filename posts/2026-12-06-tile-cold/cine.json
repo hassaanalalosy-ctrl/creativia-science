@@ -1,0 +1,170 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "الكاشي مو أبرد من الزولية… لعد ليش يثلج رجلك؟",
+  "lines": [
+    {
+      "say": "الكاشي مو أبرد من الزولية… لعد ليش يثلّج رجلك؟",
+      "show": "{الكاشي|cool} مو {أبرد|cool} من {الزولية…|heat} لعد ليش {يثلج|cool} رجلك؟"
+    },
+    {
+      "say": "الاثنين بنفس الغرفة، يعني نفس الحرارة… شنو الفرق؟",
+      "show": "الاثنين بنفس الغرفة، يعني {نفس|good} {الحرارة…|good} شنو الفرق؟"
+    },
+    {
+      "say": "رجلك أدفى منهم، والحرارة تطلع منها للأرض.",
+      "show": "رجلك {أدفى|heat} منهم، {والحرارة|heat} تطلع منها للأرض."
+    },
+    {
+      "say": "والكاشي يسحب حرارة رجلك أسرع من الصوف بعشرات المرات!",
+      "show": "{والكاشي|cool} {يسحب|bad} حرارة رجلك أسرع من {الصوف|heat} {بعشرات|bad} {المرات!|bad}"
+    },
+    {
+      "say": "والزولية؟ بين خيوطها اكو هوى محبوس، والهوى عازل.",
+      "show": "{والزولية؟|heat} بين خيوطها اكو {هوى|light} {محبوس،|light} والهوى {عازل.|good}"
+    },
+    {
+      "say": "يعني اللي تحسه مو برد… هاي حرارة رجلك دتطلع!",
+      "show": "يعني اللي تحسه مو {برد…|cool} هاي {حرارة|heat} {رجلك|heat} {دتطلع!|bad}"
+    },
+    {
+      "say": "زين، شنسوي؟ افرشوا زولية بالمكان اللي تجلسون بيه.",
+      "show": "زين، شنسوي؟ افرشوا {زولية|heat} بالمكان اللي تجلسون بيه."
+    },
+    {
+      "say": "والبسوا جواريب ونعال، خصوصاً الأطفال اللي يلعبون على الأرض.",
+      "show": "والبسوا {جواريب|good} {ونعال،|good} خصوصاً {الأطفال|gold} اللي يلعبون على الأرض."
+    },
+    {
+      "say": "وإذا تنامون على الأرض، خلوا فراش سميك أو بطانية تحتكم.",
+      "show": "وإذا تنامون على الأرض، خلوا {فراش|good} {سميك|good} أو {بطانية|good} تحتكم."
+    },
+    {
+      "say": "شارك الفيديو ويا واحد يمشي حافي بالشتا، وتابعنا على كريتيفيا ساينس!",
+      "show": "شارك الفيديو ويا واحد يمشي {حافي|cool} {بالشتا،|cool} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L9:end+1.8",
+  "coverAt": "L0:يثلج+0.5",
+  "music": {
+    "file": "nastelbom-ambient-ambient-music-623746.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "barefoot-tile-step",
+      "prompt": "a single bare foot stepping onto a cold ceramic tile floor in a quiet room, soft skin contact, no music, no voices",
+      "seconds": 1.5
+    },
+    {
+      "name": "rug-unroll",
+      "prompt": "a heavy wool rug being unrolled across a tiled floor, soft thump and fabric slide, quiet room, no music, no voices",
+      "seconds": 2.5
+    },
+    {
+      "name": "blanket-spread",
+      "prompt": "a thick soft blanket being shaken out and spread over a floor mattress, gentle fabric rustle, no music, no voices",
+      "seconds": 2.5
+    },
+    {
+      "name": "wool-air-hush",
+      "prompt": "a very soft woolly fabric hush, gentle muffled air moving through thick wool fibres, calm and close, no music, no voices",
+      "seconds": 4
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": 0,
+      "dur": 7.5,
+      "vol": 0.11,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/barefoot-tile-step.mp3",
+      "at": "L0:يثلج-0.05",
+      "vol": 0.22
+    },
+    {
+      "file": "gen/ice-crystals-forming.mp3",
+      "at": "L0:يثلج+0.05",
+      "dur": 2,
+      "vol": 0.12,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/heartbeat-slow.mp3",
+      "at": "L2-0.1",
+      "dur": 3.2,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/cold-wind-chamber.mp3",
+      "at": "L3:يسحب-0.2",
+      "dur": 2.6,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/wool-air-hush.mp3",
+      "at": "L4:والزولية-0.1",
+      "dur": 3,
+      "vol": 0.13,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/thermal-camera-hum.mp3",
+      "at": "L5-0.1",
+      "dur": 3.4,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/rug-unroll.mp3",
+      "at": "L6:افرش-0.1",
+      "vol": 0.2
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L6",
+      "dur": 3.5,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L7:ونعال",
+      "vol": 0.12
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:فراش",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/blanket-spread.mp3",
+      "at": "L8:بطانية-0.1",
+      "vol": 0.18
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L9:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L9",
+      "dur": 4.5,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    }
+  ]
+}
