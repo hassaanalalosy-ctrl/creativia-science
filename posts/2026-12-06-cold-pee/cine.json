@@ -1,0 +1,179 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "بالبرد تروح للحمام كل شوية؟ هذا مو صدفة!",
+  "lines": [
+    {
+      "say": "بالبرد تروح للحمام كل شوية… وما تعطش؟ هذا مو صدفة!",
+      "show": "{بالبرد|cool} تروح {للحمام|water} كل شوية… وما {تعطش؟|heat} هذا مو صدفة!"
+    },
+    {
+      "say": "من تبرد، عروق الجلد تضيق حتى تحافظ على حرارتك.",
+      "show": "من {تبرد،|cool} {عروق|tissue} {الجلد|tissue} {تضيق|bad} حتى تحافظ على {حرارتك.|heat}"
+    },
+    {
+      "say": "والدم يتجمع بوسط جسمك، بمكان أضيق… يعني ضغط أكثر.",
+      "show": "{والدم|tissue} يتجمع بوسط جسمك، بمكان أضيق… يعني {ضغط|bad} {أكثر.|bad}"
+    },
+    {
+      "say": "والكلى تطَلّع المي الزايد من الدم… وانت تروح للحمام.",
+      "show": "{والكلى|tissue} تطلع {المي|water} {الزايد|water} من الدم… وانت تروح {للحمام.|water}"
+    },
+    {
+      "say": "والأغرب؟ العطش يقل بالبرد لحد أربعين بالمية!",
+      "show": "والأغرب؟ {العطش|heat} {يقل|bad} بالبرد لحد {40%!|bad}"
+    },
+    {
+      "say": "لأن مخك يحس الدم كافي، ويحسب جسمك ما محتاج مي.",
+      "show": "لأن {مخك|brand} يحس الدم {كافي،|good} ويحسب جسمك ما {محتاج|water} {مي.|water}"
+    },
+    {
+      "say": "يعني تطَلّع مي أكثر، وتشرب أقل… وتوصل للجفاف وانت ما تدري.",
+      "show": "يعني تطلع {مي|water} {أكثر،|water} وتشرب {أقل…|bad} وتوصل {للجفاف|bad} وانت ما تدري."
+    },
+    {
+      "say": "زين، شنسوي؟ أول شي: اشرب مي حتى لو مو عطشان.",
+      "show": "زين، شنسوي؟ أول شي: اشرب {مي|water} حتى لو مو {عطشان.|heat}"
+    },
+    {
+      "say": "ثاني شي: شوف لون الإدرار، الفاتح زين، والغامق يعني اشرب.",
+      "show": "ثاني شي: شوف {لون|gold} الإدرار، {الفاتح|good} {زين،|good} {والغامق|bad} يعني {اشرب.|water}"
+    },
+    {
+      "say": "ثالث شي: البس ملابس دافية، حتى عروقك ما تضيق.",
+      "show": "ثالث شي: البس {ملابس|heat} {دافية،|heat} حتى عروقك ما {تضيق.|cool}"
+    },
+    {
+      "say": "احفظ الفيديو وشاركه ويا واحد يروح للحمام كل شوية، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو وشاركه ويا واحد يروح {للحمام|water} كل شوية، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L4:40+0.6",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "light-switch-door",
+      "prompt": "a quiet indoor light switch click followed by a small wooden door creaking open softly at night, no music, no voices",
+      "seconds": 2
+    },
+    {
+      "name": "water-pour-glass",
+      "prompt": "clear water pouring from a tap into a glass, filling up, gentle and close, quiet kitchen, no music, no voices",
+      "seconds": 3
+    },
+    {
+      "name": "tank-drain-roof",
+      "prompt": "water draining fast from a metal rooftop water tank through a pipe, gurgling flow, light wind, no music, no voices",
+      "seconds": 4
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": 0,
+      "dur": 3.6,
+      "vol": 0.11,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/light-switch-door.mp3",
+      "at": "L0:للحمام-0.15",
+      "vol": 0.2
+    },
+    {
+      "file": "gen/cold-wind-chamber.mp3",
+      "at": "L1-0.1",
+      "dur": 3,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/heartbeat-slow.mp3",
+      "at": "L2-0.1",
+      "dur": 3.4,
+      "vol": 0.16,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/body-fluid-ambience.mp3",
+      "at": "L3-0.1",
+      "dur": 3.2,
+      "vol": 0.13,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L4:40",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/thermal-camera-hum.mp3",
+      "at": "L5-0.1",
+      "dur": 3.2,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/tank-drain-roof.mp3",
+      "at": "L6:تطلع-0.2",
+      "dur": 3.6,
+      "vol": 0.14,
+      "fadeIn": 0.2,
+      "fadeOut": 0.7
+    },
+    {
+      "file": "gen/water-pour-glass.mp3",
+      "at": "L7:اشرب-0.1",
+      "dur": 2.6,
+      "vol": 0.16,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:الفاتح",
+      "vol": 0.12
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:والغامق",
+      "vol": 0.12
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.11,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/sweater-crackle.mp3",
+      "at": "L9:البس-0.1",
+      "dur": 1.6,
+      "vol": 0.14,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L9:دافية-0.2",
+      "dur": 2.8,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    }
+  ]
+}
