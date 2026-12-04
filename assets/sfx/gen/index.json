@@ -470,5 +470,61 @@
     "seconds": 5,
     "made": "2026-12-03",
     "for": "2026-12-05-lip-licking"
+  },
+  {
+    "name": "light-switch-door",
+    "file": "gen/light-switch-door.mp3",
+    "prompt": "a quiet indoor light switch click followed by a small wooden door creaking open softly at night, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-04",
+    "for": "2026-12-06-cold-pee"
+  },
+  {
+    "name": "water-pour-glass",
+    "file": "gen/water-pour-glass.mp3",
+    "prompt": "clear water pouring from a tap into a glass, filling up, gentle and close, quiet kitchen, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-04",
+    "for": "2026-12-06-cold-pee"
+  },
+  {
+    "name": "tank-drain-roof",
+    "file": "gen/tank-drain-roof.mp3",
+    "prompt": "water draining fast from a metal rooftop water tank through a pipe, gurgling flow, light wind, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-04",
+    "for": "2026-12-06-cold-pee"
+  },
+  {
+    "name": "barefoot-tile-step",
+    "file": "gen/barefoot-tile-step.mp3",
+    "prompt": "a single bare foot stepping onto a cold ceramic tile floor in a quiet room, soft skin contact, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-04",
+    "for": "2026-12-06-tile-cold"
+  },
+  {
+    "name": "rug-unroll",
+    "file": "gen/rug-unroll.mp3",
+    "prompt": "a heavy wool rug being unrolled across a tiled floor, soft thump and fabric slide, quiet room, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-04",
+    "for": "2026-12-06-tile-cold"
+  },
+  {
+    "name": "blanket-spread",
+    "file": "gen/blanket-spread.mp3",
+    "prompt": "a thick soft blanket being shaken out and spread over a floor mattress, gentle fabric rustle, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-04",
+    "for": "2026-12-06-tile-cold"
+  },
+  {
+    "name": "wool-air-hush",
+    "file": "gen/wool-air-hush.mp3",
+    "prompt": "a very soft woolly fabric hush, gentle muffled air moving through thick wool fibres, calm and close, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-04",
+    "for": "2026-12-06-tile-cold"
   }
 ]
