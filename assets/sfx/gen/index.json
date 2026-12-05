@@ -526,5 +526,61 @@
     "seconds": 4,
     "made": "2026-12-04",
     "for": "2026-12-06-tile-cold"
+  },
+  {
+    "name": "gas-leak-hiss",
+    "file": "gen/gas-leak-hiss.mp3",
+    "prompt": "a faint steady hiss of gas leaking from a loose hose on a kitchen gas cylinder at night, quiet kitchen, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-05",
+    "for": "2026-12-07-gas-smell"
+  },
+  {
+    "name": "valve-turn-close",
+    "file": "gen/valve-turn-close.mp3",
+    "prompt": "turning a metal gas cylinder valve knob closed by hand, a few soft metallic squeaks and a final firm stop, close, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-05",
+    "for": "2026-12-07-gas-smell"
+  },
+  {
+    "name": "kitchen-night-quiet",
+    "file": "gen/kitchen-night-quiet.mp3",
+    "prompt": "a quiet home kitchen at night, a fridge humming softly, faint rain outside, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-05",
+    "for": "2026-12-07-gas-smell"
+  },
+  {
+    "name": "gas-plant-hum",
+    "file": "gen/gas-plant-hum.mp3",
+    "prompt": "an industrial gas filling plant at dusk, deep steady pipeline hum and soft hissing valves far away, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-05",
+    "for": "2026-12-07-gas-smell"
+  },
+  {
+    "name": "lightning-strike-close",
+    "file": "gen/lightning-strike-close.mp3",
+    "prompt": "a close lightning strike: one sharp electric crack followed by a deep rolling thunder rumble, heavy rain in the background, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-05",
+    "for": "2026-12-07-lightning-car"
+  },
+  {
+    "name": "car-window-up",
+    "file": "gen/car-window-up.mp3",
+    "prompt": "a car power window motor closing the side window from inside the car, soft electric whirr ending with a gentle rubber seal thump, rain outside, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-05",
+    "for": "2026-12-07-lightning-car"
+  },
+  {
+    "name": "distant-thunder-roll",
+    "file": "gen/distant-thunder-roll.mp3",
+    "prompt": "distant thunder rolling slowly across a wide open sky far away, soft and deep, no rain, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-05",
+    "for": "2026-12-07-lightning-car"
   }
 ]
