@@ -1,0 +1,203 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "تايرات السيارة ما تحميك من الصاعقة… لعد شنو يحميك؟",
+  "lines": [
+    {
+      "say": "تتصور تايرات السيارة هي اللي تحميك من الصاعقة؟ هذا غلط!",
+      "show": "تتصور {تايرات|bad} السيارة هي اللي تحميك من {الصاعقة؟|light} هذا {غلط!|bad}"
+    },
+    {
+      "say": "الصاعقة قطعت كيلومترات بالهوى… كم سانتيم مطاط راح يوقفها؟",
+      "show": "{الصاعقة|light} قطعت {كيلومترات|light} بالهوى… كم {سانتيم|bad} {مطاط|bad} راح يوقفها؟"
+    },
+    {
+      "say": "لعد شنو اللي يحميك؟ جسم السيارة الحديد.",
+      "show": "لعد شنو اللي يحميك؟ {جسم|good} السيارة {الحديد.|good}"
+    },
+    {
+      "say": "الكهرباء تمشي على الحديد من برا، وتنزل للأرض.",
+      "show": "{الكهرباء|light} تمشي على {الحديد|good} من برا، وتنزل {للأرض.|light}"
+    },
+    {
+      "say": "وانت بالداخل، ما توصلك.",
+      "show": "وانت {بالداخل،|good} ما {توصلك.|good}"
+    },
+    {
+      "say": "بس انتبه… الصاعقة تكدر تضرب أبعد من سطّعش كيلومتر عن العاصفة!",
+      "show": "بس انتبه… {الصاعقة|light} تكدر تضرب أبعد من {16|bad} {كيلومتر|bad} عن العاصفة!"
+    },
+    {
+      "say": "زين، شنسوي؟ إذا تسمع الرعد، ادخل لبناية أو سيارة سقفها حديد.",
+      "show": "زين، شنسوي؟ إذا تسمع {الرعد،|sound} ادخل {لبناية|good} أو {سيارة|good} {سقفها|good} {حديد.|good}"
+    },
+    {
+      "say": "وبالسيارة، سد الشبابيك ولا تلمس الحديد اللي بالداخل.",
+      "show": "وبالسيارة، {سد|good} {الشبابيك|good} ولا {تلمس|bad} {الحديد|bad} اللي بالداخل."
+    },
+    {
+      "say": "ولا توگف تحت شجرة وحدها، الصاعقة تضرب أعلى شي.",
+      "show": "ولا توكف تحت {شجرة|bad} {وحدها،|bad} الصاعقة تضرب {أعلى|light} {شي.|light}"
+    },
+    {
+      "say": "شارك الفيديو ويا واحد يسوق بالمطر، وتابعنا على كريتيفيا ساينس!",
+      "show": "شارك الفيديو ويا واحد {يسوق|water} {بالمطر،|water} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L9:end+1.8",
+  "coverAt": "L0:الصاعقة+0.3",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "lightning-strike-close",
+      "prompt": "a close lightning strike: one sharp electric crack followed by a deep rolling thunder rumble, heavy rain in the background, no music, no voices",
+      "seconds": 4
+    },
+    {
+      "name": "car-window-up",
+      "prompt": "a car power window motor closing the side window from inside the car, soft electric whirr ending with a gentle rubber seal thump, rain outside, no music, no voices",
+      "seconds": 2.5
+    },
+    {
+      "name": "distant-thunder-roll",
+      "prompt": "distant thunder rolling slowly across a wide open sky far away, soft and deep, no rain, no music, no voices",
+      "seconds": 5
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": 0,
+      "dur": 15.9,
+      "vol": 0.12,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/lightning-strike-close.mp3",
+      "at": "L0:الصاعقة-0.1",
+      "dur": 3.5,
+      "vol": 0.3,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/distant-thunder-roll.mp3",
+      "at": "L1:كيلومترات-0.2",
+      "dur": 3,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/wire-spark-buzz.mp3",
+      "at": "L3:الكهرباء-0.05",
+      "dur": 2.4,
+      "vol": 0.12,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/rain-car-roof-inside.mp3",
+      "at": "L4-0.2",
+      "dur": 3,
+      "vol": 0.13,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/distant-thunder-roll.mp3",
+      "at": "L5:العاصفة+0.5",
+      "dur": 3.5,
+      "vol": 0.14,
+      "fadeIn": 0.3,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L6",
+      "dur": 3.6,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L6:لبناية",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/car-window-up.mp3",
+      "at": "L7:الشبابيك-0.2",
+      "vol": 0.2
+    },
+    {
+      "file": "gen/rain-car-roof-inside.mp3",
+      "at": "L7",
+      "dur": 3.4,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/lightning-strike-close.mp3",
+      "at": "L8:أعلى-0.1",
+      "dur": 3,
+      "vol": 0.24,
+      "fadeOut": 1
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L9:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L9",
+      "dur": 4.5,
+      "vol": 0.11,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/distant-thunder-roll.mp3",
+      "at": "L6:الرعد+0.1",
+      "dur": 3,
+      "vol": 0.12,
+      "fadeIn": 0.2,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L8-0.1",
+      "dur": 4.2,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/rain-street-night.mp3",
+      "at": "L5",
+      "dur": 4.6,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/wire-spark-buzz.mp3",
+      "at": "L3:للأرض-0.2",
+      "dur": 1.2,
+      "vol": 0.14,
+      "fadeOut": 0.4
+    },
+    {
+      "file": "gen/distant-thunder-roll.mp3",
+      "at": "L2:جسم+0.4",
+      "dur": 2.5,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.8
+    }
+  ]
+}
