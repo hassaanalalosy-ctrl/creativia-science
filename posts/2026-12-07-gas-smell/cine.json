@@ -1,0 +1,192 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "ريحة الغاز اللي تعرفها… مو ريحته أصلاً!",
+  "lines": [
+    {
+      "say": "ريحة الغاز اللي بالبيت… مو ريحته أصلاً! شلون؟",
+      "show": "{ريحة|germ} الغاز اللي بالبيت… مو {ريحته|bad} {أصلاً!|bad} شون؟"
+    },
+    {
+      "say": "غاز القنينة بطبيعته ما إله ريحة ولا لون.",
+      "show": "غاز {القنينة|cool} بطبيعته ما إله {ريحة|light} ولا {لون.|light}"
+    },
+    {
+      "say": "لعد منين تجي هاي الريحة القوية؟",
+      "show": "لعد منين تجي هاي {الريحة|germ} {القوية؟|germ}"
+    },
+    {
+      "say": "يضيفون إله مادة اسمها ميركابتان، ريحتها مثل البيض الخايس.",
+      "show": "يضيفون إله مادة اسمها {ميركابتان،|germ} ريحتها مثل {البيض|gold} {الخايس.|gold}"
+    },
+    {
+      "say": "وأنفك يشمها حتى لو كميتها صغيرة جداً.",
+      "show": "{وأنفك|tissue} يشمها حتى لو كميتها {صغيرة|good} {جداً.|good}"
+    },
+    {
+      "say": "يعني الريحة إنذار… حاطينها حتى تنقذ حياتك!",
+      "show": "يعني الريحة {إنذار…|bad} حاطينها حتى {تنقذ|good} {حياتك!|good}"
+    },
+    {
+      "say": "والغاز أثقل من الهوى، ينزل ويتجمع قريب من الأرض.",
+      "show": "والغاز {أثقل|bad} من الهوى، ينزل ويتجمع {قريب|bad} من {الأرض.|bad}"
+    },
+    {
+      "say": "زين، شنسوي إذا شميت ريحة غاز؟",
+      "show": "زين، شنسوي إذا شميت {ريحة|germ} {غاز؟|germ}"
+    },
+    {
+      "say": "لا تشعل نار، ولا تطفي أو تشغل أي كهرباء.",
+      "show": "لا تشعل {نار،|bad} ولا تطفي أو تشغل أي {كهرباء.|bad}"
+    },
+    {
+      "say": "سد صمام القنينة، وافتح الأبواب والشبابيك.",
+      "show": "{سد|good} {صمام|good} القنينة، وافتح {الأبواب|cool} {والشبابيك.|cool}"
+    },
+    {
+      "say": "وإذا بقت الريحة، اطلعوا برا واتصلوا بالدفاع المدني.",
+      "show": "وإذا بقت الريحة، {اطلعوا|good} {برا|good} واتصلوا {بالدفاع|bad} {المدني.|bad}"
+    },
+    {
+      "say": "شارك الفيديو ويا أهلك، وتابعنا على كريتيفيا ساينس!",
+      "show": "شارك الفيديو ويا {أهلك،|heat} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L11:end+1.8",
+  "coverAt": "L0:ريحته+0.4",
+  "music": {
+    "file": "nastelbom-ambient-ambient-music-623746.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "gas-leak-hiss",
+      "prompt": "a faint steady hiss of gas leaking from a loose hose on a kitchen gas cylinder at night, quiet kitchen, no music, no voices",
+      "seconds": 5
+    },
+    {
+      "name": "valve-turn-close",
+      "prompt": "turning a metal gas cylinder valve knob closed by hand, a few soft metallic squeaks and a final firm stop, close, no music, no voices",
+      "seconds": 2
+    },
+    {
+      "name": "kitchen-night-quiet",
+      "prompt": "a quiet home kitchen at night, a fridge humming softly, faint rain outside, no music, no voices",
+      "seconds": 6
+    },
+    {
+      "name": "gas-plant-hum",
+      "prompt": "an industrial gas filling plant at dusk, deep steady pipeline hum and soft hissing valves far away, no music, no voices",
+      "seconds": 5
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/kitchen-night-quiet.mp3",
+      "at": 0,
+      "dur": 3.5,
+      "vol": 0.12,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/gas-leak-hiss.mp3",
+      "at": 0.2,
+      "dur": 7,
+      "vol": 0.12,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/gas-plant-hum.mp3",
+      "at": "L3-0.2",
+      "dur": 4,
+      "vol": 0.13,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/water-drop-slow.mp3",
+      "at": "L3:ميركابتان-0.1",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/cold-nose-inhale.mp3",
+      "at": "L4-0.1",
+      "dur": 2.4,
+      "vol": 0.16,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/gas-leak-hiss.mp3",
+      "at": "L6-0.1",
+      "dur": 3.4,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:نار",
+      "vol": 0.12
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:كهرباء",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/valve-turn-close.mp3",
+      "at": "L9:صمام-0.2",
+      "vol": 0.22
+    },
+    {
+      "file": "gen/window-open-wind.mp3",
+      "at": "L9:وافتح-0.1",
+      "dur": 2.8,
+      "vol": 0.14,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/door-open-night.mp3",
+      "at": "L10:اطلعوا-0.1",
+      "dur": 3,
+      "vol": 0.13,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L11:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/kitchen-night-quiet.mp3",
+      "at": "L11",
+      "dur": 4.5,
+      "vol": 0.11,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/kitchen-night-quiet.mp3",
+      "at": "L2-0.1",
+      "dur": 3,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/static-zap.mp3",
+      "at": "L4:صغيرة-0.05",
+      "vol": 0.14
+    },
+    {
+      "file": "gen/kitchen-night-quiet.mp3",
+      "at": "L7-0.1",
+      "dur": 3,
+      "vol": 0.11,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    }
+  ]
+}
