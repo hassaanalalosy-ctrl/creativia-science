@@ -309,7 +309,7 @@
     const k0 = { x: 760, y: 1380, z: 0.95 }, c = camera([k0, { t: Math.max(0.8, tc), x: 800, y: 1450, z: 1.1 }, { t: Math.max(tc + 0.6, td + 0.2), x: 820, y: 1600, z: 1.45 }, { t: td + 2.2, x: 830, y: 1610, z: 1.5 }], lt);
     const DO = { sunA: 0.27, heat: 0.45, rays: 1 }; desert(c, k0, lt, DO);
     withCam(c, () => { prints(-500, 2600, FLOOR - 40, 80, 'camel', 0.9); prints(-500, 780, FLOOR + 120, 64, 'man', 0.9, 480); bottleOnSand(840, FLOOR + 140, 1.0); camel(1150 - lt * 25, FLOOR - 40, 0.5, lt, { walk: 1 }); });
-    withCam(camD(c, k0, 0.4), () => { vulture(600 + Math.cos(lt * 0.6) * 120, 1020 + Math.sin(lt * 0.6) * 30, 0.9, lt); vulture(820 + Math.cos(lt * 0.5 + 2) * 140, 950 + Math.sin(lt * 0.5 + 2) * 30, 0.7, lt + 1); });
+    vulture(380 + Math.cos(lt * 0.6) * 120, 660 + Math.sin(lt * 0.6) * 24, 0.8, lt); vulture(700 + Math.cos(lt * 0.5 + 2) * 110, 610 + Math.sin(lt * 0.5 + 2) * 22, 0.6, lt + 1); // screen space, always below the captions
     sandDust(lt, 1, 12); DO.fgDraw && DO.fgDraw(); film(lt, true); scrim(0.7);
     return '';
   }
