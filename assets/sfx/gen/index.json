@@ -582,5 +582,69 @@
     "seconds": 5,
     "made": "2026-12-05",
     "for": "2026-12-07-lightning-car"
+  },
+  {
+    "name": "rooftop-winter-night",
+    "file": "gen/rooftop-winter-night.mp3",
+    "prompt": "a freezing still winter night on a city rooftop, a faint icy breeze, a distant dog far away, very quiet, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-06",
+    "for": "2026-12-08-pipe-burst"
+  },
+  {
+    "name": "pipe-pressure-creak",
+    "file": "gen/pipe-pressure-creak.mp3",
+    "prompt": "a metal water pipe straining under rising pressure, slow low metallic creaks and groans, close, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-06",
+    "for": "2026-12-08-pipe-burst"
+  },
+  {
+    "name": "pipe-crack-spray",
+    "file": "gen/pipe-crack-spray.mp3",
+    "prompt": "a frozen metal water pipe splitting open with one sharp crack, then water spraying out under pressure, close, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-06",
+    "for": "2026-12-08-pipe-burst"
+  },
+  {
+    "name": "tap-drip-bucket",
+    "file": "gen/tap-drip-bucket.mp3",
+    "prompt": "an outdoor tap dripping slowly into a metal bucket on a cold night, clear single drips, quiet, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-06",
+    "for": "2026-12-08-pipe-burst"
+  },
+  {
+    "name": "hair-dryer-warm",
+    "file": "gen/hair-dryer-warm.mp3",
+    "prompt": "a hand-held hair dryer switching on and blowing warm air steadily, outdoors, soft and not too loud, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-06",
+    "for": "2026-12-08-pipe-burst"
+  },
+  {
+    "name": "teeth-chatter-cold",
+    "file": "gen/teeth-chatter-cold.mp3",
+    "prompt": "a person shivering in the cold at night, soft teeth chattering and a shaky breath, close, quiet street, no music, no words",
+    "seconds": 3,
+    "made": "2026-12-06",
+    "for": "2026-12-08-shiver-heat"
+  },
+  {
+    "name": "muscle-tremor-warm",
+    "file": "gen/muscle-tremor-warm.mp3",
+    "prompt": "a fast soft rhythmic organic trembling hum with a gentle warm crackle, like muscles shivering and making heat, macro, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-06",
+    "for": "2026-12-08-shiver-heat"
+  },
+  {
+    "name": "baby-room-night",
+    "file": "gen/baby-room-night.mp3",
+    "prompt": "a quiet baby bedroom at night, a cold draft through a window, soft fabric rustle, very quiet, no crying, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-06",
+    "for": "2026-12-08-shiver-heat"
   }
 ]
