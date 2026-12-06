@@ -1,0 +1,201 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "أنبوب المي بالبرد ينفجر… بس مو من مكان الثلج!",
+  "lines": [
+    {
+      "say": "أنبوب المي بالبرد ممكن ينفجر… بس مو من مكان الثلج! شلون؟",
+      "show": "{أنبوب|water} المي بالبرد ممكن {ينفجر…|bad} بس مو من مكان {الثلج!|cool} شون؟"
+    },
+    {
+      "say": "الليلة تِبدي أول موجة برد قطبية، وبعض المدن تنزل تحت الصفر.",
+      "show": "الليلة تبدي أول {موجة|cool} برد {قطبية،|cool} وبعض المدن تنزل تحت {الصفر.|cool}"
+    },
+    {
+      "say": "والمي من ينجمد، يكبر حجمه حوالي تسعة بالمية.",
+      "show": "والمي من {ينجمد،|cool} يكبر حجمه حوالي {9%|cool}"
+    },
+    {
+      "say": "الثلج يتكون أول شي بمكان واحد، ويسد الأنبوب مثل سدادة.",
+      "show": "الثلج يتكون أول شي بمكان واحد، ويسد الأنبوب مثل {سدادة.|cool}"
+    },
+    {
+      "say": "والمي المحبوس بين الثلج والحنفية المسدودة… ما عنده وين يروح.",
+      "show": "والمي {المحبوس|water} بين الثلج والحنفية المسدودة… ما عنده {وين|bad} {يروح.|bad}"
+    },
+    {
+      "say": "الضغط يصعد ويصعد… وينفجر الأنبوب هناك، مو بمكان الثلج!",
+      "show": "{الضغط|bad} يصعد ويصعد… {وينفجر|bad} الأنبوب هناك، مو بمكان الثلج!"
+    },
+    {
+      "say": "زين، شنسوي بالليالي الباردة؟",
+      "show": "زين، شنسوي بالليالي {الباردة؟|cool}"
+    },
+    {
+      "say": "خلي الحنفية تقطر شوية، حتى يتحرك المي وما يصعد الضغط.",
+      "show": "خلي الحنفية {تقطر|water} {شوية،|water} حتى يتحرك المي وما يصعد {الضغط.|good}"
+    },
+    {
+      "say": "لف أنابيب السطح بعازل… أو حتى بورق جرايد.",
+      "show": "{لف|good} {أنابيب|good} السطح بعازل… أو حتى بورق جرايد."
+    },
+    {
+      "say": "وإذا انجمد، لا تذوّبه بالنار! استعمل السِشوار، أو منشفة مبلولة بمي حار.",
+      "show": "وإذا انجمد، لا تذوبه {بالنار!|bad} استعمل {السشوار،|heat} أو منشفة مبلولة بمي {حار.|heat}"
+    },
+    {
+      "say": "احفظ الفيديو وشاركه ويا جيرانك، وتابعنا على كريتيفيا ساينس!",
+      "show": "احفظ الفيديو وشاركه ويا {جيرانك،|heat} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L0:ينفجر+0.5",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "rooftop-winter-night",
+      "prompt": "a freezing still winter night on a city rooftop, a faint icy breeze, a distant dog far away, very quiet, no music, no voices",
+      "seconds": 8
+    },
+    {
+      "name": "pipe-pressure-creak",
+      "prompt": "a metal water pipe straining under rising pressure, slow low metallic creaks and groans, close, no music, no voices",
+      "seconds": 4
+    },
+    {
+      "name": "pipe-crack-spray",
+      "prompt": "a frozen metal water pipe splitting open with one sharp crack, then water spraying out under pressure, close, no music, no voices",
+      "seconds": 4
+    },
+    {
+      "name": "tap-drip-bucket",
+      "prompt": "an outdoor tap dripping slowly into a metal bucket on a cold night, clear single drips, quiet, no music, no voices",
+      "seconds": 5
+    },
+    {
+      "name": "hair-dryer-warm",
+      "prompt": "a hand-held hair dryer switching on and blowing warm air steadily, outdoors, soft and not too loud, no music, no voices",
+      "seconds": 4
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/rooftop-winter-night.mp3",
+      "at": 0,
+      "dur": 4,
+      "vol": 0.13,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/pipe-crack-spray.mp3",
+      "at": "L0:ينفجر-0.05",
+      "dur": 2.4,
+      "vol": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/rooftop-winter-night.mp3",
+      "at": "L1-0.1",
+      "dur": 4.2,
+      "vol": 0.13,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/ice-crystals-forming.mp3",
+      "at": "L2:ينجمد-0.1",
+      "vol": 0.18
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L2:9%",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/ice-crystals-forming.mp3",
+      "at": "L3:سدادة-0.6",
+      "vol": 0.16
+    },
+    {
+      "file": "gen/pipe-pressure-creak.mp3",
+      "at": "L4:وين-0.3",
+      "dur": 3.6,
+      "vol": 0.16,
+      "fadeIn": 0.3,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/pipe-crack-spray.mp3",
+      "at": "L5:وينفجر-0.05",
+      "dur": 3,
+      "vol": 0.22,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/rooftop-winter-night.mp3",
+      "at": "L6-0.1",
+      "dur": 3,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/tap-drip-bucket.mp3",
+      "at": "L7:تقطر-0.2",
+      "dur": 3.6,
+      "vol": 0.16,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/rooftop-winter-night.mp3",
+      "at": "L8-0.1",
+      "dur": 4,
+      "vol": 0.11,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L9:بالنار",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/hair-dryer-warm.mp3",
+      "at": "L9:السشوار-0.15",
+      "dur": 3,
+      "vol": 0.13,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/rooftop-winter-night.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.1,
+      "fadeIn": 0.4,
+      "fadeOut": 1
+    },
+    {
+      "file": "gen/wool-air-hush.mp3",
+      "at": "L8:لف-0.1",
+      "dur": 2.5,
+      "vol": 0.14,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/gas-leak-hiss.mp3",
+      "at": "L9:بالنار-0.2",
+      "dur": 1.3,
+      "vol": 0.12,
+      "fadeOut": 0.3
+    }
+  ]
+}
