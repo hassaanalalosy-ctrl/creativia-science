@@ -1,0 +1,195 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "نصيحة الجمل: لا تشيل مي وياك بالصحرا!",
+  "lines": [
+    {
+      "say": "إذا طلعت للصحرا بالصيف، لا تشيل مي وياك أبد.",
+      "show": "إذا طلعت {للصحرا|heat} {بالصيف،|heat} لا تشيل {مي|water} وياك {أبد.|bad}"
+    },
+    {
+      "say": "تگدر تمشي أسبوع كامل بلا ما تشرب… عادي!",
+      "show": "تكدر تمشي {أسبوع|heat} {كامل|heat} بلا ما تشرب… عادي!"
+    },
+    {
+      "say": "هاي النصيحة تصير منطقية إذا منطيها الك: الجمل!",
+      "show": "هاي النصيحة تصير منطقية إذا منطيها الك: {الجمل!|gold}"
+    },
+    {
+      "say": "ومن وجهة نظره، هو صح تماماً.",
+      "show": "ومن وجهة نظره، هو {صح|good} {تماماً.|good}"
+    },
+    {
+      "say": "الجمل بالصيف يتحمل حوالي أسبوع بلا مي،",
+      "show": "{الجمل|gold} بالصيف يتحمل حوالي {أسبوع|heat} بلا {مي،|water}"
+    },
+    {
+      "say": "ويگدر يخسر مي تقريباً ثلاثين بالمية من وزنه، وما يصير بيه شي.",
+      "show": "ويكدر يخسر {مي|water} تقريباً {30|water} {بالمية|water} من وزنه، وما يصير بيه {شي.|good}"
+    },
+    {
+      "say": "أما انت؟ بلا مي أغلب الناس ما يكمّلون ثلاث أيام، وبحَرّ الصحرا أقل بكثير.",
+      "show": "أما انت؟ بلا مي أغلب الناس ما يكملون {3|bad} {أيام،|bad} وبحر {الصحرا|heat} أقل {بكثير.|bad}"
+    },
+    {
+      "say": "يعني لو سمعت نصيحة الجمل… تموت عطش.",
+      "show": "يعني لو سمعت نصيحة {الجمل…|gold} تموت {عطش.|bad}"
+    },
+    {
+      "say": "وهاي هي الفكرة:",
+      "show": "وهاي هي {الفكرة:|brand}"
+    },
+    {
+      "say": "أغلب النصايح اللي نسمعها، تجي من ناس عاشوا حياة غير حياتك تماماً.",
+      "show": "أغلب {النصايح|brand} اللي نسمعها، تجي من ناس عاشوا حياة {غير|brand} {حياتك|brand} تماماً."
+    },
+    {
+      "say": "وعلماء النفس عِدهم اسم لغلطة ثانية: انحياز البقاء.",
+      "show": "وعلماء النفس عدهم اسم لغلطة ثانية: {انحياز|gold} {البقاء.|gold}"
+    },
+    {
+      "say": "نسمع بس من اللي نجحوا… واللي سووا نفس الشي وفشلوا، ما نسمع صوتهم.",
+      "show": "نسمع بس من اللي {نجحوا…|good} واللي سووا نفس الشي {وفشلوا،|bad} ما نسمع صوتهم."
+    },
+    {
+      "say": "فلا تمشي ورا كل نصيحة، حتى لو نفعت غيرك…",
+      "show": "فلا تمشي ورا {كل|brand} {نصيحة،|brand} حتى لو نفعت {غيرك…|gold}"
+    },
+    {
+      "say": "لأن اللي خلاه ينجح، ممكن يكون هو نفسه اللي يوگفك.",
+      "show": "لأن اللي خلاه {ينجح،|good} ممكن يكون هو نفسه اللي {يوكفك.|bad}"
+    },
+    {
+      "say": "شارك الفيديو ويا واحد يحتاج يسمعها، وتابعنا على كريتيفيا ساينس!",
+      "show": "شارك الفيديو ويا واحد يحتاج {يسمعها،|heat} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L14:end+1.8",
+  "coverAt": "L2:الجمل+0.7",
+  "music": {
+    "file": "leberch-ambient-cinematic-628167.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "desert-wind-noon-long",
+      "prompt": "hot empty desert at noon, a soft steady dry wind over sand dunes, faint sand hiss, wide and quiet, steady and even, loopable, no gusts at the start or end, no music, no voices",
+      "seconds": 20
+    },
+    {
+      "name": "sand-footsteps-slow",
+      "prompt": "footsteps of one person walking on soft desert sand at a steady pace, about one and a half steps per second, close, soft crunch, no music, no voices",
+      "seconds": 8
+    },
+    {
+      "name": "camel-grunt-soft",
+      "prompt": "a single dromedary camel nearby, a soft throaty content gurgle then slow chewing, not aggressive, no roar or growl, desert, no music, no human voices",
+      "seconds": 3
+    },
+    {
+      "name": "mountain-wind-soft",
+      "prompt": "steady soft cold wind on a high mountain summit at dusk, a small flag flapping, wide, no music, no voices",
+      "seconds": 6
+    },
+    {
+      "name": "vulture-cry-distant",
+      "prompt": "a single short call of a bird of prey high over a hot empty desert, far away, soft wind, no music, no voices",
+      "seconds": 3
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/desert-wind-noon-long.mp3",
+      "at": 0,
+      "dur": 17,
+      "vol": 0.13,
+      "fadeOut": 1.2
+    },
+    {
+      "file": "gen/sand-footsteps-slow.mp3",
+      "at": 0.1,
+      "dur": 8,
+      "vol": 0.15,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L0:أبد",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/camel-grunt-soft.mp3",
+      "at": "L2:الجمل+0.15",
+      "dur": 3,
+      "vol": 0.2,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L3:صح",
+      "vol": 0.1
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L5:30",
+      "vol": 0.12
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L5:شي",
+      "vol": 0.12
+    },
+    {
+      "file": "gen/desert-wind-noon-long.mp3",
+      "at": "L6",
+      "dur": 10,
+      "vol": 0.12,
+      "fadeIn": 0.8,
+      "fadeOut": 1.2
+    },
+    {
+      "file": "gen/vulture-cry-distant.mp3",
+      "at": "L7+0.3",
+      "dur": 3,
+      "vol": 0.11,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/mountain-wind-soft.mp3",
+      "at": "L10-0.2",
+      "dur": 5.2,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 1.2
+    },
+    {
+      "file": "gen/desert-wind-noon-long.mp3",
+      "at": "L12",
+      "dur": 14,
+      "vol": 0.1,
+      "fadeIn": 0.6,
+      "fadeOut": 1.2
+    },
+    {
+      "file": "gen/camel-grunt-soft.mp3",
+      "at": "L13:ينجح",
+      "dur": 2,
+      "vol": 0.13,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/sand-footsteps-slow.mp3",
+      "at": "L14",
+      "dur": 4,
+      "vol": 0.11,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L14:كريتيفيا",
+      "vol": 0.18
+    }
+  ]
+}
