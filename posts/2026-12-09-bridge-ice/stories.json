@@ -1,0 +1,18 @@
+{
+ "mode": "dark",
+ "category": "فيزياء",
+ "alert": {
+  "title": "الجسر يتجمد قبل الشارع… لماذا؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "dna",
+  "icon2": "microscope",
+  "title": "رقبة الزرافة فيها 7 فقرات فقط!",
+  "lines": 1,
+  "body": "العدد نفسه في رقبة الإنسان. الفرق في الطول: قد تبلغ الفقرة الواحدة عند الزرافة نحو 25 سم.",
+  "credit": "المصدر: National Geographic · Cleveland Zoological Society"
+ }
+}
