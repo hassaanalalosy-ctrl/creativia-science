@@ -710,5 +710,29 @@
     "seconds": 6,
     "made": "2026-12-07",
     "for": "2026-12-10-frost-plants"
+  },
+  {
+    "name": "bridge-dawn-wind",
+    "file": "gen/bridge-dawn-wind.mp3",
+    "prompt": "a cold still dawn on a long concrete bridge over a calm river, a soft icy breeze, faint distant traffic, very quiet, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-07",
+    "for": "2026-12-09-bridge-ice"
+  },
+  {
+    "name": "tyre-slide-ice",
+    "file": "gen/tyre-slide-ice.mp3",
+    "prompt": "a car braking gently on an icy road, tyres sliding with a soft scraping hiss on ice, slow, close, no crash, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-07",
+    "for": "2026-12-09-bridge-ice"
+  },
+  {
+    "name": "dawn-birds-city",
+    "file": "gen/dawn-birds-city.mp3",
+    "prompt": "early winter morning sunrise by a river in a city, a few soft birds, a calm cold breeze, very quiet, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-07",
+    "for": "2026-12-09-bridge-ice"
   }
 ]
