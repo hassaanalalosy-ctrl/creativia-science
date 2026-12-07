@@ -686,5 +686,29 @@
     "seconds": 3,
     "made": "2026-12-06",
     "for": "2026-12-09-camel-advice"
+  },
+  {
+    "name": "field-sprinkler-night",
+    "file": "gen/field-sprinkler-night.mp3",
+    "prompt": "an impact sprinkler ticking and spraying water over a cold farm field at night, soft water patter on leaves, distant crickets, quiet, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-07",
+    "for": "2026-12-10-frost-plants"
+  },
+  {
+    "name": "hose-water-soil",
+    "file": "gen/hose-water-soil.mp3",
+    "prompt": "a garden hose running water gently onto dry soil in a home courtyard, soft trickle and soaking, close, quiet, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-07",
+    "for": "2026-12-10-frost-plants"
+  },
+  {
+    "name": "garden-dawn-birds",
+    "file": "gen/garden-dawn-birds.mp3",
+    "prompt": "early cold winter morning in a home garden courtyard at sunrise, a few soft birds, a calm breeze, very quiet, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-07",
+    "for": "2026-12-10-frost-plants"
   }
 ]
