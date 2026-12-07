@@ -702,5 +702,19 @@
   "title": "يرشون مي على الزرع حتى ما يتجمد!",
   "slot": true,
   "done": true
+ },
+ {
+  "date": "2026-12-09",
+  "time": "21:00",
+  "id": "2026-12-09-bridge-ice",
+  "reel": true,
+  "media": [
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/3d716b56f0b0f7dcdc27e8560a7562f6791dfc09/posts/2026-12-09-bridge-ice/reel.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/3d716b56f0b0f7dcdc27e8560a7562f6791dfc09/posts/2026-12-09-bridge-ice/reel-cover.jpg",
+  "text": "الجسر يتجمد قبل الشارع… ليش؟",
+  "title": "الجسر يتجمد قبل الشارع… ليش؟",
+  "slot": true,
+  "done": true
  }
 ]
