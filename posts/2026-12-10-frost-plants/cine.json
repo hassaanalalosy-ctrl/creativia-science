@@ -1,0 +1,216 @@
+{
+  "engine": 5,
+  "voice": true,
+  "voiceId": "sF6WikvVDXayF64N9CRT",
+  "title": "يرشون مي على الزرع حتى ما يتجمد!",
+  "lines": [
+    {
+      "say": "بليلة الصقيع، الفلاح يرش مي على زرعه… حتى ما يتجمد! شلون؟",
+      "show": "بليلة {الصقيع،|cool} الفلاح يرش {مي|water} على زرعه… حتى ما {يتجمد!|cool} شلون؟"
+    },
+    {
+      "say": "هاي الأيام موجة برد قطبية، والأنواء الجوية حذرت من الصقيع على الزرع.",
+      "show": "هاي الأيام موجة {برد|cool} {قطبية،|cool} والأنواء الجوية حذرت من {الصقيع|cool} على الزرع."
+    },
+    {
+      "say": "الصقيع يجي بالليل الصافي اللي ما بيه هوى… والأرض تطلع حرارتها للسما.",
+      "show": "الصقيع يجي بالليل {الصافي|light} اللي ما بيه هوى… والأرض تطلع {حرارتها|heat} للسما."
+    },
+    {
+      "say": "زين، شلون المي يحمي؟ من يتجمد المي، يطلع حرارة!",
+      "show": "زين، شلون المي يحمي؟ من {يتجمد|cool} المي، يطلع {حرارة!|heat}"
+    },
+    {
+      "say": "والثلج يبقى حوالي الصفر… ويحمي الورقة اللي بداخله.",
+      "show": "والثلج يبقى حوالي {الصفر…|cool} ويحمي {الورقة|good} اللي بداخله."
+    },
+    {
+      "say": "بس الرش لازم ما يوقف… لحد ما يذوب الثلج بروحه.",
+      "show": "بس الرش لازم ما {يوقف…|bad} لحد ما {يذوب|cool} الثلج بروحه."
+    },
+    {
+      "say": "وانت بالبيت؟ اسقي التربة قبل البرد بيوم…",
+      "show": "وانت بالبيت؟ اسقي {التربة|water} قبل البرد {بيوم…|water}"
+    },
+    {
+      "say": "لأن التربة الرطبة تحفظ الحرارة، وتطلعها بالليل.",
+      "show": "لأن التربة {الرطبة|water} تحفظ {الحرارة،|heat} وتطلعها بالليل."
+    },
+    {
+      "say": "وبالليل غطي الزرع بقماش أو شرشف، مو نايلون، ونزله للأرض.",
+      "show": "وبالليل غطي الزرع {بقماش|good} أو {شرشف،|good} مو {نايلون،|bad} ونزله للأرض."
+    },
+    {
+      "say": "والصبح شيل الغطا، حتى الشمس تدفي التربة من جديد.",
+      "show": "والصبح شيل {الغطاء،|good} حتى {الشمس|light} تدفي التربة من جديد."
+    },
+    {
+      "say": "شارك الفيديو ويا كل واحد عنده زرع، وتابعنا على كريتيفيا ساينس!",
+      "show": "شارك الفيديو ويا كل واحد عنده {زرع،|good} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+    }
+  ],
+  "duration": "L10:end+1.8",
+  "coverAt": "L3:حرارة+0.6",
+  "music": {
+    "file": "nastelbom-ambient-ambient-music-623746.mp3",
+    "volume": 0.1
+  },
+  "sfxGen": [
+    {
+      "name": "field-sprinkler-night",
+      "prompt": "an impact sprinkler ticking and spraying water over a cold farm field at night, soft water patter on leaves, distant crickets, quiet, no music, no voices",
+      "seconds": 8
+    },
+    {
+      "name": "hose-water-soil",
+      "prompt": "a garden hose running water gently onto dry soil in a home courtyard, soft trickle and soaking, close, quiet, no music, no voices",
+      "seconds": 5
+    },
+    {
+      "name": "garden-dawn-birds",
+      "prompt": "early cold winter morning in a home garden courtyard at sunrise, a few soft birds, a calm breeze, very quiet, no music, no voices",
+      "seconds": 6
+    }
+  ],
+  "sfx": [
+    {
+      "file": "gen/night-field-crickets.mp3",
+      "at": 0,
+      "dur": 4.5,
+      "vol": 0.12,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/field-sprinkler-night.mp3",
+      "at": 0.1,
+      "dur": 4.2,
+      "vol": 0.16,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/ice-crystals-forming.mp3",
+      "at": "L0:يتجمد-0.1",
+      "dur": 2.0,
+      "vol": 0.16,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/mountain-wind-soft.mp3",
+      "at": "L1-0.1",
+      "dur": 4.0,
+      "vol": 0.12,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L1:الأنواء",
+      "vol": 0.1
+    },
+    {
+      "file": "gen/rooftop-winter-night.mp3",
+      "at": "L2-0.1",
+      "dur": 4.2,
+      "vol": 0.13,
+      "fadeIn": 0.3,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "gen/water-drop-slow.mp3",
+      "at": "L3-0.1",
+      "dur": 2.0,
+      "vol": 0.16,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "gen/ice-crystals-forming.mp3",
+      "at": "L3:يتجمد-0.1",
+      "dur": 2.2,
+      "vol": 0.18,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/heater-flame-room.mp3",
+      "at": "L3:حرارة-0.2",
+      "dur": 1.8,
+      "vol": 0.1,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/cold-wind-chamber.mp3",
+      "at": "L4-0.1",
+      "dur": 3.4,
+      "vol": 0.12,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/field-sprinkler-night.mp3",
+      "at": "L5-0.1",
+      "dur": 1.6,
+      "vol": 0.14,
+      "fadeOut": 0.15
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L5:يوقف",
+      "vol": 0.1
+    },
+    {
+      "file": "gen/night-field-crickets.mp3",
+      "at": "L5:يوقف",
+      "dur": 2.8,
+      "vol": 0.1,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/hose-water-soil.mp3",
+      "at": "L6-0.1",
+      "dur": 3.6,
+      "vol": 0.16,
+      "fadeIn": 0.2,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/rooftop-winter-night.mp3",
+      "at": "L7:بالليل-0.2",
+      "dur": 2.5,
+      "vol": 0.1,
+      "fadeIn": 0.3,
+      "fadeOut": 0.6
+    },
+    {
+      "file": "gen/blanket-spread.mp3",
+      "at": "L8:بقماش-0.2",
+      "vol": 0.16
+    },
+    {
+      "file": "47313572-ui-pop-sound-316482.mp3",
+      "at": "L8:نايلون",
+      "vol": 0.1
+    },
+    {
+      "file": "gen/garden-dawn-birds.mp3",
+      "at": "L9-0.1",
+      "dur": 4.5,
+      "vol": 0.13,
+      "fadeIn": 0.4,
+      "fadeOut": 0.8
+    },
+    {
+      "file": "universfield-soft-bell-ding-485895.mp3",
+      "at": "L10:كريتيفيا",
+      "vol": 0.18
+    },
+    {
+      "file": "gen/night-field-crickets.mp3",
+      "at": "L10",
+      "dur": 4.5,
+      "vol": 0.09,
+      "fadeIn": 0.4,
+      "fadeOut": 1.0
+    }
+  ]
+}
