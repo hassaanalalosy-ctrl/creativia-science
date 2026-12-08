@@ -103,7 +103,7 @@
     withCam(camD(c, k0, 0.25), () => ctx.drawImage(SKY, -1100, -200));
     withCam(camD(c, k0, 0.6), () => { ctx.drawImage(SLOPE, -1200, 1100); ctx.fillStyle = '#7A86AE'; ctx.fillRect(-1400, 2196, 3800, 2400); add(() => { for (const [x, y] of [[-300, 2050], [200, 2060], [700, 2030]]) glow(x, y, 80, 'rgba(255,200,130,A)', 0.5); });
       // cars climbing the road (two pairs of headlights)
-      if (o.cars) for (let k = 0; k < 3; k++) { const u = ((lt * 0.05 + k * 0.33) % 1), x = lerp(-1150, 2200, u), y = lerp(2090, 1440, Math.pow(u, 0.8)); add(() => { glow(x, y, 50, 'rgba(255,230,170,A)', 0.8); glow(x + 30, y - 4, 40, 'rgba(255,230,170,A)', 0.6); }); } });
+      if (o.cars) for (let k = 0; k < 3; k++) { const u = (((lt * 0.05 + k * 0.33) % 1) + 1) % 1, x = lerp(-1150, 2200, u), y = lerp(2090, 1440, Math.pow(u, 0.8)); add(() => { glow(x, y, 50, 'rgba(255,230,170,A)', 0.8); glow(x + 30, y - 4, 40, 'rgba(255,230,170,A)', 0.6); }); } });
     if (o.draw) withCam(c, o.draw);
   }
 
@@ -216,7 +216,7 @@
         const w0 = 20, w = lerp(w0, 7, qn); ctx.strokeStyle = '#C02A3A'; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
         for (let s = 0; s < 3; s++) { ctx.lineWidth = s === 0 ? w0 : lerp(w0, w, (s) / 2); ctx.beginPath(); ctx.moveTo(p[s][0], p[s][1]); ctx.lineTo(p[s + 1][0], p[s + 1][1]); ctx.stroke(); }
         // warm blood cells travel up; slower and fewer after the narrowing
-        const speed = lerp(0.8, 0.25, qn); for (let k = 0; k < 4; k++) { const u = ((lt * speed + k / 4 + i * 0.13) % 1); if (qd > 0 && u > 0.55 && k % 2) continue; const seg = Math.min(2, Math.floor(u * 3)), uu = u * 3 - seg; const x = lerp(p[seg][0], p[seg + 1][0], uu), y = lerp(p[seg][1], p[seg + 1][1], uu); add(() => glow(x, y, 26, 'rgba(255,162,67,A)', 0.9 * (1 - 0.6 * qd * (u > 0.55)))); }
+        const speed = lerp(0.8, 0.25, qn); for (let k = 0; k < 4; k++) { const u = (((lt * speed + k / 4 + i * 0.13) % 1) + 1) % 1; if (qd > 0 && u > 0.55 && k % 2) continue; const seg = Math.min(2, Math.floor(u * 3)), uu = u * 3 - seg; const x = lerp(p[seg][0], p[seg + 1][0], uu), y = lerp(p[seg][1], p[seg + 1][1], uu); add(() => glow(x, y, 26, 'rgba(255,162,67,A)', 0.9 * (1 - 0.6 * qd * (u > 0.55)))); }
       });
       // cold at the tips
       add(() => tipsOf(540, 1250, 1.5).forEach(([x, y]) => glow(x, y, 90, 'rgba(127,224,255,A)', 0.5 * qn)));
