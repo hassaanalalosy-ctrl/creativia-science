@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-15-body-myths",
+ "topic": "Myth vs fact: three body myths. (1) We use only 10% of our brain: myth, the whole brain is active every day and even in sleep; it is about 2% of body weight and uses about 20% of its energy (MIT McGovern Institute; Scientific American). (2) Knuckle cracking causes arthritis: studies found no link, the pop comes from gas bubbles in the joint fluid; Donald Unger cracked only his left hand's knuckles for about 50 years and neither hand got arthritis (Harvard Health; Popular Science). (3) Sugar makes children hyperactive: a 1995 JAMA meta-analysis of 16 reports found no effect on behaviour; in a 1994 study mothers told their sons had sugar (it was a sweetener) rated them more hyperactive (PubMed/JAMA; Live Science).",
+ "category": "جسم الإنسان",
+ "mode": "light",
+ "sources": [
+  "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+  "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+  "https://www.health.harvard.edu/pain/does-knuckle-cracking-cause-arthritis",
+  "https://www.popsci.com/knuckle-cracking-health-myths/",
+  "https://pubmed.ncbi.nlm.nih.gov/7474248/",
+  "https://www.livescience.com/55754-does-sugar-make-kids-hyper.html"
+ ],
+ "slides": [
+  {"type": "cover", "badge": "خرافة أم حقيقة؟", "title": "3 خرافات عن جسمك يصدقها الجميع", "note": "هل تصدق؟", "pose": "jump",
+   "chips": [{"icon": "brain", "label": "جسم الإنسان"}, {"icon": "spark", "label": "خرافات"}]},
+  {"type": "text", "tag": "الخرافة 1", "tagIcon": "brain", "title": "نستخدم 10% فقط من دماغنا", "points": [
+    "خرافة: نستخدم الدماغ كله كل يوم",
+    "ويبقى نشيطاً حتى أثناء النوم",
+    "وزنه نحو 2% من الجسم ويستهلك نحو 20% من طاقته"], "note": "مدهش!"},
+  {"type": "text", "tag": "الخرافة 2", "tagIcon": "bolt", "title": "طقطقة الأصابع تسبب التهاب المفاصل", "points": [
+    "لم تجد الدراسات علاقة بينهما",
+    "الصوت من فقاعات غاز تنفجر في سائل المفصل",
+    "طبيب طقطق أصابع يده اليسرى نحو 50 عاماً ولم يصب بالتهاب في أي يد"]},
+  {"type": "text", "tag": "الخرافة 3", "tagIcon": "flask", "title": "السكر يجعل الأطفال مفرطي النشاط", "points": [
+    "مراجعة لـ 16 دراسة عام 1995 لم تجد هذا التأثير",
+    "في تجربة، شرب الأطفال مشروباً بمحليات صناعية لا بالسكر",
+    "والأمهات اللواتي ظنن أنه سكر رأين أبناءهن أكثر نشاطاً"], "note": "احفظها!"},
+  {"type": "inner", "art": {"row": [{"name": "eye"}, "→", {"name": "brain"}]}, "title": "التوقع يغير ما نراه",
+   "body": "حين ننتظر شيئاً قد نراه حتى لو لم يحدث، لذلك تبقى بعض الخرافات رغم الدراسات.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "brain", "label": "لماذا نصدقها؟"}, "kreti": false},
+  {"type": "end"}
+ ],
+ "caption": "3 خرافات عن جسمك يصدقها الجميع… والعلم يقول غير ذلك ✦\n\nالخرافة الأولى: نستخدم 10% فقط من دماغنا. الحقيقة أننا نستخدمه كله كل يوم، ويبقى نشيطاً حتى أثناء النوم، فهو نحو 2% من وزن الجسم لكنه يستهلك نحو 20% من طاقته.\n\nالخرافة الثانية: طقطقة الأصابع تسبب التهاب المفاصل. لم تجد الدراسات علاقة بينهما، والصوت يأتي من فقاعات غاز تنفجر في السائل داخل المفصل. وطقطق الطبيب دونالد أنغر أصابع يده اليسرى وحدها نحو 50 عاماً، ولم يصب بالتهاب في أي من يديه.\n\nالخرافة الثالثة: السكر يجعل الأطفال مفرطي النشاط. جمعت مراجعة نشرت عام 1995 في مجلة JAMA نتائج 16 دراسة ولم تجد هذا التأثير. وفي تجربة عام 1994 شرب الأطفال مشروباً بمحليات صناعية بدل السكر، فرأت الأمهات اللواتي قيل لهن إنه سكر أن أبناءهن أكثر نشاطاً! (وهذا لا يعني أن كثرة السكر مفيدة لصحتهم).\n\nأي خرافة كنت تصدقها: الدماغ، أم الأصابع، أم السكر؟ 👇\n\nالمصادر: MIT McGovern Institute · Scientific American · Harvard Health · Popular Science · JAMA (Wolraich 1995) · Live Science\n\n#كريتيفيا_ساينس #علوم #معلومات #جسم_الإنسان #خرافات #science #myths #brain"
+}
