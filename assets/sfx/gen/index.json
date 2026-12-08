@@ -734,5 +734,85 @@
     "seconds": 6,
     "made": "2026-12-07",
     "for": "2026-12-09-bridge-ice"
+  },
+  {
+    "name": "snow-hands-rub",
+    "file": "gen/snow-hands-rub.mp3",
+    "prompt": "bare hands rubbing a handful of cold snow, soft crunchy snow squeaks and crumbles, close, quiet mountain air, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-08",
+    "for": "2026-12-10-frostbite-snow"
+  },
+  {
+    "name": "snowfall-mountain-dusk",
+    "file": "gen/snowfall-mountain-dusk.mp3",
+    "prompt": "a quiet snowy mountain slope at dusk, soft steady snowfall, a gentle cold wind through pine trees, very calm, no music, no voices",
+    "seconds": 10,
+    "made": "2026-12-08",
+    "for": "2026-12-10-frostbite-snow"
+  },
+  {
+    "name": "ice-skin-crackle",
+    "file": "gen/ice-skin-crackle.mp3",
+    "prompt": "tiny ice crystals growing and crackling slowly, very delicate crisp macro frost sound, quiet, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-08",
+    "for": "2026-12-10-frostbite-snow"
+  },
+  {
+    "name": "lodge-door-warm",
+    "file": "gen/lodge-door-warm.mp3",
+    "prompt": "a wooden cabin door opening from a snowy wind into a warm quiet room, the wind fades, a soft crackling fire inside, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-08",
+    "for": "2026-12-10-frostbite-snow"
+  },
+  {
+    "name": "warm-water-basin",
+    "file": "gen/warm-water-basin.mp3",
+    "prompt": "a hand gently dipping into a basin of warm water, soft calm splash and slow water movement, quiet room, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-08",
+    "for": "2026-12-10-frostbite-snow"
+  },
+  {
+    "name": "car-idle-cold",
+    "file": "gen/car-idle-cold.mp3",
+    "prompt": "a car engine idling outside on a cold quiet winter morning, steady low rumble from the exhaust, heard from the street, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-08",
+    "for": "2026-12-11-car-warmup"
+  },
+  {
+    "name": "old-car-sputter-stall",
+    "file": "gen/old-car-sputter-stall.mp3",
+    "prompt": "an old car engine sputtering and coughing on a cold morning, rough uneven idle, then it stalls and goes quiet, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-08",
+    "for": "2026-12-11-car-warmup"
+  },
+  {
+    "name": "fuel-injector-spray",
+    "file": "gen/fuel-injector-spray.mp3",
+    "prompt": "a very fine soft mist spray hissing in quick short pulses, delicate mechanical ticking, close macro, quiet, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-08",
+    "for": "2026-12-11-car-warmup"
+  },
+  {
+    "name": "oil-flow-engine",
+    "file": "gen/oil-flow-engine.mp3",
+    "prompt": "thick warm oil flowing quickly through narrow metal channels inside an engine, soft gurgling rush, close, quiet, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-08",
+    "for": "2026-12-11-car-warmup"
+  },
+  {
+    "name": "seatbelt-click",
+    "file": "gen/seatbelt-click.mp3",
+    "prompt": "a car seat belt being pulled across and clicked into its buckle once, close, crisp, quiet car interior, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-08",
+    "for": "2026-12-11-car-warmup"
   }
 ]
