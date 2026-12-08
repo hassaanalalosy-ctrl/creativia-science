@@ -716,5 +716,49 @@
   "title": "الجسر يتجمد قبل الشارع… ليش؟",
   "slot": true,
   "done": true
+ },
+ {
+  "date": "2026-12-10",
+  "time": "21:00",
+  "id": "2026-12-10-frostbite-snow",
+  "reel": true,
+  "media": [
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/aa3c14e2f70f7fd06d273e81b922419ef81bc799/posts/2026-12-10-frostbite-snow/reel.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/aa3c14e2f70f7fd06d273e81b922419ef81bc799/posts/2026-12-10-frostbite-snow/reel-cover.jpg",
+  "text": "تفرك إيدك بالثلج حتى تدفى؟ هذا غلط!",
+  "title": "تفرك إيدك بالثلج حتى تدفى؟ هذا غلط!",
+  "done": true
+ },
+ {
+  "date": "2026-12-11",
+  "time": "15:00",
+  "id": "2026-12-11-car-warmup",
+  "reel": true,
+  "media": [
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/abf7a00b644063e26bc445ba9d0e557bc831391b/posts/2026-12-11-car-warmup/reel.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/abf7a00b644063e26bc445ba9d0e557bc831391b/posts/2026-12-11-car-warmup/reel-cover.jpg",
+  "text": "تسخّن السيارة ربع ساعة بالبرد؟ هاي عادة قديمة!",
+  "title": "تسخّن السيارة ربع ساعة بالبرد؟ هاي عادة قديمة!",
+  "done": true
+ },
+ {
+  "date": "2026-12-15",
+  "time": "18:00",
+  "id": "2026-12-15-body-myths",
+  "reel": false,
+  "media": [
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/2a24fc868183369a62dc72b4fea6b813a4c34722/posts/2026-12-15-body-myths/tiktok/01.jpg",
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/2a24fc868183369a62dc72b4fea6b813a4c34722/posts/2026-12-15-body-myths/tiktok/02.jpg",
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/2a24fc868183369a62dc72b4fea6b813a4c34722/posts/2026-12-15-body-myths/tiktok/03.jpg",
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/2a24fc868183369a62dc72b4fea6b813a4c34722/posts/2026-12-15-body-myths/tiktok/04.jpg",
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/2a24fc868183369a62dc72b4fea6b813a4c34722/posts/2026-12-15-body-myths/tiktok/05.jpg",
+   "https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/2a24fc868183369a62dc72b4fea6b813a4c34722/posts/2026-12-15-body-myths/tiktok/06.jpg"
+  ],
+  "cover": null,
+  "text": "3 خرافات عن جسمك يصدقها الجميع",
+  "title": "3 خرافات عن جسمك يصدقها الجميع",
+  "done": true
  }
 ]
