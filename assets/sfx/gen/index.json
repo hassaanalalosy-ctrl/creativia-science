@@ -814,5 +814,61 @@
     "seconds": 2,
     "made": "2026-12-08",
     "for": "2026-12-11-car-warmup"
+  },
+  {
+    "name": "pill-blister-pop",
+    "file": "gen/pill-blister-pop.mp3",
+    "prompt": "a capsule being pressed out of a foil blister pack, one crisp soft pop and foil crinkle, close, quiet room, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-09",
+    "for": "2026-12-11-antibiotic-cold"
+  },
+  {
+    "name": "stomach-gurgle",
+    "file": "gen/stomach-gurgle.mp3",
+    "prompt": "a quiet soft stomach gurgle and a faint uneasy groan, close, calm room, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-09",
+    "for": "2026-12-11-antibiotic-cold"
+  },
+  {
+    "name": "shower-hot-steam",
+    "file": "gen/shower-hot-steam.mp3",
+    "prompt": "a hot shower running in a small tiled bathroom, steady water spray and soft steam hiss, close, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-09",
+    "for": "2026-12-12-hot-shower"
+  },
+  {
+    "name": "dry-skin-crackle",
+    "file": "gen/dry-skin-crackle.mp3",
+    "prompt": "very faint dry paper-like skin crackle and a tiny scratch, macro close up, quiet, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-09",
+    "for": "2026-12-12-hot-shower"
+  },
+  {
+    "name": "bathroom-tap-turn",
+    "file": "gen/bathroom-tap-turn.mp3",
+    "prompt": "a metal bathroom tap knob turned slowly with a soft squeak, water flow lowering to a gentle stream, close, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-09",
+    "for": "2026-12-12-hot-shower"
+  },
+  {
+    "name": "towel-pat-skin",
+    "file": "gen/towel-pat-skin.mp3",
+    "prompt": "a soft cotton towel gently patting skin dry, a few quiet muffled pats, close, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-09",
+    "for": "2026-12-12-hot-shower"
+  },
+  {
+    "name": "lotion-pump",
+    "file": "gen/lotion-pump.mp3",
+    "prompt": "a soft pump bottle dispensing lotion, one squelchy press, close, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-09",
+    "for": "2026-12-12-hot-shower"
   }
 ]
