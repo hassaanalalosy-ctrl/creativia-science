@@ -1,0 +1,205 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تاخذ مضاد حيوي حتى تتعافى من الزكام؟ هذا غلط!",
+ "lines": [
+  {
+   "say": "تاخذ مضاد حيوي حتى تتعافى من الزكام؟ هذا غلط!",
+   "show": "تاخذ {مضاد|bad} {حيوي|bad} حتى تتعافى من {الزكام؟|cool} هذا {غلط!|bad}"
+  },
+  {
+   "say": "هالأيام موسم الزكام والإنفلونزا، والكل يدوّر على حل سريع.",
+   "show": "هالأيام {موسم|cool} {الزكام|cool} {والإنفلونزا،|cool} والكل يدور على حل {سريع.|light}"
+  },
+  {
+   "say": "بس الزكام والإنفلونزا سببهم فايروسات… مو بكتيريا.",
+   "show": "بس الزكام والإنفلونزا سببهم {فايروسات…|bad} مو {بكتيريا.|good}"
+  },
+  {
+   "say": "والمضاد الحيوي يقتل البكتيريا بس… الفايروس ما يتأثر بيه.",
+   "show": "والمضاد الحيوي {يقتل|light} {البكتيريا|good} بس… {الفايروس|bad} ما {يتأثر|bad} بيه."
+  },
+  {
+   "say": "يعني ما راح يخليك تحس أحسن.",
+   "show": "يعني ما راح {يخليك|light} تحس {أحسن.|bad}"
+  },
+  {
+   "say": "وممكن يسبب غثيان، وإسهال، وطفح بالجلد.",
+   "show": "وممكن يسبب {غثيان،|bad} {وإسهال،|bad} وطفح بالجلد."
+  },
+  {
+   "say": "والأخطر: استعماله بلا داعي يخلي البكتيريا تتعلم تقاومه.",
+   "show": "والأخطر: استعماله بلا {داعي|bad} يخلي {البكتيريا|good} تتعلم {تقاومه.|bad}"
+  },
+  {
+   "say": "وبدراسة أمريكية، مرضى الرعاية العاجلة بأمراض تنفسية حادة…",
+   "show": "وبدراسة أمريكية، مرضى الرعاية العاجلة بأمراض تنفسية حادة…"
+  },
+  {
+   "say": "ستة وأربعين بالمية منهم وصفولهم مضاد حيوي بلا حاجة.",
+   "show": "{46%|bad} منهم وصفولهم مضاد حيوي {بلا|bad} {حاجة.|bad}"
+  },
+  {
+   "say": "زين، شنسوي؟ ارتاح، واشرب سوائل، وغسّل إيدك زين.",
+   "show": "زين، شنسوي؟ {ارتاح،|good} واشرب {سوائل،|water} وغسل {إيدك|good} زين."
+  },
+  {
+   "say": "وإذا حالتك صارت أسوأ أو طولت، راجع الطبيب… ولا تاخذ مضاد إلا بوصفته.",
+   "show": "وإذا حالتك صارت {أسوأ|bad} أو طولت، راجع {الطبيب…|good} ولا تاخذ {مضاد|light} إلا {بوصفته.|good}"
+  },
+  {
+   "say": "احفظ الفيديو، وشاركه ويا اللي ياخذ مضاد للزكام، وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو، وشاركه ويا اللي ياخذ {مضاد|light} للزكام، وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L11:end+1.8",
+ "coverAt": "L0:غلط+0.4",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "pill-blister-pop",
+   "prompt": "a capsule being pressed out of a foil blister pack, one crisp soft pop and foil crinkle, close, quiet room, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "stomach-gurgle",
+   "prompt": "a quiet soft stomach gurgle and a faint uneasy groan, close, calm room, no music, no voices",
+   "seconds": 2.5
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/kitchen-night-quiet.mp3",
+   "at": 0,
+   "vol": 0.12,
+   "dur": 5.0,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/pill-blister-pop.mp3",
+   "at": "L0:مضاد",
+   "vol": 0.18
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L0:غلط",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/winter-street-dusk.mp3",
+   "at": "L1-0.1",
+   "vol": 0.12,
+   "dur": 4.6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/sneeze-indoor.mp3",
+   "at": "L1:الزكام",
+   "vol": 0.13
+  },
+  {
+   "file": "gen/body-fluid-ambience.mp3",
+   "at": "L2-0.1",
+   "vol": 0.12,
+   "dur": 4.6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/cells-multiply.mp3",
+   "at": "L3-0.1",
+   "vol": 0.12,
+   "dur": 3.0,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/soil-fizz.mp3",
+   "at": "L3:يقتل-0.1",
+   "vol": 0.14,
+   "dur": 2.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:يتأثر",
+   "vol": 0.08
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L4:أحسن",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/stomach-gurgle.mp3",
+   "at": "L5:غثيان-0.1",
+   "vol": 0.14,
+   "dur": 2.4,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/cells-multiply.mp3",
+   "at": "L6:تتعلم-0.3",
+   "vol": 0.12,
+   "dur": 3.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/body-fluid-ambience.mp3",
+   "at": "L6-0.1",
+   "vol": 0.08,
+   "dur": 4.6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L8:46%",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/blanket-spread.mp3",
+   "at": "L9:ارتاح-0.1",
+   "vol": 0.14,
+   "dur": 1.1,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/water-pour-glass.mp3",
+   "at": "L9:سوائل-0.1",
+   "vol": 0.14,
+   "dur": 1.1,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/hands-wash-soap.mp3",
+   "at": "L9:غسل-0.1",
+   "vol": 0.12,
+   "dur": 1.4,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/lab-room-quiet.mp3",
+   "at": "L10-0.1",
+   "vol": 0.1,
+   "dur": 4.6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L10:بوصفته",
+   "vol": 0.1
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L11:كريتيفيا",
+   "vol": 0.18
+  }
+ ]
+}
