@@ -77,10 +77,9 @@ At the top (y 300, Rubik 900 68 px): **words appear one by one as they are spoke
 - Music: an ambient or cinematic track from `assets/music` at volume 0.10–0.14. The engine mixes to -14 LUFS.
 
 ## Review before render (owner rule)
-After the first stills, before pushing the reel, run three reviewers as subagents (Agent tool, in parallel, each reads the files and the stills and only reports):
-1. **Art director**: every scene's composition, foreground / midground / background, light, colour, typography size and contrast, overlaps, safe zone, richness of each world.
-2. **Motion designer**: each seam's transition (motivated, varied), each scene's camera move and the actions on the spoken words, sound fit and levels (reference `.claude/skills/hyperframes/references/motion.md`).
-3. **Script editor** (dialect and writing, before the voice is made): every `say` and `show` line against `guide/IRAQI.md` and this checklist, facts unchanged:
+After the first stills, before pushing the reel, run two reviewers as subagents (Agent tool, in parallel, each reads the files and the stills and only reports). Owner, 11 Dec 2026: the art director and the motion designer are merged into one reviewer to save usage; the script editor stays separate.
+1. **Art director + motion designer** (one reviewer, picture and motion together): every scene's composition, foreground / midground / background, light, colour, typography size and contrast, overlaps, safe zone, richness of each world, believable hands and bodies; each seam's transition (motivated, varied, 4–6 kinds), each scene's camera move and the actions on the spoken words, sound fit and levels (reference `.claude/skills/hyperframes/references/motion.md`).
+2. **Script editor** (dialect and writing, before the voice is made): every `say` and `show` line against `guide/IRAQI.md` and this checklist, facts unchanged:
    - Does the first line stop the scroll by itself (a surprising claim + a question about something people own or do)?
    - Is every line something a Baghdadi would say aloud to a friend? Read it aloud; cut any word that sounds written.
    - No sound words spoken (طق، بوم، طخ…): the sound effect plays instead.
