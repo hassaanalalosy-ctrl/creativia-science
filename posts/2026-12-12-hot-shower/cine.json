@@ -2,220 +2,195 @@
  "engine": 5,
  "voice": true,
  "voiceId": "sF6WikvVDXayF64N9CRT",
- "title": "تتحمم بمي حار بالبرد؟ هذا غلط على جلدك!",
+ "title": "تحب الحمام الحار بالبرد؟ جلدك ما يحبه!",
  "lines": [
   {
-   "say": "تتحمم بمي حار بالبرد؟ هذا غلط على جلدك!",
-   "show": "تتحمم بمي {حار|heat} بالبرد؟ هذا {غلط|bad} على {جلدك!|bad}"
+   "say": "تحب الحمام الحار بالبرد؟ جلدك ما يحبه!",
+   "show": "تحب الحمام {الحار|heat} {بالبرد؟|cool} جلدك ما {يحبه!|bad}"
   },
   {
-   "say": "هالأيام البرد قوي، والكل يريد حمام حار ينسيه الصقيع.",
-   "show": "هالأيام {البرد|cool} قوي، والكل يريد حمام {حار|heat} ينسيه {الصقيع.|cool}"
+   "say": "ليش بعد الحمام يصير جلدك يحك ويتقشر؟",
+   "show": "ليش بعد الحمام يصير جلدك {يحك|bad} {ويتقشر؟|bad}"
   },
   {
-   "say": "بس جلدك بيه دهون طبيعية، تحبس الرطوبة وتحميه.",
-   "show": "بس جلدك بيه {دهون|light} {طبيعية،|light} تحبس {الرطوبة|water} وتحميه."
+   "say": "لأن جلدك من برة مثل جدار، خلاياه مصفوفة جنب بعض.",
+   "show": "لأن جلدك من برة مثل {جدار،|light} خلاياه مصفوفة جنب بعض."
   },
   {
-   "say": "والمي الحار يسحب منها… وممكن يخلي الجلد يجف.",
-   "show": "والمي {الحار|heat} {يسحب|bad} منها… وممكن يخلي الجلد {يجف.|bad}"
+   "say": "وبيناتها دهون طبيعية، تمسكها مثل الصمغ وتحبس المي.",
+   "show": "وبيناتها {دهون|gold} {طبيعية،|gold} تمسكها مثل الصمغ وتحبس {المي.|water}"
   },
   {
-   "say": "والنتيجة: جلد جاف، متقشر، وبيه حكة.",
-   "show": "والنتيجة: جلد {جاف،|bad} {متقشر،|bad} وبيه {حكة.|bad}"
+   "say": "بس المي الحار يشيل هاي الدهون…",
+   "show": "بس المي {الحار|heat} {يشيل|bad} هاي {الدهون…|gold}"
   },
   {
-   "say": "وبالشتا الهوى جاف، والتدفئة تزيد جفافه.",
-   "show": "وبالشتا الهوى {جاف،|cool} {والتدفئة|heat} تزيد {جفافه.|bad}"
+   "say": "والمي يطلع من بين الخلايا ويتبخر، والجلد يجف.",
+   "show": "{والمي|water} يطلع من بين الخلايا {ويتبخر،|bad} والجلد {يجف.|bad}"
   },
   {
-   "say": "زين، شنسوي؟ خل المي دافي، مو حار.",
-   "show": "زين، شنسوي؟ خل المي {دافي،|good} مو {حار.|bad}"
+   "say": "وبالشتا الهوى جاف، والتدفئة تسحب رطوبة البيت أكثر.",
+   "show": "وبالشتا الهوى {جاف،|cool} {والتدفئة|heat} تسحب {رطوبة|water} البيت أكثر."
+  },
+  {
+   "say": "بس الغريب: الحمام الدافي القصير يرطّب جلدك!",
+   "show": "بس الغريب: الحمام {الدافي|good} {القصير|good} {يرطب|water} جلدك!"
+  },
+  {
+   "say": "زين، شنسوي؟ خلي المي دافي، مو حار.",
+   "show": "زين، شنسوي؟ خلي المي {دافي،|good} مو {حار.|bad}"
   },
   {
    "say": "والحمام من خمس إلى عشر دقايق بس.",
-   "show": "والحمام من {5|good} {إلى|good} {10|good} {دقايق|good} بس."
+   "show": "والحمام من {5|good} إلى {10|good} {دقايق|good} بس."
   },
   {
-   "say": "نشف جلدك بخفة، وحط مرطب بأقل من ثلاث دقايق.",
-   "show": "نشف جلدك {بخفة،|good} وحط {مرطب|good} بأقل من {3|good} {دقايق.|good}"
+   "say": "نشّف جلدك بخفة، وحط المرطّب فوراً وهو بعده رَطِب.",
+   "show": "نشف جلدك {بخفة،|good} وحط {المرطب|good} {فوراً|good} وهو بعده رطب."
   },
   {
-   "say": "واستعمل صابون لطيف بلا عطر، وبس للأماكن اللي تحتاجه.",
-   "show": "واستعمل صابون {لطيف|good} بلا {عطر،|good} وبس للأماكن اللي {تحتاجه.|good}"
+   "say": "واستعمل صابون لطيف بلا عطر.",
+   "show": "واستعمل صابون {لطيف|good} بلا {عطر.|good}"
   },
   {
-   "say": "احفظ الفيديو، وشارك ويا اللي يحب المي الحار، وتابعنا على كريتيفيا ساينس!",
-   "show": "احفظ الفيديو، وشارك ويا اللي يحب المي {الحار،|heat} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+   "say": "احفظ الفيديو، وشاركه ويا اللي يحب المي الحار… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو، وشاركه ويا اللي يحب المي {الحار…|heat} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
   }
  ],
- "duration": "L10:end+1.8",
- "coverAt": "L0:غلط+0.4",
+ "duration": "L12:end+1.8",
+ "coverAt": "L1:ويتقشر+0.5",
  "music": {
-  "file": "atlasaudio-ambient-background-625678.mp3",
+  "file": "nastelbom-ambient-ambient-music-623746.mp3",
   "volume": 0.1
  },
- "sfxGen": [
-  {
-   "name": "shower-hot-steam",
-   "prompt": "a hot shower running in a small tiled bathroom, steady water spray and soft steam hiss, close, no music, no voices",
-   "seconds": 6
-  },
-  {
-   "name": "dry-skin-crackle",
-   "prompt": "very faint dry paper-like skin crackle and a tiny scratch, macro close up, quiet, no music, no voices",
-   "seconds": 3
-  },
-  {
-   "name": "bathroom-tap-turn",
-   "prompt": "a metal bathroom tap knob turned slowly with a soft squeak, water flow lowering to a gentle stream, close, no music, no voices",
-   "seconds": 2.5
-  },
-  {
-   "name": "towel-pat-skin",
-   "prompt": "a soft cotton towel gently patting skin dry, a few quiet muffled pats, close, no music, no voices",
-   "seconds": 2.5
-  },
-  {
-   "name": "lotion-pump",
-   "prompt": "a soft pump bottle dispensing lotion, one squelchy press, close, no music, no voices",
-   "seconds": 2
-  }
- ],
+ "sfxGen": [],
  "sfx": [
   {
-   "file": "gen/shower-hot-steam.mp3",
-   "at": 0,
-   "vol": 0.15,
-   "dur": 5.0,
-   "fadeIn": 0.2,
-   "fadeOut": 0.8
-  },
-  {
-   "file": "47313572-ui-pop-sound-316482.mp3",
-   "at": "L0:غلط",
-   "vol": 0.1
-  },
-  {
-   "file": "gen/winter-street-dusk.mp3",
-   "at": "L1-0.1",
-   "vol": 0.1,
-   "dur": 4.6,
-   "fadeIn": 0.3,
-   "fadeOut": 0.8
+   "file": "gen/bathroom-tap-turn.mp3",
+   "at": 0.1,
+   "vol": 0.16,
+   "dur": 2.0,
+   "fadeOut": 0.4
   },
   {
    "file": "gen/shower-hot-steam.mp3",
-   "at": "L1:حمام",
-   "vol": 0.08,
-   "dur": 3.0,
-   "fadeIn": 0.5,
-   "fadeOut": 0.6
+   "at": 0.5,
+   "vol": 0.14,
+   "dur": 5.5,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/dry-skin-crackle.mp3",
+   "at": "L1:يحك-0.1",
+   "vol": 0.16,
+   "dur": 2.6,
+   "fadeOut": 0.5
   },
   {
    "file": "gen/body-fluid-ambience.mp3",
    "at": "L2-0.1",
    "vol": 0.1,
+   "dur": 13,
+   "fadeIn": 0.5,
+   "fadeOut": 1.0
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:دهون",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": "L3:المي",
+   "vol": 0.12,
+   "dur": 2.0
+  },
+  {
+   "file": "gen/shower-hot-steam.mp3",
+   "at": "L4-0.1",
+   "vol": 0.1,
+   "dur": 2.8,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/evaporation-hiss.mp3",
+   "at": "L5:ويتبخر-0.2",
+   "vol": 0.15,
+   "dur": 2.6,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/heater-flame-room.mp3",
+   "at": "L6-0.1",
+   "vol": 0.12,
    "dur": 4.2,
    "fadeIn": 0.3,
    "fadeOut": 0.8
   },
   {
-   "file": "universfield-new-notification-017-352293.mp3",
-   "at": "L2:دهون",
-   "vol": 0.08
-  },
-  {
-   "file": "gen/evaporation-hiss.mp3",
-   "at": "L3:يسحب-0.1",
-   "vol": 0.14,
-   "dur": 3.0,
-   "fadeOut": 0.5
-  },
-  {
-   "file": "gen/dry-skin-crackle.mp3",
-   "at": "L4:جاف-0.1",
-   "vol": 0.15,
-   "dur": 3.0,
-   "fadeOut": 0.5
-  },
-  {
-   "file": "gen/heater-flame-room.mp3",
-   "at": "L5-0.1",
-   "vol": 0.1,
-   "dur": 4.0,
-   "fadeIn": 0.3,
-   "fadeOut": 0.7
-  },
-  {
-   "file": "gen/evaporation-hiss.mp3",
-   "at": "L5:والتدفئة",
-   "vol": 0.1,
-   "dur": 2.4,
-   "fadeOut": 0.5
-  },
-  {
-   "file": "gen/bathroom-tap-turn.mp3",
-   "at": "L6:دافي-0.4",
-   "vol": 0.16,
-   "dur": 2.4,
-   "fadeOut": 0.5
-  },
-  {
-   "file": "11325622-clock-ticking-sound-effect-240503.mp3",
-   "at": "L7:دقايق-0.5",
+   "file": "gen/warm-water-basin.mp3",
+   "at": "L7-0.1",
    "vol": 0.12,
-   "dur": 3.0,
+   "dur": 3.4,
+   "fadeIn": 0.3,
    "fadeOut": 0.6
   },
   {
+   "file": "gen/bathroom-tap-turn.mp3",
+   "at": "L8:دافي-0.5",
+   "vol": 0.16,
+   "dur": 2.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "11325622-clock-ticking-sound-effect-240503.mp3",
+   "at": "L9-0.1",
+   "vol": 0.1,
+   "dur": 2.8,
+   "fadeOut": 0.5
+  },
+  {
    "file": "47313572-ui-pop-sound-316482.mp3",
-   "at": "L7:10",
+   "at": "L9:10",
    "vol": 0.08
   },
   {
    "file": "gen/towel-pat-skin.mp3",
-   "at": "L8:بخفة-0.1",
+   "at": "L10:بخفة-0.2",
    "vol": 0.15,
-   "dur": 1.4,
+   "dur": 1.5,
    "fadeOut": 0.3
   },
   {
    "file": "gen/lotion-pump.mp3",
-   "at": "L8:مرطب-0.1",
+   "at": "L10:المرطب-0.1",
    "vol": 0.15,
    "dur": 1.4
   },
   {
-   "file": "47313572-ui-pop-sound-316482.mp3",
-   "at": "L8:3",
-   "vol": 0.08
-  },
-  {
-   "file": "gen/hands-wash-soap.mp3",
-   "at": "L9:صابون-0.1",
-   "vol": 0.1,
-   "dur": 3.0,
-   "fadeOut": 0.5
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L11:عطر",
+   "vol": 0.12
   },
   {
    "file": "universfield-soft-bell-ding-485895.mp3",
-   "at": "L10:كريتيفيا",
+   "at": "L12:كريتيفيا",
    "vol": 0.18
   },
   {
-   "file": "gen/winter-street-dusk.mp3",
-   "at": "L10",
+   "file": "gen/thick-liquid-slow.mp3",
+   "at": "L4:يشيل",
    "vol": 0.1,
-   "dur": 4.5,
-   "fadeIn": 0.4,
-   "fadeOut": 1.0
+   "dur": 2.6,
+   "fadeOut": 0.5
   },
   {
-   "file": "gen/shower-hot-steam.mp3",
-   "at": "L3-0.1",
-   "vol": 0.08,
-   "dur": 2.5
+   "file": "gen/door-open-night.mp3",
+   "at": "L12-0.1",
+   "vol": 0.12,
+   "dur": 2.5,
+   "fadeOut": 0.6
   }
  ]
 }

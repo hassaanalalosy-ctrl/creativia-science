@@ -1,320 +1,398 @@
-// Reel: a hot shower in the cold is bad for dry winter skin. The skin's outer layer holds in moisture with natural oils (lipids);
-// hot water and long showers irritate and dry the skin (Harvard Health "Banishing dry winter skin"; Cleveland Clinic "Tips to
-// combat dry skin in winter": the warmer the water, the drier the skin). Cold, dry air and indoor heating take moisture out of the
-// air and the skin: itchy, flaky, cracked skin (AAD "Cold weather and your skin"; Cleveland Clinic). Fix: warm, not hot, water;
-// 5 to 10 minutes (AAD "Dry skin: self-care"; Cleveland Clinic; Harvard: at most 10); pat dry and moisturize within 3 minutes
-// while the skin is damp (Cleveland Clinic; AAD); a gentle fragrance-free cleanser only where needed (Harvard; AAD).
-// Trend: the polar cold wave over Iraq from 8 Dec 2026 (Shafaq News).
-// Worlds: a hot shower, a frosted window → whipU: the steamy bathroom window in the freezing night → zoom into the skin wall:
-// bricks of cells, golden fat, water below → morph: hot water washes the fat off, water escapes → cut: dry, flaky skin →
-// iris: a heater and the humidity gauge → dip: the tap, hot to warm → whipR: the 5 to 10 minute dial → reveal: towel and
-// cream jar, 3 minutes → whipL: a gentle fragrance-free soap → pull: end card.
-// Kreti: a sticker on the shampoo bottle, on the cream jar and soap bottle, on the tap, on the wall, the end card.
+// Reel: a hot shower in the cold dries your skin. Remade 11 Dec 2026 (owner: the first version was weak).
+// Facts: hot water strips the skin's natural oils, the warmer the drier (Cleveland Clinic; Harvard Health). The outer skin is
+// like roof shingles held by a lipid-rich glue that keeps water in (Harvard Health "What to do about dry skin in winter").
+// Winter air is dry and indoor heating takes more moisture out (Harvard Health; Cleveland Clinic). A short warm shower or bath
+// can add moisture to the skin (AAD). Tips: warm not hot, 5 to 10 minutes (AAD; MedlinePlus), pat dry, leave the skin a little
+// damp and put on moisturizer straight away (AAD; Harvard), a gentle fragrance-free cleanser (AAD; Harvard).
+// Worlds: a night Iraqi bathroom (tiles, a wall water heater with the Kreti sticker, two taps red and blue, a frosty window)
+// → hook: a hand turns the red tap all the way, steam; → cut: close on a forearm, the other hand scratches, flakes;
+// → zoom into the skin: a macro wall of flat cells with golden glue, water drops held below; → reveal: hot water rains in,
+// the glue melts, gaps open, the water escapes as vapour, the cells curl; → pull: a winter living room, a man with his
+// tea glass by the kerosene heater, the room humidity dial falls; → whipR: the forearm under a short warm stream, a lens
+// shows the cells drinking water; → morph: the hand turns the red tap down; → zoom: a timer, 5 to 10 minutes;
+// → cut: a towel pats the arm, the other hand presses the cream pump; → whipR: the shelf, the scented soap out, the plain one in;
+// → reveal: the door opens, the steam clears, end card.
 /* global CINE */
 (function () {
   const { W, H, ctx, rng, clamp, lerp, E, C, ICON, at, num, rise, layer, film, applyCam, endCard } = CINE;
   const label = (...a) => CINE.label(...a).replace('rgba(10,8,16,.72)', 'rgba(10,8,16,.92)');
   const TAU = Math.PI * 2;
-  const camera = (keys, lt) => { let prev = -1e9; return CINE.camera(keys.map((k, i) => { const o = Object.assign({}, k); if (i && !o.ease) o.ease = E.inout; if (o.t !== undefined) { o.t = Math.max(o.t, prev + 0.25); prev = o.t; } else prev = 0; return o; }).concat((() => { const l = keys[keys.length - 1]; return [{ t: Math.max(prev + 0.5, (l.t || 0) + 3), x: l.x + 45, y: l.y - 15, z: l.z * 1.07, ease: E.inout }]; })()), lt); };
+  const camera = (keys, lt) => { let prev = -1e9; return CINE.camera(keys.map((k, i) => { const o = Object.assign({}, k); if (i && !o.ease) o.ease = E.inout; if (o.t !== undefined) { o.t = Math.max(o.t, prev + 0.25); prev = o.t; } else prev = 0; return o; }), lt); };
   const rr = (g, x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
   const glow = (x, y, r, col, a, g = ctx) => { if (a <= 0.005 || r <= 0) return; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, col.replace('A', a)); gr.addColorStop(1, col.replace('A', 0)); g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); };
   const add = f => { ctx.save(); ctx.globalCompositeOperation = 'lighter'; f(); ctx.restore(); };
-  const dim = a => { if (a <= 0) return; ctx.fillStyle = `rgba(6,5,10,${a})`; ctx.fillRect(0, 0, W, H); };
+  const dim = a => { ctx.fillStyle = `rgba(6,5,10,${a})`; ctx.fillRect(0, 0, W, H); };
   const iconSvg = (col, size, path, sw = 2) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24"><path d="${path}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const camD = (c, k0, d) => ({ x: k0.x + (c.x - k0.x) * d, y: k0.y + (c.y - k0.y) * d, z: Math.exp(Math.log(c.z) * d) });
   const withCam = (c, f) => { ctx.save(); applyCam(c); f(); ctx.restore(); };
-  const proj = (c, x, y) => [W / 2 + (x - c.x) * c.z, H / 2 + (y - c.y) * c.z];
   const scrim = (a = 0.7) => { const g = ctx.createLinearGradient(0, 180, 0, 620); g.addColorStop(0, `rgba(6,5,10,${a})`); g.addColorStop(1, 'rgba(6,5,10,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, 620); };
   const kreti = (x, y, s, a = 0.95) => { if (window.KRETI_IMG) { const g0 = ctx.globalAlpha; ctx.globalAlpha = g0 * a; ctx.drawImage(window.KRETI_IMG, x - s / 2, y - s / 2, s, s); ctx.globalAlpha = g0; } };
   const card = (col, icon, text) => `<div style="display:flex;align-items:center;gap:22px;direction:rtl;padding:18px 34px 18px 30px;border-radius:40px;background:rgba(8,10,16,.92);border:3px solid ${col};box-shadow:0 0 40px ${col}44">${iconSvg(col, 66, icon, 2.4)}<div style="font-weight:800;font-size:48px;color:#fff;white-space:nowrap">${text}</div></div>`;
   const center = top => `position:absolute;left:0;right:0;top:${top}px;display:flex;justify-content:center`;
   const big = (txt, col, size = 110) => `<div style="direction:rtl;font-weight:900;font-size:${size}px;line-height:1.1;color:${col};text-shadow:0 0 50px ${col}88,0 4px 16px rgba(0,0,0,.7);text-align:center">${txt}</div>`;
-  const SNOW = 'M12 2 V22 M3.5 7 L20.5 17 M3.5 17 L20.5 7 M9 3.5 L12 6 L15 3.5 M9 20.5 L12 18 L15 20.5';
-  const SLOW = 'M4 16 a8 8 0 1 1 16 0 M12 16 L8 11 M3 20 H21';
-  const BELT = 'M6 3 L18 21 M13 14 H20 V19 H13 Z M3 21 H10';
-  const KEY = 'M8 15 a4 4 0 1 1 0.01 0 M11 12 L20 3 M16 7 L19 10 M14 9 L16 11';
-  const WIPE = 'M3 18 Q12 6 21 18 M12 18 L17 9';
-  const X = 'M6 6 L18 18 M18 6 L6 18';
+  const CROSS = 'M6 6 L18 18 M18 6 L6 18';
+  const FLOWER = 'M12 9 a3 3 0 1 0 0.01 0 M12 9 C10 5 14 3 12 9 M15 12 C19 10 21 14 15 12 M12 15 C14 19 10 21 12 15 M9 12 C5 14 3 10 9 12';
+  const SKIN = '#D7A076', SKIN_D = '#B07A52', SKIN_L = '#EBBF96', NAIL = '#F4D6C2', LINE = 'rgba(110,60,35,.42)';
 
-  // ---------------------------------------------------------------- colours, icons, helpers
-  const CHECK = ICON.check;
-  const SKYN = layer(3600, 1500, g => {
-    const sg = g.createLinearGradient(0, 0, 0, 1500); sg.addColorStop(0, '#070B1E'); sg.addColorStop(0.5, '#172552'); sg.addColorStop(0.85, '#3A4478'); sg.addColorStop(1, '#6A5A84'); g.fillStyle = sg; g.fillRect(0, 0, 3600, 1500);
-    const r = rng(41); for (let i = 0; i < 140; i++) { g.fillStyle = `rgba(230,240,255,${(0.15 + r() * 0.5) * (1 - i / 170)})`; g.fillRect(r() * 3600, r() * 800, 2, 2); }
-    g.fillStyle = 'rgba(190,200,230,.12)'; g.beginPath(); g.arc(2400, 300, 120, 0, TAU); g.fill(); g.fillStyle = '#E8EEFF'; g.beginPath(); g.arc(2400, 300, 52, 0, TAU); g.fill();
-  });
-  const SKIN = '#E9B596', SKIND = '#C98C6C', LIPID = '#FFD25C', WATERC = '#5AB8FF';
-  const SOAP = 'M5 8 a3 3 0 1 1 6 0 M12 5 a2.5 2.5 0 1 1 5 0 M4 14 H20 V19 a2 2 0 0 1 -2 2 H6 a2 2 0 0 1 -2 -2 Z M9 11 V14';
-  const TOWEL = 'M5 4 H19 V20 H5 Z M5 9 H19 M5 14 H19 M9 4 V9';
-  const JAR = 'M7 6 H17 V9 H7 Z M6 9 H18 V19 a2 2 0 0 1 -2 2 H8 a2 2 0 0 1 -2 -2 Z M10 13 H14';
-  const LEAF = 'M5 19 C5 10 10 5 19 5 C19 14 14 19 5 19 Z M5 19 L12 12';
-  const DROP = ICON.drop;
-  const tl = (k, name) => at(`L${k}:${name}`) - at(`L${k}`);
-  const gauge = (cx, cy, r, v, col) => { ctx.save(); ctx.lineCap = 'round';
-    ctx.fillStyle = 'rgba(8,10,16,.9)'; ctx.beginPath(); ctx.arc(cx, cy, r + 30, Math.PI, 0); ctx.lineTo(cx + r + 30, cy + 40); ctx.lineTo(cx - r - 30, cy + 40); ctx.closePath(); ctx.fill();
-    ctx.strokeStyle = 'rgba(255,255,255,.18)'; ctx.lineWidth = 20; ctx.beginPath(); ctx.arc(cx, cy, r, Math.PI, 0); ctx.stroke();
-    ctx.strokeStyle = col; ctx.beginPath(); ctx.arc(cx, cy, r, Math.PI, Math.PI + Math.PI * Math.max(0.001, v)); ctx.stroke();
-    for (let k = 0; k <= 8; k++) { const a = Math.PI + k * Math.PI / 8; ctx.strokeStyle = 'rgba(255,255,255,.5)'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * (r - 32), cy + Math.sin(a) * (r - 32)); ctx.lineTo(cx + Math.cos(a) * (r - 52), cy + Math.sin(a) * (r - 52)); ctx.stroke(); }
-    const a = Math.PI + Math.PI * v; ctx.strokeStyle = '#fff'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(a) * (r - 40), cy + Math.sin(a) * (r - 40)); ctx.stroke(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(cx, cy, 15, 0, TAU); ctx.fill(); ctx.restore(); };
+  // ---------------------------------------------------------------- hands and arms (owner rule: a palm, four fingers with two joints, a thumb)
+  // side view from the thumb side: wrist at the origin, the hand points along +x, the palm faces +y. o.curl bends the fingers
+  // towards the palm (0 straight, ~1.2 a grip, ~1.8 a fist), o.thumb is the thumb's angle, o.flip mirrors the hand (palm up).
+  function capsule(x0, y0, x1, y1, w, col) { ctx.lineCap = 'round'; ctx.strokeStyle = LINE; ctx.lineWidth = w + 3; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke(); ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke(); }
+  function finger(bx, by, k, w, col, curl, nail = true) {
+    const segs = [34 * k, 24 * k, 18 * k], cu = [0.45, 0.75, 0.6]; let a = 0, x = bx, y = by;
+    for (let i = 0; i < 3; i++) { a += cu[i] * curl; const nx = x + Math.cos(a) * segs[i], ny = y + Math.sin(a) * segs[i]; capsule(x, y, nx, ny, w * (1 - 0.08 * i), col);
+      if (i < 2) { ctx.strokeStyle = 'rgba(120,70,40,.45)'; ctx.lineWidth = 2; ctx.beginPath(); const px = nx + Math.sin(a) * w * 0.35, py = ny - Math.cos(a) * w * 0.35; ctx.arc(px, py, w * 0.18, a + 1.2, a + 2.6); ctx.stroke(); } // joint crease on the back
+      if (i === 2 && nail) { ctx.save(); ctx.translate(x + Math.cos(a) * segs[i] * 0.55 + Math.sin(a) * w * 0.22, y + Math.sin(a) * segs[i] * 0.55 - Math.cos(a) * w * 0.22); ctx.rotate(a); ctx.fillStyle = NAIL; ctx.beginPath(); ctx.ellipse(0, 0, segs[i] * 0.36, w * 0.22, 0, 0, TAU); ctx.fill(); ctx.restore(); }
+      x = nx; y = ny; }
+  }
+  function hand(x, y, rot, s, o = {}) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, o.flip ? -s : s);
+    const curl = o.curl === undefined ? 0.3 : o.curl, th = o.thumb === undefined ? 0.35 : o.thumb;
+    finger(76, -15, 0.78, 11.5, '#A9724D', curl * 1.05, false); // little finger (furthest)
+    finger(80, -11, 0.96, 12.5, '#B37C55', curl, false);        // ring
+    finger(82, -6, 1.04, 13.5, '#C38C63', curl, false);          // middle
+    // palm and back of the hand
+    const pg = ctx.createLinearGradient(0, -26, 0, 26); pg.addColorStop(0, SKIN_L); pg.addColorStop(1, SKIN);
+    ctx.fillStyle = pg; ctx.strokeStyle = LINE; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(-4, -18); ctx.quadraticCurveTo(36, -27, 80, -17); ctx.quadraticCurveTo(88, -2, 84, 12); ctx.quadraticCurveTo(58, 26, 26, 25); ctx.quadraticCurveTo(4, 24, -4, 18); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.strokeStyle = 'rgba(150,95,60,.35)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(20, -14); ctx.quadraticCurveTo(46, -10, 70, -12); ctx.stroke(); // tendon line
+    ctx.fillStyle = 'rgba(255,230,200,.45)'; ctx.beginPath(); ctx.ellipse(76, -15, 8, 4, 0.2, 0, TAU); ctx.fill(); // knuckle light
+    finger(84, 0, 1.0, 14, SKIN, curl);                    // index (nearest)
+    // thumb: starts low at the side of the palm, two segments, opposes the fingers
+    const ta = th + curl * 0.25; let tx = 20, ty = 12; const tl = [32, 25];
+    for (let i = 0; i < 2; i++) { const a = ta + i * (0.35 + curl * 0.3), nx = tx + Math.cos(a) * tl[i], ny = ty + Math.sin(a) * tl[i]; capsule(tx, ty, nx, ny, i ? 14 : 18, SKIN_L);
+      if (i === 1) { ctx.save(); ctx.translate(tx + Math.cos(a) * tl[i] * 0.6 + Math.sin(a) * 4, ty + Math.sin(a) * tl[i] * 0.6 - Math.cos(a) * 4); ctx.rotate(a); ctx.fillStyle = NAIL; ctx.beginPath(); ctx.ellipse(0, 0, 7, 4, 0, 0, TAU); ctx.fill(); ctx.restore(); }
+      tx = nx; ty = ny; }
+    ctx.restore(); }
+  // a bare forearm from the elbow (x0,y0) to the wrist (x1,y1); o.wet shines, o.dry shows white flakes, o.red scratch marks
+  function forearm(x0, y0, x1, y1, w0, w1, o = {}) { const a = Math.atan2(y1 - y0, x1 - x0), L = Math.hypot(x1 - x0, y1 - y0);
+    ctx.save(); ctx.translate(x0, y0); ctx.rotate(a);
+    const g = ctx.createLinearGradient(0, -w0 / 2, 0, w0 / 2); g.addColorStop(0, SKIN_L); g.addColorStop(0.55, SKIN); g.addColorStop(1, SKIN_D);
+    if (o.shadow !== false) { ctx.save(); ctx.translate(0, 16); ctx.fillStyle = 'rgba(0,0,0,.18)'; ctx.beginPath(); ctx.moveTo(-40, -w0 / 2); ctx.quadraticCurveTo(L * 0.35, -w0 / 2 - 8, L, -w1 / 2); ctx.lineTo(L, w1 / 2); ctx.quadraticCurveTo(L * 0.45, w0 / 2 + 4, -40, w0 / 2); ctx.closePath(); ctx.fill(); ctx.restore(); }
+    ctx.fillStyle = g; ctx.strokeStyle = LINE; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(-40, -w0 / 2); ctx.quadraticCurveTo(L * 0.35, -w0 / 2 - 8, L - 8, -w1 / 2 + 2); ctx.lineTo(L - 8, w1 / 2 - 2); ctx.quadraticCurveTo(L * 0.45, w0 / 2 + 4, -40, w0 / 2); ctx.closePath(); ctx.fill(); ctx.stroke();
+    if (o.wet) { ctx.strokeStyle = `rgba(255,255,255,${0.45 * o.wet})`; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(L * 0.1, -w0 * 0.3); ctx.quadraticCurveTo(L * 0.5, -w0 * 0.38, L * 0.85, -w1 * 0.3); ctx.stroke(); const r = rng(9); ctx.fillStyle = `rgba(220,240,255,${0.7 * o.wet})`; for (let i = 0; i < 14; i++) { ctx.beginPath(); ctx.arc(r() * L, (r() - 0.6) * w1 * 0.7, 3 + r() * 4, 0, TAU); ctx.fill(); } }
+    if (o.dry) { const r = rng(4); for (let i = 0; i < 40; i++) { const x = 20 + r() * (L - 40), y = (r() - 0.7) * w1 * 0.6; ctx.fillStyle = `rgba(250,245,240,${(0.5 + r() * 0.4) * o.dry})`; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 8 + r() * 10, y - 3); ctx.lineTo(x + 4, y + 5); ctx.closePath(); ctx.fill(); }
+      ctx.strokeStyle = `rgba(200,170,150,${0.5 * o.dry})`; ctx.lineWidth = 1.5; for (let i = 0; i < 26; i++) { const x = 30 + r() * (L - 60), y = (r() - 0.6) * w1 * 0.7; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 14, y + (r() - 0.5) * 10); ctx.lineTo(x + 26, y + (r() - 0.5) * 6); ctx.stroke(); } }
+    if (o.red) { ctx.strokeStyle = `rgba(230,90,90,${0.55 * o.red})`; ctx.lineWidth = 5; for (let k = 0; k < 4; k++) { const x = L * (0.74 + k * 0.045); ctx.beginPath(); ctx.moveTo(x - 30, -w0 * 0.32); ctx.lineTo(x + 30, -w0 * 0.12); ctx.stroke(); } }
+    if (o.cream) { ctx.fillStyle = `rgba(255,252,245,${0.95 * o.cream})`; ctx.beginPath(); ctx.ellipse(L * 0.55, -w0 * 0.28, 26 * o.cream, 12 * o.cream, -0.1, 0, TAU); ctx.fill(); ctx.strokeStyle = `rgba(255,255,255,${0.5 * o.cream})`; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(L * 0.2, -w0 * 0.25); ctx.lineTo(L * 0.8, -w1 * 0.25); ctx.stroke(); }
+    ctx.restore(); }
 
-  // ---------------------------------------------------------------- tiles and the night sky for the bathroom window
-  const TILES = layer(1500, 2400, g => {
-    const bg = g.createLinearGradient(0, 0, 0, 2400); bg.addColorStop(0, '#5E9AA8'); bg.addColorStop(1, '#2E5A6A'); g.fillStyle = bg; g.fillRect(0, 0, 1500, 2400);
-    const r = rng(9); for (let y = 0; y < 2400; y += 120) for (let x = (y / 120 % 2) * 60 - 60; x < 1500; x += 120) { g.fillStyle = `rgba(255,255,255,${0.05 + r() * 0.09})`; g.fillRect(x + 4, y + 4, 112, 112); g.fillStyle = 'rgba(255,255,255,.08)'; g.fillRect(x + 8, y + 8, 40, 6); }
-    g.strokeStyle = 'rgba(20,40,50,.5)'; g.lineWidth = 5; for (let y = 0; y <= 2400; y += 120) { g.beginPath(); g.moveTo(0, y); g.lineTo(1500, y); g.stroke(); } for (let y = 0; y < 2400; y += 120) for (let x = (y / 120 % 2) * 60; x <= 1500; x += 120) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 120); g.stroke(); }
-  });
-  const BRICK = layer(3000, 1600, g => {
-    g.fillStyle = '#3A2C3C'; g.fillRect(0, 0, 3000, 1600); const r = rng(31);
-    for (let y = 0; y < 1600; y += 70) for (let x = (y / 70 % 2) * 110 - 110; x < 3000; x += 220) { const t = r(); g.fillStyle = `rgb(${86 + t * 30},${58 + t * 20},${60 + t * 22})`; g.fillRect(x + 5, y + 5, 210, 60); }
-  });
-  function steamUp(x, y, lt, k, seed = 2, spread = 160, rise2 = 600) { if (k <= 0.01) return; const r = rng(seed); for (let i = 0; i < 14; i++) { const ph = (lt * 0.3 + i / 14 + r() * 0.04) % 1, px = x + (r() - 0.5) * spread + Math.sin(ph * 5 + i) * 40, py = y - ph * rise2; glow(px, py, 50 + ph * 150, 'rgba(240,244,250,A)', k * 0.34 * Math.sin(ph * Math.PI)); } }
-
-  // ---------------------------------------------------------------- the bathroom: tiles, a frosted window, the shower
-  function bath(c, k0, lt, o = {}) {
-    ctx.fillStyle = '#0C1A22'; ctx.fillRect(0, 0, W, H);
-    withCam(camD(c, k0, 0.6), () => { ctx.drawImage(TILES, -210, -300); ctx.fillStyle = 'rgba(8,16,24,.25)'; ctx.fillRect(-210, -300, 1500, 2400); });
+  // ---------------------------------------------------------------- the bathroom (night, winter): tiles, a frosty window, the water heater, two taps, shelf
+  const TX = -360, TY = -600;
+  const TILES = layer(1800, 3000, g => {
+    const bg = g.createLinearGradient(0, 0, 0, 3000); bg.addColorStop(0, '#5E8C8A'); bg.addColorStop(1, '#3E6463'); g.fillStyle = bg; g.fillRect(0, 0, 1800, 3000);
+    const r = rng(17); for (let y = 0; y < 3000; y += 90) for (let x = 0; x < 1800; x += 90) { g.fillStyle = `rgba(255,255,255,${0.02 + r() * 0.05})`; g.fillRect(x + 3, y + 3, 84, 84); g.fillStyle = 'rgba(255,255,255,.08)'; g.fillRect(x + 6, y + 6, 40, 4); }
+    g.fillStyle = 'rgba(20,40,40,.55)'; for (let y = 0; y < 3000; y += 90) g.fillRect(0, y, 1800, 3); for (let x = 0; x < 1800; x += 90) g.fillRect(x, 0, 3, 3000);
+    // a border row of darker tiles
+    g.fillStyle = '#2E4E58'; g.fillRect(0, 1350, 1800, 60); g.fillStyle = 'rgba(255,255,255,.12)'; g.fillRect(0, 1352, 1800, 4); });
+  function bathroom(c, k0, lt, o = {}) {
+    ctx.fillStyle = '#16202A'; ctx.fillRect(0, 0, W, H);
     withCam(c, () => {
-      // the frosted window (night, cold outside), left
-      ctx.fillStyle = '#E8EEF2'; rr(ctx, 40, 470, 300, 340, 14); ctx.fill(); const wg = ctx.createLinearGradient(0, 490, 0, 790); wg.addColorStop(0, '#1A2A58'); wg.addColorStop(1, '#4A5A8A'); ctx.fillStyle = wg; rr(ctx, 62, 492, 256, 296, 8); ctx.fill();
-      ctx.fillStyle = 'rgba(235,242,250,.55)'; rr(ctx, 62, 492, 256, 296, 8); ctx.fill(); ctx.strokeStyle = 'rgba(255,255,255,.7)'; ctx.lineWidth = 3; const rf = rng(12); for (let i = 0; i < 14; i++) { const x = 70 + rf() * 240, y = 500 + rf() * 280, l = 14 + rf() * 28; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + l, y + l * 0.4); ctx.moveTo(x + l * 0.5, y + l * 0.2); ctx.lineTo(x + l * 0.6, y - l * 0.35); ctx.stroke(); }
-      // the shower: pipe, head, water
-      if (o.head !== false) {
-      ctx.fillStyle = '#B8C0CC'; ctx.fillRect(720, 0, 26, 520); const hg = ctx.createLinearGradient(0, 520, 0, 640); hg.addColorStop(0, '#E8ECF2'); hg.addColorStop(1, '#8C94A2'); ctx.fillStyle = hg; ctx.beginPath(); ctx.ellipse(700, 560, 190, 54, -0.12, 0, TAU); ctx.fill(); ctx.fillStyle = '#6E7686'; ctx.beginPath(); ctx.ellipse(700, 584, 176, 30, -0.12, 0, TAU); ctx.fill();
-      ctx.fillStyle = '#B8C0CC'; rr(ctx, 700, 520, 60, 34, 12); ctx.fill(); }
-      const wa = o.water === undefined ? 1 : o.water, hot = o.cold ? 0 : 1;
-      if (wa > 0.01) { ctx.save(); ctx.lineCap = 'round'; for (let i = 0; i < 46; i++) { const x = 560 + i * 6.4 + Math.sin(i * 3.7) * 4, u = (lt * 2.6 + i * 0.173) % 1, y0 = 600 + u * 940; ctx.strokeStyle = hot ? `rgba(255,170,120,${0.5 * wa})` : `rgba(160,220,255,${0.5 * wa})`; ctx.lineWidth = 3.5; ctx.beginPath(); ctx.moveTo(x - (i - 23) * 1.2, y0); ctx.lineTo(x - (i - 23) * 1.2, y0 + 70); ctx.stroke(); } ctx.restore(); }
-      // floor, drain, a shelf with a bottle carrying the Kreti sticker
-      const fg = ctx.createLinearGradient(0, 1540, 0, 2300); fg.addColorStop(0, '#9AA8B2'); fg.addColorStop(1, '#46525C'); ctx.fillStyle = fg; ctx.fillRect(-210, 1540, 1500, 800); ctx.fillStyle = 'rgba(80,170,230,.35)'; ctx.beginPath(); ctx.ellipse(700, 1640, 340, 56, 0, 0, TAU); ctx.fill(); ctx.fillStyle = '#3A4650'; ctx.beginPath(); ctx.ellipse(700, 1660, 50, 14, 0, 0, TAU); ctx.fill();
-      ctx.fillStyle = '#D8DEE6'; rr(ctx, 90, 1000, 260, 18, 6); ctx.fill(); ctx.fillStyle = '#E8902A'; rr(ctx, 130, 880, 80, 120, 14); ctx.fill(); ctx.fillStyle = '#F4F1EA'; rr(ctx, 142, 856, 56, 30, 8); ctx.fill(); ctx.fillStyle = 'rgba(16,12,26,.9)'; rr(ctx, 142, 920, 56, 56, 10); ctx.fill(); kreti(170, 948, 46, 1);
-      ctx.fillStyle = '#4A90C8'; rr(ctx, 250, 900, 70, 100, 12); ctx.fill(); ctx.fillStyle = '#F4F1EA'; rr(ctx, 262, 880, 46, 24, 6); ctx.fill();
-      ctx.fillStyle = '#C86A5A'; ctx.fillRect(360, 700, 14, 360); ctx.fillStyle = '#E8E0D0'; rr(ctx, 340, 700, 90, 300, 12); ctx.fill(); ctx.strokeStyle = 'rgba(0,0,0,.12)'; ctx.lineWidth = 4; for (let k = 0; k < 6; k++) { ctx.beginPath(); ctx.moveTo(346, 740 + k * 44); ctx.lineTo(424, 740 + k * 44); ctx.stroke(); }
-      steamUp(620, 1500, lt, o.steam === undefined ? 1 : o.steam, 3, 420, 1100);
-      add(() => glow(700, 1100, 700, hot ? 'rgba(255,150,90,A)' : 'rgba(150,200,255,A)', 0.16 * wa));
+      ctx.drawImage(TILES, TX, TY);
+      // ceiling light pool
+      add(() => glow(540, 120, 900, 'rgba(255,220,170,A)', 0.22));
+      // the frosty window (high, left): night blue, rain streaks, frost in the corners
+      ctx.fillStyle = '#E8E4DA'; rr(ctx, 60, 300, 250, 300, 10); ctx.fill();
+      const wg = ctx.createLinearGradient(0, 320, 0, 580); wg.addColorStop(0, '#0C1A33'); wg.addColorStop(1, '#1E3A5E'); ctx.fillStyle = wg; ctx.fillRect(78, 318, 214, 264);
+      ctx.strokeStyle = 'rgba(200,225,255,.35)'; ctx.lineWidth = 2; const rq = rng(3); for (let i = 0; i < 16; i++) { const x = 84 + rq() * 200, y0 = 320 + ((lt * 260 + rq() * 300) % 280); ctx.beginPath(); ctx.moveTo(x, y0); ctx.lineTo(x - 4, y0 + 22); ctx.stroke(); }
+      ctx.fillStyle = 'rgba(235,245,255,.55)'; for (const [fx, fy, sx, sy] of [[78, 582, 1, -1], [292, 582, -1, -1], [78, 318, 1, 1]]) { ctx.beginPath(); ctx.moveTo(fx, fy); ctx.quadraticCurveTo(fx + sx * 30, fy + sy * 10, fx + sx * 60, fy); ctx.quadraticCurveTo(fx + sx * 10, fy + sy * 20, fx, fy + sy * 60); ctx.closePath(); ctx.fill(); }
+      ctx.fillStyle = '#E8E4DA'; ctx.fillRect(182, 318, 6, 264); ctx.fillRect(78, 446, 214, 6);
+      // the wall water heater (upper right) with its red light and the Kreti sticker
+      ctx.fillStyle = 'rgba(0,0,0,.25)'; rr(ctx, 770, 330, 250, 420, 60); ctx.fill();
+      const hg = ctx.createLinearGradient(760, 0, 1010, 0); hg.addColorStop(0, '#F4F2EE'); hg.addColorStop(0.7, '#DEDAD2'); hg.addColorStop(1, '#B8B2A8'); ctx.fillStyle = hg; rr(ctx, 760, 310, 250, 420, 60); ctx.fill();
+      ctx.fillStyle = '#C9C3B8'; ctx.fillRect(760, 380, 250, 6); ctx.fillRect(760, 660, 250, 6);
+      ctx.fillStyle = '#FF4A4A'; ctx.beginPath(); ctx.arc(820, 700, 9, 0, TAU); ctx.fill(); add(() => glow(820, 700, 40, 'rgba(255,80,80,A)', 0.8));
+      kreti(890, 530, 96, 0.95);
+      ctx.strokeStyle = '#8A8A8A'; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(830, 730); ctx.lineTo(830, 1020); ctx.lineTo(600, 1020); ctx.stroke(); // hot pipe to the taps
+      // shower head and hose
+      ctx.strokeStyle = '#9AA0A6'; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(540, 1110); ctx.quadraticCurveTo(470, 900, 520, 640); ctx.stroke();
+      ctx.fillStyle = '#B8BEC4'; ctx.beginPath(); ctx.ellipse(540, 620, 90, 28, -0.15, 0, TAU); ctx.fill(); ctx.fillStyle = '#7A8288'; ctx.beginPath(); ctx.ellipse(545, 632, 78, 16, -0.15, 0, TAU); ctx.fill();
+      // the shelf (left) with bottles and a soap
+      ctx.fillStyle = '#C9B79A'; ctx.fillRect(40, 1010, 260, 16); ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.fillRect(40, 1026, 260, 8);
+      ctx.fillStyle = '#E86A9A'; rr(ctx, 70, 890, 56, 120, 14); ctx.fill(); ctx.fillStyle = '#F7F4EE'; rr(ctx, 150, 920, 60, 90, 12); ctx.fill(); ctx.fillStyle = '#6AA8D8'; rr(ctx, 230, 940, 44, 70, 10); ctx.fill();
+      // the two taps (hot red, cold blue) and the spout
+      taps(o.hotA || 0, o.coldA || 0);
+      // the floor and the drain
+      const fg = ctx.createLinearGradient(0, 1720, 0, 2400); fg.addColorStop(0, '#7E8C8E'); fg.addColorStop(1, '#4A5658'); ctx.fillStyle = fg; ctx.fillRect(TX, 1720, 1800, 900);
+      ctx.fillStyle = 'rgba(88,174,255,.25)'; ctx.beginPath(); ctx.ellipse(540, 1820, 300, 40, 0, 0, TAU); ctx.fill(); ctx.fillStyle = '#30383A'; ctx.beginPath(); ctx.ellipse(540, 1820, 30, 9, 0, 0, TAU); ctx.fill();
+      // the water from the shower head
+      const flow = o.flow || 0; if (flow > 0) { const hot = o.hot === undefined ? 1 : o.hot, col = hot > 0.5 ? '255,190,140' : '170,215,255'; const r = rng(23);
+        for (let i = 0; i < 60 * flow; i++) { const x0 = 470 + r() * 150, sp = 900 + r() * 500, y = 650 + ((lt * sp + r() * 1100) % 1100); ctx.strokeStyle = `rgba(${col},${0.25 + r() * 0.35})`; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x0 + (y - 650) * 0.05, y); ctx.lineTo(x0 + (y - 650) * 0.05, y + 30); ctx.stroke(); } }
+    });
+    steam(c, k0, lt, o.steam || 0);
+  }
+  function taps(hotA, coldA) {
+    ctx.fillStyle = '#AEB4BA'; rr(ctx, 380, 1090, 320, 40, 18); ctx.fill(); // the bar
+    ctx.fillStyle = 'rgba(0,0,0,.2)'; rr(ctx, 380, 1104, 320, 40, 18); ctx.fill(); ctx.beginPath(); ctx.arc(434, 1126, 46, 0, TAU); ctx.arc(674, 1126, 46, 0, TAU); ctx.fill();
+    for (const [x, col, a] of [[420, '#E04848', hotA], [660, '#3A7AD8', coldA]]) { ctx.save(); ctx.translate(x, 1110); ctx.fillStyle = '#C8CED4'; ctx.beginPath(); ctx.arc(0, 0, 44, 0, TAU); ctx.fill(); ctx.rotate(a);
+      ctx.fillStyle = '#E6EAEE'; for (let k = 0; k < 4; k++) { ctx.rotate(Math.PI / 2); rr(ctx, -12, -64, 24, 50, 10); ctx.fill(); }
+      ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 0, 20, 0, TAU); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.5)'; ctx.beginPath(); ctx.arc(-6, -6, 6, 0, TAU); ctx.fill(); ctx.restore(); }
+    ctx.fillStyle = '#B8BEC4'; rr(ctx, 520, 1120, 40, 90, 16); ctx.fill(); // spout
+  }
+  function steam(c, k0, lt, a) { if (a <= 0.01) return; const p = camD(c, k0, 1.1), r = rng(31);
+    withCam(p, () => { for (let i = 0; i < 26; i++) { const x = 200 + r() * 700 + Math.sin(lt * 0.6 + i) * 40, y = 1500 - ((lt * (40 + r() * 40) + r() * 1200) % 1300), s = 90 + r() * 160; glow(x, y, s, 'rgba(240,242,245,A)', 0.22 * a); } });
+    ctx.fillStyle = `rgba(220,226,232,${0.12 * a})`; ctx.fillRect(0, 0, W, H); }
+
+  // ---------------------------------------------------------------- the skin macro: a wall of flat cells, golden glue between them, water drops held below
+  // st: glue (0..1), heat (hot water rain), gap (0..1 cells pull apart), curl (0..1 edges lift), loss (0..1 drops escape), plump (0..1)
+  const CELLS = (() => { const r = rng(52), out = []; for (let row = 0; row < 5; row++) for (let i = -3; i < 8; i++) out.push({ row, x: i * 236 + (row % 2) * 118 + r() * 20, w: 218 + r() * 22, h: 54, s: r() }); return out; })();
+  const DROPS = (() => { const r = rng(61), out = []; for (let i = 0; i < 34; i++) out.push({ x: -300 + r() * 1700, y: 1280 + r() * 440, s: 16 + r() * 16, p: r() * TAU }); return out; })();
+  function macro(c, lt, st = {}) {
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#0A1424'); bg.addColorStop(0.4, '#1A2440'); bg.addColorStop(0.62, '#3A1A28'); bg.addColorStop(1, '#6A2A3C'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    withCam(c, () => {
+      const gl = st.glue === undefined ? 1 : st.glue, gap = st.gap || 0, curl = st.curl || 0, loss = st.loss || 0, plump = st.plump || 0;
+      // the living layer below: soft round pink cells
+      const r = rng(70); for (let i = 0; i < 70; i++) { const x = -400 + r() * 1900, y = 1270 + r() * 700, s = 60 + r() * 70; ctx.fillStyle = `rgba(${200 + r() * 40},${90 + r() * 40},${110 + r() * 30},.35)`; ctx.beginPath(); ctx.ellipse(x, y, s, s * 0.8, 0, 0, TAU); ctx.fill(); ctx.fillStyle = 'rgba(120,40,70,.35)'; ctx.beginPath(); ctx.arc(x, y, s * 0.2, 0, TAU); ctx.fill(); }
+      // water drops held in the skin (they float up through the gaps and fade when lost)
+      for (const d of DROPS) { const lost = clamp(loss * 1.6 - (d.x + 300) / 1700 * 0.6), y = d.y - lost * (d.y - 600) + Math.sin(lt * 2 + d.p) * 6, a = 1 - clamp((lost - 0.6) / 0.4); if (a <= 0) continue;
+        const s = d.s * (1 + 0.35 * plump); ctx.globalAlpha = a; ctx.fillStyle = 'rgba(88,174,255,.9)'; ctx.beginPath(); ctx.moveTo(d.x, y - s * 1.3); ctx.quadraticCurveTo(d.x + s, y, d.x, y + s); ctx.quadraticCurveTo(d.x - s, y, d.x, y - s * 1.3); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.beginPath(); ctx.arc(d.x - s * 0.3, y - s * 0.1, s * 0.22, 0, TAU); ctx.fill(); ctx.globalAlpha = 1;
+        if (lost > 0.55 && lost < 1) add(() => glow(d.x, y, 40, 'rgba(200,220,255,A)', 0.3 * Math.sin(Math.PI * (lost - 0.55) / 0.45))); }
+      // the skin surface above the wall: a soft sheen, hairs rising through the wall
+      ctx.fillStyle = 'rgba(246,220,196,.10)'; ctx.fillRect(-600, 860, 2300, 40); ctx.fillStyle = 'rgba(255,240,225,.25)'; ctx.fillRect(-600, 858, 2300, 4);
+      for (const [hx, lean] of [[-120, 0.25], [700, -0.18], [1250, 0.1]]) { ctx.strokeStyle = '#3A2418'; ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(hx, 1500); ctx.quadraticCurveTo(hx + lean * 200, 900, hx + lean * 420, 720 + Math.sin(lt + hx) * 10); ctx.stroke(); ctx.strokeStyle = 'rgba(255,255,255,.18)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(hx - 4, 1400); ctx.quadraticCurveTo(hx - 4 + lean * 200, 900, hx - 4 + lean * 420, 730); ctx.stroke(); ctx.fillStyle = 'rgba(120,60,50,.5)'; ctx.beginPath(); ctx.ellipse(hx, 1450, 40, 70, 0, 0, TAU); ctx.fill(); }
+      // the wall: rows of flat cells with golden glue between them
+      for (const cl of CELLS) { const y = 900 + cl.row * 72, sp = 1 + gap * 0.18, x = 540 + (cl.x - 540) * sp, lift = curl * (8 + cl.s * 14);
+        if (gl > 0.02) { add(() => glow(x + cl.w / 2, y + cl.h + 4, 70, 'rgba(255,209,102,A)', 0.22 * gl)); ctx.fillStyle = `rgba(255,209,102,${0.85 * gl})`; rr(ctx, x - 6, y - 6, cl.w + 12, cl.h + 12, 16); ctx.fill(); }
+        ctx.save(); ctx.translate(x + cl.w / 2, y + cl.h / 2); ctx.rotate((cl.s - 0.5) * 0.12 * curl);
+        const cg = ctx.createLinearGradient(0, -cl.h / 2, 0, cl.h / 2); cg.addColorStop(0, plump > 0 ? '#FFE9D8' : '#F6DCC4'); cg.addColorStop(1, curl > 0.3 ? '#CDA88C' : '#E2B896'); ctx.fillStyle = cg;
+        ctx.beginPath(); ctx.moveTo(-cl.w / 2, cl.h / 2 - lift * 0.2); ctx.quadraticCurveTo(-cl.w / 2 - 4, -cl.h / 2 - lift, -cl.w / 2 + 20, -cl.h / 2 - lift * 0.6); ctx.lineTo(cl.w / 2 - 20, -cl.h / 2 - lift * 0.6); ctx.quadraticCurveTo(cl.w / 2 + 4, -cl.h / 2 - lift, cl.w / 2, cl.h / 2 - lift * 0.2); ctx.quadraticCurveTo(0, cl.h / 2 + 6 * (1 + plump), -cl.w / 2, cl.h / 2 - lift * 0.2); ctx.closePath(); ctx.fill();
+        ctx.strokeStyle = 'rgba(150,100,70,.5)'; ctx.lineWidth = 3; ctx.stroke(); ctx.fillStyle = 'rgba(255,255,255,.3)'; ctx.fillRect(-cl.w / 2 + 24, -cl.h / 2 + 6 - lift * 0.6, cl.w * 0.5, 5);
+        ctx.restore(); }
+      // melted glue running down
+      if (st.melt > 0) { const rm = rng(14); for (let i = 0; i < 18; i++) { const x = -200 + rm() * 1500, y0 = 960 + rm() * 300, l = 150 * st.melt * (0.6 + rm() * 0.5); ctx.strokeStyle = `rgba(255,190,90,${0.75 * (1 - st.melt * 0.4)})`; ctx.lineWidth = 14; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x, y0); ctx.lineTo(x, y0 + l); ctx.stroke(); } }
+      // the hot water rain on top
+      if (st.heat > 0) { const rh = rng(44); const yTop = c.y + (600 - 960) / c.z; for (let i = 0; i < 70; i++) { const x = -300 + rh() * 1700, sp = 900 + rh() * 600, y = ((lt * sp + rh() * 1000) % 1000) - 100; if (y > 900 || y < yTop) continue; ctx.strokeStyle = `rgba(255,150,80,${(0.3 + rh() * 0.4) * st.heat})`; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 60); ctx.stroke(); }
+        add(() => glow(540, 940, 900, 'rgba(255,120,60,A)', 0.22 * st.heat)); }
+      // the escaping water: wisps stretching up above the wall
+      if (loss > 0.15) for (const d of DROPS) { if (d.p > TAU * 0.5) continue; const u = clamp(loss * 1.4 - (d.x + 300) / 1700 * 0.4); if (u <= 0) continue; const y = 860 - u * 190, x = d.x + Math.sin(lt * 2 + d.p) * 20;
+        ctx.strokeStyle = `rgba(200,225,255,${0.55 * Math.sin(Math.PI * clamp(u))})`; ctx.lineWidth = 10; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x, y + 90); ctx.quadraticCurveTo(x + 24, y + 40, x, y); ctx.quadraticCurveTo(x - 20, y - 40, x + 6, y - 80); ctx.stroke(); }
+      // vapour above when the water escapes
+      if (loss > 0.2) { const rv = rng(80); for (let i = 0; i < 24; i++) { const x = -200 + rv() * 1500, y = 880 - ((lt * (60 + rv() * 60) + rv() * 500) % 500); glow(x, y, 70, 'rgba(220,230,255,A)', 0.18 * (loss - 0.2)); } }
     });
   }
 
-  // ---------------------------------------------------------------- the skin wall: bricks of cells, golden fat as mortar, water underneath
-  // wash 0..1: the fat is washed away and the gaps open; dry 0..1: bricks curl and crack
-  function skinWall(lt, o = {}) {
-    const wash = o.wash || 0, dry = o.dry || 0, r = rng(17);
-    const dg = ctx.createLinearGradient(0, 1080, 0, 2000); dg.addColorStop(0, '#8A2E3E'); dg.addColorStop(1, '#4A1626'); ctx.fillStyle = dg; ctx.fillRect(-900, 1080, 3000, 1200);
-    ctx.fillStyle = 'rgba(255,160,160,.12)'; for (let i = 0; i < 18; i++) { ctx.beginPath(); ctx.arc(-700 + r() * 2600, 1160 + r() * 780, 50 + r() * 80, 0, TAU); ctx.fill(); }
-    // water drops held under the barrier; with wash they rise and leave through the gaps
-    for (let i = 0; i < 30; i++) { const bx = -600 + (i % 10) * 220 + r() * 60, by = 1200 + Math.floor(i / 10) * 190 + r() * 60, up = wash * (0.4 + r() * 0.6) * 520 * ((lt * 0.35 + r()) % 1), a = 1 - wash * 0.7 * ((lt * 0.35 + r()) % 1);
-      ctx.fillStyle = `rgba(110,190,255,${0.85 * Math.max(0.2, a)})`; ctx.beginPath(); ctx.arc(bx, by - up, 18 + r() * 12, 0, TAU); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.5)'; ctx.beginPath(); ctx.arc(bx - 6, by - up - 6 , 5, 0, TAU); ctx.fill(); }
-    // the bricks (flat dead cells), 4 rows; the gap between them is the mortar
-    const gap = 12 + wash * 22 + dry * 14;
-    for (let row = 0; row < 4; row++) for (let col = -5; col < 9; col++) {
-      const x = -700 + col * 232 + (row % 2) * 116, y = 880 + row * 76, curl = dry * (r() < 0.45 ? 1 : 0) * (8 + r() * 26) , tone = r();
-      ctx.save(); ctx.translate(x + 110, y + 36); ctx.rotate(curl * 0.012 * (col % 2 ? 1 : -1)); ctx.translate(-110, -36 - curl * 0.6);
-      const bg = ctx.createLinearGradient(0, 0, 0, 68); bg.addColorStop(0, dry ? `rgb(${236 - dry * 20},${186 - dry * 40},${156 - dry * 40})` : '#F2C0A0'); bg.addColorStop(1, dry ? '#B8806A' : SKIND); ctx.fillStyle = bg; rr(ctx, 0, 0, 220 - gap, 68 - gap * 0.4, 14); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.2)'; rr(ctx, 10, 6, 100, 8, 4); ctx.fill();
-      if (dry > 0.2 && tone < 0.4) { ctx.strokeStyle = `rgba(110,40,40,${dry * 0.8})`; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(60, 4); ctx.lineTo(80, 30); ctx.lineTo(62, 60); ctx.stroke(); }
-      ctx.restore();
-    }
-    // the golden fat mortar: glow lines between the bricks, fading as it is washed away
-    const fat = 1 - wash; if (fat > 0.02) { add(() => { ctx.strokeStyle = `rgba(255,210,90,${0.8 * fat})`; ctx.lineWidth = 12 - wash * 6; for (let row = 0; row < 4; row++) { ctx.beginPath(); ctx.moveTo(-900, 880 + row * 76 + 68 - 4); ctx.lineTo(2100, 880 + row * 76 + 68 - 4); ctx.stroke(); } for (let row = 0; row < 4; row++) for (let col = -5; col < 9; col++) { const x = -700 + col * 232 + (row % 2) * 116 + 214; ctx.beginPath(); ctx.moveTo(x, 880 + row * 76); ctx.lineTo(x, 880 + row * 76 + 66); ctx.stroke(); } glow(540, 980, 700, 'rgba(255,210,90,A)', 0.2 * fat); }); }
-    if (wash > 0.05) { // golden specks flowing away with the water
-      add(() => { for (let i = 0; i < 40; i++) { const u = (lt * 0.5 + i * 0.137) % 1, x = -300 + (i % 14) * 140 + u * 400 * wash, y = 820 + (i % 4) * 76 - u * 500 * wash; ctx.fillStyle = `rgba(255,210,90,${0.8 * wash * (1 - u)})`; ctx.beginPath(); ctx.arc(x, y, 4 + (i % 3) * 3, 0, TAU); ctx.fill(); } }); }
+  function fgDrops(lt, a) { const r = rng(90); ctx.save(); ctx.filter = 'blur(8px)'; for (let i = 0; i < 5; i++) { const x = r() * W, y = 700 + r() * 1000 + Math.sin(lt + i) * 30, s = 30 + r() * 40; ctx.fillStyle = `rgba(88,174,255,${0.25 * a})`; ctx.beginPath(); ctx.arc(x, y, s, 0, TAU); ctx.fill(); } ctx.restore(); }
+  // ---------------------------------------------------------------- the living room: a man sits by the kerosene heater with his tea glass; the humidity dial falls
+  function room(c, k0, lt, t, o = {}) {
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#2A1E1A'); bg.addColorStop(1, '#3E2A20'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    withCam(c, () => {
+      // wall with a painted lower half, a window with the cold blue night, a carpet
+      ctx.fillStyle = '#6E5848'; ctx.fillRect(-500, 0, 2100, 1300); ctx.fillStyle = '#5A4438'; ctx.fillRect(-500, 1100, 2100, 220); ctx.fillStyle = '#4A362C'; ctx.fillRect(-500, 1100, 2100, 8);
+      ctx.fillStyle = '#D8D0C4'; rr(ctx, -120, 380, 330, 420, 10); ctx.fill(); const wg = ctx.createLinearGradient(0, 400, 0, 780); wg.addColorStop(0, '#0A1630'); wg.addColorStop(1, '#1C3A60'); ctx.fillStyle = wg; ctx.fillRect(-100, 400, 290, 380); ctx.fillStyle = '#D8D0C4'; ctx.fillRect(40, 400, 8, 380);
+      ctx.fillStyle = 'rgba(235,245,255,.5)'; ctx.beginPath(); ctx.moveTo(-100, 780); ctx.quadraticCurveTo(-40, 740, 40, 780); ctx.closePath(); ctx.fill(); ctx.beginPath(); ctx.moveTo(48, 780); ctx.quadraticCurveTo(120, 750, 190, 780); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#8A3A3A'; ctx.fillRect(-150, 360, 60, 460); ctx.fillRect(220, 360, 60, 460); // curtains
+      ctx.fillStyle = '#C8A060'; rr(ctx, 330, 560, 200, 150, 6); ctx.fill(); ctx.fillStyle = '#3A5A6A'; ctx.fillRect(344, 574, 172, 122); ctx.fillStyle = '#E8D8A0'; ctx.beginPath(); ctx.arc(470, 610, 18, 0, TAU); ctx.fill(); ctx.fillStyle = '#2A4A3A'; ctx.beginPath(); ctx.moveTo(344, 696); ctx.lineTo(400, 630); ctx.lineTo(450, 680); ctx.lineTo(516, 620); ctx.lineTo(516, 696); ctx.closePath(); ctx.fill(); // a framed picture
+      // the humidity dial on the wall (no numbers: a needle and a dry zone)
+      const hx = 720, hy = 760, need = lerp(-0.2, -1.15, o.dry || 0);
+      ctx.fillStyle = '#2A2420'; ctx.beginPath(); ctx.arc(hx, hy, 118, 0, TAU); ctx.fill(); ctx.fillStyle = '#F2EEE6'; ctx.beginPath(); ctx.arc(hx, hy, 104, 0, TAU); ctx.fill();
+      ctx.lineWidth = 16; ctx.strokeStyle = C.bad; ctx.beginPath(); ctx.arc(hx, hy, 80, Math.PI * 1.08, Math.PI * 1.35); ctx.stroke(); ctx.strokeStyle = C.good; ctx.beginPath(); ctx.arc(hx, hy, 80, Math.PI * 1.4, Math.PI * 1.75); ctx.stroke(); ctx.strokeStyle = C.water; ctx.beginPath(); ctx.arc(hx, hy, 80, Math.PI * 1.8, Math.PI * 1.95); ctx.stroke();
+      ctx.save(); ctx.translate(hx, hy); ctx.rotate(need); ctx.strokeStyle = '#1A1A1A'; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -88); ctx.stroke(); ctx.restore(); ctx.fillStyle = '#1A1A1A'; ctx.beginPath(); ctx.arc(hx, hy, 12, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#3A9AE0'; ctx.beginPath(); ctx.moveTo(hx, hy + 30); ctx.quadraticCurveTo(hx + 16, hy + 54, hx, hy + 64); ctx.quadraticCurveTo(hx - 16, hy + 54, hx, hy + 30); ctx.fill();
+      // the carpet (zooliya) and the floor cushion
+      ctx.fillStyle = '#7A2A2E'; ctx.fillRect(-500, 1320, 2100, 800); ctx.strokeStyle = 'rgba(230,180,90,.35)'; ctx.lineWidth = 10; ctx.strokeRect(-420, 1370, 1940, 700); const rp = rng(5); ctx.fillStyle = 'rgba(230,180,90,.25)'; for (let i = 0; i < 40; i++) { const x = -380 + rp() * 1860, y = 1400 + rp() * 640; ctx.beginPath(); ctx.moveTo(x, y - 20); ctx.lineTo(x + 16, y); ctx.lineTo(x, y + 20); ctx.lineTo(x - 16, y); ctx.closePath(); ctx.fill(); }
+      ctx.fillStyle = '#4A5A7A'; rr(ctx, 40, 1480, 420, 90, 30); ctx.fill(); ctx.fillStyle = '#3A4A66'; rr(ctx, 40, 1540, 420, 30, 14); ctx.fill();
+      ctx.fillStyle = '#4A5A7A'; rr(ctx, 0, 1180, 120, 320, 40); ctx.fill(); // back cushion against the wall
+      heater(860, 1640, lt, o.flame === undefined ? 1 : o.flame);
+      sitter(250, 1500, 1.0, lt);
+      // dry warm air waves from the heater
+      ctx.strokeStyle = `rgba(255,170,90,${0.35 * (o.waves || 0)})`; ctx.lineWidth = 5; for (let k = 0; k < 4; k++) { const y = 1180 + k * 60; ctx.beginPath(); for (let x = 760; x > 430; x -= 20) ctx.lineTo(x, y + Math.sin(x * 0.03 + lt * 4 + k) * 12); ctx.stroke(); }
+    });
+    add(() => glow(W * 0.8, H * 0.82, 700, 'rgba(255,140,60,A)', 0.35));
   }
-  function skinBg(c, k0, lt, tint) { const g = ctx.createRadialGradient(W / 2, H * 0.4, 100, W / 2, H * 0.5, 1500); g.addColorStop(0, tint || '#3A1A2A'); g.addColorStop(1, '#0C0810'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); withCam(camD(c, k0, 0.4), () => { const r = rng(5); for (let i = 0; i < 18; i++) glow(-700 + r() * 2600, -100 + r() * 1800, 90 + r() * 160, 'rgba(255,150,150,A)', 0.05 + r() * 0.05); }); }
+  function heater(x, y, lt, f) { // a round kerosene heater: a dark body, a glowing mesh window, a top grill, the Kreti sticker
+    ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.beginPath(); ctx.ellipse(x, y + 6, 160, 24, 0, 0, TAU); ctx.fill();
+    const g = ctx.createLinearGradient(x - 150, 0, x + 150, 0); g.addColorStop(0, '#3A3E44'); g.addColorStop(0.5, '#6A7078'); g.addColorStop(1, '#2A2E34'); ctx.fillStyle = g; rr(ctx, x - 150, y - 420, 300, 420, 40); ctx.fill();
+    ctx.fillStyle = '#1A1A1E'; rr(ctx, x - 110, y - 340, 220, 200, 20); ctx.fill();
+    const fl = 0.85 + 0.15 * Math.sin(lt * 9) * Math.sin(lt * 5.3); ctx.fillStyle = `rgba(255,${120 + 60 * fl},40,${0.9 * f})`; rr(ctx, x - 96, y - 326, 192, 172, 14); ctx.fill();
+    ctx.strokeStyle = 'rgba(40,20,10,.6)'; ctx.lineWidth = 2; for (let k = 0; k < 9; k++) { ctx.beginPath(); ctx.moveTo(x - 96 + k * 24, y - 326); ctx.lineTo(x - 96 + k * 24, y - 154); ctx.stroke(); }
+    add(() => glow(x, y - 240, 360, 'rgba(255,150,60,A)', 0.55 * f * fl));
+    ctx.fillStyle = '#2A2E34'; ctx.beginPath(); ctx.ellipse(x, y - 420, 150, 30, 0, 0, TAU); ctx.fill(); ctx.strokeStyle = '#555'; ctx.lineWidth = 3; for (let k = -4; k <= 4; k++) { ctx.beginPath(); ctx.moveTo(x + k * 30, y - 444); ctx.lineTo(x + k * 30, y - 396); ctx.stroke(); }
+    kreti(x, y - 80, 70, 0.95); }
+  // a seated man in side view facing right: wool jumper, trousers, socks, holding a tea glass (istikan) at his chest
+  function sitter(x, y, s, lt) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    // legs: thighs forward on the cushion, shins down, feet on the carpet
+    ctx.strokeStyle = '#2E3440'; ctx.lineCap = 'round'; ctx.lineWidth = 58; ctx.beginPath(); ctx.moveTo(0, -30); ctx.lineTo(190, -40); ctx.stroke(); ctx.lineWidth = 48; ctx.beginPath(); ctx.moveTo(190, -40); ctx.lineTo(230, 120); ctx.stroke();
+    ctx.strokeStyle = 'rgba(0,0,0,.25)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(40, -10); ctx.quadraticCurveTo(110, -4, 180, -18); ctx.stroke();
+    ctx.fillStyle = '#D8D2C8'; rr(ctx, 206, 110, 80, 34, 14); ctx.fill(); // sock
+    // torso: a brown wool jumper with a ribbed hem and folds
+    const tg = ctx.createLinearGradient(-60, 0, 80, 0); tg.addColorStop(0, '#6A4A34'); tg.addColorStop(1, '#8A6448'); ctx.fillStyle = tg;
+    ctx.beginPath(); ctx.moveTo(-50, -330); ctx.quadraticCurveTo(10, -350, 60, -320); ctx.quadraticCurveTo(80, -200, 70, -40); ctx.lineTo(-56, -40); ctx.quadraticCurveTo(-70, -200, -50, -330); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#5A3E2C'; ctx.fillRect(-56, -64, 126, 26); ctx.strokeStyle = 'rgba(40,25,15,.35)'; ctx.lineWidth = 3; for (let k = 0; k < 12; k++) { ctx.beginPath(); ctx.moveTo(-50 + k * 10, -62); ctx.lineTo(-50 + k * 10, -40); ctx.stroke(); }
+    ctx.beginPath(); ctx.moveTo(0, -300); ctx.quadraticCurveTo(14, -200, 4, -90); ctx.moveTo(40, -300); ctx.quadraticCurveTo(52, -210, 44, -110); ctx.stroke();
+    // arm: upper arm down from the shoulder, elbow at the side, forearm forward and up to the glass
+    ctx.strokeStyle = '#7A563E'; ctx.lineWidth = 44; ctx.beginPath(); ctx.moveTo(10, -300); ctx.lineTo(20, -180); ctx.stroke(); ctx.lineWidth = 38; ctx.beginPath(); ctx.moveTo(20, -180); ctx.lineTo(108, -214); ctx.stroke();
+    ctx.strokeStyle = 'rgba(40,25,15,.4)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(4, -200); ctx.quadraticCurveTo(20, -186, 36, -196); ctx.stroke(); ctx.fillStyle = '#5A3E2C'; ctx.save(); ctx.translate(108, -214); ctx.rotate(-0.36); ctx.fillRect(-10, -22, 18, 44); ctx.restore(); // cuff
+    // the tea glass (istikan): waisted clear glass, dark red tea, a little steam
+    const gx = 166, gy = -258; ctx.fillStyle = 'rgba(150,40,20,.9)'; ctx.beginPath(); ctx.moveTo(gx - 20, gy - 30); ctx.lineTo(gx + 20, gy - 30); ctx.quadraticCurveTo(gx + 10, gy, gx + 18, gy + 34); ctx.lineTo(gx - 18, gy + 34); ctx.quadraticCurveTo(gx - 10, gy, gx - 20, gy - 30); ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,.7)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(gx - 22, gy - 40); ctx.lineTo(gx + 22, gy - 40); ctx.quadraticCurveTo(gx + 10, gy, gx + 20, gy + 36); ctx.lineTo(gx - 20, gy + 36); ctx.quadraticCurveTo(gx - 10, gy, gx - 22, gy - 40); ctx.stroke(); ctx.fillStyle = '#D8C8A0'; ctx.fillRect(gx - 28, gy + 36, 56, 6);
+    for (let k = 0; k < 3; k++) { ctx.strokeStyle = `rgba(255,255,255,${0.25 * (0.5 + 0.5 * Math.sin(lt * 2 + k))})`; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(gx - 10 + k * 10, gy - 46); ctx.quadraticCurveTo(gx - 20 + k * 10 + Math.sin(lt * 2 + k) * 8, gy - 80, gx - 6 + k * 10, gy - 110); ctx.stroke(); }
+    // the hand round the glass: fingers wrap the near side, the thumb on top
+    hand(108, -214, -0.15, 0.62, { curl: 1.45, thumb: -0.5 });
+    // neck and head in profile facing right: short hair, ear, nose, moustache
+    ctx.fillStyle = SKIN_D; ctx.fillRect(-4, -372, 34, 44);
+    ctx.fillStyle = SKIN; ctx.beginPath(); ctx.moveTo(-30, -420); ctx.quadraticCurveTo(-30, -470, 14, -476); ctx.quadraticCurveTo(54, -474, 58, -440); ctx.lineTo(68, -418); ctx.quadraticCurveTo(70, -410, 60, -408); ctx.lineTo(60, -392); ctx.quadraticCurveTo(54, -366, 26, -364); ctx.quadraticCurveTo(-18, -366, -30, -400); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#1E1612'; ctx.beginPath(); ctx.moveTo(-34, -410); ctx.quadraticCurveTo(-40, -486, 18, -486); ctx.quadraticCurveTo(60, -486, 58, -448); ctx.quadraticCurveTo(30, -462, 0, -452); ctx.quadraticCurveTo(-14, -430, -16, -404); ctx.closePath(); ctx.fill(); // hair
+    ctx.fillStyle = SKIN_D; ctx.beginPath(); ctx.ellipse(-6, -416, 10, 16, 0, 0, TAU); ctx.fill(); // ear
+    ctx.fillStyle = '#1A120C'; ctx.beginPath(); ctx.ellipse(42, -436, 4, 5, 0, 0, TAU); ctx.fill(); ctx.strokeStyle = '#2A1C14'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(32, -450); ctx.lineTo(52, -452); ctx.stroke();
+    ctx.fillStyle = '#2A1C14'; ctx.beginPath(); ctx.moveTo(42, -404); ctx.quadraticCurveTo(56, -410, 64, -402); ctx.quadraticCurveTo(54, -396, 42, -398); ctx.closePath(); ctx.fill(); // moustache
+    ctx.restore(); }
 
-  // ---------------------------------------------------------------- 1. hook: a hot shower in a bathroom, a frosted window, steam
+  // ---------------------------------------------------------------- 1. hook: a hand turns the red tap all the way; hot water, steam; on "جلدك" a push to the dry skin
   function hook(lt, t) {
-    const tg = tl(0, 'غلط');
-    const k0 = { x: 560, y: 900, z: 0.78 }, c = camera([k0, { t: Math.max(0.8, tg - 1.0), x: 640, y: 780, z: 1.0 }, { t: Math.max(tg, 1.8), x: 690, y: 700, z: 1.3 }, { t: tg + 0.5, x: 700, y: 760, z: 1.45, ease: E.out }, { t: tg + 2.4, x: 700, y: 790, z: 1.5 }], lt);
-    bath(c, k0, lt, {}); film(lt, true); scrim(0.85);
-    withCam(c, () => { const q = clamp((lt - tg) / 0.4); if (q > 0) { ctx.save(); ctx.globalAlpha = E.out(q); ctx.strokeStyle = C.bad; ctx.lineWidth = 12; ctx.shadowColor = C.bad; ctx.shadowBlur = 30; ctx.beginPath(); ctx.arc(700, 900, 110 * E.back(q), 0, TAU); ctx.stroke(); ctx.beginPath(); ctx.moveTo(700 - 78, 900 - 78); ctx.lineTo(700 + 78, 900 + 78); ctx.stroke(); ctx.restore(); } });
-    return label(540, 600, 'مي حار', C.heat, (t - at('L0:حار') - 0.1) / 0.4, 'c') + rise((t - at('L0:بالبرد') + 0.1) / 0.4, card(C.cool, ICON.thermo, 'برد الجو'), center(1500));
+    const tj = at('L0:جلدك') - at('L0'), qa = E.inout(clamp((lt - 0.1) / 1.0));
+    const k0 = { x: 430, y: 1130, z: 2.3 }, c = camera([k0, { t: 1.2, x: 470, y: 1050, z: 1.6 }, { t: Math.max(1.8, tj - 0.1), x: 520, y: 920, z: 1.05 }, { t: tj + 0.4, x: 330, y: 1170, z: 2.1, ease: E.out }, { t: tj + 2.5, x: 320, y: 1180, z: 2.2 }], lt);
+    bathroom(c, k0, lt, { hotA: qa * 2.4, flow: clamp(lt / 0.8), hot: 1, steam: clamp((lt - 0.4) / 2) });
+    const qd = E.out(clamp((t - at('L0:جلدك')) / 0.5));
+    withCam(c, () => { forearm(-160, 1300, 312, 1168, 74, 54, { wet: 0.8, dry: qd, red: 0 }); hand(312, 1168, -0.5 + qa * 0.12, 1.15, { curl: 1.25, thumb: -0.5 }); });
+    film(lt, true); scrim(0.75);
+    return label(240, 1560, 'مي حار', C.heat, (t - at('L0:الحار') + 0.1) / 0.4, 'c');
   }
-  // ---------------------------------------------------------------- 2. outside: the bathroom window steams into the freezing night
-  function outside(lt, t) {
-    const ts = tl(1, 'حمام'), tq = tl(1, 'الصقيع');
-    const k0 = { x: 1000, y: 1500, z: 0.7 }, c = camera([k0, { t: Math.max(0.7, ts - 0.3), x: 920, y: 1180, z: 0.85 }, { t: Math.max(ts + 1.1, tq - 0.5), x: 900, y: 940, z: 1.0 }, { t: tq + 0.4, x: 905, y: 900, z: 1.15, ease: E.out }, { t: tq + 2.4, x: 905, y: 890, z: 1.18 }], lt);
-    ctx.fillStyle = '#0A1028'; ctx.fillRect(0, 0, W, H);
-    withCam(camD(c, k0, 0.3), () => ctx.drawImage(SKYN, -1500, 0, 3600, 1500));
+  // ---------------------------------------------------------------- 2. close on the forearm: the other hand scratches, white flakes fall, red marks
+  function scratch(lt, t) {
+    const tk = at('L1:يحك') - at('L1'), tq = at('L1:ويتقشر') - at('L1');
+    const k0 = { x: 540, y: 1150, z: 1.0 }, c = camera([k0, { t: Math.max(0.6, tk), x: 580, y: 1120, z: 1.25 }, { t: Math.max(tk + 0.5, tq + 0.2), x: 520, y: 1160, z: 1.6, ease: E.out }, { t: tq + 2.5, x: 510, y: 1170, z: 1.68 }], lt);
+    bathroom(c, k0, lt, { steam: 0.8, flow: 0 }); dim(0.35);
+    const sc = clamp((t - at('L1:يحك') + 0.2) / 0.3), sx = Math.sin(lt * 11) * 40 * sc, qf = clamp((t - at('L1:ويتقشر')) / 0.6);
     withCam(c, () => {
-      ctx.drawImage(BRICK, -600, 300); ctx.fillStyle = 'rgba(6,8,20,.35)'; ctx.fillRect(-600, 300, 3000, 1600);
-      // the small bathroom window, lit and steamy; a vent above; frost on the frame
-      ctx.fillStyle = '#2A2030'; rr(ctx, 770, 780, 270, 340, 16); ctx.fill(); const wg = ctx.createLinearGradient(0, 800, 0, 1100); wg.addColorStop(0, '#FFC890'); wg.addColorStop(1, '#FF9C60'); ctx.fillStyle = wg; rr(ctx, 790, 800, 230, 300, 10); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.45)'; rr(ctx, 790, 800, 230, 300, 10); ctx.fill();
-      ctx.strokeStyle = '#2A2030'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(905, 800); ctx.lineTo(905, 1100); ctx.moveTo(790, 950); ctx.lineTo(1020, 950); ctx.stroke();
-      ctx.save(); ctx.beginPath(); ctx.rect(790, 800, 230, 300); ctx.clip(); ctx.fillStyle = 'rgba(225,240,255,.75)'; for (const [fx, fy] of [[790, 800], [1020, 800]]) { ctx.beginPath(); ctx.arc(fx, fy, 60, 0, TAU); ctx.fill(); } ctx.restore();
-      add(() => { glow(905, 950, 500, 'rgba(255,170,100,A)', 0.5); });
-      steamUp(905, 790, lt, 1, 6, 120, 560);
-      ctx.fillStyle = '#3E3A46'; rr(ctx, 1150, 880, 120, 120, 10); ctx.fill(); ctx.strokeStyle = '#1A1620'; ctx.lineWidth = 6; for (let k = 0; k < 4; k++) { ctx.beginPath(); ctx.moveTo(1160, 900 + k * 26); ctx.lineTo(1260, 900 + k * 26); ctx.stroke(); } kreti(540, 1300, 52, 0.85);
-      ctx.fillStyle = '#4A404E'; ctx.fillRect(-600, 1500, 3000, 400);
+      ctx.save(); ctx.filter = 'blur(10px)'; ctx.fillStyle = 'rgba(200,205,210,.25)'; rr(ctx, 120, 400, 840, 560, 30); ctx.fill(); ctx.restore(); // the fogged mirror behind
+      forearm(-180, 1240, 640, 1130, 110, 84, { dry: 0.35 + 0.65 * qf, red: sc });
+      hand(640, 1130, 0.12, 1.25, { curl: 0.35, thumb: 0.5 }); // the scratched arm's own hand, relaxed
+      // the scratching hand comes from lower right, fingers curled, tips on the forearm
+      ctx.save(); ctx.translate(sx, 0); forearm(1320, 640, 690, 960, 120, 90, {}); hand(690, 960, Math.PI - 0.62, 1.35, { curl: 1.0, thumb: 0.7, flip: true }); ctx.restore();
+      // flakes falling
+      const r = rng(66); for (let i = 0; i < 40 * qf; i++) { const x = 360 + r() * 420, y = 1170 + ((lt * (70 + r() * 70) + r() * 240) % 250), a = r() * TAU + lt; ctx.save(); ctx.translate(x, y); ctx.rotate(a); ctx.fillStyle = 'rgba(250,245,238,.9)'; ctx.fillRect(-6, -3, 12, 6); ctx.restore(); }
     });
-    bubbles2(lt, 0.7); film(lt, false); scrim(0.88);
-    return rise((t - at('L1:البرد') + 0.1) / 0.4, card(C.cool, SNOW, 'موجة برد'), center(1500));
+    film(lt, true); scrim(0.75);
+    return label(780, 1560, 'تقشر', C.bad, (t - at('L1:ويتقشر')) / 0.4, 'c') + label(300, 1560, 'حكة', C.bad, (t - at('L1:يحك')) / 0.4, 'c');
   }
-  function bubbles2(lt, a) { add(() => { const r = rng(23); for (let i = 0; i < 40; i++) { const x = (r() * W + lt * 12 + Math.sin(lt + i) * 20) % W, y = (r() * H + lt * (30 + r() * 40)) % H; ctx.fillStyle = `rgba(215,235,255,${(0.18 + r() * 0.3) * a})`; ctx.beginPath(); ctx.arc(x, y, 1.5 + r() * 2.2, 0, TAU); ctx.fill(); } }); }
-  // ---------------------------------------------------------------- 3. the skin: bricks and golden fat, water held underneath
-  function barrier(lt, t) {
-    const td = tl(2, 'دهون'), tr = tl(2, 'الرطوبة');
-    const k0 = { x: 540, y: 1000, z: 0.8 }, c = camera([k0, { t: Math.max(0.6, td - 0.2), x: 380, y: 960, z: 1.35 }, { t: Math.max(td + 1.0, tr - 0.3), x: 520, y: 1000, z: 1.3 }, { t: tr + 0.4, x: 640, y: 1260, z: 1.2, ease: E.out }, { t: tr + 2.4, x: 650, y: 1290, z: 1.18 }], lt);
-    skinBg(c, k0, lt);
-    withCam(c, () => { skinWall(lt, {}); });
-    film(lt, false); scrim(0.88);
-    const pd = proj(c, 380, 880 - 40), pw = proj(c, 640, 1330);
-    return label(clamp(pd[0], 260, 800), clamp(pd[1] - 60, 640, 800), 'دهون طبيعية', LIPID, (t - at('L2:دهون') - 0.1) / 0.4, 'c') + label(clamp(pw[0], 260, 800), clamp(pw[1], 1100, 1500), 'رطوبة', WATERC, (t - at('L2:الرطوبة') - 0.1) / 0.4, 'c');
+  // ---------------------------------------------------------------- 3–6. inside the skin
+  function wall(lt, t) {
+    const tj = at('L2:جدار') - at('L2');
+    const k0 = { x: 540, y: 1300, z: 1.8 }, c = camera([k0, { t: Math.max(0.6, tj), x: 520, y: 1060, z: 1.2 }, { t: tj + 1.2, x: 600, y: 1040, z: 1.0, ease: E.out }, { t: tj + 3.5, x: 640, y: 1040, z: 0.98 }], lt);
+    macro(c, lt, { glue: 0 });
+    fgDrops(lt, 0.6); film(lt, false); scrim(0.7);
+    return label(540, 1660, 'خلايا الجلد من برة', C.light, (t - at('L2:خلاياه')) / 0.4, 'c');
   }
-  // ---------------------------------------------------------------- 4. hot water: the fat washes away, the water escapes
-  function wash(lt, t) {
-    const ts = tl(3, 'يسحب'), tj = tl(3, 'يجف');
-    const k0 = { x: 540, y: 880, z: 0.9 }, c = camera([k0, { t: Math.max(0.6, ts - 0.2), x: 560, y: 940, z: 1.25 }, { t: Math.max(ts + 1.0, tj - 0.4), x: 520, y: 1100, z: 1.15 }, { t: tj + 0.4, x: 540, y: 1180, z: 1.05, ease: E.out }, { t: tj + 2.4, x: 540, y: 1190, z: 1.03 }], lt);
-    const q = E.inout(clamp((lt - ts + 0.3) / 1.8));
-    skinBg(c, k0, lt, '#4A1C20');
-    withCam(c, () => {
-      skinWall(lt, { wash: q });
-      // hot drops falling onto the skin
-      add(() => { for (let i = 0; i < 40; i++) { const x = -300 + i * 52 + Math.sin(i * 2.1) * 20, u = (lt * 1.6 + i * 0.177) % 1, y = 300 + u * 600; ctx.strokeStyle = `rgba(255,150,100,${0.7 * (1 - u * 0.3)})`; ctx.lineWidth = 5; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 44); ctx.stroke(); } glow(540, 860, 640, 'rgba(255,120,70,A)', 0.18); });
-      steamUp(540, 880, lt, 0.9, 8, 900, 520);
-    });
-    film(lt, true); scrim(0.88);
-    return rise((t - at('L3:الحار') + 0.1) / 0.4, card(C.heat, ICON.thermo, 'مي حار'), center(1420)) + rise((t - at('L3:يسحب') + 0.1) / 0.4, card(C.bad, ICON.warn, 'يسحب الدهون'), center(1550));
+  function glue(lt, t) {
+    const td = at('L3:دهون') - at('L3'), tm = at('L3:المي') - at('L3'), qg = E.out(clamp((t - at('L3:دهون') + 0.1) / 0.7));
+    const k0 = { x: 640, y: 1040, z: 0.98 }, c = camera([k0, { t: Math.max(0.6, td), x: 560, y: 1010, z: 1.35 }, { t: Math.max(td + 0.6, tm), x: 520, y: 1260, z: 1.25 }, { t: tm + 2.5, x: 500, y: 1280, z: 1.3 }], lt);
+    macro(c, lt, { glue: qg });
+    film(lt, false); scrim(0.7);
+    return label(300, 640, 'دهون طبيعية', C.gold, (t - at('L3:دهون')) / 0.4, 'c') + label(760, 1620, 'مي محبوس', C.water, (t - at('L3:المي')) / 0.4, 'c');
   }
-  // ---------------------------------------------------------------- 5. the result: dry, flaky, itchy skin
-  function dryskin(lt, t) {
-    const tj = tl(4, 'جاف'), tf = tl(4, 'متقشر'), th = tl(4, 'حكة');
-    const k0 = { x: 540, y: 960, z: 1.0 }, c = camera([k0, { t: Math.max(0.6, tj + 0.2), x: 440, y: 940, z: 1.3 }, { t: Math.max(tj + 0.9, tf), x: 700, y: 960, z: 1.3 }, { t: Math.max(tf + 0.8, th - 0.2), x: 600, y: 900, z: 1.2 }, { t: th + 0.4, x: 560, y: 980, z: 1.1, ease: E.out }, { t: th + 2.4, x: 560, y: 990, z: 1.08 }], lt);
-    const q = E.out(clamp((lt - 0.1) / 1.2));
-    skinBg(c, k0, lt, '#4A1A22');
-    withCam(c, () => { skinWall(lt, { wash: 1, dry: q });
-      // flakes lifting off and a red irritation glow
-      add(() => { glow(540, 940, 800, 'rgba(255,70,80,A)', 0.14 * q); const r = rng(7); for (let i = 0; i < 24; i++) { const u = (lt * 0.3 + r()) % 1, x = -300 + r() * 1700, y = 900 - u * 360 * q; ctx.fillStyle = `rgba(250,225,205,${0.7 * (1 - u) * q})`; ctx.save(); ctx.translate(x, y); ctx.rotate(u * 5 + i); ctx.fillRect(-9, -5, 18, 10); ctx.restore(); } }); });
-    film(lt, false); scrim(0.88);
-    const cd = (q, col, icon, text, top) => rise(q, card(col, icon, text), center(top));
-    return cd((t - at('L4:جاف،') + 0.1) / 0.4, C.bad, ICON.sun, 'جاف', 1330) + cd((t - at('L4:متقشر،') + 0.1) / 0.4, C.bad, ICON.warn, 'متقشر', 1460) + cd((t - at('L4:حكة.') + 0.1) / 0.4, C.bad, 'M5 5 L11 19 M10 4 L16 18 M15 5 L21 19', 'حكة', 1590);
+  function melt(lt, t) {
+    const ty = at('L4:يشيل') - at('L4'), qm = E.inout(clamp((t - at('L4:يشيل') + 0.2) / 2.4));
+    const k0 = { x: 520, y: 900, z: 0.9 }, c = camera([k0, { t: Math.max(0.6, ty), x: 540, y: 980, z: 1.1 }, { t: ty + 1.2, x: 560, y: 1050, z: 1.4 }, { t: ty + 3, x: 570, y: 1180, z: 1.35 }], lt);
+    macro(c, lt, { glue: 1 - qm, heat: clamp(lt / 0.4), melt: qm, gap: qm * 0.5 });
+    film(lt, true); scrim(0.7);
+    return label(540, 640, 'مي حار', C.heat, (t - at('L4') - 0.2) / 0.4, 'c');
   }
-  // ---------------------------------------------------------------- 6. dry winter air and a heater: the humidity gauge falls
-  function air(lt, t) {
-    const tj = tl(5, 'جاف،'), th = tl(5, 'والتدفئة');
-    const k0 = { x: 540, y: 1000, z: 0.8 }, c = camera([k0, { t: Math.max(0.6, tj), x: 500, y: 1060, z: 1.0 }, { t: Math.max(tj + 0.9, th - 0.2), x: 420, y: 1180, z: 1.1 }, { t: th + 0.4, x: 520, y: 1100, z: 1.0, ease: E.out }, { t: th + 2.4, x: 525, y: 1100, z: 0.98 }], lt);
-    const qh = E.inout(clamp((lt - tj + 0.3) / 2.2));
-    ctx.fillStyle = '#10121E'; ctx.fillRect(0, 0, W, H);
-    withCam(camD(c, k0, 0.5), () => { const wl = ctx.createLinearGradient(0, 0, 0, 1500); wl.addColorStop(0, '#1C2440'); wl.addColorStop(1, '#3A2E48'); ctx.fillStyle = wl; ctx.fillRect(-900, -400, 2900, 1900); add(() => glow(300, 1150, 800, 'rgba(255,150,80,A)', 0.3)); });
-    withCam(c, () => {
-      const fl = ctx.createLinearGradient(0, 1480, 0, 2200); fl.addColorStop(0, '#3A241E'); fl.addColorStop(1, '#130C0C'); ctx.fillStyle = fl; ctx.fillRect(-900, 1480, 2900, 800);
-      // an electric heater with glowing bars (left)
-      ctx.fillStyle = 'rgba(0,0,0,.45)'; ctx.filter = 'blur(12px)'; ctx.beginPath(); ctx.ellipse(220, 1490, 190, 20, 0, 0, TAU); ctx.fill(); ctx.filter = 'none';
-      ctx.fillStyle = '#5A5E6A'; rr(ctx, 60, 1060, 320, 420, 26); ctx.fill(); ctx.fillStyle = '#2A2C34'; rr(ctx, 90, 1090, 260, 340, 16); ctx.fill();
-      for (let k = 0; k < 5; k++) { const gg = ctx.createLinearGradient(100, 0, 340, 0); gg.addColorStop(0, '#FF6A2A'); gg.addColorStop(0.5, '#FFC070'); gg.addColorStop(1, '#FF6A2A'); ctx.fillStyle = gg; rr(ctx, 106, 1110 + k * 64, 228, 26, 12); ctx.fill(); }
-      add(() => { glow(220, 1260, 520, 'rgba(255,120,50,A)', 0.55); });
-      ctx.fillStyle = 'rgba(16,12,26,.9)'; rr(ctx, 160, 1442, 40, 28, 8); ctx.fill(); kreti(180, 1456, 24, 1);
-      // dry hot air: wavy lines flowing off the heater to the right, taking drops of water with them
-      add(() => { for (let k = 0; k < 5; k++) { ctx.strokeStyle = `rgba(255,170,100,${0.3 * qh + 0.1})`; ctx.lineWidth = 8; ctx.beginPath(); for (let i = 0; i <= 24; i++) { const x = 400 + i * 30 + ((lt * 120 + k * 50) % 150), y = 1150 + k * 56 + Math.sin(i * 0.8 + lt * 4 + k) * 16; if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); } ctx.stroke(); } });
-      // a round window onto the skin: bricks of cells, drops of water leaving upwards
-      ctx.save(); ctx.translate(840, 1290); ctx.beginPath(); ctx.arc(0, 0, 130, 0, TAU); ctx.clip(); ctx.fillStyle = '#8A2E3E'; ctx.fillRect(-130, -130, 260, 260);
-      for (let row = 0; row < 3; row++) for (let col = -2; col < 3; col++) { ctx.fillStyle = qh > 0.6 ? '#C99074' : '#F2C0A0'; rr(ctx, -110 + col * 96 + (row % 2) * 48, -90 + row * 36, 88 - qh * 10, 28, 8); ctx.fill(); }
-      ctx.restore(); ctx.strokeStyle = 'rgba(255,255,255,.8)'; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(840, 1290, 130, 0, TAU); ctx.stroke();
-      for (let i = 0; i < 8; i++) { const u = (lt * 0.5 + i / 8) % 1, x = 770 + i * 20 + Math.sin(lt * 2 + i) * 8, y = 1230 - u * 380 * qh; ctx.fillStyle = `rgba(110,190,255,${0.85 * (1 - u) * qh})`; ctx.beginPath(); ctx.arc(x, y, 12 - u * 6, 0, TAU); ctx.fill(); }
-    });
-    film(lt, true); scrim(0.88);
-    gauge(540, 840, 130, lerp(0.7, 0.14, qh), qh > 0.5 ? C.bad : C.water);
-    return label(540, 585, 'رطوبة الهوى', C.water, (t - at('L5:الهوى') + 0.1) / 0.4, 'c') + rise((t - at('L5:جفافه.') + 0.1) / 0.4, card(C.bad, ICON.warn, 'جفاف أكثر'), center(1560));
+  function escape(lt, t) {
+    const tv = at('L5:ويتبخر') - at('L5'), tj = at('L5:يجف') - at('L5'), ql = 0.8 * E.inout(clamp((t - at('L5') + 0.2) / Math.max(1.5, tv + 1.6))), qc = E.out(clamp((t - at('L5:يجف') + 0.1) / 0.8));
+    const k0 = { x: 570, y: 1040, z: 1.45 }, c = camera([k0, { t: Math.max(0.6, tv - 0.2), x: 540, y: 980, z: 1.1 }, { t: Math.max(tv + 0.6, tj), x: 560, y: 1000, z: 0.95 }, { t: tj + 2.4, x: 600, y: 1010, z: 1.0 }], lt);
+    macro(c, lt, { glue: 0.05, gap: 0.5, loss: ql, curl: qc, heat: 0.3 * (1 - ql) });
+    film(lt, false); scrim(0.7);
+    return rise((t - at('L5:يجف')) / 0.4, card(C.bad, ICON.warn, 'جلد جاف'), center(1560));
   }
-  // ---------------------------------------------------------------- 7. the tap: from hot to warm
-  function tap(lt, t) {
-    const tw = tl(6, 'دافي،'), th = tl(6, 'حار.');
-    const k0 = { x: 540, y: 960, z: 0.9 }, c = camera([k0, { t: Math.max(0.6, tw - 0.5), x: 520, y: 900, z: 1.2 }, { t: Math.max(tw + 0.9, th - 0.3), x: 540, y: 1000, z: 1.1 }, { t: th + 0.4, x: 540, y: 960, z: 1.0, ease: E.out }, { t: th + 2.4, x: 545, y: 960, z: 0.98 }], lt);
-    const qk = E.inout(clamp((lt - tw + 0.9) / 1.0));
-    bath(c, k0, lt, { water: 0, steam: 0.3, head: false }); dim(0.55);
-    withCam(c, () => {
-      // a chrome mixer tap with a round knob turned from the red side to the middle; the stream changes colour
-      const cx = 540, cy = 980;
-      ctx.fillStyle = '#C8CED8'; rr(ctx, cx - 40, 700, 80, 220, 20); ctx.fill(); const kg = ctx.createRadialGradient(cx - 40, cy - 40, 20, cx, cy, 190); kg.addColorStop(0, '#FFFFFF'); kg.addColorStop(1, '#8A92A2'); ctx.fillStyle = kg; ctx.beginPath(); ctx.arc(cx, cy, 170, 0, TAU); ctx.fill();
-      for (let k = 0; k < 14; k++) { const a = -Math.PI * 0.9 + k * (Math.PI * 1.8 / 13), hotp = k / 13; ctx.strokeStyle = `rgb(${lerp(80, 230, hotp)},${lerp(160, 70, hotp)},${lerp(240, 60, hotp)})`; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * 200, cy + Math.sin(a) * 200); ctx.lineTo(cx + Math.cos(a) * 228, cy + Math.sin(a) * 228); ctx.stroke(); }
-      const ang = lerp(Math.PI * 0.85, Math.PI * 0.05, qk); ctx.strokeStyle = '#2A2E3A'; ctx.lineWidth = 18; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(ang) * 130, cy + Math.sin(ang) * 130); ctx.stroke(); ctx.fillStyle = '#2A2E3A'; ctx.beginPath(); ctx.arc(cx, cy, 26, 0, TAU); ctx.fill();
-      kreti(cx, cy + 86, 40, 0.9);
-      const col = qk < 0.5 ? [255, 130, 90] : [150, 215, 255];
-      const sg = ctx.createLinearGradient(0, 0, 0, 100); sg.addColorStop(0, '#F2F4F8'); sg.addColorStop(1, '#8A92A2'); ctx.fillStyle = sg; rr(ctx, cx - 60, 1160, 300, 52, 24); ctx.fill(); rr(ctx, cx + 200, 1190, 44, 70, 14); ctx.fill();
-      ctx.save(); ctx.lineCap = 'round'; const sx = cx + 222; const wg = ctx.createLinearGradient(0, 1260, 0, 1420); wg.addColorStop(0, `rgba(${col[0]},${col[1]},${col[2]},.85)`); wg.addColorStop(1, `rgba(${col[0]},${col[1]},${col[2]},.35)`); ctx.fillStyle = wg; ctx.beginPath(); ctx.moveTo(sx - 16, 1260); ctx.lineTo(sx + 16, 1260); ctx.lineTo(sx + 11, 1420); ctx.lineTo(sx - 11, 1420); ctx.closePath(); ctx.fill();
-      for (let i = 0; i < 6; i++) { const u = (lt * 2.2 + i / 6) % 1; ctx.fillStyle = 'rgba(255,255,255,.55)'; ctx.fillRect(sx - 3 + (i % 2 ? 5 : -5), 1260 + u * 150, 3, 22); } ctx.restore();
-      add(() => glow(sx, 1420, 300, `rgba(${col[0]},${col[1]},${col[2]},A)`, 0.25));
-    });
-    film(lt, false); scrim(0.88);
-    return rise((t - at('L6:دافي،') + 0.1) / 0.4, card(C.good, CHECK, 'مي دافي'), center(1540)) + rise((t - at('L6:حار.') + 0.1) / 0.4, card(C.bad, X, 'مو حار'), center(1650));
+  // ---------------------------------------------------------------- 7. winter living room: the heater, the man with his tea, the humidity dial falls
+  function winter(lt, t) {
+    const T0 = at('L6'), tt = at('L6:والتدفئة') - T0, tr = at('L6:رطوبة') - T0;
+    const k0 = { x: 840, y: 1380, z: 1.9 }, c = camera([k0, { t: Math.max(0.7, tt - 0.2), x: 540, y: 1180, z: 0.92 }, { t: Math.max(tt + 0.6, tr - 0.1), x: 560, y: 1150, z: 0.98 }, { t: tr + 0.6, x: 600, y: 900, z: 1.25, ease: E.out }, { t: tr + 2.6, x: 610, y: 895, z: 1.28 }], lt);
+    room(c, k0, lt, t, { dry: E.inout(clamp((t - at('L6:رطوبة') + 0.6) / 1.4)), waves: clamp((t - at('L6:والتدفئة')) / 0.6) });
+    film(lt, true); scrim(0.75);
+    return label(540, 1180, 'رطوبة الغرفة تنزل', C.water, (t - at('L6:رطوبة')) / 0.4, 'c');
   }
-  // ---------------------------------------------------------------- 8. the timer: 5 to 10 minutes
+  // ---------------------------------------------------------------- 8. the twist: the forearm under a short warm stream; a lens shows the cells drinking water
+  function twist(lt, t) {
+    const T0 = at('L7'), tr = at('L7:يرطب') - T0, qr = E.out(clamp((t - at('L7:يرطب') + 0.2) / 1.0)), ql = E.back(clamp((t - at('L7:الدافي')) / 0.5));
+    const k0 = { x: 420, y: 1060, z: 1.25 }, c = camera([k0, { t: Math.max(0.7, tr - 0.3), x: 520, y: 960, z: 1.05 }, { t: tr + 0.5, x: 470, y: 920, z: 1.12, ease: E.out }, { t: tr + 2.5, x: 465, y: 915, z: 1.14 }], lt);
+    bathroom(c, k0, lt, { flow: 1, hot: 0, steam: 0.25, hotA: 0.9, coldA: 1.2 });
+    withCam(c, () => { forearm(-160, 1290, 560, 1200, 104, 80, { wet: 1 }); hand(560, 1200, 0.1, 1.2, { curl: 0.4, thumb: 0.5 }); });
+    // the lens: a round window into the skin, the cells plump up with water
+    if (ql > 0.01) { const lx = 380, ly = 860, R = 200 * ql; ctx.save(); ctx.beginPath(); ctx.arc(lx, ly, R, 0, TAU); ctx.clip(); ctx.translate(lx - 540 * 0.55, ly - 1060 * 0.55); ctx.scale(0.55, 0.55); macro({ x: 540, y: 1060, z: 1.0 }, lt, { glue: 1, plump: qr }); ctx.restore();
+      ctx.strokeStyle = '#E6EAEE'; ctx.lineWidth = 12; ctx.beginPath(); ctx.arc(lx, ly, R, 0, TAU); ctx.stroke(); ctx.strokeStyle = 'rgba(124,242,154,.8)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(lx, ly, R + 10, 0, TAU); ctx.stroke();
+      ctx.strokeStyle = '#E6EAEE'; ctx.lineWidth = 20; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(lx - R * 0.3, ly + R * 0.95); ctx.lineTo(lx - R * 0.45, ly + R * 1.4); ctx.stroke(); }
+    film(lt, false); scrim(0.75);
+    return rise((t - at('L7:يرطب')) / 0.4, card(C.good, ICON.drop, 'دافي وقصير'), center(1580));
+  }
+  // ---------------------------------------------------------------- 9. the hand turns the red tap down and opens the blue one a little
+  function tapDown(lt, t) {
+    const T0 = at('L8'), td = at('L8:دافي') - T0, qh = E.inout(clamp((t - at('L8:دافي') + 0.5) / 0.9)), qb = E.inout(clamp((t - at('L8:حار') + 0.1) / 0.7));
+    const k0 = { x: 470, y: 1060, z: 1.5 }, c = camera([k0, { t: Math.max(0.6, td - 0.4), x: 450, y: 1100, z: 2.0 }, { t: td + 0.8, x: 540, y: 1080, z: 1.6 }, { t: td + 2.8, x: 550, y: 1070, z: 1.55 }], lt);
+    bathroom(c, k0, lt, { hotA: 2.4 - qh * 1.4, coldA: qb * 1.0, flow: 1, hot: 1 - qh, steam: 0.5 * (1 - qh) });
+    withCam(c, () => { const sl = E.inout(clamp((t - at('L8:حار') + 0.5) / 0.4)), hx = lerp(420, 660, sl), ang = lerp(-0.6 + (2.4 - qh * 1.4) * 0.2, -0.6 + qb * 0.3, sl);
+      forearm(hx - 470, 1320, hx - 108, 1168, 96, 72, { wet: 0.6 }); hand(hx - 108, 1168, ang, 1.15, { curl: 1.25, thumb: -0.5 }); });
+    film(lt, true); scrim(0.75);
+    return label(320, 1300, 'دافي', C.good, (t - at('L8:دافي')) / 0.4, 'c') + label(780, 1300, 'مو حار', C.bad, (t - at('L8:حار')) / 0.4, 'c');
+  }
+  // ---------------------------------------------------------------- 10. the timer: 5 to 10 minutes
   function timer(lt, t) {
-    const tn = tl(7, '5'), tt = tl(7, '10');
-    const k0 = { x: 540, y: 960, z: 0.9 }, c = camera([k0, { t: Math.max(0.6, tn), x: 480, y: 1050, z: 1.1 }, { t: Math.max(tn + 0.9, tt - 0.6), x: 600, y: 1020, z: 1.0 }, { t: tt + 0.3, x: 545, y: 1050, z: 1.15, ease: E.out }, { t: tt + 2.4, x: 545, y: 1050, z: 1.17 }], lt);
-    const qs = E.inout(clamp((lt - tn + 0.3) / Math.max(1.4, tt - tn + 0.8)));
-    bath(c, k0, lt, { water: 0, steam: 0.6, head: false }); dim(0.7);
-    withCam(c, () => {
-      const cx = 540, cy = 1150, R = 290; ctx.fillStyle = 'rgba(8,10,16,.92)'; ctx.beginPath(); ctx.arc(cx, cy, R + 40, 0, TAU); ctx.fill();
-      const A0 = -Math.PI / 2; ctx.lineCap = 'round'; ctx.lineWidth = 40; ctx.strokeStyle = 'rgba(255,255,255,.15)'; ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.stroke();
-      ctx.strokeStyle = C.good; ctx.beginPath(); ctx.arc(cx, cy, R, A0 + TAU * 5 / 15, A0 + TAU * 10 / 15); ctx.stroke(); // the 5 to 10 minute zone of a 15 minute dial
-      for (let k = 0; k < 15; k++) { const a = A0 + k * TAU / 15; ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * (R - 36), cy + Math.sin(a) * (R - 36)); ctx.lineTo(cx + Math.cos(a) * (R - 60), cy + Math.sin(a) * (R - 60)); ctx.stroke(); }
-      const m = lerp(0, 10, qs), ha = A0 + TAU * m / 15; ctx.strokeStyle = '#fff'; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + Math.cos(ha) * (R - 70), cy + Math.sin(ha) * (R - 70)); ctx.stroke(); ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(cx, cy, 18, 0, TAU); ctx.fill();
-      add(() => glow(cx, cy, 460, 'rgba(120,230,160,A)', 0.14));
-    });
-    film(lt, false); scrim(0.88);
-    return `<div style="position:absolute;left:0;right:0;top:610px;text-align:center;direction:ltr">${big(num(String(Math.round(lerp(0, 10, qs)))), '#fff', 150)}</div>` + rise((t - at('L7:دقايق') + 0.1) / 0.4, card(C.good, ICON.clock, '5 إلى 10 دقايق'), center(1590));
+    const T0 = at('L9'), t10 = at('L9:10') - T0, t5 = at('L9:5') - T0, n = t < at('L9:5') - 0.1 ? 0 : Math.round(lerp(5, 10, E.inout(clamp((t - at('L9:5')) / Math.max(0.5, t10 - t5)))));
+    const k0 = { x: 540, y: 1060, z: 1.2 }, c = camera([k0, { t: Math.max(0.5, t5), x: 500, y: 1080, z: 1.45 }, { t: Math.max(t5 + 0.5, t10), x: 580, y: 1060, z: 1.5 }, { t: t10 + 2, x: 560, y: 1040, z: 1.25 }], lt);
+    bathroom(c, k0, lt, { hotA: 1.0, coldA: 1.0, flow: 1, hot: 0, steam: 0.15 }); dim(0.82);
+    const cx = 540, cy = 1080, R = 230, zz = c.z / 1.3; ctx.save(); ctx.translate(540, 1080); ctx.scale(zz, zz); ctx.translate(-540, -1080); ctx.lineWidth = 34; ctx.strokeStyle = 'rgba(255,255,255,.12)'; ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.stroke();
+    ctx.strokeStyle = 'rgba(124,242,154,.35)'; ctx.beginPath(); ctx.arc(cx, cy, R, -Math.PI / 2 + TAU * (5 / 15), -Math.PI / 2 + TAU * (10 / 15)); ctx.stroke(); // the 5 to 10 band of a 15-minute dial
+    if (n >= 5) { ctx.strokeStyle = 'rgba(124,242,154,.55)'; ctx.beginPath(); ctx.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + TAU * (5 / 15)); ctx.stroke(); ctx.strokeStyle = C.good; ctx.beginPath(); ctx.arc(cx, cy, R, -Math.PI / 2 + TAU * (5 / 15), -Math.PI / 2 + TAU * (n / 15)); ctx.stroke(); }
+    for (let k = 0; k < 15; k++) { const a = -Math.PI / 2 + TAU * k / 15; ctx.strokeStyle = 'rgba(255,255,255,.5)'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * (R - 50), cy + Math.sin(a) * (R - 50)); ctx.lineTo(cx + Math.cos(a) * (R - 30), cy + Math.sin(a) * (R - 30)); ctx.stroke(); }
+    ctx.restore(); film(lt, false); scrim(0.75);
+    return rise((t - at('L9:5') + 0.1) / 0.35, big(num(String(Math.max(5, n))), C.good, 220), 'position:absolute;left:0;right:0;top:940px')
+      + rise((t - at('L9:دقايق')) / 0.35, card(C.good, ICON.clock, num('5') + ' إلى ' + num('10') + ' دقايق'), center(1420));
   }
-  // ---------------------------------------------------------------- 9. after the shower: pat dry, moisturizer within 3 minutes
-  function cream(lt, t) {
-    const tp = tl(8, 'بخفة،'), tm = tl(8, 'مرطب'), t3 = tl(8, '3');
-    const k0 = { x: 540, y: 1000, z: 0.85 }, c = camera([k0, { t: Math.max(0.6, tp - 0.2), x: 480, y: 1060, z: 1.15 }, { t: Math.max(tp + 0.9, tm - 0.2), x: 560, y: 1080, z: 1.2 }, { t: tm + 0.4, x: 560, y: 1070, z: 1.2, ease: E.out }, { t: tm + 2.6, x: 560, y: 1070, z: 1.18 }], lt);
-    bath(c, k0, lt, { water: 0, steam: 0.4, head: false }); dim(0.35);
+  // ---------------------------------------------------------------- 11. the towel pats the arm, then the other hand presses the cream pump
+  function towel(lt, t) {
+    const T0 = at('L10'), tm = at('L10:المرطب') - T0, tf = at('L10:فوراً') - T0, qc = E.out(clamp((t - at('L10:المرطب') - 0.1) / 0.5));
+    const k0 = { x: 520, y: 1160, z: 1.15 }, c = camera([k0, { t: Math.max(0.6, tm - 0.3), x: 480, y: 1180, z: 1.3 }, { t: tm + 0.5, x: 640, y: 1040, z: 1.25, ease: E.out }, { t: tf + 2.4, x: 650, y: 1030, z: 1.3 }], lt);
+    bathroom(c, k0, lt, { steam: 0.3 }); dim(0.3);
     withCam(c, () => {
-      // a shelf with a towel and a cream jar that carries the Kreti label
-      ctx.fillStyle = '#7A5A42'; rr(ctx, 100, 1260, 900, 40, 10); ctx.fill(); ctx.fillStyle = 'rgba(0,0,0,.4)'; ctx.filter = 'blur(10px)'; rr(ctx, 120, 1300, 860, 24, 10); ctx.fill(); ctx.filter = 'none';
-      const pq = clamp((lt - tp + 0.2) / 1.2), pat = Math.sin(lt * 9) * 14 * pq * (1 - clamp((lt - tm + 0.2) / 0.4));
-      const PX = 330, PY = 1060, PR = 150;
-      ctx.save(); ctx.beginPath(); ctx.arc(PX, PY, PR, 0, TAU); ctx.clip(); const pg = ctx.createRadialGradient(PX - 40, PY - 40, 20, PX, PY, PR); pg.addColorStop(0, '#F2C6A8'); pg.addColorStop(1, SKIND); ctx.fillStyle = pg; ctx.fillRect(PX - PR, PY - PR, PR * 2, PR * 2);
-      const wet = 1 - clamp((lt - tp - 0.4) / 1.2) * 0.7; for (let i = 0; i < 16; i++) { ctx.fillStyle = `rgba(150,210,255,${0.85 * wet})`; ctx.beginPath(); ctx.arc(PX - 100 + (i % 4) * 66 + ((i / 4 | 0) % 2) * 20, PY - 90 + Math.floor(i / 4) * 56, 11, 0, TAU); ctx.fill(); ctx.fillStyle = `rgba(255,255,255,${0.5 * wet})`; ctx.beginPath(); ctx.arc(PX - 104 + (i % 4) * 66 + ((i / 4 | 0) % 2) * 20, PY - 94 + Math.floor(i / 4) * 56, 3.5, 0, TAU); ctx.fill(); }
-      const sp = clamp((lt - tm - 0.5) / 1.4); if (sp > 0) { ctx.fillStyle = `rgba(255,248,240,${0.75 * E.out(sp)})`; ctx.beginPath(); ctx.arc(PX, PY, PR * 1.1 * E.out(sp), 0, TAU); ctx.fill(); }
-      ctx.restore(); ctx.strokeStyle = 'rgba(255,255,255,.8)'; ctx.lineWidth = 8; ctx.beginPath(); ctx.arc(PX, PY, PR, 0, TAU); ctx.stroke();
-      const tw = clamp((lt - tp + 0.5) / 0.4) * (1 - clamp((lt - tm + 0.2) / 0.5));
-      if (tw > 0) { ctx.save(); ctx.globalAlpha = tw; ctx.translate(PX + 60, PY + pat - 10); ctx.fillStyle = '#F4EEE4'; rr(ctx, -150, -70, 300, 140, 30); ctx.fill(); ctx.strokeStyle = '#C8C0B0'; ctx.lineWidth = 5; for (let k = -2; k <= 2; k++) { ctx.beginPath(); ctx.moveTo(-130, k * 22); ctx.lineTo(130, k * 22); ctx.stroke(); } ctx.restore(); }
-      const jq = clamp((lt - tm + 0.3) / 0.5);
-      ctx.fillStyle = '#F4F1EA'; rr(ctx, 640, 1120, 280, 140, 24); ctx.fill(); ctx.fillStyle = '#8A5AD0'; rr(ctx, 640, 1090, 280, 50, 16); ctx.fill(); ctx.fillStyle = 'rgba(16,12,26,.9)'; rr(ctx, 730, 1150, 100, 100, 16); ctx.fill(); kreti(780, 1200, 80, 1);
-      if (jq > 0) { ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.ellipse(PX + 0, PY - 30, 46 * E.out(jq) * (1 - sp * 0.9), 26 * E.out(jq) * (1 - sp * 0.9), 0, 0, TAU); ctx.fill(); }
+      forearm(-160, 1300, 600, 1220, 110, 84, { wet: 0.25 * (1 - qc), cream: qc }); hand(600, 1220, 0.08, 1.25, { curl: 0.35, thumb: 0.5 });
+      if (t < at('L10:المرطب') - 0.15) { const pat = Math.abs(Math.sin(lt * 7)) * 26; // the towel pressed by a flat hand
+        ctx.save(); ctx.translate(380, 1150 - pat); ctx.fillStyle = '#F2EFE8'; rr(ctx, -150, -60, 300, 110, 30); ctx.fill(); ctx.fillStyle = '#7FB8D8'; ctx.fillRect(-150, -30, 300, 12); ctx.fillRect(-150, 0, 300, 6); ctx.strokeStyle = 'rgba(150,140,130,.5)'; ctx.lineWidth = 3; for (let k = 0; k < 6; k++) { ctx.beginPath(); ctx.moveTo(-120 + k * 50, -56); ctx.lineTo(-130 + k * 50, 46); ctx.stroke(); } ctx.restore();
+        forearm(1200, 650, 560, 1012 - pat, 120, 90, {}); hand(560, 1012 - pat, Math.PI - 0.5, 1.3, { curl: 0.25, thumb: 0.6, flip: true }); }
+      else { // the cream bottle on the shelf edge, the hand presses its pump
+        const pr = Math.max(0, Math.sin(clamp((t - at('L10:المرطب') + 0.15) / 0.5) * Math.PI)) * 24; ctx.fillStyle = 'rgba(0,0,0,.3)'; ctx.fillRect(630, 1138, 320, 14); ctx.fillStyle = '#E8E2D6'; ctx.fillRect(630, 1120, 320, 20); ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.ellipse(775, 1120, 80, 8, 0, 0, TAU); ctx.fill(); ctx.fillStyle = '#F7F2FA'; rr(ctx, 700, 880, 150, 240, 30); ctx.fill(); ctx.fillStyle = '#C08BFF'; rr(ctx, 700, 1000, 150, 60, 0); ctx.fill(); kreti(775, 960, 70); ctx.fillStyle = '#DAD4E0'; ctx.fillRect(762, 840 + pr, 26, 40); ctx.fillRect(740, 830 + pr, 80, 18); ctx.fillRect(800, 836 + pr, 50, 12);
+        forearm(1240, 420, 850, 690 + pr, 120, 90, {}); hand(850, 690 + pr, Math.PI - 1.2, 1.3, { curl: 0.6, thumb: 0.4, flip: true }); }
     });
-    film(lt, true); scrim(0.88);
-    const r3 = clamp((t - at('L8:3') + 0.3) / 2.6), rem = Math.max(0, 3 - 3 * r3);
-    const ring = `<svg width="200" height="200" viewBox="0 0 200 200" style="position:absolute;left:440px;top:660px"><circle cx="100" cy="100" r="80" fill="rgba(8,10,16,.92)" stroke="rgba(255,255,255,.2)" stroke-width="16"/><circle cx="100" cy="100" r="80" fill="none" stroke="${C.good}" stroke-width="16" stroke-linecap="round" stroke-dasharray="${(503 * (1 - r3)).toFixed(1)} 503" transform="rotate(-90 100 100)"/><text x="100" y="124" text-anchor="middle" font-family="Rubik" font-weight="900" font-size="72" fill="#fff">${Math.ceil(rem)}</text></svg>`;
-    return rise((t - at('L8:3') + 0.3) / 0.4, ring) + rise((t - at('L8:بخفة،') + 0.1) / 0.4, card(C.good, TOWEL, 'نشف بخفة'), center(1450)) + rise((t - at('L8:مرطب') + 0.1) / 0.4, card(C.good, JAR, 'مرطب'), center(1580));
+    film(lt, true); scrim(0.75);
+    return (t < at('L10:المرطب') - 0.15 ? label(280, 760, 'بخفة', C.good, (t - at('L10:بخفة')) / 0.4, 'c') : '') + rise((t - at('L10:فوراً')) / 0.4, card(C.good, ICON.clock, 'فوراً بعد الحمام'), center(1560));
   }
-  // ---------------------------------------------------------------- 10. gentle soap
+  // ---------------------------------------------------------------- 12. the soap shelf: the scented soap out, the plain one in
   function soap(lt, t) {
-    const ts = tl(9, 'لطيف'), tf = tl(9, 'عطر،'), tn = tl(9, 'تحتاجه.');
-    const k0 = { x: 540, y: 1000, z: 0.85 }, c = camera([k0, { t: Math.max(0.6, ts), x: 600, y: 1040, z: 1.15 }, { t: Math.max(ts + 0.9, tf - 0.2), x: 500, y: 1020, z: 1.2 }, { t: tf + 0.4, x: 540, y: 980, z: 1.05, ease: E.out }, { t: tn + 2.2, x: 545, y: 980, z: 1.03 }], lt);
-    bath(c, k0, lt, { water: 0, steam: 0.3, head: false }); dim(0.4);
-    withCam(c, () => {
-      ctx.fillStyle = '#7A5A42'; rr(ctx, 100, 1240, 900, 40, 10); ctx.fill();
-      // a pump bottle with the Kreti label and a small dollop of foam
-      ctx.fillStyle = 'rgba(0,0,0,.4)'; ctx.filter = 'blur(10px)'; ctx.beginPath(); ctx.ellipse(540, 1284, 160, 16, 0, 0, TAU); ctx.fill(); ctx.filter = 'none';
-      const bg = ctx.createLinearGradient(400, 0, 680, 0); bg.addColorStop(0, '#E8EEF4'); bg.addColorStop(0.5, '#FFFFFF'); bg.addColorStop(1, '#C8D0DA'); ctx.fillStyle = bg; rr(ctx, 410, 820, 260, 420, 40); ctx.fill(); ctx.fillStyle = '#B8C0CC'; rr(ctx, 520, 740, 40, 90, 8); ctx.fill(); rr(ctx, 450, 706, 170, 44, 18); ctx.fill(); rr(ctx, 590, 718, 120, 26, 12); ctx.fill();
-      ctx.fillStyle = 'rgba(16,12,26,.92)'; rr(ctx, 470, 940, 140, 140, 20); ctx.fill(); kreti(540, 1010, 110, 1);
-      const fq = clamp((lt - ts + 0.2) / 0.9); if (fq > 0) { ctx.fillStyle = '#FFFFFF'; for (let i = 0; i < 9; i++) { ctx.beginPath(); ctx.arc(750 + (i % 3) * 26 - 26, 770 + Math.floor(i / 3) * 18 + (1 - E.out(fq)) * 30, 22 * E.out(fq), 0, TAU); ctx.fill(); } }
-      // fragrance crossed out: a flower and a bad ring
-      const nq = clamp((lt - tf + 0.2) / 0.5); if (nq > 0) { ctx.save(); ctx.globalAlpha = E.out(nq); ctx.translate(880, 1050); ctx.strokeStyle = '#F4A8D0'; ctx.fillStyle = '#F4A8D0'; for (let k = 0; k < 6; k++) { const a = k * TAU / 6; ctx.beginPath(); ctx.arc(Math.cos(a) * 46, Math.sin(a) * 46, 32, 0, TAU); ctx.fill(); } ctx.fillStyle = '#FFD25C'; ctx.beginPath(); ctx.arc(0, 0, 28, 0, TAU); ctx.fill(); ctx.strokeStyle = C.bad; ctx.lineWidth = 14; ctx.beginPath(); ctx.arc(0, 0, 112 * E.back(nq), 0, TAU); ctx.moveTo(-80, -80); ctx.lineTo(80, 80); ctx.stroke(); ctx.restore(); }
-    });
-    bubbles2(lt, 0.4); film(lt, true); scrim(0.88);
-    const cd = (q, col, icon, text, top) => rise(q, card(col, icon, text), center(top));
-    return cd((t - at('L9:لطيف') + 0.1) / 0.4, C.good, SOAP, 'صابون لطيف', 1360) + cd((t - at('L9:عطر،') + 0.1) / 0.4, C.good, LEAF, 'بلا عطر', 1470) + cd((t - at('L9:للأماكن') + 0.1) / 0.4, C.good, CHECK, 'للأماكن اللي تحتاجه', 1580);
+    const T0 = at('L11'), tl = at('L11:لطيف') - T0, ta = at('L11:عطر') - T0, qx = E.out(clamp((t - at('L11:عطر') + 0.1) / 0.4)), qp = E.inout(clamp((t - at('L11:لطيف')) / 0.8));
+    const k0 = { x: 200, y: 960, z: 2.0 }, c = camera([k0, { t: Math.max(0.6, tl), x: 250, y: 960, z: 2.3 }, { t: Math.max(tl + 0.6, ta), x: 220, y: 940, z: 2.1 }, { t: ta + 2.4, x: 215, y: 935, z: 2.15 }], lt);
+    bathroom(c, k0, lt, { steam: 0.15 });
+    withCam(c, () => { // the plain soap bar lifts off the shelf in the hand
+      ctx.fillStyle = '#C9B79A'; ctx.fillRect(290, 1010, 140, 16); ctx.fillStyle = '#B8C4C8'; ctx.beginPath(); ctx.ellipse(350, 1004, 62, 10, 0, 0, TAU); ctx.fill(); // shelf extension and the soap dish
+      const by = 996 - qp * 110, hx = 430 + (1 - qp) * 90, hy = by + 16 + (1 - qp) * 60;
+      forearm(420, 1460, hx, hy, 74, 54, {}); hand(hx, hy, Math.PI - 0.12, 0.8, { curl: 0.55, thumb: 0.2 });
+      ctx.fillStyle = '#CDEBD2'; rr(ctx, 305, by - 34, 90, 36, 16); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.fillRect(318, by - 28, 40, 5);
+      // a red cross over the pink scented bottle
+      if (qx > 0) { ctx.save(); ctx.translate(98, 940); ctx.scale(qx, qx); ctx.strokeStyle = 'rgba(10,8,16,.85)'; ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-34, -34); ctx.lineTo(34, 34); ctx.moveTo(34, -34); ctx.lineTo(-34, 34); ctx.stroke(); ctx.strokeStyle = C.bad; ctx.lineWidth = 9; ctx.stroke(); ctx.restore(); }
+      ctx.fillStyle = 'rgba(255,255,255,.9)'; ctx.font = '700 20px Rubik'; });
+    film(lt, true); scrim(0.75);
+    return label(620, 1320, 'صابون لطيف', C.good, (t - at('L11:لطيف')) / 0.4, 'c') + rise((t - at('L11:عطر')) / 0.4, card(C.good, FLOWER + ' M4 4 L20 20', 'بلا عطر'), center(1640));
   }
-  // ---------------------------------------------------------------- 11. end card
+  // ---------------------------------------------------------------- 13. the door opens, the steam clears, end card
   function end(lt, t) {
-    const tk = tl(10, 'كريتيفيا');
-    const k0 = { x: 560, y: 960, z: 0.9 }, c = camera([k0, { t: Math.max(0.6, tk - 0.2), x: 580, y: 1000, z: 0.8 }, { t: tk + 3, x: 590, y: 1020, z: 0.76 }], lt);
-    bath(c, k0, lt, { water: 0.5, steam: 0.8 });
-    dim(clamp((t - at('L10:كريتيفيا') + 0.6) / 0.6) * 0.92); film(lt, true); scrim(0.7);
-    return endCard((t - at('L10:كريتيفيا') + 0.2) / 0.8);
+    const tk = at('L12:كريتيفيا') - at('L12'), k0 = { x: 360, y: 1150, z: 1.35 }, c = camera([k0, { t: Math.max(0.8, tk * 0.5), x: 300, y: 1180, z: 1.5 }, { t: Math.max(1.4, tk - 0.2), x: 520, y: 1000, z: 0.9 }, { t: tk + 3, x: 540, y: 980, z: 0.85 }], lt);
+    bathroom(c, k0, lt, { steam: clamp(0.6 - lt * 0.2), flow: 0 });
+    withCam(c, () => { const qd = E.inout(clamp(lt / 1.5)); ctx.fillStyle = '#E8E4DA'; ctx.fillRect(24, 744, 292, 980); ctx.fillStyle = '#FFE2B0'; ctx.fillRect(40, 760, 260, 960); add(() => glow(170, 1240, 520 * qd, 'rgba(255,200,130,A)', 0.55 * qd)); ctx.fillStyle = '#8A6448'; ctx.save(); ctx.translate(40, 760); ctx.transform(1 - 0.6 * qd, 0.15 * qd, 0, 1, 0, 0); ctx.fillRect(0, 0, 260, 960); ctx.fillStyle = '#C8A060'; ctx.beginPath(); ctx.arc(220, 480, 14, 0, TAU); ctx.fill(); ctx.restore(); });
+    dim(clamp((t - at('L12:كريتيفيا') + 0.6) / 0.6) * 0.9); film(lt, true); scrim(0.75);
+    return endCard((t - at('L12:كريتيفيا') + 0.2) / 0.8);
   }
 
   CINE.scenes = [
     { from: 0, draw: hook },
-    { from: 'L1', enter: { type: 'whipU' }, draw: outside },
-    { from: 'L2', enter: { type: 'zoom', x: 540, y: 960 }, draw: barrier },
-    { from: 'L3', enter: { type: 'none' }, draw: wash },
-    { from: 'L4', enter: { type: 'morph' }, draw: dryskin },
-    { from: 'L5', enter: { type: 'iris', x: 220, y: 1250, color: 'rgba(255,140,70,A)' }, draw: air },
-    { from: 'L6', enter: { type: 'dip' }, draw: tap },
-    { from: 'L7', enter: { type: 'whipR' }, draw: timer },
-    { from: 'L8', enter: { type: 'reveal', x: 700, y: 1100 }, draw: cream },
-    { from: 'L9', enter: { type: 'zoom', x: 540, y: 1000 }, draw: soap },
-    { from: 'L10', enter: { type: 'pull', x: 540, y: 1000 }, draw: end }
+    { from: 'L1', enter: { type: 'cut' }, draw: scratch },
+    { from: 'L2', enter: { type: 'zoom', x: 470, y: 1130 }, draw: wall },
+    { from: 'L3', enter: { type: 'none' }, draw: glue },
+    { from: 'L4', enter: { type: 'reveal', x: 540, y: 200, color: 'rgba(255,150,80,A)' }, draw: melt },
+    { from: 'L5', enter: { type: 'none' }, draw: escape },
+    { from: 'L6', enter: { type: 'pull', x: 860, y: 1400 }, draw: winter },
+    { from: 'L7', enter: { type: 'whipL' }, draw: twist },
+    { from: 'L8', enter: { type: 'morph' }, draw: tapDown },
+    { from: 'L9', enter: { type: 'zoom', x: 420, y: 1110 }, draw: timer },
+    { from: 'L10', enter: { type: 'cut' }, draw: towel },
+    { from: 'L11', enter: { type: 'whipL' }, draw: soap },
+    { from: 'L12', enter: { type: 'reveal', x: 200, y: 1200, color: 'rgba(255,200,130,A)' }, draw: end }
   ];
 })();
