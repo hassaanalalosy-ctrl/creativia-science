@@ -84,12 +84,14 @@ jobs:
       - name: Render cine reels (engine 5)
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           for f in posts/*/cine.json; do
             [ -e "$f" ] || continue
             d=$(dirname "$f"); id=$(basename "$d")
             [ -e "$d/reel-rendered.json" ] && continue
             node engine/sfxgen.js "$id" || { echo "{\"error\": \"sound effects failed\"}" > "$d/render-error.json"; continue; }
+            node engine/mediafetch.js "$id" || { echo "{\"error\": \"media fetch failed\"}" > "$d/render-error.json"; continue; }
             if [ "$(jq -r '.voice // false' "$f")" = "true" ]; then
               node engine/voice.js "$id" || { echo "{\"error\": \"voice failed\"}" > "$d/render-error.json"; continue; }
             fi

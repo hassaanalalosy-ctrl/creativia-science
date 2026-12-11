@@ -8,6 +8,7 @@
 // are estimated). Locally set CHROME_PATH to a Chromium binary.
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 const { spawn, execFileSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const { mark } = require('./kreti');
@@ -54,6 +55,23 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   console.log('lines', lines.map((l, k) => `L${k} ${l.start.toFixed(2)}-${l.end.toFixed(2)}${l.clip ? '' : ' (estimated)'}`).join(' | '), 'total', total.toFixed(2));
 
   // style shots (engine/styles, guide/STYLES.md) load before the library, which exposes its drawing helpers to the runtime
+  // real footage: cut each media source (engine/mediafetch.js) into 1080x1920 jpg frames at the reel's frame rate
+  const MEDIA = {};
+  for (const m of spec.media || []) {
+    const mroot = path.join(os.tmpdir(), 'cine-media', id), src = path.join(mroot, 'src');
+    const f = fs.existsSync(src) && fs.readdirSync(src).find(n => n.replace(/\.[^.]+$/, '') === m.name);
+    if (!f) { if (process.env.FRAMES) { console.warn('media missing, stills show a placeholder:', m.name); MEDIA[m.name] = { n: 0 }; continue; } throw new Error('media missing: ' + m.name + ' (run engine/mediafetch.js first)'); }
+    const fdir = path.join(mroot, 'frames', m.name); fs.rmSync(fdir, { recursive: true, force: true }); fs.mkdirSync(fdir, { recursive: true });
+    const img = /\.(jpe?g|png|webp)$/i.test(f), a = ['-y', '-loglevel', 'error'];
+    if (!img && m.start) a.push('-ss', String(m.start));
+    a.push('-i', path.join(src, f));
+    if (!img) a.push('-t', String(m.dur || 6));
+    a.push('-vf', img ? 'scale=1296:2304:force_original_aspect_ratio=increase,crop=1296:2304' : `scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=${FPS}`, '-q:v', '3');
+    if (img) a.push('-frames:v', '1');
+    a.push(path.join(fdir, '%04d.jpg')); execFileSync('ffmpeg', a);
+    MEDIA[m.name] = { n: fs.readdirSync(fdir).length, dir: 'file://' + fdir + '/', fps: FPS };
+    console.log('media', m.name, MEDIA[m.name].n, 'frames');
+  }
   const sdir = path.join(__dirname, 'styles');
   const styles = fs.readdirSync(sdir).filter(n => n.endsWith('.js')).sort().map(n => fs.readFileSync(path.join(sdir, n), 'utf8')).join('\n');
   const lib = styles + '\n' + fs.readFileSync(path.join(__dirname, 'toon-lib.js'), 'utf8').replace(/\}\)\(\);\s*$/, 'window.__TOONLIB={actorAt,drawActor,charDefs,LOOKS,POSES,STYLE_H};})();');
@@ -63,7 +81,7 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   const html = `<!doctype html><html lang="ar"><head><meta charset="utf-8">${fonts}
 <style>body{margin:0;background:#000}#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Rubik}#world,#uiA,#uiB,#cap{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}</style></head>
 <body><div id="stage"><canvas id="world" width="1080" height="1920"></canvas><div id="uiA"></div><div id="uiB"></div><div id="cap"></div></div>
-<script>window.TOON={shots:[]};window.KRETI={poster:'',jar:'',mark:''};window.CINE_DATA=${JSON.stringify(data)};window.KRETI_SRC=${JSON.stringify(kreti)};window.KRETI_IMG=new Image();window.KRETI_IMG.src=window.KRETI_SRC;</script>
+<script>window.TOON={shots:[]};window.KRETI={poster:'',jar:'',mark:''};window.CINE_DATA=${JSON.stringify(data)};window.CINE_MEDIA=${JSON.stringify(MEDIA)};window.KRETI_SRC=${JSON.stringify(kreti)};window.KRETI_IMG=new Image();window.KRETI_IMG.src=window.KRETI_SRC;</script>
 <script>${lib}</script><script>${fs.readFileSync(path.join(__dirname, 'cine-runtime.js'), 'utf8')}</script>
 <script>${fs.readFileSync(path.join(dir, 'scene.js'), 'utf8')}</script></body></html>`;
   const tmp = path.join(__dirname, '_tmp'); fs.mkdirSync(tmp, { recursive: true });
@@ -78,12 +96,13 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   await page.evaluateHandle('document.fonts.ready');
   await page.waitForFunction('window.KRETI_IMG.complete');
   const el = await page.$('#stage');
+  const seekAt = x => page.evaluate(async v => { window.seek(v); for (let k = 0; k < 3 && window.__mediaWait.length; k++) { const w = window.__mediaWait; window.__mediaWait = []; await Promise.all(w); window.seek(v); } }, x);
   // every scene entry gets its own transition sound (made once by engine/sfxgen.js), quiet, unless the spec turns it off
   const TRS = { zoom: 'gen/tr-zoom.mp3', pull: 'gen/tr-pull.mp3', whipL: 'gen/tr-whip.mp3', whipR: 'gen/tr-whip.mp3', whipU: 'gen/tr-whip-up.mp3', whipD: 'gen/tr-whip.mp3', iris: 'gen/tr-iris.mp3', reveal: 'gen/tr-reveal.mp3', morph: 'gen/tr-morph.mp3', dip: 'gen/tr-dip.mp3' };
   if (spec.transitionSounds !== false) for (const x of await page.evaluate(() => window.cineTransitions())) if (TRS[x.type] && x.sound && x.t > 0.1) spec.sfx = (spec.sfx || []).concat({ file: TRS[x.type], at: x.t - (x.type === 'zoom' ? 0.35 : 0.12), vol: x.vol || 0.16, auto: true });
   if (process.env.FRAMES) {
     const out = path.join(dir, 'frames'); fs.mkdirSync(out, { recursive: true });
-    for (const s of process.env.FRAMES.split(',')) { const x = anchor(isNaN(+s) ? s : +s); await page.evaluate(v => window.seek(v), x); await el.screenshot({ path: path.join(out, `f-${s.replace(/[^\w.-]/g, '_')}.jpg`), type: 'jpeg', quality: 88 }); }
+    for (const s of process.env.FRAMES.split(',')) { const x = anchor(isNaN(+s) ? s : +s); await seekAt(x); await el.screenshot({ path: path.join(out, `f-${s.replace(/[^\w.-]/g, '_')}.jpg`), type: 'jpeg', quality: 88 }); }
     await browser.close(); return;
   }
   const silent = path.join(tmp, 'cine-silent.mp4');
@@ -91,14 +110,14 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', silent], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let i = 0; i < frames; i++) {
-    await page.evaluate(x => window.seek(x), i / FPS);
+    await seekAt(i / FPS);
     const buf = await el.screenshot({ type: 'jpeg', quality: 90 });
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
     if (i % 150 === 0) console.log('frame', i, '/', frames);
   }
   ff.stdin.end();
   await new Promise((res, rej) => ff.on('close', c => c === 0 ? res() : rej(new Error('ffmpeg exit ' + c))));
-  await page.evaluate(x => window.seek(x), anchor(spec.coverAt) || 1);
+  await seekAt(anchor(spec.coverAt) || 1);
   await el.screenshot({ path: path.join(dir, 'reel-cover.jpg'), type: 'jpeg', quality: 92 });
   await browser.close();
 

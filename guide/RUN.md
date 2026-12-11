@@ -2,9 +2,9 @@
 
 This repository is for **@creativia.sci only**. Never touch the `creativia-content` repository or the @creativia.mag Metricool brand from this task.
 
-Plan (owner, 29 Nov 2026, to grow the account fast): **two reels every day** at **15:00 and 21:00 Asia/Baghdad**, **two posts a week** (carousel or single, **Tuesday and Friday at 18:00**), **2 stories every day**, and an **extra post for a truly huge trend**. Everything goes to Instagram AND Facebook.
+Plan (owner, 11 Dec 2026, to save usage: one reel was taking about 6% of the weekly limit): **one reel every day at 21:00 Asia/Baghdad**, **one post every day at 15:00** (carousel mostly, a single post now and then), **2 stories every day**, and an **extra post for a truly huge trend**. (Before 11 Dec: two reels a day at 15:00 and 21:00 and posts on Tuesday and Friday at 18:00; slots already filled under that plan stay as they are.) Everything goes to Instagram AND Facebook.
 Reels are **cine reels (engine 5, `guide/CINE.md`)**: Iraqi dialect, narrator the owner's cloned voice "Hassaan", no presenter character. A story reel (engine 3, `guide/REELS.md`) only when the topic needs real photos or direct information (about 4 a month). The cartoon engine 4 (`guide/ANIMATION.md`) is retired.
-Each run creates **at most two reels + one post (with the day's two stories) plus at most one extra post**. Do not edit or delete anything else in Metricool.
+Each run creates **at most one reel (with the day's two stories) + one post, plus at most one extra post**. Do not edit or delete anything else in Metricool.
 
 ## 1. Setup
 - Attach `hassaanalalosy-ctrl/creativia-science` with push access (add_repo) and `git clone --depth 1` it to `/home/claude/creativia-science`.
@@ -12,9 +12,9 @@ Each run creates **at most two reels + one post (with the day's two stories) plu
 - Load the Metricool tools with ToolSearch (query "metricool"). Brand/blog id: **7909822** (the "Creativia Science" brand: Instagram @creativia.sci + its Facebook Page; never use 7656023, that is @creativia.mag), timezone Asia/Baghdad.
 
 ## 2. Pick the slots (or stop)
-Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with this key may be posts), `<date>@15` = the 15:00 reel, `<date>@post` = the 18:00 post (Tuesdays and Fridays only).
+Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with this key may be posts), `<date>@post` = the post (15:00 every day from 13 Dec 2026; older ones were Tuesday and Friday at 18:00). `<date>@15` keys are old 15:00 reels: do not create new ones.
 - Starting from tomorrow (Baghdad date; today too if the slot is more than 4 hours away), walk forward up to 7 days and list the empty slot keys in time order.
-- Take the first **two empty reel slots** (section 3R for each, two different topics, ideally different categories) and, if a Tuesday or Friday `@post` slot in the next 7 days is empty, **one post** (section 3).
+- Take the first **empty reel slot** (section 3R) and the first **empty `@post` slot** (section 3, 15:00 that day; a different topic and category from the reel).
 - If nothing is empty, stop: reply in one Arabic line "الجدول مكتمل حتى <last filled date>، لا جديد اليوم" and end the run without changes.
 - Post format comes from the content guide's rotation (carousels mostly, a single post now and then).
 
@@ -27,8 +27,8 @@ Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with 
 - Every post explains its idea with vector illustrations (`art`, see the content guide); real photos only for real, specific things.
 - Open every rendered slide image with the Read tool and check it: text not cut off, no overlapping elements, images loaded, numbers in English digits, credits present. If something is wrong, fix the spec and re-render (delete rendered.json, push).
 
-## 3R. Make a reel (two per run)
-- **Cine reel (default)**: follow `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Both reels of a run can be pushed together (one commit each) and rendered by one Action run.
+## 3R. Make a reel (one per run)
+- **Cine reel (default)**: follow `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Mix real footage (photos and video clips) with the motion graphics as CINE.md "Real footage" says.
 - Stories (section 3S) go with the 21:00 reel only.
 - For a story reel (only when real photos are needed):
 - Choose a topic as `guide/REELS.md` says, and write `posts/<id>/reel.json` as a **story reel, `"engine": 3`** (see REELS.md, reference `posts/test-tunnel-2/reel.json`), music from the library, `"voice": true`, `"voiceId": "sF6WikvVDXayF64N9CRT"` (the owner's cloned voice "Hassaan", Iraqi), and every beat with an Iraqi `say` and a plain `show`.
@@ -68,7 +68,7 @@ The engines already place captions inside this area (story reels: captions `righ
 Nothing may sit on top of anything else in any slide, reel frame or story: no text over text, no Kreti over text, cards or images, no element over the handle or the badge, no button or handle inside or across another text, nothing cut off. Check every image/frame you open for this. If anything overlaps, shorten the text or fix the spec and re-render BEFORE scheduling. Story alert titles must be under 60 characters; fact titles under 40.
 
 ## 4. Put it in Metricool
-Call createScheduledPost with blogId 7909822, date `<slot date>T<slot time>:00+03:00` (reels 15:00 and 21:00, posts 18:00), and info:
+Call createScheduledPost with blogId 7909822, date `<slot date>T<slot time>:00+03:00` (reels 21:00, posts 15:00; older plan: reels 15:00 and 21:00, posts 18:00), and info:
 - `media`: raw URLs pinned to the commit that holds the rendered files (`sha=$(git log -1 --format=%H -- posts/<id>)`): `https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/<sha>/posts/<id>/slides/NN.png` in order. Never use `main` in these URLs (it is cached and can serve an old version).
 - `providers`: `[{"network":"instagram"},{"network":"facebook"}]` — the same post goes to both.
 - `instagramData`: `{"type":"POST"}`; `facebookData`: `{"type":"POST"}`

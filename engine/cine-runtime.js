@@ -157,7 +157,26 @@
     const m = o.mask || 'none'; el.style.webkitMaskImage = m; el.style.maskImage = m;
   };
   const ring = (x, y, r, w, col, a) => { if (a <= 0.01 || r <= 0) return; vctx.save(); vctx.globalCompositeOperation = 'screen'; const g = vctx.createRadialGradient(x, y, Math.max(0, r - w), x, y, r + w * 0.3); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(0.7, col.replace('A', a)); g.addColorStop(1, 'rgba(0,0,0,0)'); vctx.fillStyle = g; vctx.fillRect(0, 0, W, H); vctx.restore(); };
-  window.CINE = { W, H, ctx, rng, clamp, lerp, E, C, ICON, at, num, rise, label, layer, film, camera, applyCam, endCard, style, data: D, scenes: [], TL: window.__TOONLIB };
+  // ---------------------------------------------------------------- real footage (owner, 11 Dec 2026): photos and video clips
+  // listed in cine.json "media" (fetched by engine/mediafetch.js, cut into 1080x1920 frames by engine/cine.js).
+  // media(name, localTime, {x, y, w, h, zoom, panX, panY, speed, offset, loop, alpha, filter, radius}) draws the frame of the
+  // clip for that time, cover-fitted into the rect (full screen by default). Frames load on demand; the driver waits for them.
+  const MED = window.CINE_MEDIA || {}, mcache = new Map(); window.__mediaWait = [];
+  function mediaImg(name, idx) { const m = MED[name]; const key = name + '/' + idx; let im = mcache.get(key);
+    if (!im) { im = new Image(); im.src = m.dir + String(idx + 1).padStart(4, '0') + '.jpg'; mcache.set(key, im); if (mcache.size > 90) mcache.delete(mcache.keys().next().value); }
+    if (!im.complete) window.__mediaWait.push(new Promise(r => { im.addEventListener('load', r, { once: true }); im.addEventListener('error', r, { once: true }); }));
+    return im; }
+  function media(name, lt, o = {}) {
+    const m = MED[name], x = o.x || 0, y = o.y || 0, w = o.w || W, h = o.h || H;
+    ctx.save(); if (o.radius) { ctx.beginPath(); ctx.roundRect(x, y, w, h, o.radius); ctx.clip(); }
+    if (!m || !m.n) { ctx.fillStyle = '#2A2E34'; ctx.fillRect(x, y, w, h); ctx.fillStyle = '#9AA'; ctx.font = '700 40px Rubik'; ctx.textAlign = 'center'; ctx.fillText('media: ' + name, x + w / 2, y + h / 2); ctx.restore(); return; }
+    const f = m.n > 1 ? Math.floor(Math.max(0, lt + (o.offset || 0)) * m.fps * (o.speed || 1)) : 0, idx = o.loop ? f % m.n : Math.min(m.n - 1, f);
+    const im = mediaImg(name, idx);
+    if (im.complete && im.naturalWidth) { const z = o.zoom || 1, ar = w / h; let cw = im.naturalWidth / z, ch = cw / ar; if (ch > im.naturalHeight / z) { ch = im.naturalHeight / z; cw = ch * ar; }
+      const sx = (im.naturalWidth - cw) / 2 * (1 + clamp(o.panX || 0, -1, 1)), sy = (im.naturalHeight - ch) / 2 * (1 + clamp(o.panY || 0, -1, 1));
+      if (o.alpha !== undefined) ctx.globalAlpha = o.alpha; if (o.filter) ctx.filter = o.filter; ctx.drawImage(im, sx, sy, cw, ch, x, y, w, h); }
+    ctx.restore(); }
+  window.CINE = { W, H, ctx, rng, clamp, lerp, E, C, ICON, at, num, rise, label, layer, film, camera, applyCam, endCard, style, media, data: D, scenes: [], TL: window.__TOONLIB };
   window.cineTransitions = () => { const S = window.CINE.scenes; return S.map(s => ({ t: at(s.from), type: (s.enter && s.enter.type) || 'cut', sound: !(s.enter && s.enter.sound === false), vol: s.enter && s.enter.vol })); };
   window.seek = function (t) {
     const S = window.CINE.scenes;
