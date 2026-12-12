@@ -4,7 +4,7 @@
 // wire (Joule heating), a thinner wire heats more (OpenStax College Physics). A coiled cable keeps its heat, which builds up and
 // can melt the insulation (HSA Ireland cable reel alert; Brennenstuhl). Tips: plug the heater straight into the wall, keep it
 // at least 3 feet (about 1 m) from curtains, bedding and furniture, turn it off when sleeping or leaving the room (CPSC; Mass.gov; PIRG).
-// Worlds: real heater glowing (hook) with a real power strip in a lens → real hands warming at a heater → zoom into the plug:
+// Owner, 12 Dec 2026: drawn only (no photos), fewer scenes. Worlds: the night room, heater on a power strip (sayyar) →
 // a drawn night room where the cable runs from the heater to a drawn power strip (Kreti sticker), a current gauge →
 // iris into the wire: copper core, electrons, the core heats → morph: cross-section, thin copper → none: the insulation melts →
 // dip: real sparks → whipR: a coiled cable with trapped heat (thermal colours) → reveal: real hand plugs into a wall socket →
@@ -84,10 +84,12 @@
       add(() => glow(560, 1350, 900, 'rgba(255,150,70,A)', 0.28 * (o.heat === undefined ? 1 : o.heat)));
       heaterDrawn(560, 1450, 1.0, o.heat === undefined ? 1 : o.heat, lt);
       const hot = o.cableHot || 0; ctx.lineCap = 'round';
-      if (o.wall) { // plugged straight into the wall socket (layer 1385,1325 → world 965,925)
-        ctx.strokeStyle = '#1C1A1C'; ctx.lineWidth = 20; ctx.beginPath(); ctx.moveTo(700, 1600); ctx.bezierCurveTo(900, 1640, 960, 1300, 965, 975); ctx.stroke();
-        ctx.fillStyle = '#2E2A2C'; rr(ctx, 935, 890, 60, 80, 14); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.18)'; ctx.fillRect(942, 898, 16, 60);
-        const q = o.wall; ctx.save(); ctx.globalAlpha = clamp(q); ctx.strokeStyle = C.good; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(1050, 870); ctx.lineTo(1075, 898); ctx.lineTo(1120, 840); ctx.stroke(); add(() => glow(1085, 870, 90, 'rgba(124,242,154,A)', 0.4 * q)); ctx.restore();
+      if (o.wall) { // the plug travels from the sayyar up to the wall socket (layer 1385,1325 → world 965,925)
+        const q = clamp(o.wall), P = bez([853, 1790], [1060, 1600], [1010, 1150], [965, 930], E.inout(q));
+        if (q < 1) { ctx.save(); ctx.globalAlpha = 1 - q; strip(980, 1830, 0.55, 0, lt); ctx.restore(); }
+        ctx.strokeStyle = '#1C1A1C'; ctx.lineWidth = 20; ctx.beginPath(); ctx.moveTo(700, 1600); ctx.bezierCurveTo(820, 1660, P[0] + 40, P[1] + 380 * (1 - q) + 260 * q, P[0], P[1] + 40); ctx.stroke();
+        ctx.fillStyle = '#2E2A2C'; rr(ctx, P[0] - 30, P[1] - 40, 60, 80, 14); ctx.fill(); ctx.fillStyle = 'rgba(255,255,255,.18)'; ctx.fillRect(P[0] - 23, P[1] - 32, 16, 60);
+        if (q > 0.9) { const k = clamp((q - 0.9) / 0.1); ctx.save(); ctx.globalAlpha = k; ctx.strokeStyle = C.good; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(1050, 870); ctx.lineTo(1075, 898); ctx.lineTo(1120, 840); ctx.stroke(); add(() => glow(1085, 870, 90, 'rgba(124,242,154,A)', 0.4 * k)); ctx.restore(); }
         return; }
       // cable from the heater's back to the strip on the floor
       ctx.strokeStyle = '#1C1A1C'; ctx.lineWidth = 20; ctx.beginPath(); ctx.moveTo(700, 1600); ctx.bezierCurveTo(760, 1720, 800, 1650, 850, 1790); ctx.stroke();
@@ -113,7 +115,7 @@
       // insulation (PVC) tube from the cut end X0 to the right
       ctx.fillStyle = '#D8D2C8'; ctx.fillRect(X0, cy - Ri, 2000, 2 * Ri);
       const ig = ctx.createLinearGradient(0, cy - Ri, 0, cy + Ri); ig.addColorStop(0, 'rgba(255,255,255,.5)'); ig.addColorStop(0.5, 'rgba(0,0,0,0)'); ig.addColorStop(1, 'rgba(0,0,0,.35)'); ctx.fillStyle = ig; ctx.fillRect(X0, cy - Ri, 2000, 2 * Ri);
-      if (melt > 0) { ctx.fillStyle = `rgba(90,60,40,${0.7 * melt})`; ctx.fillRect(X0, cy - Ri, 2000, 2 * Ri); const r = rng(77); for (let i = 0; i < 12; i++) { const x = 160 + r() * 1300, L = (60 + r() * 140) * melt + Math.sin(lt * 2 + i) * 6; ctx.fillStyle = `rgba(200,180,150,${0.95 * melt})`; ctx.beginPath(); ctx.moveTo(x - 26, cy + Ri - 4); ctx.quadraticCurveTo(x, cy + Ri + L * 1.2, x + 26, cy + Ri - 4); ctx.fill(); }
+      if (melt > 0) { ctx.fillStyle = `rgba(90,60,40,${0.7 * melt})`; ctx.fillRect(X0, cy - Ri, 2000, 2 * Ri); const r = rng(77); for (let i = 0; i < 12; i++) { const x = 160 + r() * 1300, L = (60 + r() * 100) * melt + Math.sin(lt * 2 + i) * 6; ctx.fillStyle = `rgba(200,180,150,${0.95 * melt})`; ctx.beginPath(); ctx.moveTo(x - 26, cy + Ri - 4); ctx.quadraticCurveTo(x, cy + Ri + L * 1.2, x + 26, cy + Ri - 4); ctx.fill(); }
         const r2 = rng(78); for (let i = 0; i < 8; i++) { const x = 200 + r2() * 1200, y = cy - Ri - ((lt * 90 + r2() * 500) % 500); ctx.fillStyle = `rgba(120,110,110,${0.25 * melt})`; ctx.beginPath(); ctx.arc(x + Math.sin(lt + i) * 30, y, 40 + r2() * 40, 0, TAU); ctx.fill(); } } // smoke
       // the cut window into the core
       ctx.fillStyle = '#16121A'; ctx.fillRect(X0 + 120, cy - Ri + 50, 2000, 2 * Ri - 100);
@@ -151,7 +153,7 @@
       ctx.fillStyle = '#E8E0D4'; ctx.beginPath(); ctx.arc(540, 1080, 100, 0, TAU); ctx.fill();
       kreti(540, 1080, 120, 0.95);
       // the cable that left the reel stays dark (cool) on the floor, then leaves the frame downwards
-      ctx.strokeStyle = '#26232A'; ctx.lineWidth = 18; ctx.beginPath(); ctx.moveTo(900, 1200); ctx.quadraticCurveTo(940, 1520, 880, 1900); ctx.stroke();
+      ctx.strokeStyle = '#26232A'; ctx.lineWidth = 18; ctx.beginPath(); ctx.moveTo(900, 1200); ctx.quadraticCurveTo(940, 1480, 870, 1700); ctx.stroke(); ctx.fillStyle = '#2E2A2C'; rr(ctx, 845, 1690, 50, 70, 12); ctx.fill();
       if (trap > 0) { const r = rng(41); for (let i = 0; i < 30; i++) { const a = r() * TAU, R0 = 140 + r() * 240, ph = (lt * (0.6 + r() * 0.5) + r()) % 1, R = R0 + Math.sin(ph * Math.PI) * 34; const x = 540 + Math.cos(a) * R, y = 1080 + Math.sin(a) * R; add(() => glow(x, y, 34, 'rgba(255,150,60,A)', 0.55 * trap)); } }
       if (th > 0.02) add(() => glow(540, 1080, 520, 'rgba(255,80,30,A)', 0.3 * th));
     });
@@ -167,7 +169,7 @@
       // wall socket on the top wall and the heater's cable going straight to it
       ctx.fillStyle = '#EDE6DA'; rr(ctx, 680, 598, 70, 34, 8); ctx.fill(); ctx.strokeStyle = '#1C1A1C'; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(560, 1020); ctx.quadraticCurveTo(600, 800, 715, 630); ctx.stroke();
       // bed with a blanket (right)
-      ctx.fillStyle = 'rgba(0,0,0,.35)'; rr(ctx, 1020, 1080, 300, 600, 30); ctx.fill(); ctx.fillStyle = '#E9E2D6'; rr(ctx, 1010, 1060, 300, 600, 30); ctx.fill(); ctx.fillStyle = '#4A7AB8'; rr(ctx, 1010, 1290, 300, 370, 30); ctx.fill(); ctx.fillStyle = '#F7F2EA'; rr(ctx, 1040, 1090, 240, 110, 40); ctx.fill();
+      ctx.fillStyle = 'rgba(0,0,0,.35)'; rr(ctx, 910, 720, 270, 560, 30); ctx.fill(); ctx.fillStyle = '#E9E2D6'; rr(ctx, 900, 700, 270, 560, 30); ctx.fill(); ctx.fillStyle = '#4A7AB8'; rr(ctx, 900, 900, 270, 360, 30); ctx.fill(); ctx.fillStyle = '#F7F2EA'; rr(ctx, 930, 720, 210, 100, 40); ctx.fill();
       // the heater from above: grill bars, a warm glow cone on the floor in front
       const on = st.on === undefined ? 1 : st.on; if (on > 0) add(() => { const g = ctx.createRadialGradient(540, 1140, 10, 540, 1260, 260); g.addColorStop(0, `rgba(255,150,70,${0.45 * on})`); g.addColorStop(1, 'rgba(255,150,70,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(460, 1140); ctx.lineTo(620, 1140); ctx.lineTo(760, 1400); ctx.lineTo(320, 1400); ctx.closePath(); ctx.fill(); });
       ctx.fillStyle = 'rgba(0,0,0,.35)'; rr(ctx, 450, 1030, 200, 120, 24); ctx.fill(); ctx.fillStyle = '#D8D2C8'; rr(ctx, 440, 1020, 200, 120, 24); ctx.fill();
@@ -177,28 +179,22 @@
         ctx.strokeStyle = `rgba(124,242,154,${q})`; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(650, 1080); ctx.lineTo(650 + (R - 110) * E.out(q), 1080); ctx.stroke(); }
     });
   }
-  // ================================================================ scenes
-  // 1. hook: a real heater glowing (push-in from frame 1); on "الملتي" a lens with the real power strip; on "حريق" a red pulse and a card
+  // ================================================================ scenes (owner, 12 Dec 2026: drawn only, no photos; fewer scenes)
+  // 1. hook: close on the power strip (sayyar) glowing hot under the heater's plug, pull back to the night room; red pulse on "حريق"
   function hook(lt, t) {
-    const ts = at('L0:الملتي') - at('L0'), tk = at('L0:حريق') - at('L0');
-    shot('heater', lt, [{ x: 540, y: 1200, z: 1.6 }, { t: 0.6, x: 560, y: 1180, z: 1.4, ease: E.out }, { t: Math.max(1.0, ts - 0.2), x: 600, y: 1160, z: 1.32 }, { t: Math.max(ts + 0.4, tk), x: 560, y: 1200, z: 1.4 }, { t: tk + 2.5, x: 540, y: 1220, z: 1.5 }]);
-    film(lt, true); scrim(0.8);
-    const qs = E.back(clamp((t - at('L0:الملتي') + 0.1) / 0.5)), qk = clamp((t - at('L0:حريق')) / 0.4);
-    if (qs > 0.01) { const R = 190 * qs, lx = 330, ly = 1230; ctx.save(); ctx.beginPath(); ctx.arc(lx, ly, R, 0, TAU); ctx.clip(); CINE.media('strip', lt, { x: lx - 210, y: ly - 210, w: 420, h: 420, zoom: 1 + lt * 0.03, filter: 'saturate(.9) contrast(1.05)' }); ctx.restore();
-      ctx.strokeStyle = qk > 0 ? C.bad : '#EDE6DA'; ctx.lineWidth = 12; ctx.beginPath(); ctx.arc(lx, ly, R, 0, TAU); ctx.stroke(); ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(lx + R * 0.72, ly - R * 0.72); ctx.lineTo(lx + R * 0.72 + 90 * qs, ly - R * 0.72 - 90 * qs); ctx.stroke();
-      if (qk > 0) add(() => glow(lx, ly, R + 120, 'rgba(255,93,108,A)', 0.35 * qk * (0.7 + 0.3 * Math.sin(lt * 10)))); }
-    return rise(qk, card(C.bad, ICON.warn, 'خطر حريق'), center(1560));
+    const tk = at('L0:حريق') - at('L0'), tq = at('L1:المشكلة') - at('L0');
+    const c = camera([{ x: 960, y: 1790, z: 2.3 }, { t: 0.7, x: 950, y: 1770, z: 2.0, ease: E.out }, { t: Math.max(1.3, tk - 0.4), x: 760, y: 1500, z: 1.15 }, { t: tk + 0.5, x: 860, y: 1700, z: 1.6, ease: E.out }, { t: Math.max(tk + 1.2, tq), x: 700, y: 1320, z: 1.0 }, { t: tq + 2.5, x: 680, y: 1300, z: 0.98 }], lt);
+    const qk = clamp((t - at('L0:حريق')) / 0.4), pulse = qk * (0.6 + 0.4 * Math.sin(lt * 9));
+    room(c, lt, { heat: 1, flow: 0.6, cableHot: 0.35 + 0.4 * pulse });
+    if (qk > 0) withCam(c, () => add(() => glow(870, 1810, 260, 'rgba(255,93,108,A)', 0.45 * pulse)));
+    film(lt, true); scrim(0.75);
+    const out = t > at('L1') + 0.2 ? clamp(1 - (t - at('L1') - 0.2) / 0.3) : 1;
+    return (out > 0 ? rise(Math.min(qk, out), card(C.bad, ICON.warn, 'خطر حريق'), center(1560)) : '') + rise((t - at('L1:المشكلة')) / 0.4, big('؟', C.heat, 200), 'position:absolute;left:720px;width:220px;top:720px');
   }
-  // 2. real hands warming at a heater: "it's normal"; a big question mark on "المشكلة"
-  function hands(lt, t) {
-    shot('hands', lt, [{ x: 540, y: 1000, z: 1.0 }, { t: 1.2, x: 560, y: 980, z: 1.18 }, { t: 3.2, x: 500, y: 1040, z: 1.3 }]);
-    film(lt, true); scrim(0.8);
-    return rise((t - at('L1:المشكلة')) / 0.4, big('؟', C.heat, 220), 'position:absolute;left:0;right:0;top:1250px');
-  }
-  // 3. drawn night room: from the heater the camera pulls back along the cable; gauge climbs to red on "عالي"; the cable heats on "يسخن"
+  // 2. the same room: current dots run, the gauge climbs to red on "عالي", the cable heats on "يسخن"
   function current(lt, t) {
     const T0 = at('L2'), ta = at('L2:تسحب') - T0, th = at('L2:عالي') - T0, ty = at('L2:يسخن') - T0;
-    const c = camera([{ x: 560, y: 1350, z: 2.4 }, { t: Math.max(0.7, ta), x: 700, y: 1400, z: 1.25 }, { t: Math.max(ta + 0.6, th), x: 720, y: 1340, z: 1.0 }, { t: Math.max(th + 0.6, ty), x: 760, y: 1500, z: 1.15 }, { t: ty + 2.4, x: 780, y: 1560, z: 1.3 }], lt);
+    const c = camera([{ x: 560, y: 1350, z: 2.0 }, { t: Math.max(0.7, ta), x: 700, y: 1400, z: 1.25 }, { t: Math.max(ta + 0.6, th), x: 720, y: 1300, z: 1.0 }, { t: Math.max(th + 0.6, ty), x: 760, y: 1560, z: 1.2 }, { t: ty + 2.4, x: 780, y: 1560, z: 1.3 }], lt);
     const qy = E.inout(clamp((t - at('L2:يسخن') + 0.1) / 1.0));
     room(c, lt, { heat: 1, flow: clamp((t - at('L2:تسحب') + 0.2) / 0.5) * (1 + 1.5 * clamp((t - at('L2:عالي')) / 0.6)), cableHot: 0.7 * qy });
     film(lt, true); scrim(0.75);
@@ -210,43 +206,33 @@
       ctx.restore(); }
     return label(800, 930, 'تيار عالي', C.heat, Math.min((t - at('L2:عالي')) / 0.4, 1 - clamp((t - at('L2:يسخن') - 0.2) / 0.3) * 1.01), 'c') + label(540, 1650, 'السلك يسخن', C.heat, (t - at('L2:يسخن') - 0.3) / 0.4, 'c');
   }
-  // 4. inside the strip's cable: lattice of copper atoms, electrons crowd through; "ما تتحمل" card
+  // 3. inside the sayyar's cable: copper lattice, electrons crowd; "ما يتحمل" card
   function inside(lt, t) {
-    const T0 = at('L3'), tt = at('L3:تتحمل') - T0, qh = E.inout(clamp((t - at('L3:تتحمل') + 0.2) / 1.2));
+    const T0 = at('L3'), tt = at('L3:يتحمل') - T0, qh = E.inout(clamp((t - at('L3:يتحمل') + 0.2) / 1.2));
     const c = camera([{ x: 300, y: 980, z: 1.6 }, { t: Math.max(0.8, tt - 0.4), x: 480, y: 1000, z: 1.1 }, { t: tt + 0.5, x: 560, y: 980, z: 1.25, ease: E.out }, { t: tt + 2.6, x: 640, y: 980, z: 1.3 }], lt);
     wire(c, lt, { heat: 0.4 * qh, flow: 1.2 + 1.2 * qh });
     film(lt, false); scrim(0.75);
-    return label(540, 1560, 'سلك نحاس', C.gold, (t - at('L3') - 0.3) / 0.4, 'c') + rise((t - at('L3:تتحمل')) / 0.4, card(C.bad, ICON.bolt, 'ما يتحمل تيار الصوبة'), center(1640));
+    return label(540, 1480, 'سلك نحاس', C.gold, (t - at('L3') - 0.3) / 0.4, 'c') + rise((t - at('L3:يتحمل')) / 0.4, card(C.bad, ICON.bolt, 'ما يتحمل تيار الصوبة'), center(1600));
   }
-  // 5. cross-section: the copper core shrinks against a dashed ghost of a thick one on "رفيع"; it glows on "يسخن"
-  function thinw(lt, t) {
-    const T0 = at('L4'), tr = at('L4:رفيع') - T0, qt = E.inout(clamp((t - at('L4:رفيع') + 0.3) / 0.8)), qh = E.out(clamp((t - at('L4:يسخن') + 0.1) / 0.8));
-    const c = camera([{ x: 540, y: 1080, z: 0.85 }, { t: Math.max(0.6, tr - 0.2), x: 540, y: 1060, z: 1.0 }, { t: tr + 0.8, x: 560, y: 1100, z: 1.18 }, { t: tr + 3, x: 540, y: 1090, z: 1.24 }], lt);
-    ctx.fillStyle = '#0E0B14'; ctx.fillRect(0, 0, W, H);
-    withCam(c, () => { const r = rng(9); for (let i = 0; i < 60; i++) { ctx.fillStyle = `rgba(255,255,255,${0.03 + r() * 0.04})`; ctx.beginPath(); ctx.arc(r() * 1200 - 60, 600 + r() * 1100, 2 + r() * 4, 0, TAU); ctx.fill(); }
-      ctx.fillStyle = '#CFC8BC'; ctx.beginPath(); ctx.moveTo(540 - 250, 1080); ctx.lineTo(1200, 760); ctx.lineTo(1200, 1000); ctx.lineTo(540 + 120, 1290); ctx.closePath(); ctx.fill();
-      section(540, 1080, 260, lerp(170, 70, qt), 0.8 * qh, lt);
-      if (qt > 0.05) { ctx.save(); ctx.setLineDash([18, 14]); ctx.strokeStyle = `rgba(124,242,154,${0.6 * qt})`; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(540, 1080, 170, 0, TAU); ctx.stroke(); ctx.restore(); } });
-    film(lt, false); scrim(0.75);
-    return rise((t - at('L4:رفيع')) / 0.4, card(C.bad, 'M4 12 H20 M9 8 L4 12 L9 16 M15 8 L20 12 L15 16', 'سلك رفيع'), center(1580));
-  }
-  // 6. along the thin wire: hotter and hotter, the insulation melts, drips and smokes
+  // 4. along the wire (L4–L6): the core narrows and glows on "يسخن", the insulation melts on "يذوب", a spark on "شرارة", flames on "حريق"
+  const FLAMES = (() => { const r = rng(91), out = []; for (let i = 0; i < 9; i++) out.push({ x: 180 + i * 150 + r() * 60, h: 110 + r() * 110, p: r() * TAU }); return out; })();
   function melt(lt, t) {
-    const T0 = at('L5'), ty = at('L5:يذوب') - T0, qm = E.inout(clamp((t - at('L5:يذوب') + 0.2) / 1.6));
-    const c = camera([{ x: 540, y: 980, z: 1.0 }, { t: Math.max(0.6, ty - 0.3), x: 460, y: 970, z: 1.15 }, { t: ty + 0.6, x: 600, y: 960, z: 1.2, ease: E.out }, { t: ty + 2.8, x: 620, y: 960, z: 1.25 }], lt);
-    wire(c, lt, { thin: 1, heat: 0.75 + 0.2 * qm, melt: qm, flow: 1.8 });
+    const T0 = at('L4'), th = at('L4:يسخن') - T0, ty = at('L5:يذوب') - T0, ts = at('L6:شرارة') - T0;
+    const qt = E.inout(clamp((t - at('L4') - 0.1) / 0.8)), qh = E.inout(clamp((t - at('L4:يسخن') + 0.2) / 1.0)), qm = E.inout(clamp((t - at('L5:يذوب') + 0.2) / 1.6)), qs = clamp((t - at('L6:شرارة')) / 0.12), qf = E.out(clamp((t - at('L6:حريق') + 0.1) / 0.8));
+    const c = camera([{ x: 640, y: 980, z: 1.3 }, { t: Math.max(0.6, th), x: 520, y: 970, z: 1.1 }, { t: Math.max(th + 0.6, ty), x: 460, y: 990, z: 1.2 }, { t: Math.max(ty + 0.6, ts - 0.2), x: 600, y: 900, z: 0.92, ease: E.out }, { t: ts + 0.3, x: 560, y: 900, z: 0.95, ease: E.out }, { t: ts + 3, x: 540, y: 900, z: 0.96 }], lt);
+    wire(c, lt, { thin: qt, heat: 0.3 + 0.45 * qh + 0.2 * qm, melt: qm, flow: 1.6 });
+    withCam(c, () => {
+      if (qs > 0) { const k = (t - at('L6:شرارة')), r = rng(7); for (let i = 0; i < 46; i++) { const a = -Math.PI / 2 + (r() - 0.5) * 2.6, sp = 300 + r() * 700, d = Math.min(1, k * 1.3) * sp, x = 640 + Math.cos(a) * d, y = 650 + Math.sin(a) * d + 300 * k * k; if (k > 1.2) break; ctx.strokeStyle = `rgba(255,${200 + Math.round(r() * 55)},120,${Math.max(0, 1 - k)})`; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - Math.cos(a) * 40, y - Math.sin(a) * 40); ctx.stroke(); }
+        add(() => glow(640, 650, 420, 'rgba(255,230,180,A)', 0.9 * Math.max(0, 1 - k * 1.6))); }
+      if (qf > 0) for (const f of FLAMES) { const h = f.h * qf * (0.85 + 0.15 * Math.sin(lt * 9 + f.p)), y0 = 650; const g = ctx.createLinearGradient(0, y0, 0, y0 - h); g.addColorStop(0, 'rgba(255,90,30,.95)'); g.addColorStop(0.6, 'rgba(255,170,50,.8)'); g.addColorStop(1, 'rgba(255,230,120,0)'); ctx.fillStyle = g;
+        ctx.beginPath(); ctx.moveTo(f.x - 60, y0); ctx.quadraticCurveTo(f.x - 50 + Math.sin(lt * 7 + f.p) * 18, y0 - h * 0.6, f.x + Math.sin(lt * 5 + f.p) * 26, y0 - h); ctx.quadraticCurveTo(f.x + 50 + Math.sin(lt * 6 + f.p) * 18, y0 - h * 0.6, f.x + 60, y0); ctx.closePath(); ctx.fill(); add(() => glow(f.x, y0 - h * 0.3, h * 0.8, 'rgba(255,120,40,A)', 0.3 * qf)); }
+    });
+    if (qs > 0) { const fl = Math.max(0, 1 - (t - at('L6:شرارة')) / 0.5); ctx.fillStyle = `rgba(255,245,230,${0.4 * fl})`; ctx.fillRect(0, 0, W, H); }
     film(lt, true); scrim(0.75);
-    return label(540, 1690, 'البلاستيك يذوب', C.bad, (t - at('L5:يذوب')) / 0.4, 'c');
+    const lab = t < at('L5:يذوب') ? label(540, 1690, 'سلك رفيع', C.bad, (t - at('L4') - 0.3) / 0.4, 'c') : t < at('L6:حريق') ? label(540, 1690, 'البلاستيك يذوب', C.bad, (t - at('L5:يذوب')) / 0.4, 'c') : '';
+    return lab + rise((t - at('L6:حريق')) / 0.4, card(C.bad, ICON.warn, 'خطر حريق'), center(1580));
   }
-  // 7. real sparks; on "النار" a fire-warning card
-  function spark(lt, t) {
-    const tn = at('L6:النار') - at('L6');
-    shot('spark', lt, [{ x: 540, y: 960, z: 1.5 }, { t: Math.max(0.6, tn - 0.3), x: 540, y: 940, z: 1.2 }, { t: tn + 2, x: 560, y: 980, z: 1.1 }]);
-    const fl = clamp((t - at('L6:شرارة')) / 0.15) * Math.max(0, 1 - (t - at('L6:شرارة')) / 0.6); if (fl > 0) { ctx.fillStyle = `rgba(255,240,220,${0.35 * fl})`; ctx.fillRect(0, 0, W, H); }
-    film(lt, true); scrim(0.8);
-    return rise((t - at('L6:النار')) / 0.4, card(C.bad, ICON.warn, 'خطر حريق'), center(1560));
-  }
-  // 8. the coiled cable reel: normal first, then the loops turn thermal on "الملفوف"; heat bubbles bounce back inside on "تنحبس"
+  // 5. the coiled cable reel: normal first, thermal on "الملفوف"; heat bubbles bounce back inside on "تنحبس"
   function coil(lt, t) {
     const T0 = at('L7'), tm = at('L7:الملفوف') - T0, tb = at('L7:تنحبس') - T0, qt = E.inout(clamp((t - at('L7:الملفوف') + 0.1) / 1.2)), qb = E.out(clamp((t - at('L7:تنحبس')) / 0.8));
     const c = camera([{ x: 820, y: 1400, z: 1.7 }, { t: Math.max(0.7, tm), x: 560, y: 1120, z: 0.95 }, { t: Math.max(tm + 0.6, tb), x: 560, y: 1100, z: 1.0 }, { t: tb + 0.6, x: 560, y: 1070, z: 1.08, ease: E.out }, { t: tb + 3, x: 560, y: 1060, z: 1.05 }], lt);
@@ -254,54 +240,44 @@
     film(lt, false); scrim(0.78);
     return label(540, 1690, 'الحرارة محبوسة', C.heat, (t - at('L7:تنحبس')) / 0.4, 'c') + (t < at('L7:تنحبس') ? label(540, 1690, 'سلك ملفوف', C.bad, (t - at('L7:الملفوف')) / 0.4, 'c') : '');
   }
-  // 9. real: a hand plugs into a wall socket; check card, then "no power strip"
-  function socket(lt, t) {
-    const tw = at('L8:بالحايط') - at('L8');
-    shot('socket', lt, [{ x: 540, y: 560, z: 1.5 }, { t: Math.max(0.6, tw - 0.3), x: 500, y: 540, z: 1.6 }, { t: tw + 0.5, x: 520, y: 520, z: 1.8, ease: E.out }, { t: tw + 3, x: 540, y: 520, z: 1.85 }]);
-    film(lt, true); scrim(0.8);
-    return rise((t - at('L8:مباشرة')) / 0.4, card(C.good, ICON.check, 'بالحايط مباشرة'), center(1340)) + rise((t - at('L8:ملتي')) / 0.4, card(C.bad, 'M6 6 L18 18 M18 6 L6 18', 'بلا ملتي'), center(1490));
+  // 6. back in the room: the plug moves from the sayyar to the wall socket (check) on "الحايط"
+  function wall(lt, t) {
+    const T0 = at('L8'), tw = at('L8:الحايط') - T0, qw = E.inout(clamp((t - at('L8:الحايط') + 0.5) / 0.8));
+    const c = camera([{ x: 700, y: 1500, z: 1.0 }, { t: Math.max(0.7, tw - 0.3), x: 860, y: 1250, z: 1.2 }, { t: tw + 0.6, x: 720, y: 1260, z: 1.02, ease: E.out }, { t: tw + 3, x: 700, y: 1250, z: 1.0 }], lt);
+    room(c, lt, qw > 0.02 ? { heat: 1, flow: 0, wall: qw } : { heat: 1, flow: 0.5 });
+    film(lt, true); scrim(0.75);
+    return rise((t - at('L8:مباشرة')) / 0.4, card(C.good, ICON.check, 'على الحايط مباشرة'), center(1460)) + rise((t - at('L8:سيار')) / 0.4, card(C.bad, 'M6 6 L18 18 M18 6 L6 18', 'بلا سيار كهرباء'), center(1590));
   }
-  // 10. the room plan from above: the 1 m ring draws on around the heater; curtain, blanket, bed outside the ring
+  // 7. the room plan from above (L9–L10): the 1 m ring draws on; on "وطفيها" the heater goes dark
   function meter(lt, t) {
-    const T0 = at('L9'), tm = at('L9:متر') - T0, qr = clamp((t - at('L9:متر') + 0.2) / 1.0);
-    const c = camera([{ x: 540, y: 1080, z: 1.9 }, { t: Math.max(0.7, tm - 0.1), x: 540, y: 1080, z: 1.15 }, { t: tm + 1.2, x: 600, y: 1120, z: 0.92 }, { t: tm + 3.4, x: 620, y: 1140, z: 0.88 }], lt);
-    plan(c, lt, { ring: qr });
+    const T0 = at('L9'), tm = at('L9:متر') - T0, qr = clamp((t - at('L9:متر') + 0.2) / 1.0), on = 1 - clamp((t - at('L10:وطفيها') - 0.1) / 0.5), tf = at('L10:وطفيها') - T0;
+    const c = camera([{ x: 540, y: 1080, z: 1.9 }, { t: Math.max(0.7, tm - 0.1), x: 540, y: 1080, z: 1.15 }, { t: tm + 1.2, x: 600, y: 1120, z: 0.92 }, { t: Math.max(tm + 1.8, tf - 0.2), x: 620, y: 1140, z: 0.88 }, { t: tf + 0.6, x: 560, y: 1090, z: 0.98, ease: E.out }, { t: tf + 3.5, x: 550, y: 1080, z: 1.0 }], lt);
+    plan(c, lt, { ring: qr, on });
+    if (on < 1) dim(0.35 * (1 - on));
     film(lt, true); scrim(0.75);
     const C2 = (x, y) => ({ x: W / 2 + (x - c.x) * c.z, y: H / 2 + (y - c.y) * c.z });
-    const pc = C2(240, 730), pb = C2(1160, 1480), pm = C2(540, 1080), pr = C2(540, 1490);
-    return rise((t - at('L9:متر') + 0.1) / 0.35, big(num('1') + ' م', C.good, 100), `position:absolute;left:${Math.round(pr.x - 120)}px;width:240px;top:${Math.round(pr.y - 10)}px`)
-      + label(Math.round(pc.x), Math.round(pc.y), 'الستارة', '#FFFFFF', (t - at('L9:الستارة')) / 0.4, 'c') + label(Math.min(800, Math.round(pb.x)), Math.min(1500, Math.round(pb.y)), 'البطانية', '#FFFFFF', (t - at('L9:والبطانية')) / 0.4, 'c');
+    const pc = C2(240, 730), pb = C2(1035, 1330), pr = C2(540, 1490), tl = t < at('L10');
+    return (tl ? rise((t - at('L9:متر') + 0.1) / 0.35, big(num('1') + ' م', C.good, 100), `position:absolute;left:${Math.round(pr.x - 120)}px;width:240px;top:${Math.round(pr.y - 10)}px`)
+      + label(Math.round(pc.x), Math.round(pc.y), 'الستارة', '#FFFFFF', (t - at('L9:الستارة')) / 0.4, 'c') + label(Math.round(pb.x), Math.round(pb.y), 'البطانية', '#FFFFFF', (t - at('L9:والبطانية')) / 0.4, 'c') : '')
+      + rise((t - at('L10:وطفيها')) / 0.4, card(C.good, MOON, 'طفيها قبل النوم'), center(1440)) + rise((t - at('L10:تطلع')) / 0.4, card(C.good, PLUG, 'وإذا طلعت من الغرفة'), center(1590));
   }
-  // 11. real: a dark bedroom at night; a lens with the drawn heater that switches off on "وطفيها"
-  function sleep(lt, t) {
-    shot('sleep', lt, [{ x: 540, y: 1000, z: 1.25 }, { t: 1.4, x: 520, y: 980, z: 1.12 }, { t: 3.4, x: 560, y: 1000, z: 1.05 }], { filter: 'saturate(.8) contrast(1.05) brightness(.8)' });
-    film(lt, false); scrim(0.8);
-    const ql = E.back(clamp((t - at('L10') - 0.1) / 0.5)), on = 1 - clamp((t - at('L10:وطفيها') - 0.1) / 0.5);
-    if (ql > 0.01) { const lx = 540, ly = 1000, R = 190 * ql; ctx.save(); ctx.beginPath(); ctx.arc(lx, ly, R, 0, TAU); ctx.clip(); ctx.fillStyle = '#2A2230'; ctx.fillRect(lx - R, ly - R, 2 * R, 2 * R); if (on > 0) add(() => glow(lx, ly, R, 'rgba(255,140,60,A)', 0.4 * on)); heaterDrawn(lx, ly - 10, 0.5, on, lt); ctx.restore();
-      ctx.strokeStyle = on > 0.5 ? '#EDE6DA' : C.good; ctx.lineWidth = 10; ctx.beginPath(); ctx.arc(lx, ly, R, 0, TAU); ctx.stroke(); }
-    return rise((t - at('L10:وطفيها')) / 0.4, card(C.good, MOON, 'طفيها قبل النوم'), center(1340)) + rise((t - at('L10:تطلع')) / 0.4, card(C.good, PLUG, 'وإذا طلعت من الغرفة'), center(1490));
-  }
-  // 12. end: the drawn room again, the heater now plugged straight into the wall (check), dim to the end card
+  // 8. end: the room, the heater plugged straight into the wall (check), dim to the end card
   function end(lt, t) {
     const tk = at('L11:كريتيفيا') - at('L11');
     const c = camera([{ x: 760, y: 1150, z: 1.4 }, { t: Math.max(0.8, tk * 0.5), x: 700, y: 1250, z: 1.1 }, { t: Math.max(1.4, tk), x: 600, y: 1250, z: 0.95 }, { t: tk + 3, x: 580, y: 1230, z: 0.9 }], lt);
-    room(c, lt, { heat: 1, flow: 0, wall: clamp((lt - 0.3) / 0.5) });
-    dim(clamp((t - at('L11:كريتيفيا') + 0.3) / 0.5) * 0.9); film(lt, true); scrim(0.75);
+    room(c, lt, { heat: 1, flow: 0, wall: 1 });
+    dim(clamp((t - at('L11:كريتيفيا') + 0.3) / 0.5) * 0.97); film(lt, true); scrim(0.75);
     return endCard((t - at('L11:كريتيفيا') + 0.1) / 0.8);
   }
 
   CINE.scenes = [
     { from: 0, draw: hook },
-    { from: 'L1', enter: { type: 'cut' }, draw: hands },
-    { from: 'L2', enter: { type: 'zoom', x: 540, y: 960 }, draw: current },
-    { from: 'L3', enter: { type: 'iris', x: 850, y: 1700 }, draw: inside },
-    { from: 'L4', enter: { type: 'morph' }, draw: thinw },
-    { from: 'L5', enter: { type: 'pull', x: 540, y: 1080 }, draw: melt },
-    { from: 'L6', enter: { type: 'dip' }, draw: spark },
+    { from: 'L2', enter: { type: 'cut' }, draw: current },
+    { from: 'L3', enter: { type: 'iris', x: 540, y: 1140 }, draw: inside },
+    { from: 'L4', enter: { type: 'none' }, draw: melt },
     { from: 'L7', enter: { type: 'whipR' }, draw: coil },
-    { from: 'L8', enter: { type: 'reveal', x: 540, y: 1000, color: 'rgba(124,242,154,A)' }, draw: socket },
-    { from: 'L9', enter: { type: 'zoom', x: 540, y: 960 }, draw: meter },
-    { from: 'L10', enter: { type: 'whipL' }, draw: sleep },
-    { from: 'L11', enter: { type: 'reveal', x: 540, y: 1300, color: 'rgba(255,170,90,A)' }, draw: end }
+    { from: 'L8', enter: { type: 'reveal', x: 540, y: 1000, color: 'rgba(124,242,154,A)' }, draw: wall },
+    { from: 'L9', enter: { type: 'zoom', x: 820, y: 1100 }, draw: meter },
+    { from: 'L11', enter: { type: 'dip' }, draw: end }
   ];
 })();

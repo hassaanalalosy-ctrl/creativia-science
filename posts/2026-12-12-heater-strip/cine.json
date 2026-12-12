@@ -2,12 +2,12 @@
  "engine": 5,
  "voice": true,
  "voiceId": "sF6WikvVDXayF64N9CRT",
- "title": "الصوبة الكهربائية على الملتي؟ ممكن تسبب حريق!",
+ "title": "مشغل الصوبة الكهربائية على سيار الكهرباء؟ ممكن يسبب حريق!",
  "category": "فيزياء/سلامة",
  "lines": [
   {
-   "say": "شابك الصوبة الكهربائية على الملتي؟ هذا ممكن يسبب حريق!",
-   "show": "شابك الصوبة {الكهربائية|heat} على {الملتي؟|bad} هذا ممكن يسبب {حريق!|bad}"
+   "say": "مشغّل الصوبة الكهربائية على سيّار الكهرباء؟ هذا ممكن يسبب حريق!",
+   "show": "مشغل الصوبة {الكهربائية|heat} على {سيار|bad} الكهرباء؟ هذا ممكن يسبب {حريق!|bad}"
   },
   {
    "say": "تقول: عادي، شنو المشكلة؟",
@@ -18,31 +18,31 @@
    "show": "الصوبة {تسحب|light} تيار {عالي،|heat} {والتيار|light} {يسخن|heat} السلك."
   },
   {
-   "say": "والملتي أو التوصيلة، أغلبها ما تتحمل هيچ تيار.",
-   "show": "والملتي أو التوصيلة، أغلبها ما {تتحمل|bad} هيج تيار."
+   "say": "وسيّار الكهرباء بالعادة ما يتحمل هيچ تيار.",
+   "show": "وسيار الكهرباء بالعادة ما {يتحمل|bad} هيج تيار."
   },
   {
-   "say": "سلكها رفيع، والسلك الرفيع يسخن أكثر…",
-   "show": "سلكها {رفيع،|bad} والسلك الرفيع {يسخن|heat} {أكثر…|heat}"
+   "say": "والسلك الرفيع يسخن أكثر…",
+   "show": "والسلك {الرفيع|bad} {يسخن|heat} {أكثر…|heat}"
   },
   {
    "say": "لحد ما يذوب البلاستيك اللي عليه.",
    "show": "لحد ما {يذوب|bad} البلاستيك اللي عليه."
   },
   {
-   "say": "وممكن تطلع شرارة… وتشبّ النار.",
-   "show": "وممكن تطلع {شرارة…|hot} وتشب {النار.|bad}"
+   "say": "وممكن تطلع شرارة ويصير حريق.",
+   "show": "وممكن تطلع {شرارة|hot} ويصير {حريق.|bad}"
   },
   {
    "say": "والأخطر؟ السلك الملفوف! الحرارة تنحبس بين لفّاته.",
    "show": "والأخطر؟ السلك {الملفوف!|bad} الحرارة {تنحبس|heat} بين لفاته."
   },
   {
-   "say": "زين، شنسوي؟ اشبك الصوبة بالحايط مباشرة، بلا ملتي.",
-   "show": "زين، شنسوي؟ اشبك الصوبة {بالحايط|good} {مباشرة،|good} بلا ملتي."
+   "say": "زين، شنسوي؟ شغّل الصوبة على الحايط مباشرة، بلا سيّار.",
+   "show": "زين، شنسوي؟ شغل الصوبة على {الحايط|good} {مباشرة،|good} بلا سيار."
   },
   {
-   "say": "وبعّدها متر على الأقل عن الستارة والبطانية والفراش.",
+   "say": "وبعدّها متر على الأقل عن الستارة والبطانية والفراش.",
    "show": "وبعدها {متر|good} على الأقل عن الستارة والبطانية والفراش."
   },
   {
@@ -56,69 +56,11 @@
  ],
  "duration": "L11:end+1.8",
  "coverAt": "L0:حريق+0.4",
- "media": [
-  {
-   "name": "heater",
-   "commons": "space heater",
-   "pick": 0
-  },
-  {
-   "name": "strip",
-   "commons": "power strip plugs",
-   "pick": 9
-  },
-  {
-   "name": "hands",
-   "commons": "electric heater",
-   "pick": 0
-  },
-  {
-   "name": "spark",
-   "commons": "Burnt out Sansai USB charger",
-   "pick": 0
-  },
-  {
-   "name": "socket",
-   "commons": "plug wall socket",
-   "pick": 3
-  },
-  {
-   "name": "sleep",
-   "commons": "bedroom at night",
-   "pick": 0
-  }
- ],
  "music": {
   "file": "leberch-ambient-cinematic-628167.mp3",
   "volume": 0.1
  },
- "sfxGen": [
-  {
-   "name": "electric-heater-hum",
-   "prompt": "close electric fan heater humming and ticking softly in a quiet room, no music, no voices",
-   "seconds": 6
-  },
-  {
-   "name": "plug-into-socket",
-   "prompt": "a plug pushed firmly into a wall socket, single clean plastic click, no music, no voices",
-   "seconds": 1.5
-  },
-  {
-   "name": "plastic-melt-sizzle",
-   "prompt": "plastic cable insulation slowly melting and sizzling, faint crackle, no music, no voices",
-   "seconds": 4
-  },
-  {
-   "name": "electrical-fire-crackle",
-   "prompt": "small electrical fire crackling, plastic burning, no music, no voices",
-   "seconds": 3
-  },
-  {
-   "name": "heater-switch-click",
-   "prompt": "single rocker switch click on a small electric heater, no music, no voices",
-   "seconds": 1
-  }
- ],
+ "sfxGen": [],
  "sfx": [
   {
    "file": "gen/electric-heater-hum.mp3",
@@ -130,7 +72,7 @@
   },
   {
    "file": "47313572-ui-pop-sound-316482.mp3",
-   "at": "L0:الملتي",
+   "at": "L0:سيار",
    "vol": 0.08
   },
   {
@@ -140,26 +82,26 @@
   },
   {
    "file": "47313572-ui-pop-sound-316482.mp3",
-   "at": "L3:تتحمل",
+   "at": "L3:يتحمل",
    "vol": 0.08
   },
   {
    "file": "gen/plastic-melt-sizzle.mp3",
    "at": "L5:يذوب-0.3",
    "vol": 0.14,
-   "dur": 3.2,
+   "dur": 3.0,
    "fadeOut": 0.6
   },
   {
    "file": "gen/wire-spark-buzz.mp3",
    "at": "L6:شرارة-0.1",
    "vol": 0.18,
-   "dur": 2.0,
+   "dur": 1.8,
    "fadeOut": 0.5
   },
   {
    "file": "gen/electrical-fire-crackle.mp3",
-   "at": "L6:النار",
+   "at": "L6:حريق",
    "vol": 0.14,
    "dur": 2.4,
    "fadeOut": 0.6
@@ -173,13 +115,13 @@
   },
   {
    "file": "gen/plug-into-socket.mp3",
-   "at": "L8:بالحايط-0.1",
+   "at": "L8:الحايط-0.1",
    "vol": 0.2,
    "dur": 1.2
   },
   {
    "file": "universfield-soft-bell-ding-485895.mp3",
-   "at": "L8:ملتي",
+   "at": "L8:سيار",
    "vol": 0.1
   },
   {
