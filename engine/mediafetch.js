@@ -47,11 +47,14 @@ function get(url, headers = {}, hops = 0) {
       credit = { name: m.name, source: m.page || m.url, author: m.author || '', licence: m.licence || '' };
     } else if (m.commons || m.commonsVideo) {
       // Wikimedia Commons search (every file there is free-licensed); author and licence come from the file's metadata
-      const video = !!m.commonsVideo, q = encodeURIComponent((m.commonsVideo || m.commons) + (video ? ' filetype:video' : ' filetype:bitmap'));
-      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=${q}&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=1600`;
-      const res = JSON.parse((await get(api)).toString());
-      const pages = Object.values((res.query && res.query.pages) || {}).sort((a, b) => a.index - b.index)
-        .filter(p => p.imageinfo && p.imageinfo[0] && (video ? /^video\//.test(p.imageinfo[0].mime) : /^image\/(jpeg|png)/.test(p.imageinfo[0].mime)));
+      const video = !!m.commonsVideo; let words = (m.commonsVideo || m.commons).split(/\s+/), pages = [];
+      while (words.length && !pages.length) { // drop the last word until the search finds something
+        const q = encodeURIComponent(words.join(' ') + (video ? ' filetype:video' : ' filetype:bitmap'));
+        const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=${q}&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=1600`;
+        const res = JSON.parse((await get(api, { 'Api-User-Agent': 'creativia-science-bot/1.0' })).toString());
+        pages = Object.values((res.query && res.query.pages) || {}).sort((a, b) => a.index - b.index)
+          .filter(p => p.imageinfo && p.imageinfo[0] && (video ? /^video\//.test(p.imageinfo[0].mime) : /^image\/(jpeg|png)/.test(p.imageinfo[0].mime)));
+        words = words.slice(0, -1); }
       if (!pages.length) throw new Error('no Commons result for ' + (m.commonsVideo || m.commons));
       const pg = pages[Math.min(m.pick || 0, pages.length - 1)], ii = pg.imageinfo[0], md = ii.extmetadata || {};
       const strip = v => String((v && v.value) || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
@@ -84,4 +87,4 @@ function get(url, headers = {}, hops = 0) {
     console.log('media', m.name, ext, (buf.length / 1e6).toFixed(1) + ' MB');
   }
   if (credits.length) fs.writeFileSync(path.join(dir, 'media-credits.json'), JSON.stringify(credits, null, 1));
-})().catch(e => { console.error(e.message); process.exit(1); });
+})().catch(e => { console.error(e.message); try { fs.writeFileSync(path.join(ROOT, 'posts', process.argv[2], 'media-error.txt'), String(e.stack || e.message)); } catch (_) {} process.exit(1); });
