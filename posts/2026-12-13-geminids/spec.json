@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-13-geminids",
+ "topic": "Explainer: the Geminid meteor shower peaks on the night of 13-14 Dec 2026; what meteors are, parent asteroid 3200 Phaethon, when and how to watch",
+ "category": "فضاء",
+ "mode": "dark",
+ "sources": [
+  "https://science.nasa.gov/geminids/",
+  "https://www.rmg.co.uk/discover/explore/geminid-meteor-shower-when-and-where-see-it-uk",
+  "https://space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+  "https://starwalk.space/en/news/geminid-meteor-shower",
+  "https://www.jpl.nasa.gov/images/pia22185-arecibo-observatory-radar-imagery-of-phaethon-asteroid/"
+ ],
+ "slides": [
+  {
+   "type": "coverImage",
+   "image": "https://www.nasa.gov/wp-content/uploads/2024/12/geminids_main_1.jpg",
+   "title": "الليلة: أجمل زخة شهب في السنة!",
+   "credit": "الصورة: NASA/MSFC",
+   "chips": [
+    {
+     "icon": "planet",
+     "label": "فضاء"
+    },
+    {
+     "icon": "star",
+     "label": "ذروة الليلة"
+    }
+   ],
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<path d='M150 150 L330 70 L340 100 L170 186 Z'/>",
+       "<circle cx='130' cy='170' r='46'/>"
+      ],
+      "palette": "orange",
+      "box": [
+       84,
+       70,
+       340,
+       216
+      ],
+      "details": [
+       "<circle cx='118' cy='160' r='9' fill='#7A3A10'/>",
+       "<circle cx='146' cy='184' r='6' fill='#7A3A10'/>"
+      ],
+      "gloss": "M100 150 C108 136 122 130 136 130"
+     },
+     "→",
+     {
+      "name": "earth"
+     }
+    ]
+   },
+   "title": "ما هو الشهاب؟",
+   "body": "حبة صغيرة من الصخر والغبار تدخل الغلاف الجوي بسرعة نحو 35 كم في الثانية، فتسخن وتتوهج خطاً من الضوء.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "bolt",
+    "label": "35 كم/ث تقريباً"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "image": "https://photojournal.jpl.nasa.gov/jpeg/PIA22185.jpg",
+   "fit": "contain",
+   "title": "مصدرها كويكب لا مذنب!",
+   "body": "أغلب زخات الشهب يتركها مذنب، أما التوأميات فمن حطام الكويكب 3200 فايثون، ويرى بعض العلماء أنه «مذنب صخري».",
+   "credit": "صورة رادار: Arecibo Observatory/NASA/NSF",
+   "chip": {
+    "icon": "planet",
+    "label": "3200 فايثون"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "moon",
+      "h": 170
+     }
+    ]
+   },
+   "title": "متى تراها؟",
+   "body": "الذروة ليلة 13 إلى 14 ديسمبر، وأفضل وقت بعد منتصف الليل حتى الفجر. والقمر هلال يغيب مبكراً، فتبقى السماء مظلمة.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "clock",
+    "label": "بعد منتصف الليل"
+   },
+   "kreti": true,
+   "pose": "think"
+  },
+  {
+   "type": "text",
+   "tag": "3 أشياء تذكرها",
+   "tagIcon": "star",
+   "title": "كيف تشاهدها؟",
+   "points": [
+    "ابتعد عن أضواء المدينة إلى مكان مظلم ومفتوح",
+    "لا تحتاج إلى تلسكوب، وامنح عينيك وقتاً لتعتادا الظلام",
+    "قد تصل إلى نحو 120 شهاباً في الساعة في سماء مظلمة تماماً"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "الليلة: أجمل زخة شهب في السنة! ✦\n\nزخة شهب التوأميات تبلغ ذروتها ليلة 13 إلى 14 ديسمبر. الشهاب حبة صغيرة من الصخر والغبار تدخل الغلاف الجوي بسرعة نحو 35 كم في الثانية فتتوهج، ومصدر هذه الحبات حطام الكويكب 3200 فايثون، لا مذنب كما في أغلب الزخات.\n\nأفضل وقت للمشاهدة بعد منتصف الليل حتى الفجر، في مكان مظلم بعيد عن أضواء المدينة. في السماء المظلمة تماماً قد تصل إلى نحو 120 شهاباً في الساعة، وأضواء المدن تخفي أكثرها. ولا تحتاج إلى تلسكوب.\n\nأين ستشاهدها: من سطح البيت أم من البر؟ 👇\n\nالمصادر: NASA · Royal Museums Greenwich · Space.com · Star Walk\n\n#كريتيفيا_ساينس #علوم #فضاء #شهب #التوأميات #فلك #science #space #Geminids"
+}
