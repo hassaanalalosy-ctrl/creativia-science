@@ -59,43 +59,33 @@
  "media": [
   {
    "name": "heater",
-   "pexels": "electric space heater glowing coils",
-   "pick": 0,
-   "start": 0.5,
-   "dur": 6
+   "commons": "halogen heater glowing",
+   "pick": 0
   },
   {
    "name": "strip",
-   "pexelsPhoto": "power strip overloaded plugs",
+   "commons": "power strip plugs",
    "pick": 0
   },
   {
    "name": "hands",
-   "pexels": "hands warming in front of electric heater",
-   "pick": 0,
-   "start": 0.5,
-   "dur": 5
+   "commons": "electric fan heater room",
+   "pick": 0
   },
   {
    "name": "spark",
-   "pexels": "electrical outlet sparks short circuit",
-   "pick": 0,
-   "start": 0.3,
-   "dur": 5
+   "commons": "burnt electrical socket",
+   "pick": 0
   },
   {
    "name": "socket",
-   "pexels": "plugging plug into wall socket",
-   "pick": 0,
-   "start": 0.2,
-   "dur": 5
+   "commons": "plug in wall socket",
+   "pick": 0
   },
   {
    "name": "sleep",
-   "pexels": "dark bedroom night bed",
-   "pick": 0,
-   "start": 0.5,
-   "dur": 5
+   "commons": "bedroom at night",
+   "pick": 0
   }
  ],
  "music": {

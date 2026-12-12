@@ -5,6 +5,7 @@
 //    "pexels": "hand turning shower tap"   (a Pexels video search, portrait first; needs the PEXELS_API_KEY secret)
 //    "pexelsPhoto": "dry skin close up"     (a Pexels photo search)
 //    "url": "https://upload.wikimedia.org/...webm|jpg" (a free-licence file, e.g. Wikimedia Commons)
+//    "commons": "electric heater" / "commonsVideo": "sparks" (a Wikimedia Commons search; author + licence read from the file)
 //    "file": "assets/media/x.mp4" or a path inside posts/<id>/
 //  optional: "pick": 0 (which search result), "start": seconds into the clip, "dur": seconds to keep}
 // Credits (author, source page, licence) go to posts/<id>/media-credits.json for the caption.
@@ -44,6 +45,20 @@ function get(url, headers = {}, hops = 0) {
     } else if (m.url) {
       buf = await get(m.url); ext = (path.extname(new URL(m.url).pathname).slice(1) || 'jpg').toLowerCase();
       credit = { name: m.name, source: m.page || m.url, author: m.author || '', licence: m.licence || '' };
+    } else if (m.commons || m.commonsVideo) {
+      // Wikimedia Commons search (every file there is free-licensed); author and licence come from the file's metadata
+      const video = !!m.commonsVideo, q = encodeURIComponent((m.commonsVideo || m.commons) + (video ? ' filetype:video' : ' filetype:bitmap'));
+      const api = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch=${q}&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=1600`;
+      const res = JSON.parse((await get(api)).toString());
+      const pages = Object.values((res.query && res.query.pages) || {}).sort((a, b) => a.index - b.index)
+        .filter(p => p.imageinfo && p.imageinfo[0] && (video ? /^video\//.test(p.imageinfo[0].mime) : /^image\/(jpeg|png)/.test(p.imageinfo[0].mime)));
+      if (!pages.length) throw new Error('no Commons result for ' + (m.commonsVideo || m.commons));
+      const pg = pages[Math.min(m.pick || 0, pages.length - 1)], ii = pg.imageinfo[0], md = ii.extmetadata || {};
+      const strip = v => String((v && v.value) || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+      const src = video ? ii.url : (ii.thumburl || ii.url);
+      buf = await get(src); ext = (path.extname(new URL(src).pathname).slice(1) || (video ? 'webm' : 'jpg')).toLowerCase();
+      credit = { name: m.name, source: ii.descriptionurl, title: pg.title, author: strip(md.Artist) || strip(md.Credit), licence: strip(md.LicenseShortName) };
+      console.log('commons', m.name, pg.title, '|', credit.author, '|', credit.licence);
     } else if (m.pexels || m.pexelsPhoto) {
       if (!key) throw new Error('PEXELS_API_KEY is not set (add it as a repository secret) for media ' + m.name);
       const video = !!m.pexels, q = encodeURIComponent(m.pexels || m.pexelsPhoto);
