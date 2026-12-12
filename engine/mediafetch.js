@@ -21,6 +21,7 @@ function get(url, headers = {}, hops = 0) {
   return new Promise((res, rej) => {
     https.get(url, { headers: Object.assign({ 'User-Agent': 'creativia-science-bot/1.0 (github.com/hassaanalalosy-ctrl/creativia-science)' }, headers) }, r => {
       if ([301, 302, 303, 307, 308].includes(r.statusCode) && r.headers.location && hops < 6) { r.resume(); return res(get(new URL(r.headers.location, url).toString(), headers, hops + 1)); }
+      if (r.statusCode === 429 && hops < 6) { r.resume(); return setTimeout(() => res(get(url, headers, hops + 1)), 4000 * (hops + 1)); } // rate limit: wait and retry
       if (r.statusCode !== 200) { r.resume(); return rej(new Error(`HTTP ${r.statusCode} for ${url}`)); }
       const chunks = []; r.on('data', c => chunks.push(c)); r.on('end', () => res(Buffer.concat(chunks)));
     }).on('error', rej);
@@ -82,7 +83,7 @@ function get(url, headers = {}, hops = 0) {
         credit = { name: m.name, source: it.url, author: it.photographer, licence: 'Pexels License' };
       }
     } else throw new Error('media ' + m.name + ' has no source');
-    fs.writeFileSync(path.join(out, `${m.name}.${ext}`), buf);
+    fs.writeFileSync(path.join(out, `${m.name}.${ext}`), buf); await new Promise(r => setTimeout(r, 1500));
     if (credit) credits.push(credit);
     console.log('media', m.name, ext, (buf.length / 1e6).toFixed(1) + ' MB');
   }
