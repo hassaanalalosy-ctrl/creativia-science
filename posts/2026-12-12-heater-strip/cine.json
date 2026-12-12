@@ -59,28 +59,28 @@
  "media": [
   {
    "name": "heater",
-   "commons": "electric heater",
+   "commons": "space heater",
    "pick": 0
   },
   {
    "name": "strip",
    "commons": "power strip plugs",
-   "pick": 0
+   "pick": 9
   },
   {
    "name": "hands",
-   "commons": "space heater",
+   "commons": "electric heater",
    "pick": 0
   },
   {
    "name": "spark",
-   "commons": "burnt power strip",
+   "commons": "Burnt out Sansai USB charger",
    "pick": 0
   },
   {
    "name": "socket",
    "commons": "plug wall socket",
-   "pick": 0
+   "pick": 3
   },
   {
    "name": "sleep",
