@@ -83,8 +83,17 @@
    "art": {
     "row": [
      {
-      "name": "moon",
-      "h": 170
+      "parts": [
+       "<path d='M200 50 A120 120 0 1 0 200 290 A150 150 0 0 1 200 50 Z'/>"
+      ],
+      "palette": "yellow",
+      "box": [
+       80,
+       50,
+       200,
+       290
+      ],
+      "gloss": "M150 90 C120 120 108 160 112 200"
      }
     ]
    },
@@ -95,8 +104,7 @@
     "icon": "clock",
     "label": "بعد منتصف الليل"
    },
-   "kreti": true,
-   "pose": "think"
+   "kreti": false
   },
   {
    "type": "text",
