@@ -36,7 +36,7 @@ function get(url, headers = {}, hops = 0) {
   if (!list.length) return;
   const out = path.join(os.tmpdir(), 'cine-media', id, 'src'); fs.mkdirSync(out, { recursive: true });
   const key = process.env.PEXELS_API_KEY;
-  const credits = [];
+  const credits = [], candidates = {};
   for (const m of list) {
     let buf, ext, credit;
     if (m.file) {
@@ -57,6 +57,7 @@ function get(url, headers = {}, hops = 0) {
           .filter(p => p.imageinfo && p.imageinfo[0] && (video ? /^video\//.test(p.imageinfo[0].mime) : /^image\/(jpeg|png)/.test(p.imageinfo[0].mime)));
         words = words.slice(0, -1); }
       if (!pages.length) throw new Error('no Commons result for ' + (m.commonsVideo || m.commons));
+      candidates[m.name] = pages.slice(0, 12).map((p, k) => k + ': ' + p.title);
       const pg = pages[Math.min(m.pick || 0, pages.length - 1)], ii = pg.imageinfo[0], md = ii.extmetadata || {};
       const strip = v => String((v && v.value) || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
       const src = (video || !ii.thumburl || /thumbnail_unscaled/.test(ii.thumburl) ? ii.url : ii.thumburl).split('?')[0];
@@ -88,4 +89,5 @@ function get(url, headers = {}, hops = 0) {
     console.log('media', m.name, ext, (buf.length / 1e6).toFixed(1) + ' MB');
   }
   if (credits.length) fs.writeFileSync(path.join(dir, 'media-credits.json'), JSON.stringify(credits, null, 1));
+  if (Object.keys(candidates).length) fs.writeFileSync(path.join(dir, 'media-candidates.json'), JSON.stringify(candidates, null, 1));
 })().catch(e => { console.error(e.message); try { fs.writeFileSync(path.join(ROOT, 'posts', process.argv[2], 'media-error.txt'), String(e.stack || e.message)); } catch (_) {} process.exit(1); });

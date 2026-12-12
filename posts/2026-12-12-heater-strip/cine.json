@@ -59,7 +59,7 @@
  "media": [
   {
    "name": "heater",
-   "commons": "halogen heater glowing",
+   "commons": "electric heater",
    "pick": 0
   },
   {
@@ -69,17 +69,17 @@
   },
   {
    "name": "hands",
-   "commons": "electric fan heater room",
+   "commons": "space heater",
    "pick": 0
   },
   {
    "name": "spark",
-   "commons": "burnt electrical socket",
+   "commons": "burnt power strip",
    "pick": 0
   },
   {
    "name": "socket",
-   "commons": "plug in wall socket",
+   "commons": "plug wall socket",
    "pick": 0
   },
   {
