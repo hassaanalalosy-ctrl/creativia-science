@@ -19,7 +19,7 @@ const ROOT = path.join(__dirname, '..');
 
 function get(url, headers = {}, hops = 0) {
   return new Promise((res, rej) => {
-    https.get(url, { headers: Object.assign({ 'User-Agent': 'creativia-science-bot/1.0 (github.com/hassaanalalosy-ctrl/creativia-science)' }, headers) }, r => {
+    https.get(url, { headers: Object.assign({ 'User-Agent': 'CreativiaScienceBot/1.0 (https://github.com/hassaanalalosy-ctrl/creativia-science; creativia@hassaanalalosy.com) node' }, headers) }, r => {
       if ([301, 302, 303, 307, 308].includes(r.statusCode) && r.headers.location && hops < 6) { r.resume(); return res(get(new URL(r.headers.location, url).toString(), headers, hops + 1)); }
       if (r.statusCode === 429 && hops < 6) { r.resume(); return setTimeout(() => res(get(url, headers, hops + 1)), 4000 * (hops + 1)); } // rate limit: wait and retry
       if (r.statusCode !== 200) { r.resume(); return rej(new Error(`HTTP ${r.statusCode} for ${url}`)); }
@@ -59,7 +59,7 @@ function get(url, headers = {}, hops = 0) {
       if (!pages.length) throw new Error('no Commons result for ' + (m.commonsVideo || m.commons));
       const pg = pages[Math.min(m.pick || 0, pages.length - 1)], ii = pg.imageinfo[0], md = ii.extmetadata || {};
       const strip = v => String((v && v.value) || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
-      const src = video ? ii.url : (ii.thumburl || ii.url);
+      const src = (video || !ii.thumburl || /thumbnail_unscaled/.test(ii.thumburl) ? ii.url : ii.thumburl).split('?')[0];
       buf = await get(src); ext = (path.extname(new URL(src).pathname).slice(1) || (video ? 'webm' : 'jpg')).toLowerCase();
       credit = { name: m.name, source: ii.descriptionurl, title: pg.title, author: strip(md.Artist) || strip(md.Credit), licence: strip(md.LicenseShortName) };
       console.log('commons', m.name, pg.title, '|', credit.author, '|', credit.licence);
@@ -83,7 +83,7 @@ function get(url, headers = {}, hops = 0) {
         credit = { name: m.name, source: it.url, author: it.photographer, licence: 'Pexels License' };
       }
     } else throw new Error('media ' + m.name + ' has no source');
-    fs.writeFileSync(path.join(out, `${m.name}.${ext}`), buf); await new Promise(r => setTimeout(r, 1500));
+    fs.writeFileSync(path.join(out, `${m.name}.${ext}`), buf); await new Promise(r => setTimeout(r, 3000));
     if (credit) credits.push(credit);
     console.log('media', m.name, ext, (buf.length / 1e6).toFixed(1) + ' MB');
   }
