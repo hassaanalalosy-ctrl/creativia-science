@@ -870,5 +870,45 @@
     "seconds": 2,
     "made": "2026-12-09",
     "for": "2026-12-12-hot-shower"
+  },
+  {
+    "name": "electric-heater-hum",
+    "file": "gen/electric-heater-hum.mp3",
+    "prompt": "close electric fan heater humming and ticking softly in a quiet room, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-12",
+    "for": "2026-12-12-heater-strip"
+  },
+  {
+    "name": "plug-into-socket",
+    "file": "gen/plug-into-socket.mp3",
+    "prompt": "a plug pushed firmly into a wall socket, single clean plastic click, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-12",
+    "for": "2026-12-12-heater-strip"
+  },
+  {
+    "name": "plastic-melt-sizzle",
+    "file": "gen/plastic-melt-sizzle.mp3",
+    "prompt": "plastic cable insulation slowly melting and sizzling, faint crackle, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-12",
+    "for": "2026-12-12-heater-strip"
+  },
+  {
+    "name": "electrical-fire-crackle",
+    "file": "gen/electrical-fire-crackle.mp3",
+    "prompt": "small electrical fire crackling, plastic burning, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-12",
+    "for": "2026-12-12-heater-strip"
+  },
+  {
+    "name": "heater-switch-click",
+    "file": "gen/heater-switch-click.mp3",
+    "prompt": "single rocker switch click on a small electric heater, no music, no voices",
+    "seconds": 1,
+    "made": "2026-12-12",
+    "for": "2026-12-12-heater-strip"
   }
 ]
