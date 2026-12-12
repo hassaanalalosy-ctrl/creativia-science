@@ -181,7 +181,7 @@
   // 1. hook: a real heater glowing (push-in from frame 1); on "الملتي" a lens with the real power strip; on "حريق" a red pulse and a card
   function hook(lt, t) {
     const ts = at('L0:الملتي') - at('L0'), tk = at('L0:حريق') - at('L0');
-    shot('heater', lt, [{ x: 540, y: 960, z: 1.55 }, { t: 0.6, x: 560, y: 940, z: 1.32, ease: E.out }, { t: Math.max(1.0, ts - 0.2), x: 620, y: 900, z: 1.18 }, { t: Math.max(ts + 0.4, tk), x: 560, y: 980, z: 1.3 }, { t: tk + 2.5, x: 540, y: 1000, z: 1.42 }]);
+    shot('heater', lt, [{ x: 540, y: 1200, z: 1.6 }, { t: 0.6, x: 560, y: 1180, z: 1.4, ease: E.out }, { t: Math.max(1.0, ts - 0.2), x: 600, y: 1160, z: 1.32 }, { t: Math.max(ts + 0.4, tk), x: 560, y: 1200, z: 1.4 }, { t: tk + 2.5, x: 540, y: 1220, z: 1.5 }]);
     film(lt, true); scrim(0.8);
     const qs = E.back(clamp((t - at('L0:الملتي') + 0.1) / 0.5)), qk = clamp((t - at('L0:حريق')) / 0.4);
     if (qs > 0.01) { const R = 190 * qs, lx = 330, ly = 1230; ctx.save(); ctx.beginPath(); ctx.arc(lx, ly, R, 0, TAU); ctx.clip(); CINE.media('strip', lt, { x: lx - 210, y: ly - 210, w: 420, h: 420, zoom: 1 + lt * 0.03, filter: 'saturate(.9) contrast(1.05)' }); ctx.restore();
