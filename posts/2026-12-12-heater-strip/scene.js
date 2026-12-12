@@ -257,7 +257,7 @@
   // 9. real: a hand plugs into a wall socket; check card, then "no power strip"
   function socket(lt, t) {
     const tw = at('L8:بالحايط') - at('L8');
-    shot('socket', lt, [{ x: 540, y: 1000, z: 1.0 }, { t: Math.max(0.6, tw - 0.3), x: 520, y: 980, z: 1.15 }, { t: tw + 0.5, x: 540, y: 960, z: 1.35, ease: E.out }, { t: tw + 3, x: 560, y: 950, z: 1.4 }]);
+    shot('socket', lt, [{ x: 540, y: 560, z: 1.5 }, { t: Math.max(0.6, tw - 0.3), x: 500, y: 540, z: 1.6 }, { t: tw + 0.5, x: 520, y: 520, z: 1.8, ease: E.out }, { t: tw + 3, x: 540, y: 520, z: 1.85 }]);
     film(lt, true); scrim(0.8);
     return rise((t - at('L8:مباشرة')) / 0.4, card(C.good, ICON.check, 'بالحايط مباشرة'), center(1340)) + rise((t - at('L8:ملتي')) / 0.4, card(C.bad, 'M6 6 L18 18 M18 6 L6 18', 'بلا ملتي'), center(1490));
   }
