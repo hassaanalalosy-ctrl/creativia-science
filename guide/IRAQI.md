@@ -48,6 +48,14 @@ Owner corrections on the 3–4 Dec reels:
 | الشحنة تقفز | الشحنة تنتقل |
 | قرب جسمك | قريب من جسمك (قريب، not قرب) |
 | ويا واحد تضربه الكهرباء كل يوم | ويا واحد يعاني من هاي المشكلة |
+Owner corrections on the heater-strip reel (12 Dec 2026):
+| Wrong | Right |
+|---|---|
+| المشترك / الملتي (power strip) | سيار الكهرباء (in `say` سيّار) |
+| شابك / اشبك (plugged in) | مشغّل / شغّل (on screen مشغل / شغل) |
+| وبعّدها (the voice said بعده) | وبعدّها (shadda on د in `say`) |
+| سلكها رفيع، والسلك الرفيع يسخن أكثر | والسلك الرفيع يسخن أكثر |
+| وتشبّ النار / وتبدأ النار | ويصير حريق |
 Write sentences the way the owner says them: a short frame first ("بالنسبة للإنسان"، "زين، شنسوي؟"), then the fact; prefer "بيه" constructions and plain verbs.
 
 Rule of thumb: if a word would make a Syrian or Egyptian viewer stop, use the Standard word.

@@ -24,7 +24,7 @@ Spec: `posts/<id>/cine.json` + the reel's own world in `posts/<id>/scene.js`.
 5. **End**: a save or share prompt + "وتابعنا على كريتيفيا ساينس!" (e.g. "احفظ الفيديو…", "دزه لواحد يحتاجه…").
 
 ## Scenes (owner, 29 Nov 2026: the cooler reel had only 4 real scenes with text on them)
-- **8–12 real scenes** for a 35–50 s reel, a new world or a new camera position every 3–5 s. Each scene is a place or a view with its own depth, not a diagram with text on it.
+- **6–8 scenes** for a 35–45 s reel (owner, 12 Dec 2026: fewer scenes, they cost a lot of usage; a scene may cover 2–3 lines with several camera beats), a new world or a new camera position every 3–5 s. Each scene is a place or a view with its own depth, not a diagram with text on it.
 - **Foreground, midground, background always built properly**: things sit where they belong (windows inside walls, objects on surfaces with contact shadows), consistent light direction, parallax between layers.
 - **Style shots** from `guide/STYLES.md` add detail where they fit their rule (blueprint for how a device is built, mathspace for a mechanism's shape, deeptime for space/deep time, claycity for a place): `CINE.style(name, localTime, {start, end, ...options})` returns the full-screen layer for the scene's html. Add a new blueprint object to `engine/styles/blueprint.js` when needed.
 
@@ -42,7 +42,10 @@ Each reel builds one world on the canvas, cinematic, not flat: a gradient sky or
 ### Runtime API (`CINE`)
 `W`, `H` (1080 x 1920), `ctx` (draw the world here), `rng(seed)`, `clamp`, `lerp`, `E` (out, in, inout, back, expo), `C` (meaning colours), `ICON` (drop, window, swap, check, warn, clock, bolt, heart: 24-unit SVG paths), `at(anchor)` (seconds), `num(text)` (keeps numbers left-to-right), `rise(q, html, style)`, `label(x, y, text, colour, q, anchor 'r'|'l'|'c')`, `layer`, `film(t, warm)`, `endCard(q)`, `KRETI_IMG` (the logo as an image for the canvas). Scenes: `CINE.scenes = [{from, draw(localTime, t) { ...; return html }}]`; `noExit: true` on a scene turns off its exit push.
 
-## Real footage mixed with the motion graphics (owner, 11 Dec 2026)
+## Real footage — CANCELLED for photos (owner, 12 Dec 2026)
+**Owner, 12 Dec 2026: "the photos idea is very bad, cancel it".** Never use still photos (Commons or Pexels photos) in reels. Reels are drawn motion graphics only. Real video clips (Pexels videos) only if the owner adds the PEXELS_API_KEY secret and asks for them again; until then do not use `media` at all.
+
+### Old notes (11 Dec 2026, kept for reference, not to be followed)
 The owner found the drawn hands and people weak (the hot-shower remake). Keep the motion style, the captions, the infographics and the varied transitions, but **show the hard things with real footage**: hands doing something (turning a tap, scratching, putting on cream, holding a glass), people and bodies, real motion (water, steam, flames, weather, traffic), real places and real objects. Drawn worlds stay for what cannot be filmed: inside the body, molecules, mechanisms, x-rays, maps, numbers, comparisons.
 - A reel mixes both: about half the scenes real footage, the rest motion graphics, joined by the same transitions (a zoom from a real hand into the drawn skin macro, a reveal from a real heater into the drawn air waves). Real scenes still get camera moves (`zoom`/`panX`/`panY` keys over time), labels, cards, numbers and meaning colours on top, and a scrim under the captions.
 - Sources (licence first): **Pexels** videos and photos (free to use, no attribution needed; we still log the author) through `"pexels": "<English search>"` / `"pexelsPhoto"`, or a free-licence file by `"url"` (Wikimedia Commons: give `"page"`, `"author"`, `"licence"`). Never a news photo, a film or TV still, a logo, or footage of an identifiable public figure. Portrait clips first; a landscape clip is cropped to the centre.

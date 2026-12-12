@@ -28,7 +28,7 @@ Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with 
 - Open every rendered slide image with the Read tool and check it: text not cut off, no overlapping elements, images loaded, numbers in English digits, credits present. If something is wrong, fix the spec and re-render (delete rendered.json, push).
 
 ## 3R. Make a reel (one per run)
-- **Cine reel (default)**: follow `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Mix real footage (photos and video clips) with the motion graphics as CINE.md "Real footage" says.
+- **Cine reel (default)**: follow `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Drawn motion graphics only: no photos and no `media` (owner, 12 Dec 2026). 6–8 scenes (owner: fewer scenes to save usage).
 - Stories (section 3S) go with the 21:00 reel only.
 - For a story reel (only when real photos are needed):
 - Choose a topic as `guide/REELS.md` says, and write `posts/<id>/reel.json` as a **story reel, `"engine": 3`** (see REELS.md, reference `posts/test-tunnel-2/reel.json`), music from the library, `"voice": true`, `"voiceId": "sF6WikvVDXayF64N9CRT"` (the owner's cloned voice "Hassaan", Iraqi), and every beat with an Iraqi `say` and a plain `show`.
