@@ -1,0 +1,219 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "الصوبة الكهربائية على الملتي؟ ممكن تسبب حريق!",
+ "category": "فيزياء/سلامة",
+ "lines": [
+  {
+   "say": "شابك الصوبة الكهربائية على الملتي؟ هذا ممكن يسبب حريق!",
+   "show": "شابك الصوبة {الكهربائية|heat} على {الملتي؟|bad} هذا ممكن يسبب {حريق!|bad}"
+  },
+  {
+   "say": "تقول: عادي، شنو المشكلة؟",
+   "show": "تقول: عادي، شنو المشكلة؟"
+  },
+  {
+   "say": "الصوبة تسحب تيار عالي، والتيار يسخّن السلك.",
+   "show": "الصوبة {تسحب|light} تيار {عالي،|heat} {والتيار|light} {يسخن|heat} السلك."
+  },
+  {
+   "say": "والملتي أو التوصيلة، أغلبها ما تتحمل هيچ تيار.",
+   "show": "والملتي أو التوصيلة، أغلبها ما {تتحمل|bad} هيج تيار."
+  },
+  {
+   "say": "سلكها رفيع، والسلك الرفيع يسخن أكثر…",
+   "show": "سلكها {رفيع،|bad} والسلك الرفيع {يسخن|heat} {أكثر…|heat}"
+  },
+  {
+   "say": "لحد ما يذوب البلاستيك اللي عليه.",
+   "show": "لحد ما {يذوب|bad} البلاستيك اللي عليه."
+  },
+  {
+   "say": "وممكن تطلع شرارة… وتشبّ النار.",
+   "show": "وممكن تطلع {شرارة…|hot} وتشب {النار.|bad}"
+  },
+  {
+   "say": "والأخطر؟ السلك الملفوف! الحرارة تنحبس بين لفّاته.",
+   "show": "والأخطر؟ السلك {الملفوف!|bad} الحرارة {تنحبس|heat} بين لفاته."
+  },
+  {
+   "say": "زين، شنسوي؟ اشبك الصوبة بالحايط مباشرة، بلا ملتي.",
+   "show": "زين، شنسوي؟ اشبك الصوبة {بالحايط|good} {مباشرة،|good} بلا ملتي."
+  },
+  {
+   "say": "وبعّدها متر على الأقل عن الستارة والبطانية والفراش.",
+   "show": "وبعدها {متر|good} على الأقل عن الستارة والبطانية والفراش."
+  },
+  {
+   "say": "وطفّيها قبل ما تنام، أو تطلع من الغرفة.",
+   "show": "{وطفيها|good} قبل ما تنام، أو تطلع من الغرفة."
+  },
+  {
+   "say": "احفظ الفيديو، وشاركه ويا أهلك… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو، وشاركه ويا {أهلك…|good} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L11:end+1.8",
+ "coverAt": "L0:حريق+0.4",
+ "media": [
+  {
+   "name": "heater",
+   "pexels": "electric space heater glowing coils",
+   "pick": 0,
+   "start": 0.5,
+   "dur": 6
+  },
+  {
+   "name": "strip",
+   "pexelsPhoto": "power strip overloaded plugs",
+   "pick": 0
+  },
+  {
+   "name": "hands",
+   "pexels": "hands warming in front of electric heater",
+   "pick": 0,
+   "start": 0.5,
+   "dur": 5
+  },
+  {
+   "name": "spark",
+   "pexels": "electrical outlet sparks short circuit",
+   "pick": 0,
+   "start": 0.3,
+   "dur": 5
+  },
+  {
+   "name": "socket",
+   "pexels": "plugging plug into wall socket",
+   "pick": 0,
+   "start": 0.2,
+   "dur": 5
+  },
+  {
+   "name": "sleep",
+   "pexels": "dark bedroom night bed",
+   "pick": 0,
+   "start": 0.5,
+   "dur": 5
+  }
+ ],
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "electric-heater-hum",
+   "prompt": "close electric fan heater humming and ticking softly in a quiet room, no music, no voices",
+   "seconds": 6
+  },
+  {
+   "name": "plug-into-socket",
+   "prompt": "a plug pushed firmly into a wall socket, single clean plastic click, no music, no voices",
+   "seconds": 1.5
+  },
+  {
+   "name": "plastic-melt-sizzle",
+   "prompt": "plastic cable insulation slowly melting and sizzling, faint crackle, no music, no voices",
+   "seconds": 4
+  },
+  {
+   "name": "electrical-fire-crackle",
+   "prompt": "small electrical fire crackling, plastic burning, no music, no voices",
+   "seconds": 3
+  },
+  {
+   "name": "heater-switch-click",
+   "prompt": "single rocker switch click on a small electric heater, no music, no voices",
+   "seconds": 1
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/electric-heater-hum.mp3",
+   "at": 0.0,
+   "vol": 0.14,
+   "dur": 9,
+   "fadeIn": 0.2,
+   "fadeOut": 1.0
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L0:الملتي",
+   "vol": 0.08
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L0:حريق",
+   "vol": 0.1
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:تتحمل",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/plastic-melt-sizzle.mp3",
+   "at": "L5:يذوب-0.3",
+   "vol": 0.14,
+   "dur": 3.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/wire-spark-buzz.mp3",
+   "at": "L6:شرارة-0.1",
+   "vol": 0.18,
+   "dur": 2.0,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/electrical-fire-crackle.mp3",
+   "at": "L6:النار",
+   "vol": 0.14,
+   "dur": 2.4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/thermal-camera-hum.mp3",
+   "at": "L7:الملفوف-0.1",
+   "vol": 0.1,
+   "dur": 3.5,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/plug-into-socket.mp3",
+   "at": "L8:بالحايط-0.1",
+   "vol": 0.2,
+   "dur": 1.2
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L8:ملتي",
+   "vol": 0.1
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L9:متر",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/blanket-spread.mp3",
+   "at": "L9:والبطانية-0.2",
+   "vol": 0.1,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/heater-switch-click.mp3",
+   "at": "L10:وطفيها",
+   "vol": 0.15,
+   "dur": 1.0
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L11:كريتيفيا",
+   "vol": 0.16
+  }
+ ]
+}
