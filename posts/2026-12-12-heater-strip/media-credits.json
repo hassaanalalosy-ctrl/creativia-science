@@ -1,9 +1,9 @@
 [
  {
   "name": "heater",
-  "source": "https://commons.wikimedia.org/wiki/File:Braun_Camera-Werk_Novamat_M_330_-_Philips_halogen_lamp-2204.jpg",
-  "title": "File:Braun Camera-Werk Novamat M 330 - Philips halogen lamp-2204.jpg",
-  "author": "Raimond Spekking",
+  "source": "https://commons.wikimedia.org/wiki/File:Halogen_Heater_Tube.jpg",
+  "title": "File:Halogen Heater Tube.jpg",
+  "author": "Saud",
   "licence": "CC BY-SA 4.0"
  },
  {
@@ -15,17 +15,17 @@
  },
  {
   "name": "hands",
-  "source": "https://commons.wikimedia.org/wiki/File:Maple_Street_New_Orleans_-_1880s_house_interior_details_07.jpg",
-  "title": "File:Maple Street New Orleans - 1880s house interior details 07.jpg",
-  "author": "Infrogmation of New Orleans",
-  "licence": "CC BY 2.0"
+  "source": "https://commons.wikimedia.org/wiki/File:Space_heater.jpg",
+  "title": "File:Space heater.jpg",
+  "author": "Hardyplants",
+  "licence": "CC0"
  },
  {
   "name": "spark",
-  "source": "https://commons.wikimedia.org/wiki/File:Burnt_out_Sansai_USB_charger_20190728-001.jpg",
-  "title": "File:Burnt out Sansai USB charger 20190728-001.jpg",
-  "author": "Gary Houston",
-  "licence": "CC0"
+  "source": "https://commons.wikimedia.org/wiki/File:Burnt_heather_-_geograph.org.uk_-_1062304.jpg",
+  "title": "File:Burnt heather - geograph.org.uk - 1062304.jpg",
+  "author": "Richard Webb",
+  "licence": "CC BY-SA 2.0"
  },
  {
   "name": "socket",
