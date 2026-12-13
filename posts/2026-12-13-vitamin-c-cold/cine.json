@@ -1,0 +1,203 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تاكل برتقال حتى ما يجيك زكام؟ فيتامين سي ما يمنعه!",
+ "category": "غذاء/صحة",
+ "lines": [
+  {
+   "say": "تاكل برتقال حتى ما يجيك زكام؟ فيتامين سي ما يمنعه!",
+   "show": "تاكل {برتقال|heat} حتى ما يجيك {زكام؟|cool} فيتامين سي ما {يمنعه!|bad}"
+  },
+  {
+   "say": "تسعة وعشرين تجربة، على أكثر من عشرة آلاف شخص…",
+   "show": "{29|brand} {تجربة،|brand} على أكثر من {10|brand} {آلاف|brand} شخص…"
+  },
+  {
+   "say": "اللي ياخذوه كل يوم، يجيهم زكام مثل غيرهم تقريباً.",
+   "show": "اللي ياخذوه كل يوم، يجيهم زكام {مثل|bad} {غيرهم|bad} تقريباً."
+  },
+  {
+   "say": "بس الزكام يخلص أبكر شوية…",
+   "show": "بس الزكام يخلص {أبكر|good} شوية…"
+  },
+  {
+   "say": "يعني زكام الأسبوع… ينقص منه بحدود ثلطعش ساعة.",
+   "show": "يعني زكام {الأسبوع…|cool} ينقص منه بحدود {13|good} {ساعة.|good}"
+  },
+  {
+   "say": "وإذا تاخذه بعد ما يبدأ الزكام؟ ما يسوي فرق واضح.",
+   "show": "وإذا تاخذه {بعد|heat} ما يبدأ الزكام؟ ما يسوي {فرق|bad} {واضح.|bad}"
+  },
+  {
+   "say": "والمفاجأة؟ عدّائين الماراثون، والجنود بالبرد القاسي… خطر الزكام عندهم نزل للنص.",
+   "show": "والمفاجأة؟ عدائين {الماراثون،|heat} والجنود بالبرد {القاسي…|cool} خطر الزكام عندهم نزل {للنص.|good}"
+  },
+  {
+   "say": "زين، شنسوي؟ كُل فواكه وخضرة ملونة.",
+   "show": "زين، شنسوي؟ كل {فواكه|good} وخضرة {ملونة.|good}"
+  },
+  {
+   "say": "والفلفل الحلو بيه أكثر من البرتقال نفسه!",
+   "show": "والفلفل {الحلو|good} بيه {أكثر|good} من البرتقال {نفسه!|good}"
+  },
+  {
+   "say": "والحبوب الزايدة منه ممكن تسبب غثيان ومغص.",
+   "show": "والحبوب {الزايدة|bad} منه ممكن تسبب {غثيان|bad} {ومغص.|bad}"
+  },
+  {
+   "say": "وأحسن حماية: اغسل إيدك قبل ما تلمس وجهك.",
+   "show": "وأحسن حماية: اغسل {إيدك|water} قبل ما {تلمس|bad} وجهك."
+  },
+  {
+   "say": "احفظ الفيديو وشاركه… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو {وشاركه…|good} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L11:end+1.8",
+ "coverAt": "L0:يمنعه+0.4",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "pill-bottle-rattle-spill",
+   "prompt": "a small plastic vitamin bottle tipping over on a glass bathroom shelf, tablets rattling and spilling out, close, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "fruit-market-evening",
+   "prompt": "quiet covered fruit market stall in the evening, soft paper bags rustling, crates creaking, distant soft street hum, calm, no music, no voices, no speech",
+   "seconds": 8
+  },
+  {
+   "name": "bathroom-room-tone",
+   "prompt": "quiet small tiled bathroom room tone at night, faint ventilation hum and a soft occasional drip, calm, no music, no voices",
+   "seconds": 8
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/kitchen-night-quiet.mp3",
+   "at": 0.0,
+   "vol": 0.12,
+   "dur": 4.6,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/sneeze-indoor.mp3",
+   "at": "L0:زكام-0.2",
+   "vol": 0.12,
+   "dur": 1.2
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L0:يمنعه",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/lab-room-quiet.mp3",
+   "at": "L1",
+   "vol": 0.1,
+   "dur": 7.5,
+   "fadeIn": 0.4,
+   "fadeOut": 1.0
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:29",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:10",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/sneeze-indoor.mp3",
+   "at": "L2:يجيهم",
+   "vol": 0.08,
+   "dur": 1.2
+  },
+  {
+   "file": "11325622-clock-ticking-sound-effect-240503.mp3",
+   "at": "L4:13-0.2",
+   "vol": 0.1,
+   "dur": 1.8,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/soil-fizz.mp3",
+   "at": "L5:تاخذه+0.2",
+   "vol": 0.14,
+   "dur": 3.0,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/snowfall-mountain-dusk.mp3",
+   "at": "L6-0.1",
+   "vol": 0.14,
+   "dur": 5.0,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L6:للنص",
+   "vol": 0.1
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L7:فواكه",
+   "vol": 0.08
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L8:أكثر",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/pill-bottle-rattle-spill.mp3",
+   "at": "L9:الزايدة-0.1",
+   "vol": 0.14,
+   "dur": 1.8
+  },
+  {
+   "file": "gen/stomach-gurgle.mp3",
+   "at": "L9:غثيان",
+   "vol": 0.12,
+   "dur": 1.8,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/hands-wash-soap.mp3",
+   "at": "L10:اغسل-0.2",
+   "vol": 0.14,
+   "dur": 3.2,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L11:كريتيفيا",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/fruit-market-evening.mp3",
+   "at": "L7-0.2",
+   "vol": 0.12,
+   "dur": 6.2,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/bathroom-room-tone.mp3",
+   "at": "L9-0.2",
+   "vol": 0.11,
+   "dur": 7.0,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  }
+ ]
+}
