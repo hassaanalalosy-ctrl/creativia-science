@@ -910,5 +910,29 @@
     "seconds": 1,
     "made": "2026-12-12",
     "for": "2026-12-12-heater-strip"
+  },
+  {
+    "name": "pill-bottle-rattle-spill",
+    "file": "gen/pill-bottle-rattle-spill.mp3",
+    "prompt": "a small plastic vitamin bottle tipping over on a glass bathroom shelf, tablets rattling and spilling out, close, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-13",
+    "for": "2026-12-13-vitamin-c-cold"
+  },
+  {
+    "name": "fruit-market-evening",
+    "file": "gen/fruit-market-evening.mp3",
+    "prompt": "quiet covered fruit market stall in the evening, soft paper bags rustling, crates creaking, distant soft street hum, calm, no music, no voices, no speech",
+    "seconds": 8,
+    "made": "2026-12-13",
+    "for": "2026-12-13-vitamin-c-cold"
+  },
+  {
+    "name": "bathroom-room-tone",
+    "file": "gen/bathroom-room-tone.mp3",
+    "prompt": "quiet small tiled bathroom room tone at night, faint ventilation hum and a soft occasional drip, calm, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-13",
+    "for": "2026-12-13-vitamin-c-cold"
   }
 ]
