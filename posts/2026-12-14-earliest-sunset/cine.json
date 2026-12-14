@@ -1,0 +1,164 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تحسب أبكر غروب بأقصر يوم بالسنة؟ لا… أبكر غروب فات!",
+ "category": "الأرض والفضاء",
+ "lines": [
+  {
+   "say": "تحسب أبكر غروب بأقصر يوم بالسنة؟ لا… أبكر غروب فات!",
+   "show": "تحسب أبكر {غروب|heat} بأقصر يوم بالسنة؟ {لا…|bad} أبكر غروب {فات!|heat}"
+  },
+  {
+   "say": "ببغداد، أقصر نهار بواحد وعشرين كانون الأول… أقل من عشر ساعات.",
+   "show": "ببغداد، أقصر نهار {21|cool} {كانون|cool} {الأول…|cool} أقل من {10|light} {ساعات.|light}"
+  },
+  {
+   "say": "بس أبكر غروب صار بأربعة كانون الأول.",
+   "show": "بس أبكر {غروب|heat} صار {4|heat} {كانون|heat} {الأول.|heat}"
+  },
+  {
+   "say": "والشروق؟ يبقى يتأخر لحد ثمانية كانون الثاني تقريباً!",
+   "show": "{والشروق؟|light} يبقى يتأخر لحد {8|light} {كانون|light} {الثاني|light} تقريباً!"
+  },
+  {
+   "say": "ليش هيچ؟ لأن الظُهر الحقيقي، يعني الشمس بأعلى نقطة، ما يبقى ثابت.",
+   "show": "ليش هيج؟ لأن {الظهر|light} {الحقيقي،|light} يعني الشمس بأعلى نقطة، ما يبقى {ثابت.|brand}"
+  },
+  {
+   "say": "وبهالأيام، يتأخر كل يوم بحدود نص دقيقة.",
+   "show": "وبهالأيام، {يتأخر|heat} كل يوم بحدود {نص|brand} {دقيقة.|brand}"
+  },
+  {
+   "say": "والسبب؟ مدار الأرض بَيضَوي، ومحورها مايل.",
+   "show": "والسبب؟ مدار {الأرض|water} {بيضوي،|brand} ومحورها {مايل.|brand}"
+  },
+  {
+   "say": "يعني النهار بعده يِقصَر… بس الغروب صار يتأخر من هسه!",
+   "show": "يعني النهار بعده {يقصر…|cool} بس {الغروب|heat} صار {يتأخر|good} من {هسه!|good}"
+  },
+  {
+   "say": "جرب بنفسك: افتح تطبيق الطقس، وقارن الغروب اليوم وبعد أسبوع.",
+   "show": "جرب {بنفسك:|good} افتح تطبيق {الطقس،|water} وقارن {الغروب|heat} اليوم وبعد {أسبوع.|good}"
+  },
+  {
+   "say": "وبعد واحد وعشرين كانون الأول، النهار يرجع يطول.",
+   "show": "وبعد {21|cool} {كانون|cool} {الأول،|cool} النهار يرجع {يطول.|good}"
+  },
+  {
+   "say": "احفظ الفيديو وشاركه… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو {وشاركه…|good} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L10:end+1.8",
+ "coverAt": "L0:فات+0.4",
+ "music": {
+  "file": "nastelbom-ambient-ambient-music-623746.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "calendar-page-flip",
+   "prompt": "a single paper wall calendar page being flipped and torn softly, close, quiet room, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "space-low-drone",
+   "prompt": "calm deep space ambience, soft low drone with faint shimmering tones, slow and quiet, no music, no voices",
+   "seconds": 8
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/river-evening.mp3",
+   "at": 0.0,
+   "vol": 0.12,
+   "dur": 4.8,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L0:لا",
+   "vol": 0.1
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:21",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:10",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L2:4",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/calendar-page-flip.mp3",
+   "at": "L3-0.1",
+   "vol": 0.12,
+   "dur": 1.6
+  },
+  {
+   "file": "gen/dawn-birds-city.mp3",
+   "at": "L3:والشروق",
+   "vol": 0.1,
+   "dur": 3.0,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/city-noon-heat.mp3",
+   "at": "L4",
+   "vol": 0.1,
+   "dur": 7.0,
+   "fadeIn": 0.4,
+   "fadeOut": 1.0
+  },
+  {
+   "file": "11325622-clock-ticking-sound-effect-240503.mp3",
+   "at": "L5:يتأخر-0.2",
+   "vol": 0.1,
+   "dur": 2.4,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/space-low-drone.mp3",
+   "at": "L6-0.2",
+   "vol": 0.12,
+   "dur": 4.5,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L7:هسه",
+   "vol": 0.1
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L8:افتح",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L8:أسبوع",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/dawn-birds-city.mp3",
+   "at": "L9:يطول-0.6",
+   "vol": 0.1,
+   "dur": 2.6,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L10:كريتيفيا",
+   "vol": 0.16
+  }
+ ]
+}
