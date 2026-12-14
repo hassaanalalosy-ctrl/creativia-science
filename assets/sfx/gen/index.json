@@ -934,5 +934,21 @@
     "seconds": 8,
     "made": "2026-12-13",
     "for": "2026-12-13-vitamin-c-cold"
+  },
+  {
+    "name": "calendar-page-flip",
+    "file": "gen/calendar-page-flip.mp3",
+    "prompt": "a single paper wall calendar page being flipped and torn softly, close, quiet room, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-14",
+    "for": "2026-12-14-earliest-sunset"
+  },
+  {
+    "name": "space-low-drone",
+    "file": "gen/space-low-drone.mp3",
+    "prompt": "calm deep space ambience, soft low drone with faint shimmering tones, slow and quiet, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-14",
+    "for": "2026-12-14-earliest-sunset"
   }
 ]
