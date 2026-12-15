@@ -1,0 +1,213 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "رجعت الكهرباء؟ لا تشغل الثلاجة فوراً!",
+ "category": "فيزياء/حياة يومية",
+ "lines": [
+  {
+   "say": "رِجْعَت الكهرباء؟ لا تشغّل الثلاجة فوراً!",
+   "show": "{رجعت|light} {الكهرباء؟|light} لا تشغل {الثلاجة|cool} {فوراً!|bad}"
+  },
+  {
+   "say": "ليش؟ السر بالمحرك اللي وراها.",
+   "show": "ليش؟ السر {بالمحرك|brand} اللي وراها."
+  },
+  {
+   "say": "هذا المحرك يضغط الغاز: جهة ضغطها عالي، وجهة ضغطها واطي.",
+   "show": "هذا {المحرك|brand} يضغط الغاز: جهة ضغطها {عالي،|heat} وجهة ضغطها {واطي.|cool}"
+  },
+  {
+   "say": "ومن تنقطع الكهرباء، يحتاج بحدود خمس دقايق حتى يتساوى الضغط.",
+   "show": "ومن تنقطع الكهرباء، يحتاج بحدود {5|good} {دقايق|good} حتى {يتساوى|good} الضغط."
+  },
+  {
+   "say": "وإذا رِجْعَت بسرعة؟ المحرك يريد يدور، والضغط ما يخليه!",
+   "show": "وإذا رجعت {بسرعة؟|bad} {المحرك|brand} يريد يدور، {والضغط|heat} ما يخليه!"
+  },
+  {
+   "say": "يسحب تيار عالي، ويسخن، وجهاز الحماية يفصله.",
+   "show": "يسحب {تيار|light} {عالي،|light} {ويسخن،|bad} وجهاز {الحماية|good} يفصله."
+  },
+  {
+   "say": "وإذا تكرر هالشي، ممكن مع الوقت يحترق المحرك.",
+   "show": "وإذا {تكرر|heat} هالشي، ممكن مع الوقت {يحترق|bad} المحرك."
+  },
+  {
+   "say": "يعني الخطر مو بالانقطاع… الخطر بالرجعة السريعة!",
+   "show": "يعني الخطر مو {بالانقطاع…|good} الخطر {بالرجعة|bad} {السريعة!|bad}"
+  },
+  {
+   "say": "زين، شنسوي؟ من تنقطع، افصل الثلاجة، ومن ترجع، انتظر خمس دقايق على الأقل.",
+   "show": "زين، شنسوي؟ من تنقطع، {افصل|good} {الثلاجة،|good} ومن ترجع، {انتظر|good} {5|good} {دقايق|good} على الأقل."
+  },
+  {
+   "say": "والأكل؟ لا تخاف، إذا بابها مسدود، تبقى باردة بحدود أربع ساعات.",
+   "show": "{والأكل؟|heat} لا تخاف، إذا بابها {مسدود،|cool} تبقى {باردة|cool} بحدود {4|cool} {ساعات.|cool}"
+  },
+  {
+   "say": "احفظ الفيديو وشاركه ويا أهلك… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو {وشاركه|good} ويا أهلك… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L10:end+1.8",
+ "coverAt": "L0:فوراً+0.5",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "fridge-compressor-hum",
+   "prompt": "close recording of a home refrigerator compressor humming steadily, low soft mechanical hum, no music, no voices",
+   "seconds": 6
+  },
+  {
+   "name": "compressor-stall-hum",
+   "prompt": "an electric motor stuck and straining to start, steady low strained electrical hum, close, no click, no music, no voices",
+   "seconds": 6
+  },
+  {
+   "name": "power-cut-down",
+   "prompt": "house electricity going out, fridge hum and lights winding down quickly to silence, soft, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "gas-hiss-equalize",
+   "prompt": "very soft slow hiss of gas flowing through a thin tube, gradually calming down, close, no music, no voices",
+   "seconds": 5
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/kitchen-night-quiet.mp3",
+   "at": 0,
+   "vol": 0.12,
+   "dur": 3.5,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/heater-switch-click.mp3",
+   "at": 0.3,
+   "vol": 0.2
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L0:فوراً",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/fridge-compressor-hum.mp3",
+   "at": "L1-0.1",
+   "vol": 0.14,
+   "dur": 6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L2:عالي",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L2:واطي",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/power-cut-down.mp3",
+   "at": "L3:تنقطع-0.1",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/gas-hiss-equalize.mp3",
+   "at": "L3:يحتاج",
+   "vol": 0.14,
+   "dur": 4,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L3:يتساوى",
+   "vol": 0.09
+  },
+  {
+   "file": "gen/heater-switch-click.mp3",
+   "at": "L4:رجعت",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/compressor-stall-hum.mp3",
+   "at": "L4:يدور-0.1",
+   "vol": 0.18,
+   "dur": 5.4,
+   "fadeIn": 0.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/wire-spark-buzz.mp3",
+   "at": "L5:عالي",
+   "vol": 0.1,
+   "dur": 0.8,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/heater-switch-click.mp3",
+   "at": "L5:يفصله",
+   "vol": 0.22
+  },
+  {
+   "file": "gen/winter-street-dusk.mp3",
+   "at": "L6-0.1",
+   "vol": 0.12,
+   "dur": 7,
+   "fadeIn": 0.3,
+   "fadeOut": 0.9
+  },
+  {
+   "file": "gen/power-cut-down.mp3",
+   "at": "L6:تكرر",
+   "vol": 0.12
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L7:بالانقطاع",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/heater-switch-click.mp3",
+   "at": "L7:بالرجعة",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/plug-into-socket.mp3",
+   "at": "L8:افصل",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/kitchen-night-quiet.mp3",
+   "at": "L8-0.1",
+   "vol": 0.1,
+   "dur": 8,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L8:انتظر",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L9:4",
+   "vol": 0.08
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L10:كريتيفيا",
+   "vol": 0.16
+  }
+ ]
+}
