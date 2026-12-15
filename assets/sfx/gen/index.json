@@ -950,5 +950,37 @@
     "seconds": 8,
     "made": "2026-12-14",
     "for": "2026-12-14-earliest-sunset"
+  },
+  {
+    "name": "fridge-compressor-hum",
+    "file": "gen/fridge-compressor-hum.mp3",
+    "prompt": "close recording of a home refrigerator compressor humming steadily, low soft mechanical hum, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-15",
+    "for": "2026-12-15-fridge-restart"
+  },
+  {
+    "name": "compressor-stall-hum",
+    "file": "gen/compressor-stall-hum.mp3",
+    "prompt": "an electric motor stuck and straining to start, steady low strained electrical hum, close, no click, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-15",
+    "for": "2026-12-15-fridge-restart"
+  },
+  {
+    "name": "power-cut-down",
+    "file": "gen/power-cut-down.mp3",
+    "prompt": "house electricity going out, fridge hum and lights winding down quickly to silence, soft, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-15",
+    "for": "2026-12-15-fridge-restart"
+  },
+  {
+    "name": "gas-hiss-equalize",
+    "file": "gen/gas-hiss-equalize.mp3",
+    "prompt": "very soft slow hiss of gas flowing through a thin tube, gradually calming down, close, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-15",
+    "for": "2026-12-15-fridge-restart"
   }
 ]
