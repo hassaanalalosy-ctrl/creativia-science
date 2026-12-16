@@ -982,5 +982,45 @@
     "seconds": 5,
     "made": "2026-12-15",
     "for": "2026-12-15-fridge-restart"
+  },
+  {
+    "name": "city-night-still",
+    "file": "gen/city-night-still.mp3",
+    "prompt": "quiet big city on a still cold winter night heard from a rooftop, very faint distant traffic and a far dog, calm, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-16",
+    "for": "2026-12-16-sulfur-lid"
+  },
+  {
+    "name": "kiln-furnace-roar",
+    "file": "gen/kiln-furnace-roar.mp3",
+    "prompt": "industrial brick kiln furnace burning heavy oil, deep steady low flame roar heard from outside, no music, no voices",
+    "seconds": 8,
+    "made": "2026-12-16",
+    "for": "2026-12-16-sulfur-lid"
+  },
+  {
+    "name": "glass-lid-set-down",
+    "file": "gen/glass-lid-set-down.mp3",
+    "prompt": "a large heavy glass pot lid gently set down on a rim, one soft resonant clink, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-16",
+    "for": "2026-12-16-sulfur-lid"
+  },
+  {
+    "name": "window-slide-close",
+    "file": "gen/window-slide-close.mp3",
+    "prompt": "an aluminium sliding window closing smoothly and latching with one soft click, outside noise becomes muffled, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-16",
+    "for": "2026-12-16-sulfur-lid"
+  },
+  {
+    "name": "air-through-fabric",
+    "file": "gen/air-through-fabric.mp3",
+    "prompt": "very soft airflow passing slowly through cloth fabric, macro close, gentle hiss, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-16",
+    "for": "2026-12-16-sulfur-lid"
   }
 ]
