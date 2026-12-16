@@ -1,86 +1,117 @@
-# Insights — 2026-12-02 (period 2026-11-17 → 2026-12-01)
+# Insights — 2026-12-16 (period 2026-12-02 → 2026-12-16)
 
-Source: Metricool brand 7909822 (Instagram @creativia.sci + Facebook Page). Compared with 2026-11-02 → 2026-11-16.
-Items: 14 IG/FB reels (10 toon in فصحى at 18:00, 4 cine in Iraqi dialect at 15:00), 5 carousels, 1 single post.
-The two 2026-12-01 reels (fog-lights, iss-sunrises) were less than 2 days old when read; their numbers will still grow.
+Source: Metricool brand 7909822 (Instagram @creativia.sci + Facebook Page + TikTok). Compared with 2026-11-17 → 2026-12-01.
+Read on 2026-12-16 at about 11:45 Baghdad, so the last day with data is 12-15 and fridge-restart was less than 1 day old.
+Items: 25 cine reels in Iraqi dialect (11 at 15:00, 14 at 21:00), 5 carousels, 1 single post. TikTok: 35 videos + 2 photo posts (from 12-06).
+Two warnings: a polar cold wave hit Iraq around 12-08 and carried many of the top reels; and the plan went from 2 reels a day to 1 on 12-13.
+Correction: Metricool returns times in UTC. Toon reels listed as "18:00" in the last report were really posted at 21:00 Baghdad.
 Comment texts are not available from Metricool, only counts.
 
 ## Period numbers (from Metricool, nothing estimated)
-- Instagram: account views 21,425 (before 7,868, ×2.7); account reach 19,010 (before 6,651, ×2.9); reel views 22,199 (before 7,682).
-- Instagram followers 9 → 17 (last reading 2026-11-30). Reel saves 29 (before 5), reel shares 53 (before 4), reel comments 5 (before 0).
-- Facebook: reel views 14,535 (sum per reel; before 15,339, of which 11,815 on one reel). Page followers 32 → 55, but "followers acquired" sums to 14 — Metricool figures still disagree.
-- Carousels/single: IG reach 1–4 each, 0 comments, 0 saves, 0 shares (6 items). FB reach 0–4.
+| | This period | Period before |
+|---|---|---|
+| IG account views | 82,442 | 23,708 |
+| IG account reach (sum of daily reach, not unique people) | 71,285 | 21,172 |
+| IG reel views (reels published in the period) | 77,282 (25 reels) | 27,949 (14 reels) |
+| IG median views per reel | 1,936 | 1,733 |
+| IG reel likes / saves / shares / comments | 1,315 / 156 / 243 / 0 | 361 / 40 / 60 / 6 |
+| IG followers (last reading) | 103 (12-14) | 22 (12-01) |
+| FB reel views | 19,379 (median 365) | 14,392 (median 279) |
+| FB Page followers (last reading) | 99 (12-15) | 55 (12-01) |
+| TikTok views / likes / comments / shares | 27,934 / 476 / 9 / 25 | not connected |
+| TikTok followers | 44 (12-15; 26 on 12-06) | not connected |
 
-### Instagram reels
-| Date | Item | Style | Category | Length | Views | Avg watch | View rate | Likes | Com | Saves | Shares |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12-01 15:00 | fog-lights | cine عراقي | طقس/سلامة | 49.2 s | 3,168 | 20.7 s | 64.3% | 64 | 0 | 7 | 6 |
-| 11-30 18:00 | meningitis | cine عراقي | صحة (ترند) | 68.7 s | 2,335 | 13.3 s | 56.9% | 44 | 0 | 7 | 36 |
-| 11-28 | everest-boil | toon | فيزياء | 37.3 s | 1,886 | 14.3 s | 68.2% | 15 | 0 | 2 | 0 |
-| 11-20 | space-flame | toon | فضاء | 35.8 s | 1,804 | 11.2 s | 54.6% | 11 | 3 | 0 | 0 |
-| 11-30 15:00 | cooler-secret | cine عراقي | فيزياء يومية | 42.5 s | 1,797 | 12.2 s | 52.9% | 13 | 0 | 2 | 0 |
-| 11-19 | apple-browning | toon | كيمياء يومية | 31.0 s | 1,767 | 12.2 s | 70.3% | 7 | 0 | 1 | 1 |
-| 11-26 | flamingo-pink | toon | حيوانات | 39.6 s | 1,758 | 14.0 s | 65.8% | 19 | 0 | 0 | 0 |
-| 11-29 15:00 | heater-gas | cine عراقي | صحة/سلامة | 51.1 s | 1,697 | 13.4 s | 59.6% | 30 | 2 | 4 | 5 |
-| 11-25 | neutron-cube | toon | فضاء | 35.2 s | 1,693 | 13.6 s | 63.6% | 10 | 0 | 0 | 0 |
-| 11-17 | brain-freeze | toon | جسم الإنسان | 38.3 s | 1,681 | 10.3 s | 66.7% | 9 | 0 | 2 | 0 |
-| 11-29 | blood-factory | toon | جسم الإنسان | 37.9 s | 1,462 | 9.7 s | 53.9% | 14 | 0 | 3 | 1 |
-| 11-22 | banana-berry | toon | نباتات | 38.2 s | 553 | 12.1 s | 68.0% | 1 | 0 | 0 | 4 |
-| 11-23 | pruney-fingers | toon | جسم الإنسان | 46.1 s | 377 | 10.8 s | 62.5% | 3 | 0 | 1 | 0 |
-| 12-01 | iss-sunrises | toon | فضاء | 34.3 s | 221 (hours old) | 9.6 s | 50.8% | 3 | 0 | 0 | 0 |
+The typical reel grew only a little (median 1,733 → 1,936). Most of the jump comes from more reels and 2 big ones: frost-plants + frostbite-snow are 36% of all IG reel views.
 
-### Facebook reels (views / avg watch / likes)
-everest-boil 5,227 / 7 s / 29 · flamingo-pink 5,152 / 5 s / 30 · space-flame 1,083 / 6 s / 3 · blood-factory 480 · neutron-cube 385 · banana-berry 309 · apple-browning 285 · heater-gas 264 · brain-freeze 247 · cooler-secret 232 · iss-sunrises 224 · pruney-fingers 222 · meningitis 214 · fog-lights 211.
+### Reels (IG and TikTok = same video)
+| Date, slot | Item | Category | Length | IG views | IG watch | Likes | Saves | Shares | FB views | TikTok views |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 12-10 15:00 | frost-plants | physics / cold wave | 49.6 s | 16,000 | 25.2 s | 293 | 35 | 34 | 919 | 3,292 |
+| 12-10 21:00 | frostbite-snow | body / cold wave | 53.2 s | 11,714 | 23.8 s | 246 | 21 | 66 | 260 | 3,025 |
+| 12-11 15:00 | car-warmup | cars / cold wave | 49.7 s | 5,062 | 18.8 s | 127 | 20 | 41 | 2,458 | 280 |
+| 12-09 15:00 | camel-advice | psychology | 57.8 s | 4,524 | 20.6 s | 124 | 9 | 6 | 284 | 4 (!) |
+| 12-12 15:00 | hot-shower | body / skin | 47.0 s | 3,217 | 14.0 s | 26 | 6 | 5 | 209 | 2,390 |
+| 12-05 15:00 | car-fog | cars / physics | 43.1 s | 3,049 | 15.9 s | 35 | 11 | 5 | 1,426 | – |
+| 12-08 15:00 | pipe-burst | physics / cold wave | 48.4 s | 2,508 | 22.3 s | 35 | 3 | 3 | 888 | 3,029 |
+| 12-09 21:00 | bridge-ice | roads / cold wave | 48.1 s | 2,458 | 21.9 s | 38 | 1 | 1 | 3,278 | 3,032 |
+| 12-04 15:00 | phone-cold | physics | 42.3 s | 2,201 | 12.5 s | 30 | 0 | 6 | 186 | – |
+| 12-06 21:00 | tile-cold | home physics | 40.7 s | 2,146 | 16.3 s | 22 | 1 | 2 | 2,522 | 1,567 |
+| 12-02 15:00 | flood-car | cars / safety | 50.9 s | 2,005 | 18.4 s | 21 | 0 | 0 | 214 | – |
+| 12-04 21:00 | winter-sick | illness | 44.7 s | 1,954 | 17.9 s | 38 | 8 | 12 | 219 | – |
+| 12-12 21:00 | heater-strip | home safety | 42.5 s | 1,936 | 15.7 s | 32 | 2 | 6 | 992 | 3,469 |
+| 12-07 15:00 | lightning-car | cars / safety | 42.4 s | 1,914 | 23.2 s | 22 | 3 | 2 | 964 | 71 |
+| 12-05 21:00 | lip-licking | body | 43.0 s | 1,851 | 11.8 s | 13 | 4 | 4 | 873 | – |
+| 12-08 21:00 | shiver-heat | body / cold wave | 52.0 s | 1,803 | 15.3 s | 42 | 8 | 4 | 253 | 3 (!) |
+| 12-03 15:00 | static-shock | physics | 46.2 s | 1,775 | 10.8 s | 16 | 3 | 0 | 464 | – |
+| 12-07 21:00 | gas-smell | home safety | 42.1 s | 1,775 | 15.0 s | 26 | 5 | 4 | 456 | 329 |
+| 12-06 15:00 | cold-pee | body | 53.8 s | 1,613 | 14.2 s | 13 | 5 | 22 | 240 | – |
+| 12-15 21:00 | fridge-restart (<1 day) | home physics | 46.8 s | 1,582 | 14.3 s | 14 | 6 | 10 | 235 | 148 |
+| 12-11 21:00 | antibiotic-cold | illness | 51.0 s | 1,566 | 9.8 s | 13 | 1 | 6 | 365 | 342 |
+| 12-03 21:00 | head-heat | body myth | 43.8 s | 1,517 | 31.1 s | 35 | 2 | 1 | 879 | – |
+| 12-13 21:00 | vitamin-c-cold | illness | 43.0 s | 1,504 | 11.3 s | 18 | 1 | 3 | 322 | 298 |
+| 12-02 21:00 | rain-smell | chemistry | 51.1 s | 1,117 | 13.6 s | 33 | 1 | 0 | 270 | – |
+| 12-14 21:00 | earliest-sunset | astronomy | 46.5 s | 491 | 8.6 s | 3 | 0 | 0 | 203 | 293 |
+
+Late growth: fog-lights (12-01, counted in the period before) went from 3,168 to 7,699 IG views, 168 likes, 16 saves.
 
 ## Do more
-- **Iraqi-dialect cine reels on a useful, current topic (safety/health/weather in Iraq).** The 4 cine reels got 151 of the period's 243 reel likes, 47 of 53 shares and 20 of 29 saves on IG. The 3 that gave a practical warning (heater-gas, meningitis, fog-lights) took 47 shares and 18 saves; cooler-secret (curiosity, no warning) got 0 shares.
-- **Hooks that correct something people do or believe** ("بالضباب تشغل الضوه العالي…؟ هذا غلط!", "اكو غاز ما تشمه… وممكن يطلع من صوبتك"): best watch time of the period (20.7 s, 13.4 s) and most saves.
-- **"Everyday thing + surprising place/twist" toon hooks**: everest-boil (14.3 s, 68.2%), flamingo-pink (14.0 s), neutron-cube (13.6 s) — top three toon watch times, and everest + flamingo were the only two items over 5,000 FB views.
-- **Comment prompts that offer a concrete pick between named options** — the only IG comments of the period came from space-flame («كرة» أو «أزرق», 3) and heater-gas (نفط / غاز / كهرباء, 2). Many yes/no prompts got 0, so ask for a named choice, not نعم/لا.
-- **Toon reels at ~31–40 s**: 9 of the 10 toon reels in this range had view rates 54–70%.
+- **Tie the reel to the weather or event Iraqis are living that day, with something to do about it.** The 6 cold-wave reels (12-08 to 12-11) had a median of 3,785 IG views and 22.1 s watch, against 1,851 and 14.3 s for the other 19. 4 of the 5 that have normal TikTok numbers passed 3,000 there. Follow the next real event; do not keep repeating the cold when it is over.
+- **Advice that sounds backwards but is right**: frost-plants (spraying water so plants do not freeze) and camel-advice (do not carry water in the desert) are both in the top 4, both above 20 s watch.
+- **Correct a habit people do with their hands or their car**: frostbite-snow, car-warmup, hot-shower, car-fog are all in the top 6; fog-lights did the same last period.
+- **Cars and roads, the safest bet on Facebook**: bridge-ice 3,278, car-warmup 2,458 and car-fog 1,426 are 3 of the 4 reels above 1,000 FB views (the 4th is tile-cold). On IG, car-warmup 5,062 and car-fog 3,049.
+- **"Send this to someone" body and home facts**: shares per 1,000 people reached were highest for cold-pee (14.8), car-warmup (9.3), fridge-restart (7.0), winter-sick (6.8), frostbite-snow (6.2).
 
 ## Do less
-- **Carousels and single posts expecting reach**: 6 of 6 reached ≤4 people on IG and FB, 0 saves/shares/comments, same as last period (now 9 of 9 over two periods).
-- **Yes/no comment prompts** ("اكتب «نعم» أو «لا»"): pruney-fingers, earth-tunnel, cold-nose — 0 comments.
-- **Toon reels over ~45 s**: pruney-fingers (46.1 s) was the weakest toon reel (377 views). Only 1 item this period, plus the 2 ~60 s reels last period — tentative.
-- **Plain "why does X?" without a twist** stays mid-table (brain-freeze 10.3 s, apple-browning 12.2 s, few likes/shares) — consistent with last period.
+- **Cold/flu medicine myths** («تاخذ مضاد حيوي…», «تاكل برتقال…»): 2 of 2 weak: 9.8 s and 11.3 s watch, about 1,500 IG views, about 300 on TikTok.
+- **Pure curiosity with nothing to do or use**: rain-smell (1,117) and earliest-sunset (491) are the two weakest reels, 1 save and 0 shares between them.
+- **Relying on «هذا غلط!» alone**: the same words gave 11,714 (frostbite) and 1,566 (antibiotic). "Correction" hooks had a median of 1,914 and all others 2,076, so the topic matters, not the formula.
+- **Expecting reach from carousels and single posts**: 6 of 6 reached 2–6 people on IG and 0–3 on FB, with 0 likes, comments, saves and shares. With the earlier reviews that is 15 of 15 that reached no more than 7 people.
+- **Expecting the comment question to work as it is**: last review advised "a choice between named options". Most reels used it and IG shows 0 comments on 25 reels. That advice is withdrawn until we know why (see suggestions).
 
 ## Best hooks
 Top 3 (IG views + watch time):
-1. «بالضباب تشغّل الضوه العالي حتى تشوف أحسن؟ هذا غلط!» — 3,168 views in ~1 day, 20.7 s avg watch, 64 likes, 7 saves.
-2. «الكل هسه يتكلم عن السحايا… بس شنو هي أصلاً؟» — 2,335 views, 13.3 s, 36 shares (most shared item ever on the account).
-3. «على قمة إيفرست يغلي الماء، لكن البيضة لا تنضج جيداً!» — 1,886 IG views, 14.3 s, 68.2%; 5,227 FB views.
+1. «بليلة الصقيع، الفلاح يرش مي على زرعه… حتى ما يتجمد! شلون؟» — 16,000 views, 25.2 s (best reel of both periods)
+2. «تفرك إيدك بالثلج حتى تدفى؟ هذا غلط!» — 11,714 views, 23.8 s, 66 shares (most shared)
+3. «تشغّل السيارة ربع ساعة حتى تحمى بالبرد؟ هاي عادة قديمة!» — 5,062 views, 18.8 s, 41 shares
 
 Weakest 3:
-1. «تجاعيد أصابعك في الماء لا يصنعها الماء!» — 377 views, 10.8 s (46 s reel).
-2. «الموز من التوتيات… والفراولة ليست منها!» — 553 views, 1 like (though 4 shares).
-3. «كل ثانية، يصنع جسمك نحو مليوني كرية دم حمراء!» — 1,462 views, 9.7 s, 53.9% (lowest toon watch time; iss-sunrises excluded as too new).
+1. «تحسب أبكر غروب بأقصر يوم بالسنة؟ لا… أبكر غروب فات!» — 491 views, 8.6 s
+2. «ريحة المطر الحلوة، مو من المطر أصلاً! لعد منين؟» — 1,117 views, 13.6 s
+3. «تاكل برتقال حتى ما يجيك زكام؟ فيتامين سي ما يمنعه!» — 1,504 views, 11.3 s
 
-Common thread in winners: the first line either tells the viewer they are doing something wrong / are in danger, or puts a familiar thing in an impossible place (summit, space, neutron star).
+What winners share: one clear picture (farmer, hand, car) plus a contradiction the viewer wants solved. The sunset hook needs thinking before it makes sense. Best watch time was head-heat (31.1 s) but only 1,517 views, so watch time alone does not bring reach.
 
 ## Topics people asked for
-- Comment texts are not available from Metricool (only 5 comments in total), so no requested topics can be reported. Nothing invented.
-- Indirect signal: the most shared items are Iraq winter safety/health (heater gas, meningitis, fog).
+- None can be reported: IG 0 comments, FB 2, TikTok 9, and Metricool does not give the texts. Nothing invented.
+- TikTok comments came on pipe-burst (2) and one each on bridge-ice, heater-strip, frostbite-snow, heater-gas, cooler-secret, space-flame, lightning-thunder.
 
 ## Science categories
-- **Health/safety (Iraq trend)**: 2 items, 41 shares, 11 saves — strongest for shares and saves.
-- **Space**: 3 reels (space-flame, neutron-cube, iss-sunrises) — solid views, the only 3-comment reel, but 0 shares and 0 saves.
-- **Human body (toon)**: 3 reels (brain-freeze, blood-factory, pruney-fingers) — includes 2 of the 3 weakest; 6 saves total.
-- **Animals / plants / chemistry**: 1–2 items each, too few to conclude.
+- **Body/health** (9 reels): most shares (123, of which frostbite 66), median 1,803 views. Useful body facts work, illness-medicine myths do not.
+- **Everyday physics** (8 reels, incl. frost-plants and car-warmup): most saves (79), 101 shares, median 2,355 views.
+- **Safety** (5 reels): best share of the video watched (42%), but only 11 saves and 13 shares.
+- **Psychology, chemistry, astronomy**: 1 reel each, too few to conclude.
+- Comments: no category can be compared.
 
-## Formats, mode, timing
-- Reels ≫ carousels/single posts (two periods in a row).
-- Cine (Iraqi dialect) vs toon (فصحى): cine wins clearly on likes/shares/saves on IG; toon wins on Facebook views (everest, flamingo). FB gives the cine reels only 211–264 views.
-- Length: cine reels at 42–69 s still held 12–21 s of watch time; toon reels do best at ~31–40 s.
-- Light vs dark: only carousels have a mode and all are near zero — no conclusion.
-- Weekdays / 15:00 vs 18:00: the 15:00 cine slot started only on 11-29 (3 items); too early to separate time from format. No weekday conclusion.
+## TikTok vs Instagram (same video)
+- **New reels posted the same day (16):** 7 reached 1,567–3,469 views (heater-strip, frost-plants, bridge-ice, pipe-burst, frostbite-snow, hot-shower, tile-cold), all about winter at home or outside. The other 9 stayed at 342 or less.
+- TikTok beat Instagram on only 3 of 35 videos: heater-strip (3,469 vs 1,936), bridge-ice (3,032 vs 2,458), pipe-burst (3,029 vs 2,508).
+- **Backlog (19 videos):** median 321 views, none beat Instagram. Best: lightning-thunder 729, heater-gas 594, everest-boil 529. Backlog videos are older, partly off-season, posted at other hours, and the weakest were sent first by choice, so this does not judge the toon style.
+- Winners differ: car-warmup was #3 on IG (5,062) and only 280 on TikTok.
+- **Almost no views:** onion-tears (6), shiver-heat (3), camel-advice (4) were three posts in a row, from 12-08 21:00 to 12-09 15:00. Metricool says they are published. Cause unknown.
+- TikTok watch time, retention and saves are not reported for this account.
+
+## Formats, length, timing
+- Reels far ahead of carousels/single posts for the third review. No light/dark conclusion (all near zero).
+- Length: all reels were 41–58 s and no length group clearly wins.
+- **15:00 vs 21:00 (IG):** on the 11 days with both, the 15:00 reel got more views on 10. Median 2,508 vs 1,789. Topics differed, so this is a strong hint, not proof. On Facebook 15:00 won only 5 of 11.
+- Since 12-13 (one reel, 21:00) daily IG account views averaged 2,183 against 6,899 for 12-02 to 12-12. The end of the cold wave and the weaker topics are mixed in; 3 days is too short to blame the plan.
+- Weekdays: no conclusion.
 
 ## Suggestions for the owner (never applied automatically)
-- The Iraqi-dialect cine reels are the account's best format for likes, shares and saves. Consider making them a bigger share of the plan (volume/voice decision — yours).
-- Carousels have reached ≤4 people in 9 of 9 cases over a month. Consider replacing carousel slots with reels.
-- Facebook favours the فصحى toon reels and ignores the Iraqi cine ones (≈5,000 vs ≈220 views). If FB growth matters, keep toon reels in the mix.
-- Facebook follower numbers in Metricool still disagree (55 shown, 14 acquired in the period) — check in Meta.
-- To learn what people ask about, comment texts need another source (Meta Business Suite) — Metricool only gives counts.
+1. **Try the daily reel at 15:00 instead of 21:00 for two weeks** (volume stays the same). Your decision.
+2. **Carousels: 15 of 15 reached almost nobody.** Either stop them for a while, or make fewer, and use the effort on reels.
+3. **Check comments inside the Instagram app**: 0 comments on 25 reels with 1,315 likes is unusual. Either comments are limited in the settings, or Metricool does not count them.
+4. **Open the 3 TikTok videos with 3–6 views** (onion-tears, shiver-heat, camel-advice) and see if TikTok shows a restriction. Camel-advice was #4 on Instagram, so it may deserve a re-post.
 
 ---
-Previous period (2026-11-02 → 2026-11-16): IG views 7,868, reach 6,651, reel views 7,682, followers 1 → 9, 0 comments, 5 saves, 4 shares; FB reel views 15,339 (11,815 on blue-sky); carousels reached ≤4.
+Previous period (2026-11-17 → 2026-12-01, re-read today): IG views 23,708, reel views 27,949 on 14 reels, followers 9 → 22, 6 comments, 40 saves, 60 shares; FB reel views 14,392; best reel fog-lights 7,699; carousels reached ≤7.
