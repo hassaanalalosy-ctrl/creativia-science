@@ -183,6 +183,7 @@
       for (let k = 0; k < 9; k++) { const u = (lt * 0.17 + k / 9) % 1, sy = (560 - 620 * u - c.y) * c.z + 960, a = clamp(u * 8) * clamp((1 - u) * 4) * clamp((sy - 590) / 90); ctx.globalAlpha = a; so2(470 - 200 * u * u + Math.sin(k * 4 + lt) * 70 * u, 560 - 620 * u, 17, k + lt * 0.6); } ctx.globalAlpha = 1;
       if (nt > 0) { ctx.fillStyle = lin(ctx, 0, 1100, 0, 1500, 'rgba(8,10,40,0)', `rgba(8,10,40,${0.5 * nt})`); ctx.fillRect(-440, 1100, 1960, 1500); } });
     film(lt, true); scrim(0.75); const L2 = t >= at('L2') - 0.05;
+    if (t > at('L3') - 0.22) return '';
     return !L2 ? (t < at('L1:النفايات') - 0.35 ? rise(q('L1:النفط', t), card(C.gold, ICON.drop, 'النفط الأسود بيه كبريت'), center(1600)) : rise(q('L1:النفايات-0.3', t), card(C.bad, ICON.warn, 'وحرق النفايات'), center(1600))) : rise(q('L2:بالليل', t), card(C.brand, MOON, 'أقوى بالليل والفجر'), center(1600));
   }
   // 3. day (L3): the same skyline, the sun heats the ground, warm air rises and carries the smoke high away
@@ -231,12 +232,13 @@
       fog(1060, 1430, 'rgba(202,160,98,A)', 0.5); for (let k = 0; k < 12; k++) { const r = rng(500 + k); puff(NIGHT, k, r() * 1700 - 320 + lt * 5, 1170 + r() * 150, 300 + r() * 120, 0.42, k); }
       ctx.drawImage(ROOF, -440, -300); kreti(ctx, 174, 1446, 104); add(() => { ctx.fillStyle = lin(ctx, 0, 1400, 0, 2000, 'rgba(120,140,230,0)', 'rgba(120,140,230,.10)', 'rgba(120,140,230,0)'); ctx.fillRect(-440, 1400, 1960, 600); }); });
     film(lt, false); scrim(0.75);
+    if (t > at('L7') - 0.22) return '';
     return t < at('L6:صافية') - 0.35 ? rise(q('L6:طويل', t), card(C.brand, MOON, 'ليل طويل'), center(1600)) : t < at('L6:راكد') - 0.35 ? rise(q('L6:صافية-0.3', t), card(C.light, STAR, 'سماء صافية'), center(1600)) : rise(q('L6:راكد-0.3', t), card(C.cool, STILL, 'هوى راكد'), center(1600));
   }
   // 6. the room (L7): haze drifts in, the pane slides shut on "سد", the air clears; then the inhaler
   function room(lt, t) {
     const T0 = at('L7'), ts = at('L7:سد') - T0, tg = at('L7:الطلعة') - T0, ta = at('L7:ربو') - T0, sh = E.inout(clamp((t - at('L7:سد') + 0.05) / 0.6)), cl = clamp((t - at('L7:سد') - 0.4) / 1.4);
-    const c = camera([{ x: 540, y: 1060, z: 1.4 }, { t: Math.max(0.9, ts - 0.4), x: 540, y: 1190, z: 0.95 }, { t: ts + 0.8, x: 560, y: 1080, z: 1.14 }, { t: Math.max(ts + 1.4, tg + 0.1), x: 560, y: 1240, z: 1.0 }, { t: Math.max(tg + 0.9, ta + 0.1), x: 820, y: 1450, z: 1.85 }, { t: ta + 2, x: 826, y: 1455, z: 1.95 }], lt);
+    const c = camera([{ x: 540, y: 1060, z: 1.4 }, { t: Math.max(0.9, ts - 0.4), x: 540, y: 1190, z: 0.95 }, { t: ts + 0.8, x: 560, y: 1080, z: 1.14 }, { t: Math.max(ts + 1.4, tg + 0.1), x: 560, y: 1155, z: 0.98 }, { t: Math.max(tg + 0.9, ta + 0.1), x: 820, y: 1450, z: 1.85 }, { t: ta + 2, x: 826, y: 1455, z: 1.95 }], lt);
     ctx.fillStyle = '#2A2028'; ctx.fillRect(0, 0, W, H);
     withCam(c, () => { ctx.save(); ctx.beginPath(); ctx.rect(226, 716, 628, 628); ctx.clip(); ctx.fillStyle = lin(ctx, 0, 720, 0, 1340, '#0E1438', '#3A3C70', '#8A6E5A'); ctx.fillRect(226, 716, 628, 628); ctx.save(); ctx.translate(280, 380); ctx.scale(0.62, 0.62); ctx.drawImage(SKY_N, -440, -300); ctx.restore(); for (let k = 0; k < 14; k++) { const r = rng(700 + k); puff(NIGHT, k, 226 + ((r() * 800 + lt * 26) % 800) - 80, 900 + r() * 400, 280 + r() * 120, 0.5, k); } ctx.restore();
       ctx.drawImage(ROOM, -440, -300);
