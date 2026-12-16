@@ -1,0 +1,187 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "ليش ريحة الكبريت ببغداد تقوى بالليل؟",
+ "category": "الأرض والطقس/صحة",
+ "lines": [
+  {
+   "say": "تشِمّ ريحة كبريت ببغداد بالليل؟ اكو غطاء ما تشوفه فوگ المدينة!",
+   "show": "تشم ريحة {كبريت|gold} ببغداد بالليل؟ اكو {غطاء|heat} ما تشوفه فوق المدينة!"
+  },
+  {
+   "say": "الريحة تطلع من حَرْق النفط الأسود بالمعامل، وحَرْق النفايات.",
+   "show": "الريحة تطلع من حرق {النفط|bad} {الأسود|bad} بالمعامل، وحرق {النفايات.|bad}"
+  },
+  {
+   "say": "بس ليش تقوى بالليل والفَجِر؟",
+   "show": "بس ليش {تقوى|gold} بالليل والفجر؟"
+  },
+  {
+   "say": "بالنهار، الشمس تسَخّن الأرض، والهوى الحار يصعد وياخذ الدخان وياه.",
+   "show": "بالنهار، {الشمس|heat} تسخن الأرض، والهوى {الحار|heat} {يصعد|good} وياخذ الدخان وياه."
+  },
+  {
+   "say": "وبالليل يصير العكس! الأرض تِبرَد، وتبَرّد الهوى القريب منها، ويبقى فوگه هوى أدفى.",
+   "show": "وبالليل يصير العكس! الأرض {تبرد،|cool} وتبرد الهوى {القريب|cool} منها، ويبقى فوقه هوى {أدفى.|heat}"
+  },
+  {
+   "say": "وصار مثل الغطاء! الهوى البارد ثقيل وما يصعد، والدخان يبقى محبوس قريب منا.",
+   "show": "وصار مثل {الغطاء!|heat} الهوى {البارد|cool} ثقيل وما يصعد، والدخان يبقى {محبوس|bad} قريب منا."
+  },
+  {
+   "say": "والشتاء يقَوّيه: ليل طويل، وسماء صافية، وهوى راكد.",
+   "show": "والشتاء {يقويه:|cool} ليل {طويل،|brand} وسماء {صافية،|light} وهوى {راكد.|cool}"
+  },
+  {
+   "say": "زين، شنسوي؟ مِن تشِمّ الريحة، سِدّ الشبابيك وقَلّل الطلعة، خصوصاً إذا عندك رَبو.",
+   "show": "زين، شنسوي؟ من تشم الريحة، {سد|good} {الشبابيك|good} وقلل {الطلعة،|good} خصوصاً إذا عندك {ربو.|bad}"
+  },
+  {
+   "say": "والكمامة؟ تصَفّي الغبار، بس الغاز يُعبُر منها!",
+   "show": "{والكمامة؟|cool} تصفي {الغبار،|good} بس {الغاز|gold} {يعبر|bad} منها!"
+  },
+  {
+   "say": "وإذا تريد تتمشى، هوى الظُهُر عادةً أنظف من هوى الفَجِر.",
+   "show": "وإذا تريد تتمشى، هوى {الظهر|heat} عادةً {أنظف|good} من هوى الفجر."
+  },
+  {
+   "say": "احفظ الفيديو وشاركه ويا أهلك… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو {وشاركه|good} ويا أهلك… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L10:end+1.8",
+ "coverAt": "L0:غطاء+0.9",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "city-night-still",
+   "prompt": "quiet big city on a still cold winter night heard from a rooftop, very faint distant traffic and a far dog, calm, no music, no voices",
+   "seconds": 8
+  },
+  {
+   "name": "kiln-furnace-roar",
+   "prompt": "industrial brick kiln furnace burning heavy oil, deep steady low flame roar heard from outside, no music, no voices",
+   "seconds": 8
+  },
+  {
+   "name": "glass-lid-set-down",
+   "prompt": "a large heavy glass pot lid gently set down on a rim, one soft resonant clink, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "window-slide-close",
+   "prompt": "an aluminium sliding window closing smoothly and latching with one soft click, outside noise becomes muffled, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "air-through-fabric",
+   "prompt": "very soft airflow passing slowly through cloth fabric, macro close, gentle hiss, no music, no voices",
+   "seconds": 5
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/city-night-still.mp3",
+   "at": 0,
+   "vol": 0.14,
+   "dur": 6,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/glass-lid-set-down.mp3",
+   "at": "L0:غطاء+0.3",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/kiln-furnace-roar.mp3",
+   "at": "L1-0.1",
+   "vol": 0.14,
+   "dur": 7,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/dawn-birds-city.mp3",
+   "at": "L3-0.1",
+   "vol": 0.12,
+   "dur": 5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/city-night-still.mp3",
+   "at": "L4-0.1",
+   "vol": 0.13,
+   "dur": 8,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:القريب",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:أدفى",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/glass-lid-set-down.mp3",
+   "at": "L5:الغطاء",
+   "vol": 0.14
+  },
+  {
+   "file": "gen/city-night-still.mp3",
+   "at": "L6-0.1",
+   "vol": 0.1,
+   "dur": 6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/window-slide-close.mp3",
+   "at": "L7:سد",
+   "vol": 0.24
+  },
+  {
+   "file": "gen/kitchen-night-quiet.mp3",
+   "at": "L7:سد+0.6",
+   "vol": 0.07,
+   "dur": 5,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/air-through-fabric.mp3",
+   "at": "L8:تصفي-0.2",
+   "vol": 0.18,
+   "dur": 4,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/river-evening.mp3",
+   "at": "L9-0.1",
+   "vol": 0.13,
+   "dur": 6,
+   "fadeIn": 0.4,
+   "fadeOut": 1
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L9:أنظف",
+   "vol": 0.08
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L10:كريتيفيا",
+   "vol": 0.16
+  }
+ ]
+}
