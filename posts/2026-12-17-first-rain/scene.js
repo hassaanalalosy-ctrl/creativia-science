@@ -291,4 +291,6 @@
     { from: 'L7', enter: { type: 'zoom', x: 505, y: 800 }, draw: cockpit },
     { from: 'L9', enter: { type: 'whipR' }, draw: calm }
   ];
+  // a scene is also drawn just before its start (whips): never give it a negative local time
+  CINE.scenes.forEach(z => { const d = z.draw; z.draw = (lt, t) => d(Math.max(0, lt), t); });
 })();
