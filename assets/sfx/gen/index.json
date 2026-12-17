@@ -1022,5 +1022,37 @@
     "seconds": 5,
     "made": "2026-12-16",
     "for": "2026-12-16-sulfur-lid"
+  },
+  {
+    "name": "tyre-skid-wet-short",
+    "file": "gen/tyre-skid-wet-short.mp3",
+    "prompt": "a car braking and sliding on a wet street, short soft wet tyre hiss and slide, medium distance, no crash, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-17",
+    "for": "2026-12-17-first-rain"
+  },
+  {
+    "name": "oil-drip-asphalt",
+    "file": "gen/oil-drip-asphalt.mp3",
+    "prompt": "slow thick oil drops falling one by one on dry asphalt, close, soft dull plops, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-17",
+    "for": "2026-12-17-first-rain"
+  },
+  {
+    "name": "storm-drain-flow",
+    "file": "gen/storm-drain-flow.mp3",
+    "prompt": "rain water flowing along a street kerb into a storm drain grate, steady soft gurgle, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-17",
+    "for": "2026-12-17-first-rain"
+  },
+  {
+    "name": "tyre-deep-water",
+    "file": "gen/tyre-deep-water.mp3",
+    "prompt": "a car tyre ploughing at speed through standing water on a highway, steady rushing spray heard close, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-17",
+    "for": "2026-12-17-first-rain"
   }
 ]
