@@ -1,0 +1,204 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "أول دقايق المطر… ليش الشارع يصير زلق؟",
+ "category": "سيارات/فيزياء",
+ "lines": [
+  {
+   "say": "أول دقايق المطر… الشارع يصير زَلِق مثل الصابون! ليش؟",
+   "show": "أول {دقايق|water} {المطر…|water} الشارع يصير {زلق|bad} مثل {الصابون!|bad} ليش؟"
+  },
+  {
+   "say": "لأن السيارات تنَقّط دِهِن على الشارع، والغبار يتجمع فوگه.",
+   "show": "لأن السيارات تنقط {دهن|gold} على الشارع، {والغبار|heat} يتجمع فوقه."
+  },
+  {
+   "say": "وكل ما يطول الجفاف، يتجمع أكثر.",
+   "show": "وكل ما يطول {الجفاف،|heat} يتجمع {أكثر.|bad}"
+  },
+  {
+   "say": "ويجي المطر الخفيف… يخلطه ويا المي، وتصير طبقة زَلِقة!",
+   "show": "ويجي المطر {الخفيف…|water} {يخلطه|gold} ويا المي، وتصير {طبقة|bad} {زلقة!|bad}"
+  },
+  {
+   "say": "ودراسة أمريكية: مطر بعد ثلاث أسابيع جفاف، يزيد خطر الحوادث القاتلة بحدود تسعة بالمية!",
+   "show": "ودراسة أمريكية: مطر بعد {3|heat} {أسابيع|heat} {جفاف،|heat} يزيد خطر الحوادث القاتلة بحدود {9%|bad}"
+  },
+  {
+   "say": "والغريب؟ إذا استمر المطر، يغسل الدِهِن، وهذا الخطر يقِلّ!",
+   "show": "والغريب؟ إذا {استمر|water} المطر، {يغسل|good} الدهن، وهذا الخطر {يقل!|good}"
+  },
+  {
+   "say": "بس بالمطر القوي، المي ممكن يرفع التاير عن الشارع!",
+   "show": "بس بالمطر {القوي،|water} المي ممكن {يرفع|bad} {التاير|bad} عن الشارع!"
+  },
+  {
+   "say": "زين، شنسوي؟ مِن يِبدي المطر، خَفِّف السرعة، وخَلّي المسافة ضعفين.",
+   "show": "زين، شنسوي؟ من يبدي المطر، {خفف|good} {السرعة،|good} وخلي {المسافة|good} {ضعفين.|good}"
+  },
+  {
+   "say": "وإذا السيارة زِلقَت، لا تضغط البريك فجأة! ارفع رجلك عن البنزين، وثَبّت المِقوَد.",
+   "show": "وإذا السيارة زلقت، لا تضغط {البريك|bad} {فجأة!|bad} {ارفع|good} رجلك عن البنزين، {وثبت|good} المقود."
+  },
+  {
+   "say": "احفظه وشاركه ويا كل واحد يسوق… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظه {وشاركه|good} ويا كل واحد يسوق… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L9:end+1.8",
+ "coverAt": "L0:الصابون+0.5",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "tyre-skid-wet-short",
+   "prompt": "a car braking and sliding on a wet street, short soft wet tyre hiss and slide, medium distance, no crash, no music, no voices",
+   "seconds": 3
+  },
+  {
+   "name": "oil-drip-asphalt",
+   "prompt": "slow thick oil drops falling one by one on dry asphalt, close, soft dull plops, no music, no voices",
+   "seconds": 4
+  },
+  {
+   "name": "storm-drain-flow",
+   "prompt": "rain water flowing along a street kerb into a storm drain grate, steady soft gurgle, no music, no voices",
+   "seconds": 6
+  },
+  {
+   "name": "tyre-deep-water",
+   "prompt": "a car tyre ploughing at speed through standing water on a highway, steady rushing spray heard close, no music, no voices",
+   "seconds": 5
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/first-rain-drops.mp3",
+   "at": 0,
+   "vol": 0.18,
+   "dur": 4.5,
+   "fadeIn": 0.1,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/tyre-skid-wet-short.mp3",
+   "at": "L0:زلق-0.2",
+   "vol": 0.24
+  },
+  {
+   "file": "gen/oil-drip-asphalt.mp3",
+   "at": "L1:تنقط-0.1",
+   "vol": 0.24,
+   "dur": 3.4,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/winter-street-dusk.mp3",
+   "at": "L1-0.1",
+   "vol": 0.11,
+   "dur": 7,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/light-rain-garden.mp3",
+   "at": "L3-0.1",
+   "vol": 0.15,
+   "dur": 6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": "L3:الخفيف",
+   "vol": 0.14
+  },
+  {
+   "file": "gen/thick-liquid-slow.mp3",
+   "at": "L3:يخلطه",
+   "vol": 0.14,
+   "dur": 2.5,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/fog-road-passby.mp3",
+   "at": "L4-0.1",
+   "vol": 0.12,
+   "dur": 6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.9
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:9",
+   "vol": 0.09
+  },
+  {
+   "file": "gen/storm-drain-flow.mp3",
+   "at": "L5-0.1",
+   "vol": 0.18,
+   "dur": 5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/tyre-deep-water.mp3",
+   "at": "L6-0.1",
+   "vol": 0.2,
+   "dur": 4.6,
+   "fadeIn": 0.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/rain-car-roof-inside.mp3",
+   "at": "L7-0.1",
+   "vol": 0.14,
+   "dur": 9.5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/wiper-sweep.mp3",
+   "at": "L7+0.2",
+   "vol": 0.13
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L7:ضعفين",
+   "vol": 0.08
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L8:البريك",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/winter-street-dusk.mp3",
+   "at": "L9-0.1",
+   "vol": 0.12,
+   "dur": 6,
+   "fadeIn": 0.3,
+   "fadeOut": 1
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L9:كريتيفيا",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/tyre-skid-wet-short.mp3",
+   "at": "L8:زلقت-0.1",
+   "vol": 0.14
+  },
+  {
+   "file": "gen/fog-road-passby.mp3",
+   "at": "L2-0.5",
+   "vol": 0.1,
+   "dur": 2.2,
+   "fadeOut": 0.8
+  }
+ ]
+}

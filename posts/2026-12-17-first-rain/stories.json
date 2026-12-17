@@ -1,0 +1,19 @@
+{
+ "mode": "light",
+ "category": "فيزياء",
+ "alert": {
+  "title": "لماذا يصبح الشارع زلقاً مع أول المطر؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "جسم الإنسان",
+  "icon": "dna",
+  "icon2": "atom",
+  "title": "رئتاك ليستا متطابقتين!",
+  "lines": 1,
+  "body": "في الرئة اليمنى 3 فصوص، وفي اليسرى فصان فقط، لأن القلب يأخذ مكاناً في جهتها.",
+  "art": {"row": [{"name": "lungs"}]},
+  "credit": "المصدر: Cleveland Clinic · National Cancer Institute"
+ }
+}
