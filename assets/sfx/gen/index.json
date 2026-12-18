@@ -1054,5 +1054,21 @@
     "seconds": 5,
     "made": "2026-12-17",
     "for": "2026-12-17-first-rain"
+  },
+  {
+    "name": "blow-pursed-fast",
+    "file": "gen/blow-pursed-fast.mp3",
+    "prompt": "one person blowing hard and fast through pursed lips onto a hot drink, a short focused airy whoosh, close, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-18",
+    "for": "2026-12-18-breath-hot-cold"
+  },
+  {
+    "name": "water-drops-evaporate",
+    "file": "gen/water-drops-evaporate.mp3",
+    "prompt": "soft tiny water droplets drying with a faint airy breeze, very delicate fizz and air, close, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-18",
+    "for": "2026-12-18-breath-hot-cold"
   }
 ]
