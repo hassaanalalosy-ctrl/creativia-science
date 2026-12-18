@@ -1,0 +1,19 @@
+{
+ "mode": "dark",
+ "category": "فيزياء",
+ "alert": {
+  "title": "لماذا يدفئ النفخ يديك ويبرد الشاي؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "جسم الإنسان",
+  "icon": "atom",
+  "icon2": "microscope",
+  "title": "جسمك يتوهج بضوء خافت!",
+  "lines": 1,
+  "body": "ضوء أضعف بنحو 1000 مرة مما تراه العين، وأقواه في الوجه نحو الساعة 4 عصراً.",
+  "art": {"row": [{"name": "eye"}]},
+  "credit": "المصدر: PLOS ONE (Kobayashi 2009) · National Geographic"
+ }
+}

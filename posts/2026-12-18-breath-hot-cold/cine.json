@@ -1,0 +1,164 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تنفخ بإيدك حتى تدفى وبالجاي حتى يبرد… شلون؟",
+ "category": "فيزياء/حياة يومية",
+ "lines": [
+  {
+   "say": "تنفخ بإيدك حتى تدفى… وتنفخ بالچاي حتى يبرد! شلون؟",
+   "show": "تنفخ {بإيدك|heat} حتى {تدفى…|heat} وتنفخ {بالجاي|cool} حتى {يبرد!|cool} شلون؟"
+  },
+  {
+   "say": "نَفَسك يطلع من جسمك دافي… أكثر من ثلاثين درجة.",
+   "show": "{نفسك|heat} يطلع من جسمك {دافي…|heat} أكثر من {30|heat} {درجة.|heat}"
+  },
+  {
+   "say": "يعني السر مو بحرارته… السر بالسرعة!",
+   "show": "يعني السر مو {بحرارته…|heat} السر {بالسرعة!|light}"
+  },
+  {
+   "say": "من تفتح فمك وتطلّع النَفَس على راحتك… يوصل دافي.",
+   "show": "من {تفتح|heat} فمك وتطلع النفس {على|heat} {راحتك…|heat} يوصل {دافي.|heat}"
+  },
+  {
+   "say": "من تضم شفايفك وتنفخ بقوة… يسحب هوى الغرفة البارد!",
+   "show": "من {تضم|light} شفايفك وتنفخ {بقوة…|light} {يسحب|cool} هوى الغرفة {البارد!|cool}"
+  },
+  {
+   "say": "وبالچاي، يشيل البخار الحار… يتبخر أكثر ويبرد أسرع!",
+   "show": "وبالجاي، يشيل {البخار|heat} الحار… {يتبخر|cool} أكثر {ويبرد|cool} {أسرع!|cool}"
+  },
+  {
+   "say": "وإذا إيدك مبلولة؟ النفخ يبرّدها… المي يتبخر وياخذ حرارتها!",
+   "show": "وإذا إيدك {مبلولة؟|water} النفخ {يبردها…|cool} المي {يتبخر|cool} وياخذ {حرارتها!|heat}"
+  },
+  {
+   "say": "زين، شنسوي؟ نشّف إيدك أول.",
+   "show": "زين، شنسوي؟ {نشف|good} إيدك أول."
+  },
+  {
+   "say": "ولمّها گدام فمك، وطلّع النَفَس بهدوء.",
+   "show": "{ولمها|good} قدام فمك، وطلع النفس {بهدوء.|good}"
+  },
+  {
+   "say": "وللچاي؟ ضم شفايفك، وانفخ على وجهه بسرعة.",
+   "show": "وللجاي؟ {ضم|cool} شفايفك، وانفخ على {وجهه|cool} {بسرعة.|cool}"
+  },
+  {
+   "say": "احفظه، وشاركه ويا واحد بردان… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظه، {وشاركه|good} ويا واحد {بردان…|cool} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L10:end+1.8",
+ "coverAt": "L0:يبرد+0.4",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "blow-pursed-fast",
+   "prompt": "one person blowing hard and fast through pursed lips onto a hot drink, a short focused airy whoosh, close, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "water-drops-evaporate",
+   "prompt": "soft tiny water droplets drying with a faint airy breeze, very delicate fizz and air, close, no music, no voices",
+   "seconds": 3
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/rooftop-winter-night.mp3",
+   "at": 0,
+   "vol": 0.13,
+   "dur": 5,
+   "fadeIn": 0.1,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "gen/breath-exhale-car.mp3",
+   "at": "L0:تدفى-0.3",
+   "vol": 0.22
+  },
+  {
+   "file": "gen/blow-pursed-fast.mp3",
+   "at": "L0:يبرد-0.3",
+   "vol": 0.22
+  },
+  {
+   "file": "gen/breath-exhale-car.mp3",
+   "at": "L1:دافي-0.4",
+   "vol": 0.14
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:30",
+   "vol": 0.09
+  },
+  {
+   "file": "gen/cold-wind-chamber.mp3",
+   "at": "L2:بالسرعة-0.2",
+   "vol": 0.12,
+   "dur": 2.4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/breath-exhale-car.mp3",
+   "at": "L3:راحتك-0.4",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/blow-pursed-fast.mp3",
+   "at": "L4:بقوة-0.3",
+   "vol": 0.22
+  },
+  {
+   "file": "gen/rooftop-winter-night.mp3",
+   "at": "L4:يسحب-0.2",
+   "vol": 0.1,
+   "dur": 3,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/blow-pursed-fast.mp3",
+   "at": "L5:البخار-0.1",
+   "vol": 0.18
+  },
+  {
+   "file": "gen/water-drops-evaporate.mp3",
+   "at": "L6:يبردها-0.2",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/rooftop-winter-night.mp3",
+   "at": "L7-0.1",
+   "vol": 0.12,
+   "dur": 8,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L8:بهدوء",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/breath-exhale-car.mp3",
+   "at": "L8:بهدوء-0.5",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/blow-pursed-fast.mp3",
+   "at": "L9:بسرعة-0.3",
+   "vol": 0.16
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L10:كريتيفيا",
+   "vol": 0.12
+  }
+ ]
+}
