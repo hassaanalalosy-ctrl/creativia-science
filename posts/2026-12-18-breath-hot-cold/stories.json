@@ -10,10 +10,16 @@
   "category": "جسم الإنسان",
   "icon": "atom",
   "icon2": "microscope",
-  "title": "جسمك يتوهج بضوء خافت!",
+  "title": "جسمك يتوهج!",
   "lines": 1,
-  "body": "ضوء أضعف بنحو 1000 مرة مما تراه العين، وأقواه في الوجه نحو الساعة 4 عصراً.",
-  "art": {"row": [{"name": "eye"}]},
-  "credit": "المصدر: PLOS ONE (Kobayashi 2009) · National Geographic"
+  "body": "يطلق ضوءاً أضعف بنحو 1000 مرة مما تراه العين، وأقواه في الوجه.",
+  "art": {
+   "row": [
+    {
+     "name": "eye"
+    }
+   ]
+  },
+  "credit": "المصدر: PLOS ONE · National Geographic"
  }
 }
