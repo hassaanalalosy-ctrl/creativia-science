@@ -1,0 +1,171 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تدفي رجليك حتى جسمك يبرد وتنام… شلون؟",
+ "category": "جسم الإنسان/نوم",
+ "lines": [
+  {
+   "say": "رجليك باردة وما يجيك نوم؟ دفّيها… حتى جسمك يبرد وتنام!",
+   "show": "{رجليك|cool} {باردة|cool} وما يجيك نوم؟ {دفيها…|heat} حتى جسمك {يبرد|cool} وتنام!"
+  },
+  {
+   "say": "قبل النوم، حرارة جسمك الداخلية تنزل… وتطلع من إيديك ورجليك!",
+   "show": "قبل النوم، {حرارة|heat} جسمك الداخلية {تنزل…|cool} وتطلع من {إيديك|heat} {ورجليك!|heat}"
+  },
+  {
+   "say": "والرجل الباردة؟ عروقها تضيق… والحرارة تنحبس بالداخل.",
+   "show": "والرجل {الباردة؟|cool} عروقها {تضيق…|cool} {والحرارة|heat} تنحبس بالداخل."
+  },
+  {
+   "say": "ومن تدفى، العروق تنفتح… والحرارة تطلع منها.",
+   "show": "ومن {تدفى،|heat} العروق {تنفتح…|good} {والحرارة|heat} تطلع منها."
+  },
+  {
+   "say": "ودراسة بمجلة نيتشر بيّنت: كل ما تنفتح أكثر… تنام أسرع.",
+   "show": "ودراسة بمجلة {نيتشر|brand} بينت: كل ما تنفتح أكثر… {تنام|good} {أسرع.|good}"
+  },
+  {
+   "say": "وبتجربة صغيرة، اللي لبسوا جواريب ناموا أسرع بسبع دقايق ونُص!",
+   "show": "وبتجربة صغيرة، اللي لبسوا {جواريب|heat} ناموا أسرع {بـ7|good} {دقايق|good} {ونص!|good}"
+  },
+  {
+   "say": "وناموا أطول بحدود نُص ساعة.",
+   "show": "وناموا {أطول|good} بحدود {نص|good} {ساعة.|good}"
+  },
+  {
+   "say": "زين، شنسوي؟ جواريب واسعة، مو ضيقة… قطن أو صوف.",
+   "show": "زين، شنسوي؟ جواريب {واسعة،|good} مو {ضيقة…|bad} {قطن|good} أو {صوف.|good}"
+  },
+  {
+   "say": "ونظيفة كل ليلة. وجواريب الضغط الطبية؟ بس إذا نصحك الدكتور.",
+   "show": "{ونظيفة|good} كل ليلة. وجواريب {الضغط|cool} الطبية؟ بس إذا نصحك {الدكتور.|good}"
+  },
+  {
+   "say": "احفظه، وشاركه ويا واحد ما يجيه نوم… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظه، {وشاركه|good} ويا واحد ما يجيه {نوم…|cool} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L9:end+1.8",
+ "coverAt": "L0:دفيها+0.6",
+ "music": {
+  "file": "atlasaudio-ambient-background-625678.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "sock-pull-on",
+   "prompt": "a soft knitted wool sock being pulled onto a foot in a quiet bedroom, gentle fabric stretch and rustle, close, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "clock-tick-bedroom",
+   "prompt": "a quiet bedside alarm clock ticking in a silent bedroom at night, soft and steady, no music, no voices",
+   "seconds": 6
+  },
+  {
+   "name": "vessel-squeeze-swell",
+   "prompt": "a soft low muffled organic whoomp, like a soft rubber tube gently squeezing then swelling under water, subtle, no music, no voices",
+   "seconds": 2
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/city-night-still.mp3",
+   "at": 0,
+   "vol": 0.09,
+   "dur": 6,
+   "fadeIn": 0.1,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/sock-pull-on.mp3",
+   "at": "L0:دفيها-0.4",
+   "vol": 0.24
+  },
+  {
+   "file": "gen/blanket-spread.mp3",
+   "at": "L0:وتنام-0.3",
+   "vol": 0.12
+  },
+  {
+   "file": "gen/thermal-camera-hum.mp3",
+   "at": "L1-0.1",
+   "vol": 0.09,
+   "dur": 4.5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/heartbeat-slow.mp3",
+   "at": "L1:حرارة",
+   "vol": 0.11,
+   "dur": 4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/body-fluid-ambience.mp3",
+   "at": "L2-0.1",
+   "vol": 0.13,
+   "dur": 7,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/vessel-squeeze-swell.mp3",
+   "at": "L2:تضيق-0.2",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/vessel-squeeze-swell.mp3",
+   "at": "L3:تنفتح-0.2",
+   "vol": 0.18
+  },
+  {
+   "file": "gen/calendar-page-flip.mp3",
+   "at": "L4:نيتشر-0.2",
+   "vol": 0.12
+  },
+  {
+   "file": "gen/clock-tick-bedroom.mp3",
+   "at": "L5-0.1",
+   "vol": 0.07,
+   "dur": 5.5,
+   "fadeIn": 0.2,
+   "fadeOut": 1.2
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L5:بـ7",
+   "vol": 0.09
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L6:أطول",
+   "vol": 0.06
+  },
+  {
+   "file": "gen/city-night-still.mp3",
+   "at": "L7-0.1",
+   "vol": 0.09,
+   "dur": 9,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L7:واسعة",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/air-through-fabric.mp3",
+   "at": "L8:ونظيفة-0.2",
+   "vol": 0.1
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L9:كريتيفيا",
+   "vol": 0.12
+  }
+ ]
+}
