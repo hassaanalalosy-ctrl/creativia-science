@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-21-tiny-shrew",
+ "topic": "Sorex miipuvuchi: a tiny new shrew from Colorado's San Juan Mountains, the first new US land mammal from newly collected specimens since 1938 (Journal of Mammalogy, Dec 2026)",
+ "category": "حيوانات",
+ "mode": "light",
+ "sources": [
+  "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+  "https://www.cp24.com/news/world/2026/12/17/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/"
+ ],
+ "slides": [
+  {"type": "cover", "badge": "خبر علمي", "title": "حيوان ثديي جديد في أمريكا بعد أكثر من 80 عاماً!", "note": "هل تصدق؟", "pose": "jump",
+   "chips": [{"icon": "microscope", "label": "حيوانات"}, {"icon": "spark", "label": "اكتشاف جديد"}]},
+  {"type": "inner", "image": "https://www.colorado.edu/today/sites/default/files/styles/large_image_style/public/2026-11/Shrew.jpg", "fit": "contain",
+   "title": "1. جمجمة صغيرة لفتت النظر",
+   "body": "عام 2012 جمعت العالمة كريستي مكين عينات من جبال سان خوان في كولورادو، فلفتت نظرها جمجمة صغيرة بأسنان غير مألوفة.",
+   "credit": "الصورة: Nico Goda/CU Boulder", "chip": {"icon": "microscope", "label": "جامعة كولورادو"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"lens": {"row": [{"name": "dna", "h": 120}]}, "d": 250}]},
+   "title": "2. الجينات حسمت الأمر",
+   "body": "عام 2024 عاد الفريق فلم يجد إلا فردين، ثم صور الجمجمة بالأشعة المقطعية وقرأ الجينوم: إنه نوع جديد من الزبابات.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "dna", "label": "تحليل جيني"}, "kreti": false},
+  {"type": "inner", "art": {"row": [{"name": "mountain", "h": 170}]},
+   "title": "3. اسمه يعني «صغير»",
+   "body": "سمي Sorex miipuvuchi من كلمة بلغة شعب اليوت تعني «صغير»، ويعيش في نطاق ضيق جداً من جبال سان خوان.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "star", "label": "اسم جديد"}, "kreti": false},
+  {"type": "text", "tag": "الخلاصة", "tagIcon": "flask", "title": "3 أشياء تذكرها",
+   "points": ["أول ثديي بري جديد في أمريكا من عينات جديدة منذ 1938", "من أصغر الثدييات المعروفة، وقد يكون نادراً جداً", "في العالم نحو 400 نوع من الزبابات، منها 11 في كولورادو"], "note": "احفظها!"},
+  {"type": "end"}
+ ],
+ "caption": "حيوان ثديي جديد في أمريكا بعد أكثر من 80 عاماً! ✦\n\nأعلن باحثون من جامعة كولورادو بولدر اكتشاف نوع جديد من الزبابات (Shrew) سموه Sorex miipuvuchi، من كلمة بلغة شعب اليوت تعني «صغير». وهو من أصغر الثدييات المعروفة، ويعيش في نطاق ضيق من جبال سان خوان بولاية كولورادو.\n\nبدأت القصة عام 2012 حين لفتت جمجمة صغيرة بأسنان غير مألوفة نظر العالمة كريستي مكين. وفي 2024 عاد الفريق فلم يجد إلا فردين، ثم أكد تصوير الجمجمة بالأشعة المقطعية وقراءة الجينوم أنه نوع جديد.\n\nإنه أول حيوان ثديي بري جديد في الولايات المتحدة يوصف من عينات جديدة منذ عام 1938، وقد يكون نادراً جداً. نشرت الدراسة في مجلة Journal of Mammalogy.\n\nبرأيك، كم نوعاً من الحيوانات ما زال ينتظر الاكتشاف؟ 👇\n\nالمصادر: Journal of Mammalogy · CU Boulder · CNN\n\n#كريتيفيا_ساينس #علوم #معلومات #حيوانات #اكتشاف #طبيعة #science #animals #nature"
+}
