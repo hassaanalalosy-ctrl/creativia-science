@@ -1070,5 +1070,29 @@
     "seconds": 3,
     "made": "2026-12-18",
     "for": "2026-12-18-breath-hot-cold"
+  },
+  {
+    "name": "sock-pull-on",
+    "file": "gen/sock-pull-on.mp3",
+    "prompt": "a soft knitted wool sock being pulled onto a foot in a quiet bedroom, gentle fabric stretch and rustle, close, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-19",
+    "for": "2026-12-19-warm-socks"
+  },
+  {
+    "name": "clock-tick-bedroom",
+    "file": "gen/clock-tick-bedroom.mp3",
+    "prompt": "a quiet bedside alarm clock ticking in a silent bedroom at night, soft and steady, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-19",
+    "for": "2026-12-19-warm-socks"
+  },
+  {
+    "name": "vessel-squeeze-swell",
+    "file": "gen/vessel-squeeze-swell.mp3",
+    "prompt": "a soft low muffled organic whoomp, like a soft rubber tube gently squeezing then swelling under water, subtle, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-19",
+    "for": "2026-12-19-warm-socks"
   }
 ]
