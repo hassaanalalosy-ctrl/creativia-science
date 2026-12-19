@@ -1,7 +1,10 @@
 {
  "mode": "dark",
  "category": "جسم الإنسان",
- "alert": {"title": "لماذا تساعدك الجوارب الدافئة على النوم أسرع؟", "label": "ريل جديد"},
+ "alert": {
+  "title": "لماذا تساعدك الجوارب الدافئة على النوم أسرع؟",
+  "label": "ريل جديد"
+ },
  "fact": {
   "tag": "معلومة سريعة",
   "category": "حيوانات",
@@ -9,8 +12,14 @@
   "icon2": "microscope",
   "title": "الدلفين ينام بنصف دماغه!",
   "lines": 1,
-  "body": "يرتاح نصف دماغه ويبقى النصف الآخر يقظاً، فتبقى إحدى عينيه مفتوحة ويصعد ليتنفس.",
-  "art": {"row": [{"name": "brain"}]},
-  "credit": "المصدر: Scientific American · UT Marine Science Institute"
+  "body": "يرتاح نصف دماغه ويبقى النصف الآخر يقظاً ليصعد ويتنفس.",
+  "art": {
+   "row": [
+    {
+     "name": "brain"
+    }
+   ]
+  },
+  "credit": "المصدر: Scientific American · UTMSI"
  }
 }
