@@ -1094,5 +1094,29 @@
     "seconds": 2,
     "made": "2026-12-19",
     "for": "2026-12-19-warm-socks"
+  },
+  {
+    "name": "tyre-gauge-press",
+    "file": "gen/tyre-gauge-press.mp3",
+    "prompt": "a metal tyre pressure gauge pressed onto a car tyre valve, short air hiss and a click, close, outdoors, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-20",
+    "for": "2026-12-20-cold-tyre"
+  },
+  {
+    "name": "air-compressor-station",
+    "file": "gen/air-compressor-station.mp3",
+    "prompt": "a small air compressor running at a petrol station, steady motor hum with soft hiss, distant, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-20",
+    "for": "2026-12-20-cold-tyre"
+  },
+  {
+    "name": "brake-squeal-dry",
+    "file": "gen/brake-squeal-dry.mp3",
+    "prompt": "a car braking firmly on a dry asphalt street, short tyre squeal and rubber scrub, outdoors, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-20",
+    "for": "2026-12-20-cold-tyre"
   }
 ]
