@@ -1,0 +1,166 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "التاير ينزل بالبرد وما بيه ثقب… شلون؟",
+ "category": "سيارات/فيزياء",
+ "lines": [
+  {
+   "say": "الصبح بالبرد، التاير نازل… وما بيه ثقب! لعد وين راح الهوى؟",
+   "show": "الصبح {بالبرد،|cool} {التاير|bad} {نازل…|bad} وما بيه ثقب! لعد وين راح {الهوى؟|cool}"
+  },
+  {
+   "say": "الهوى ما طلع… بس تقلّص. لأن الهوى البارد ياخذ مكان أقل.",
+   "show": "{الهوى|cool} ما طلع… بس {تقلص.|cool} لأن الهوى {البارد|cool} ياخذ مكان {أقل.|cool}"
+  },
+  {
+   "say": "وكل ما تنزل الحرارة ست درجات تقريباً… التاير ينقص بحدود باوند.",
+   "show": "وكل ما تنزل الحرارة {6|cool} {درجات|cool} تقريباً… التاير {ينقص|bad} بحدود {باوند.|bad}"
+  },
+  {
+   "say": "والمشكلة؟ التاير الناقص ما يبين بالعين!",
+   "show": "والمشكلة؟ التاير {الناقص|bad} ما يبين {بالعين!|bad}"
+  },
+  {
+   "say": "الناقص يسخن أكثر، والبريك يضعف، والسيارة تصرف بنزين أكثر.",
+   "show": "{الناقص|bad} {يسخن|heat} أكثر، والبريك {يضعف،|bad} والسيارة تصرف {بنزين|bad} أكثر."
+  },
+  {
+   "say": "وبعد ما تسوق، التاير يحمى… والرقم يطلع أعلى.",
+   "show": "وبعد ما {تسوق،|heat} التاير {يحمى…|heat} والرقم يطلع {أعلى.|bad}"
+  },
+  {
+   "say": "زين، شنسوي؟ افحصه الصبح وهو بارد، قبل ما تسوق.",
+   "show": "زين، شنسوي؟ {افحصه|good} {الصبح|good} وهو {بارد،|cool} قبل ما تسوق."
+  },
+  {
+   "say": "والرقم الصحيح مكتوب على باب السايق.",
+   "show": "والرقم {الصحيح|good} مكتوب على {باب|good} {السايق.|good}"
+  },
+  {
+   "say": "واللي على التاير؟ هذا أعلى حد يتحمله… مو المطلوب!",
+   "show": "واللي على {التاير؟|bad} هذا {أعلى|bad} حد يتحمله… مو {المطلوب!|good}"
+  },
+  {
+   "say": "لا تطلّع منه هوى وهو حار… من يبرد، ينزل أكثر!",
+   "show": "لا {تطلع|bad} منه هوى وهو {حار…|heat} من {يبرد،|cool} ينزل أكثر!"
+  },
+  {
+   "say": "احفظه، وشاركه ويا واحد عنده سيارة… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظه، {وشاركه|good} ويا واحد عنده {سيارة…|good} وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L10:end+1.8",
+ "coverAt": "L0:نازل+0.6",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "tyre-gauge-press",
+   "prompt": "a metal tyre pressure gauge pressed onto a car tyre valve, short air hiss and a click, close, outdoors, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "air-compressor-station",
+   "prompt": "a small air compressor running at a petrol station, steady motor hum with soft hiss, distant, no music, no voices",
+   "seconds": 5
+  },
+  {
+   "name": "brake-squeal-dry",
+   "prompt": "a car braking firmly on a dry asphalt street, short tyre squeal and rubber scrub, outdoors, no music, no voices",
+   "seconds": 2
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/dawn-birds-city.mp3",
+   "at": 0,
+   "vol": 0.1,
+   "dur": 6,
+   "fadeIn": 0.1,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/pipe-pressure-creak.mp3",
+   "at": "L0:نازل-0.2",
+   "vol": 0.1
+  },
+  {
+   "file": "gen/cold-wind-chamber.mp3",
+   "at": "L1-0.1",
+   "vol": 0.1,
+   "dur": 5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "gen/tyre-gauge-press.mp3",
+   "at": "L2:باوند-0.3",
+   "vol": 0.18
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L2:6",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/winter-street-dusk.mp3",
+   "at": "L3-0.1",
+   "vol": 0.09,
+   "dur": 4,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/fog-road-passby.mp3",
+   "at": "L4-0.1",
+   "vol": 0.1,
+   "dur": 4.5,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/brake-squeal-dry.mp3",
+   "at": "L4:يضعف-0.4",
+   "vol": 0.12
+  },
+  {
+   "file": "gen/air-compressor-station.mp3",
+   "at": "L5-0.1",
+   "vol": 0.09,
+   "dur": 4.5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "gen/tyre-gauge-press.mp3",
+   "at": "L5:والرقم-0.3",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/dawn-birds-city.mp3",
+   "at": "L6-0.1",
+   "vol": 0.09,
+   "dur": 10,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L6:افحصه",
+   "vol": 0.07
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L10:كريتيفيا",
+   "vol": 0.12
+  },
+  {
+   "file": "gen/gas-hiss-equalize.mp3",
+   "at": "L9:تطلع-0.1",
+   "vol": 0.1
+  }
+ ]
+}

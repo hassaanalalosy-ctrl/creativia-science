@@ -1,0 +1,19 @@
+{
+ "mode": "dark",
+ "category": "فيزياء",
+ "alert": {
+  "title": "لماذا ينقص هواء إطار السيارة في الصباح البارد؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "brain",
+  "icon2": "microscope",
+  "title": "البومة تدير رأسها 270 درجة!",
+  "lines": 1,
+  "body": "وتفعل ذلك دون أن تتضرر أوعيتها الدموية، كما بينت دراسة لجامعة جونز هوبكنز.",
+  "art": {"row": [{"name": "eye"}]},
+  "credit": "المصدر: National Geographic · ScienceDaily"
+ }
+}
