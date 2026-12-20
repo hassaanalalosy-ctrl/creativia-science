@@ -11,9 +11,15 @@
   "icon": "brain",
   "icon2": "microscope",
   "title": "البومة تدير رأسها 270 درجة!",
-  "lines": 1,
-  "body": "وتفعل ذلك دون أن تتضرر أوعيتها الدموية، كما بينت دراسة لجامعة جونز هوبكنز.",
-  "art": {"row": [{"name": "eye"}]},
+  "lines": 2,
+  "body": "ولا تتضرر أوعيتها الدموية.",
+  "art": {
+   "row": [
+    {
+     "name": "eye"
+    }
+   ]
+  },
   "credit": "المصدر: National Geographic · ScienceDaily"
  }
 }
