@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-22-kitchen-myths",
+ "topic": "3 kitchen myths: salt does not make water boil noticeably faster, microwaves do not make food radioactive, hot food can go straight into the fridge (in shallow containers, within 2 hours)",
+ "category": "كيمياء ومطبخ",
+ "mode": "light",
+ "sources": [
+  "https://www.livescience.com/56214-does-salt-make-water-boil-faster.html",
+  "https://van.physics.illinois.edu/ask/listing/1447",
+  "https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm",
+  "https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens",
+  "https://www.fsis.usda.gov/es/node/3288",
+  "https://www.fda.gov/food/people-risk-foodborne-illness/tips-chill-food-food-safety-moms-be"
+ ],
+ "slides": [
+  {"type": "cover", "badge": "خرافة أم حقيقة؟", "title": "خرافات المطبخ: هل يغلي الماء المالح أسرع؟", "note": "هل تصدق؟", "pose": "point",
+   "chips": [{"icon": "flask", "label": "كيمياء"}, {"icon": "spark", "label": "خرافات"}]},
+  {"type": "text", "tag": "الخرافة 1", "tagIcon": "flask", "title": "الملح يجعل الماء يغلي أسرع",
+   "points": ["خرافة: الملح يرفع درجة غليان الماء قليلاً", "وبالكمية المعتادة في الطبخ يكاد الفرق لا يلاحظ", "نضيفه من أجل الطعم، لا لتسريع الغليان"], "note": "مدهش!"},
+  {"type": "text", "tag": "الخرافة 2", "tagIcon": "atom", "title": "الميكروويف يجعل الطعام مشعاً",
+   "points": ["خرافة: موجاته لا تجعل الطعام مشعاً", "إنها تهز جزيئات الماء في الطعام فيسخن", "ولا يفقد الطعام من قيمته الغذائية أكثر من الطبخ العادي"]},
+  {"type": "text", "tag": "الخرافة 3", "tagIcon": "drop", "title": "الطعام الساخن لا يوضع في الثلاجة",
+   "points": ["خرافة: يمكن وضعه في الثلاجة مباشرة", "قسم الكميات الكبيرة في أوعية مسطحة ليبرد أسرع", "ولا تتركه خارج الثلاجة أكثر من ساعتين"], "note": "احفظها!"},
+  {"type": "inner", "art": {"row": [{"name": "drop", "h": 130}, "→", {"name": "thermometer", "h": 190}]},
+   "title": "كيف يسخن الميكروويف الطعام؟",
+   "body": "موجاته تجعل جزيئات الماء في الطعام تهتز بسرعة، وهذا الاهتزاز يتحول إلى حرارة تطهو الطعام.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "atom", "label": "فيزياء المطبخ"}, "kreti": false},
+  {"type": "end"}
+ ],
+ "caption": "تضع الملح في القدر حتى يغلي الماء أسرع؟ العلم يقول شيئاً آخر ✦\n\nالملح يرفع درجة غليان الماء قليلاً، لكن بالكمية التي نستخدمها في الطبخ يكاد الفرق لا يلاحظ. نضيفه من أجل الطعم فقط.\n\nوالميكروويف لا يجعل الطعام مشعاً: موجاته تهز جزيئات الماء في الطعام فتولد الحرارة، وتقول إدارة الغذاء والدواء الأمريكية إنه لا يفقد الطعام من قيمته الغذائية أكثر من الطبخ العادي.\n\nأما الطعام الساخن فيمكن وضعه في الثلاجة مباشرة، والأفضل تقسيم الكميات الكبيرة في أوعية مسطحة ليبرد أسرع، وعدم تركه خارج الثلاجة أكثر من ساعتين.\n\nأي خرافة كنت تصدقها: الملح، أم الميكروويف، أم الثلاجة؟ 👇\n\nالمصادر: FDA · USDA · EPA · Live Science · University of Illinois\n\n#كريتيفيا_ساينس #علوم #معلومات #كيمياء #مطبخ #خرافات #science #chemistry #kitchen"
+}
