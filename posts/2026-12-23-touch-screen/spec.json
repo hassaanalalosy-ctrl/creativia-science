@@ -1,0 +1,177 @@
+{
+ "id": "2026-12-23-touch-screen",
+ "topic": "How a capacitive touchscreen finds your finger; why gloves and water confuse it",
+ "category": "تكنولوجيا",
+ "mode": "light",
+ "sources": [
+  "https://www.mcgill.ca/oss/node/11574",
+  "https://www.sciencealert.com/how-does-a-touchscreen-actually-work",
+  "https://www.popsci.com/why-does-drop-water-confuse-my-touchscreen/"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "badge": "كيف يعمل؟",
+   "title": "كيف تعرف شاشة هاتفك مكان إصبعك؟",
+   "note": "انظر هنا!",
+   "pose": "think",
+   "chips": [
+    {
+     "icon": "bolt",
+     "label": "تكنولوجيا"
+    },
+    {
+     "icon": "spark",
+     "label": "كيف يعمل؟"
+    }
+   ]
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<rect x='120' y='16' width='160' height='268' rx='26'/>"
+      ],
+      "palette": "purple",
+      "box": [
+       120,
+       16,
+       280,
+       284
+      ],
+      "details": [
+       "<rect x='132' y='34' width='136' height='232' rx='14' fill='#160B26'/>",
+       "<path d='M146 40V260M164 40V260M182 40V260M200 40V260M218 40V260M236 40V260M254 40V260M138 54H262M138 74H262M138 94H262M138 114H262M138 134H262M138 154H262M138 174H262M138 194H262M138 214H262M138 234H262M138 254H262' stroke='#7FE0FF' stroke-opacity='.7' stroke-width='2' fill='none'/>"
+      ],
+      "h": 230
+     }
+    ]
+   },
+   "title": "1. شبكة لا تراها",
+   "body": "تحت الزجاج شبكة من أسلاك شفافة أرفع من أن تلاحظها، تخزن شحنة كهربائية صغيرة عند كل تقاطع.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "atom",
+    "label": "تحت الزجاج"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<rect x='120' y='16' width='160' height='268' rx='26'/>"
+      ],
+      "palette": "purple",
+      "box": [
+       120,
+       16,
+       280,
+       284
+      ],
+      "details": [
+       "<rect x='132' y='34' width='136' height='232' rx='14' fill='#160B26'/>",
+       "<path d='M146 40V260M164 40V260M182 40V260M200 40V260M218 40V260M236 40V260M254 40V260M138 54H262M138 74H262M138 94H262M138 114H262M138 134H262M138 154H262M138 174H262M138 194H262M138 214H262M138 234H262M138 254H262' stroke='#7FE0FF' stroke-opacity='.7' stroke-width='2' fill='none'/>",
+       "<circle cx='200' cy='134' r='40' fill='#FFD166' opacity='.28'/><circle cx='200' cy='134' r='24' fill='#FFD166' opacity='.55'/><circle cx='200' cy='134' r='9' fill='#FFFFFF'/>"
+      ],
+      "h": 230
+     }
+    ]
+   },
+   "title": "2. إصبعك يغير الشحنة",
+   "body": "جلدك يوصل الكهرباء، فإذا لمست الشاشة تغيرت الشحنة في تلك النقطة، ويحسب المعالج مكانها.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "bolt",
+    "label": "لحظة اللمس"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<path d='M150 250 L150 168 C136 158 112 138 104 122 C98 108 116 98 128 108 L152 130 L152 62 C152 42 180 42 180 62 L180 54 C180 34 208 34 208 54 L208 62 C208 44 236 44 236 64 L236 82 C236 66 262 66 262 84 L262 180 C262 206 252 222 246 232 L246 250 Z' stroke-linejoin='round'/>"
+      ],
+      "palette": "red",
+      "box": [
+       100,
+       38,
+       264,
+       284
+      ],
+      "details": [
+       "<rect x='142' y='240' width='112' height='44' rx='14' fill='#FFE0EC'/>",
+       "<path d='M180 62V128M208 62V126M236 82V130' stroke='#8E1028' stroke-opacity='.45' stroke-width='5' stroke-linecap='round'/>",
+       "<path d='M160 254V272M178 254V272M196 254V272M214 254V272M232 254V272' stroke='#E0457E' stroke-width='4' stroke-linecap='round'/>"
+      ],
+      "h": 210
+     }
+    ]
+   },
+   "title": "3. لماذا لا تعمل بالقفاز؟",
+   "body": "القفاز العادي عازل، فلا تشعر الشاشة بإصبعك. أما قفازات اللمس ففي أطراف أصابعها خيوط موصلة للكهرباء.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "flask",
+    "label": "في الشتاء"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<rect x='120' y='16' width='160' height='268' rx='26'/>"
+      ],
+      "palette": "purple",
+      "box": [
+       120,
+       16,
+       280,
+       284
+      ],
+      "details": [
+       "<rect x='132' y='34' width='136' height='232' rx='14' fill='#160B26'/>",
+       "<rect x='146' y='58' width='28' height='28' rx='8' opacity='.55' fill='#5FA4F5'/><rect x='186' y='58' width='28' height='28' rx='8' opacity='.55' fill='#4FD67A'/><rect x='226' y='58' width='28' height='28' rx='8' opacity='.55' fill='#FF9F43'/><rect x='146' y='100' width='28' height='28' rx='8' opacity='.55' fill='#FF8FB8'/><rect x='186' y='100' width='28' height='28' rx='8' opacity='.55' fill='#FFD23F'/><rect x='226' y='100' width='28' height='28' rx='8' opacity='.55' fill='#5CC7F7'/><rect x='146' y='142' width='28' height='28' rx='8' opacity='.55' fill='#A35BF0'/><rect x='186' y='142' width='28' height='28' rx='8' opacity='.55' fill='#FF5A5F'/><rect x='226' y='142' width='28' height='28' rx='8' opacity='.55' fill='#D9DCE6'/>",
+       "<path d='M164 68.0 C170.0 81.5 179 87.5 179 95.0 A15 15 0 1 1 149 95.0 C149 87.5 158.0 81.5 164 68.0 Z' fill='#7FD0FF'/><circle cx='158.75' cy='93.5' r='3.3' fill='#FFFFFF'/><path d='M226 97.6 C233.6 114.7 245 122.3 245 131.8 A19 19 0 1 1 207 131.8 C207 122.3 218.4 114.7 226 97.6 Z' fill='#7FD0FF'/><circle cx='219.35' cy='129.9' r='4.18' fill='#FFFFFF'/><path d='M178 140.0 C186.0 158.0 198 166.0 198 176.0 A20 20 0 1 1 158 176.0 C158 166.0 170.0 158.0 178 140.0 Z' fill='#7FD0FF'/><circle cx='171.0' cy='174.0' r='4.4' fill='#FFFFFF'/><path d='M236 185.2 C241.2 196.9 249 202.1 249 208.6 A13 13 0 1 1 223 208.6 C223 202.1 230.8 196.9 236 185.2 Z' fill='#7FD0FF'/><circle cx='231.45' cy='207.3' r='2.86' fill='#FFFFFF'/><path d='M196 209.6 C201.6 222.2 210 227.8 210 234.8 A14 14 0 1 1 182 234.8 C182 227.8 190.4 222.2 196 209.6 Z' fill='#7FD0FF'/><circle cx='191.1' cy='233.4' r='3.08' fill='#FFFFFF'/>"
+      ],
+      "h": 230
+     }
+    ]
+   },
+   "title": "4. ولماذا يربكها الماء؟",
+   "body": "قطرات الماء تغير الشحنة أيضاً، فقد تظنها الشاشة لمسات. لذلك امسح هاتفك إذا ابتل بالمطر.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "تحت المطر"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "الخلاصة",
+   "tagIcon": "bolt",
+   "title": "3 أشياء تذكرها",
+   "points": [
+    "شاشة هاتفك تستشعر الشحنة، لا قوة الضغط",
+    "القفاز العادي يعزل إصبعك عن الشاشة",
+    "بعض الشاشات القديمة تعمل بالضغط، ولو بالقفاز"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "كيف تعرف شاشة هاتفك مكان إصبعك؟ ليس بالضغط! ✦\n\nتحت زجاج الشاشة شبكة من أسلاك شفافة تخزن شحنة كهربائية صغيرة. وجلدك يوصل الكهرباء، فحين تلمس الشاشة تتغير الشحنة في تلك النقطة، ويحسب المعالج مكان اللمسة.\n\nولهذا لا تستجيب الشاشة للقفاز العادي في البرد لأنه عازل، بينما تعمل قفازات اللمس بخيوط موصلة في أطراف الأصابع. وقطرات المطر قد تربك الشاشة لأنها تغير الشحنة أيضاً.\n\nوهناك نوع أقدم يعمل بالضغط (Resistive)، ما زال في بعض أجهزة الصراف، ويستجيب حتى للقفاز.\n\nأيهما أزعجك أكثر في الشتاء: القفاز أم قطرات المطر على الشاشة؟ 👇\n\nالمصادر: McGill University · ScienceAlert · Popular Science\n\n#كريتيفيا_ساينس #علوم #تكنولوجيا #هاتف #معلومات #كيف_يعمل #science #technology #touchscreen"
+}

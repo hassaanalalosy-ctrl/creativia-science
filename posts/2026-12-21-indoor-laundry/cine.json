@@ -1,0 +1,202 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تنشر الملابس بالغرفة؟ المي يطلع بالحايط!",
+ "category": "فيزياء/بيت",
+ "lines": [
+  {
+   "say": "تنشر الملابس بالغرفة؟ المي راح يطلع بالحايط! شلون؟",
+   "show": "تنشر {الملابس|cool} بالغرفة؟ {المي|water} راح يطلع {بالحايط!|bad} شلون؟"
+  },
+  {
+   "say": "وجبة غسيل وِحدة بيها بحدود لترين مي… ومِن تنشف، وين يروح المي؟",
+   "show": "وجبة غسيل وحدة بيها بحدود {لترين|water} {مي…|water} ومن تنشف، وين يروح {المي؟|water}"
+  },
+  {
+   "say": "يصير بخار بهوى الغرفة… وإنت ما تشوفه.",
+   "show": "يصير {بخار|cool} بهوى الغرفة… وإنت ما تشوفه."
+  },
+  {
+   "say": "ومِن يوصل للشباك أو الحايط البارد… يرجع مي!",
+   "show": "ومن يوصل {للشباك|cool} أو {الحايط|cool} {البارد…|cool} يرجع {مي!|water}"
+  },
+  {
+   "say": "والحايط اللي يبقى مبلّل، يطلع بيه عَفَن أسود.",
+   "show": "والحايط اللي يبقى {مبلل،|water} يطلع بيه {عفن|bad} {أسود.|bad}"
+  },
+  {
+   "say": "تصبُغه؟ يرجع العَفَن! لأن الرطوبة بعدها بالهوى.",
+   "show": "تصبغه؟ {يرجع|bad} {العفن!|bad} لأن {الرطوبة|water} بعدها {بالهوى.|cool}"
+  },
+  {
+   "say": "زين، شنسوي؟ انشُر برّة، حتى لو الجو بارد… بس مو بالضباب!",
+   "show": "زين، شنسوي؟ {انشر|good} {برة،|good} حتى لو الجو {بارد…|cool} بس مو {بالضباب!|bad}"
+  },
+  {
+   "say": "وإذا تنشر بالبيت: بغرفة وِحدة، سدّ بابها، وافتح شباكها.",
+   "show": "وإذا تنشر بالبيت: بغرفة وحدة، {سد|good} {بابها،|good} {وافتح|good} {شباكها.|good}"
+  },
+  {
+   "say": "ولا تنشر على الصوبة! خلي الملابس بعيدة عنها متر على الأقل، حتى ما يصير حريق.",
+   "show": "ولا تنشر على {الصوبة!|heat} خلي الملابس بعيدة عنها {متر|good} على الأقل، حتى ما يصير {حريق.|bad}"
+  },
+  {
+   "say": "احفظه، وشاركه ويا اللي ينشر بالغرفة… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظه، {وشاركه|good} ويا اللي ينشر بالغرفة… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L9:end+1.8",
+ "coverAt": "L0:بالحايط+0.7",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "wet-shirt-shake",
+   "prompt": "a wet shirt shaken out once and hung on a drying rack, soft damp fabric snap, quiet room, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "paint-roller-wall",
+   "prompt": "a paint roller rolling up and down a plaster wall, soft sticky wet paint sound, close, no music, no voices",
+   "seconds": 3
+  },
+  {
+   "name": "clothes-line-breeze",
+   "prompt": "clothes flapping gently on a rooftop washing line in a light winter breeze, soft fabric flutter, no music, no voices",
+   "seconds": 6
+  },
+  {
+   "name": "room-door-close",
+   "prompt": "a wooden room door closing gently with one soft latch click, quiet room, no music, no voices",
+   "seconds": 1.5
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/wet-shirt-shake.mp3",
+   "at": 0.05,
+   "vol": 0.2
+  },
+  {
+   "file": "gen/wet-clothes-drip.mp3",
+   "at": 0.4,
+   "vol": 0.13,
+   "dur": 3.4,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/water-pour-glass.mp3",
+   "at": "L1:بحدود-0.5",
+   "vol": 0.16,
+   "dur": 2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:لترين",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/evaporation-hiss.mp3",
+   "at": "L1:تنشف-0.1",
+   "vol": 0.13,
+   "dur": 2.6,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/humidifier-mist.mp3",
+   "at": "L2",
+   "vol": 0.09,
+   "dur": 3.4,
+   "fadeIn": 0.3,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "gen/humidifier-mist.mp3",
+   "at": "L3-0.1",
+   "vol": 0.07,
+   "dur": 4.5,
+   "fadeIn": 0.4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": "L3:يرجع",
+   "vol": 0.16,
+   "dur": 2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/soil-fizz.mp3",
+   "at": "L4:عفن-0.3",
+   "vol": 0.1,
+   "dur": 2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/paint-roller-wall.mp3",
+   "at": "L5-0.45",
+   "vol": 0.18,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/dawn-birds-city.mp3",
+   "at": "L6-0.1",
+   "vol": 0.09,
+   "dur": 4.4,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/clothes-line-breeze.mp3",
+   "at": "L6:انشر-0.2",
+   "vol": 0.14,
+   "dur": 3.2,
+   "fadeIn": 0.2,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "gen/room-door-close.mp3",
+   "at": "L7:بابها-0.4",
+   "vol": 0.18
+  },
+  {
+   "file": "gen/window-open-wind.mp3",
+   "at": "L7:وافتح-0.2",
+   "vol": 0.13,
+   "dur": 2.4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/electric-heater-hum.mp3",
+   "at": "L8-0.1",
+   "vol": 0.1,
+   "dur": 5.5,
+   "fadeIn": 0.2,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L8:متر",
+   "vol": 0.07
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L9:كريتيفيا",
+   "vol": 0.12
+  },
+  {
+   "file": "gen/clothes-line-breeze.mp3",
+   "at": "L9",
+   "vol": 0.1,
+   "dur": 3.5,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  }
+ ]
+}
