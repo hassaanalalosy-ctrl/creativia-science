@@ -155,7 +155,7 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   else {
     let fc = [...vparts, ...fparts].join(';') + ';';
     const mix = (ids, name) => ids.map(x => `[${x}]`).join('') + `amix=inputs=${ids.length}:normalize=0:duration=longest[${name}]`;
-    if (V.length && F.length) fc += `${mix(V, 'vm')};${mix(F, 'fm')};[vm]asplit=2[vo][vk];[fm][vk]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=350[fd];[vo][fd]amix=inputs=2:normalize=0:duration=longest,atrim=0:${total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[out]`;
+    if (V.length && F.length) fc += `${mix(V, 'vm')};${mix(F, 'fm')};[vm]apad=whole_dur=${total},asplit=2[vo][vk];[fm][vk]sidechaincompress=threshold=0.02:ratio=6:attack=20:release=350[fd];[vo][fd]amix=inputs=2:normalize=0:duration=longest,atrim=0:${total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[out]`;
     else fc += `${mix(V.length ? V : F, 'mm')};[mm]atrim=0:${total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[out]`;
     args.push('-filter_complex', fc, '-map', '0:v', '-map', '[out]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', out);
     execFileSync('ffmpeg', args, { stdio: 'inherit' });

@@ -159,13 +159,13 @@
       if (pq > 0) { // two strokes of fresh paint: down the left, up the right
         const s1 = clamp(pq * 2), s2 = clamp(pq * 2 - 1); ctx.fillStyle = '#F4EFE8'; const y0 = 700, y1 = 1480; ctx.beginPath(); ctx.roundRect(140, y0, 270, Math.max(1, (y1 - y0) * s1), 18); ctx.fill(); if (s2 > 0) { const yy = y1 - (y1 - y0) * s2; ctx.beginPath(); ctx.roundRect(396, yy, 270, y1 - yy, 18); ctx.fill(); }
         ctx.save(); ctx.beginPath(); ctx.rect(140, y0, 530, y1 - y0); ctx.clip(); if (back > 0) { damp(300, 1000, 420, back * 0.6); mould(back * 0.95, clamp(back * 1.6)); } ctx.restore();
-        const rx = s2 > 0 ? 531 : 275, ry = s2 > 0 ? y1 - (y1 - y0) * s2 : y0 + (y1 - y0) * s1, off = E.in(clamp((lt - tb + 0.05) / 0.5)) * 1300; roller(rx + off, ry + 10); }
+        const rx = s2 > 0 ? 531 : 275, ry = s2 > 0 ? y1 - (y1 - y0) * s2 : y0 + (y1 - y0) * s1, off = E.in(clamp((lt - tb + 0.1) / 0.5)) * 1500; roller(rx + off, ry + 10); }
       vapour(lt + 4, 700, 1100, 900, clamp((lt - ta + 0.3) / 0.6), { tx: 380, ty: 900, spread: 700, spreadY: 800, n: 90, g: 0.02 });
       add(() => glow(1000, 600, 900, 'rgba(255,190,120,A)', 0.16)); });
     film(lt, true); scrim(0.78);
     if (t > at('L6') - 0.25) return '';
     return (lt > tm - 0.15 && lt < tp - 0.5 ? rise(q('L4:عفن', t), card(C.bad, ICON.warn, 'عفن أسود'), center(1600)) : '')
-      + (lt > tb - 0.1 && lt < ta - 0.1 ? rise(q('L5:يرجع', t), card(C.bad, ICON.swap, 'رجع من جديد'), center(1600)) : '')
+      + (lt > tb + 0.45 && lt < ta - 0.1 ? rise((lt - tb - 0.45) / 0.35, card(C.bad, ICON.swap, 'رجع من جديد'), center(1600)) : '')
       + (lt > ta - 0.1 ? rise(q('L5:بالهوى', t), card(C.cool, DROP, 'السبب: رطوبة الهوى'), center(1600)) : '');
   }
 
@@ -210,7 +210,7 @@
     film(lt, true); scrim(0.78);
     if (t > at('L8') - 0.25) return '';
     return (lt > td - 0.3 && lt < tw - 0.1 ? rise((lt - td + 0.3) / 0.4, card(C.good, DOORI, 'سد الباب'), center(1590)) : '')
-      + (lt > tw - 0.1 ? rise(q('L7:وافتح', t), card(C.good, WINO, 'افتح الشباك: البخار يطلع'), center(1590)) : '');
+      + (lt > tw + 0.1 ? rise((lt - tw - 0.1) / 0.3, card(C.good, WINO, 'افتح الشباك: البخار يطلع'), center(1590)) : '');
   }
 
   // 7. the heater (L8): a shirt hangs over the heater and starts to scorch; then it slides one metre away
