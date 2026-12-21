@@ -1118,5 +1118,37 @@
     "seconds": 2,
     "made": "2026-12-20",
     "for": "2026-12-20-cold-tyre"
+  },
+  {
+    "name": "wet-shirt-shake",
+    "file": "gen/wet-shirt-shake.mp3",
+    "prompt": "a wet shirt shaken out once and hung on a drying rack, soft damp fabric snap, quiet room, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-21",
+    "for": "2026-12-21-indoor-laundry"
+  },
+  {
+    "name": "paint-roller-wall",
+    "file": "gen/paint-roller-wall.mp3",
+    "prompt": "a paint roller rolling up and down a plaster wall, soft sticky wet paint sound, close, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-21",
+    "for": "2026-12-21-indoor-laundry"
+  },
+  {
+    "name": "clothes-line-breeze",
+    "file": "gen/clothes-line-breeze.mp3",
+    "prompt": "clothes flapping gently on a rooftop washing line in a light winter breeze, soft fabric flutter, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-21",
+    "for": "2026-12-21-indoor-laundry"
+  },
+  {
+    "name": "room-door-close",
+    "file": "gen/room-door-close.mp3",
+    "prompt": "a wooden room door closing gently with one soft latch click, quiet room, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-21",
+    "for": "2026-12-21-indoor-laundry"
   }
 ]
