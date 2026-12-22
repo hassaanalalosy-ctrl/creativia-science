@@ -1,0 +1,205 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "السيارة ما تشتغل بالبرد؟ البطارية بردت!",
+ "category": "سيارات/كيمياء",
+ "lines": [
+  {
+   "say": "الصبح بالبرد، سيارتك ما تشتغل؟ البطارية ما خلصت… بس بردت!",
+   "show": "الصبح {بالبرد،|cool} سيارتك ما {تشتغل؟|bad} البطارية ما خلصت… بس {بردت!|cool}"
+  },
+  {
+   "say": "البطارية مو خزان كهرباء… بيها تفاعل كيمياوي يطلّع الكهرباء.",
+   "show": "البطارية مو خزان كهرباء… بيها {تفاعل|good} {كيمياوي|good} يطلع {الكهرباء.|light}"
+  },
+  {
+   "say": "وبالبرد، هذا التفاعل يصير أبطأ… يعني تطلع كهرباء أقل.",
+   "show": "{وبالبرد،|cool} هذا التفاعل يصير {أبطأ…|cool} يعني تطلع كهرباء {أقل.|bad}"
+  },
+  {
+   "say": "قريب من الصفر، البطارية تخسر بحدود خمسة وثلاثين بالمية من قوتها!",
+   "show": "قريب من {الصفر،|cool} البطارية تخسر بحدود {35%|bad} من قوتها!"
+  },
+  {
+   "say": "وزيت المحرك هَمّ يصير ثخين… والمحرك يحتاج قوة أكثر حتى يدور.",
+   "show": "وزيت {المحرك|heat} هم يصير {ثخين…|heat} والمحرك يحتاج {قوة|bad} {أكثر|bad} حتى يدور."
+  },
+  {
+   "say": "يعني البطارية تنطي أقل… والمحرك يريد أكثر!",
+   "show": "يعني البطارية تنطي {أقل…|cool} والمحرك يريد {أكثر!|heat}"
+  },
+  {
+   "say": "زين، شنسوي؟ قبل ما تشغّل، طفّي الضوء والتدفئة والراديو.",
+   "show": "زين، شنسوي؟ قبل ما تشغل، {طفي|good} {الضوء|good} {والتدفئة|good} {والراديو.|good}"
+  },
+  {
+   "say": "لا تشغّل أكثر من عشر ثواني… انتظر شوية وجرّب مرة ثانية.",
+   "show": "لا تشغل أكثر من {10|bad} {ثواني…|bad} {انتظر|cool} شوية وجرب مرة ثانية."
+  },
+  {
+   "say": "بطاريتك عمرها أكثر من ثلاث سنين؟ افحصها قبل ما تِعطَل بيك.",
+   "show": "بطاريتك عمرها أكثر من {3|heat} {سنين؟|heat} {افحصها|good} قبل ما تعطل بيك."
+  },
+  {
+   "say": "احفظ الفيديو، وشاركه ويا كل واحد عنده سيارة… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو، {وشاركه|good} ويا كل واحد عنده سيارة… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L9:end+1.8",
+ "coverAt": "L0:بردت+0.6",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "cold-crank-struggle",
+   "prompt": "a car engine starter cranking slowly and weakly on a freezing morning, struggling, does not start, outside, no music, no voices",
+   "seconds": 3
+  },
+  {
+   "name": "ignition-key-turn",
+   "prompt": "a car key turned in the ignition lock, two soft metal clicks, close, quiet cabin, no music, no voices",
+   "seconds": 1
+  },
+  {
+   "name": "tester-clamps-snap",
+   "prompt": "two battery tester crocodile clamps snapping onto car battery terminals, short metal clicks, workshop, no music, no voices",
+   "seconds": 1.5
+  },
+  {
+   "name": "car-engine-starts",
+   "prompt": "a car engine starting on the first try on a cold morning and settling into a smooth quiet idle, outside, no music, no voices",
+   "seconds": 3
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/ignition-key-turn.mp3",
+   "at": 0.05,
+   "vol": 0.18
+  },
+  {
+   "file": "gen/cold-crank-struggle.mp3",
+   "at": 0.4,
+   "vol": 0.18,
+   "dur": 2.8,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/bridge-dawn-wind.mp3",
+   "at": 0,
+   "vol": 0.1,
+   "dur": 4.5,
+   "fadeIn": 0.2,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/soil-fizz.mp3",
+   "at": "L1:تفاعل-0.2",
+   "vol": 0.1,
+   "dur": 2.4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/thermal-camera-hum.mp3",
+   "at": "L1:الكهرباء-0.2",
+   "vol": 0.1,
+   "dur": 2.2,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/cold-wind-chamber.mp3",
+   "at": "L2-0.1",
+   "vol": 0.1,
+   "dur": 3.2,
+   "fadeIn": 0.3,
+   "fadeOut": 0.7
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:35",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/oil-drip-asphalt.mp3",
+   "at": "L4:وزيت",
+   "vol": 0.14,
+   "dur": 2.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/cold-crank-struggle.mp3",
+   "at": "L4:قوة",
+   "vol": 0.12,
+   "dur": 2,
+   "fadeIn": 0,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/headlight-stalk-click.mp3",
+   "at": "L6:الضوء",
+   "vol": 0.18
+  },
+  {
+   "file": "gen/heater-switch-click.mp3",
+   "at": "L6:والتدفئة",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/car-defrost-fan.mp3",
+   "at": "L6-0.1",
+   "vol": 0.08,
+   "dur": 1.6,
+   "fadeOut": 0.2
+  },
+  {
+   "file": "gen/heater-switch-click.mp3",
+   "at": "L6:والراديو",
+   "vol": 0.14
+  },
+  {
+   "file": "gen/ignition-key-turn.mp3",
+   "at": "L7-0.05",
+   "vol": 0.16
+  },
+  {
+   "file": "gen/cold-crank-struggle.mp3",
+   "at": "L7+0.1",
+   "vol": 0.16,
+   "dur": 2.4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/clock-tick-bedroom.mp3",
+   "at": "L7:انتظر-0.1",
+   "vol": 0.12,
+   "dur": 2.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/tester-clamps-snap.mp3",
+   "at": "L8:افحصها+0.2",
+   "vol": 0.18
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L8:تعطل",
+   "vol": 0.07
+  },
+  {
+   "file": "gen/car-engine-starts.mp3",
+   "at": "L9",
+   "vol": 0.14,
+   "dur": 3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L9:كريتيفيا",
+   "vol": 0.12
+  }
+ ]
+}
