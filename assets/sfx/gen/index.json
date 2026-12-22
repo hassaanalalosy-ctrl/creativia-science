@@ -1150,5 +1150,37 @@
     "seconds": 1.5,
     "made": "2026-12-21",
     "for": "2026-12-21-indoor-laundry"
+  },
+  {
+    "name": "cold-crank-struggle",
+    "file": "gen/cold-crank-struggle.mp3",
+    "prompt": "a car engine starter cranking slowly and weakly on a freezing morning, struggling, does not start, outside, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-22",
+    "for": "2026-12-22-cold-battery"
+  },
+  {
+    "name": "ignition-key-turn",
+    "file": "gen/ignition-key-turn.mp3",
+    "prompt": "a car key turned in the ignition lock, two soft metal clicks, close, quiet cabin, no music, no voices",
+    "seconds": 1,
+    "made": "2026-12-22",
+    "for": "2026-12-22-cold-battery"
+  },
+  {
+    "name": "tester-clamps-snap",
+    "file": "gen/tester-clamps-snap.mp3",
+    "prompt": "two battery tester crocodile clamps snapping onto car battery terminals, short metal clicks, workshop, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-22",
+    "for": "2026-12-22-cold-battery"
+  },
+  {
+    "name": "car-engine-starts",
+    "file": "gen/car-engine-starts.mp3",
+    "prompt": "a car engine starting on the first try on a cold morning and settling into a smooth quiet idle, outside, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-22",
+    "for": "2026-12-22-cold-battery"
   }
 ]
