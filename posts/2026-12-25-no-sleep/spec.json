@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-25-no-sleep",
+ "topic": "What happens to your body if you stay awake for 24 hours",
+ "category": "جسم الإنسان",
+ "mode": "light",
+ "sources": [
+  "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html",
+  "https://health.clevelandclinic.org/how-long-can-you-go-without-sleep",
+  "https://health.clevelandclinic.org/10-ways-sleep-deprivation-affects-your-health",
+  "https://www.sleepfoundation.org/articles/lack-sleep-may-increase-calorie-consumption",
+  "https://pubmed.ncbi.nlm.nih.gov/18564298/",
+  "https://www.urmc.rochester.edu/news/story/to-sleep-perchance-to-clean",
+  "https://pubmed.ncbi.nlm.nih.gov/24136970/",
+  "https://www.cdc.gov/sleep/about/index.html"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "badge": "ماذا لو؟",
+   "title": "ماذا يحدث لجسمك إذا سهرت 24 ساعة؟",
+   "note": "هل جربتها؟",
+   "pose": "point",
+   "chips": [
+    {
+     "icon": "brain",
+     "label": "جسم الإنسان"
+    },
+    {
+     "icon": "clock",
+     "label": "ساعة بساعة"
+    }
+   ]
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "moon"
+     },
+     "→",
+     {
+      "name": "brain"
+     }
+    ]
+   },
+   "title": "1. بعد 17 ساعة",
+   "body": "يتباطأ تركيزك ورد فعلك، فيصبح أداؤك قريباً من أداء شخص في دمه كحول بنسبة 0.05%.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "clock",
+    "label": "17 ساعة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "brain"
+     },
+     "+",
+     {
+      "name": "heart"
+     }
+    ]
+   },
+   "title": "2. بعد 24 ساعة",
+   "body": "يشبه أداؤك نسبة كحول 0.10%، ويرتفع هرمونا التوتر: الكورتيزول والأدرينالين.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "clock",
+    "label": "24 ساعة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "moon"
+     },
+     "→",
+     {
+      "parts": [
+       "<circle cx='200' cy='150' r='110'/>"
+      ],
+      "palette": "white",
+      "box": [
+       90,
+       40,
+       310,
+       260
+      ],
+      "details": [
+       "<circle cx='200' cy='150' r='70' fill='none' stroke='#C8CCD8' stroke-width='6'/>"
+      ]
+     }
+    ]
+   },
+   "title": "3. جوع أكثر",
+   "body": "قلة النوم ترفع هرمون الجوع (الغريلين) وتخفض هرمون الشبع (اللبتين)، فتشعر بجوع أكبر في اليوم التالي.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "هرمونات"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "brain"
+     },
+     "+",
+     {
+      "name": "drop"
+     }
+    ]
+   },
+   "title": "4. الدماغ ينظف نفسه بالنوم",
+   "body": "تجارب على الفئران أظهرت أن الدماغ يتخلص من فضلاته، ومنها بروتين أميلويد بيتا، أسرع أثناء النوم.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "microscope",
+    "label": "دراسة على الفئران"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "الخلاصة",
+   "tagIcon": "flask",
+   "title": "3 أشياء تذكرها",
+   "points": [
+    "لا تقد السيارة بعد ليلة بلا نوم.",
+    "ليلة نوم جيدة تعيد معظم ما خسرته، لكن السهر المتكرر أخطر.",
+    "يحتاج البالغ عادة 7 ساعات نوم أو أكثر كل ليلة."
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "ليلة واحدة بلا نوم تكفي لتغيّر جسمك! ✦\n\nبعد 17 ساعة من السهر يصبح تركيزك ورد فعلك قريبين من أداء شخص في دمه كحول بنسبة 0.05%، وبعد 24 ساعة يقترب من 0.10%، بحسب المعهد الوطني الأمريكي للسلامة والصحة المهنية. ويرتفع فيك هرمونا التوتر الكورتيزول والأدرينالين.\n\nوقلة النوم ترفع هرمون الجوع وتخفض هرمون الشبع، لذلك تشتهي الطعام أكثر في اليوم التالي. وفي تجارب على الفئران، تبيّن أن الدماغ ينظف نفسه من الفضلات أسرع أثناء النوم.\n\nالخبر الجيد: آثار ليلة سهر واحدة تزول غالباً بعد نوم جيد، أما السهر المتكرر فأخطر بكثير.\n\nما أطول مدة بقيت فيها مستيقظاً؟ 👇\n\nالمصادر: CDC · NIOSH · Cleveland Clinic · Sleep Foundation · Journal of Sleep Research · Science (University of Rochester)\n\n#كريتيفيا_ساينس #علوم #جسم_الإنسان #النوم #صحة #معلومات #science #sleep #health"
+}

@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "سيارات",
+ "alert": {
+  "title": "لماذا يتجمد زجاج السيارة والجو فوق الصفر؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "dna",
+  "icon2": "microscope",
+  "title": "القطط لا تتذوق الحلاوة!",
+  "lines": 1,
+  "body": "جين مستقبل الطعم الحلو عندها معطل، لذلك لا تنجذب إلى السكر.",
+  "art": {
+   "row": [
+    {
+     "name": "dna"
+    }
+   ]
+  },
+  "credit": "المصدر: Scientific American · Nature"
+ }
+}
