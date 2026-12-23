@@ -1182,5 +1182,29 @@
     "seconds": 3,
     "made": "2026-12-22",
     "for": "2026-12-22-cold-battery"
+  },
+  {
+    "name": "kettle-pour-icy-glass",
+    "file": "gen/kettle-pour-icy-glass.mp3",
+    "prompt": "hot water poured from a kettle onto an icy car windshield outside on a freezing morning, steady pour with a soft steam hiss, close, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-23",
+    "for": "2026-12-23-frost-windshield"
+  },
+  {
+    "name": "windshield-crack",
+    "file": "gen/windshield-crack.mp3",
+    "prompt": "a car windshield glass cracking: one sharp crisp crack then a thin splintering line spreading slowly, outside, close, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-23",
+    "for": "2026-12-23-frost-windshield"
+  },
+  {
+    "name": "plastic-scraper-ice",
+    "file": "gen/plastic-scraper-ice.mp3",
+    "prompt": "a plastic ice scraper scraping a thin layer of frost off a car windshield, three slow crisp strokes, outside, quiet morning, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-23",
+    "for": "2026-12-23-frost-windshield"
   }
 ]
