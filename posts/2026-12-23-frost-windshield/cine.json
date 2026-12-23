@@ -1,0 +1,200 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "مي حار على جام السيارة المثلج؟ ممكن ينكسر!",
+ "category": "سيارات/فيزياء",
+ "lines": [
+  {
+   "say": "تصب مي حار على جام السيارة المثلّج؟ انتبه… ممكن الجام ينكسر!",
+   "show": "تصب {مي|water} {حار|heat} على جام السيارة {المثلج؟|cool} انتبه… ممكن الجام {ينكسر!|bad}"
+  },
+  {
+   "say": "الحرارة المفاجئة تمدد جزء من الزجاج قبل الباقي… ويتشقق.",
+   "show": "الحرارة {المفاجئة|heat} تمدد جزء من الزجاج قبل الباقي… {ويتشقق.|bad}"
+  },
+  {
+   "say": "بس أصلاً، ليش يجمد الجام والجو فوگ الصفر؟",
+   "show": "بس أصلاً، ليش {يجمد|cool} الجام والجو {فوق|heat} {الصفر؟|heat}"
+  },
+  {
+   "say": "بالليل الصافي، الجام يطلّع حرارته للسما… ويبرد أكثر من الهوى.",
+   "show": "بالليل {الصافي،|cool} الجام يطلع {حرارته|heat} للسما… ويبرد أكثر من {الهوى.|cool}"
+  },
+  {
+   "say": "يعني الهوى ممكن يكون ثلاث درجات… والجام تحت الصفر!",
+   "show": "يعني الهوى ممكن يكون {3|heat} {درجات…|heat} والجام تحت {الصفر!|cool}"
+  },
+  {
+   "say": "بس الغيم يرجّع الحرارة مثل البطانية… وبالليل الغايم، نادراً يجمد الجام.",
+   "show": "بس {الغيم|light} يرجع {الحرارة|heat} مثل {البطانية…|heat} وبالليل الغايم، {نادراً|good} يجمد الجام."
+  },
+  {
+   "say": "زين، شنسوي؟ بالليل غطّي الجام بشرشف قديم… أو خلّي السيارة تحت سقف.",
+   "show": "زين، شنسوي؟ بالليل {غطي|good} الجام بشرشف قديم… أو خلي السيارة {تحت|good} {سقف.|good}"
+  },
+  {
+   "say": "والصبح، شغّل التدفئة على الجام… وشيل الثلج بمكشطة بلاستيك، مو حديد.",
+   "show": "والصبح، {شغل|heat} {التدفئة|heat} على الجام… وشيل الثلج بمكشطة {بلاستيك،|good} مو {حديد.|bad}"
+  },
+  {
+   "say": "احفظ الفيديو، وشاركه ويا كل واحد يطلع الصبح بسيارته… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو، {وشاركه|good} ويا كل واحد يطلع الصبح بسيارته… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L8:end+1.8",
+ "coverAt": "L0:ينكسر+0.6",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "kettle-pour-icy-glass",
+   "prompt": "hot water poured from a kettle onto an icy car windshield outside on a freezing morning, steady pour with a soft steam hiss, close, no music, no voices",
+   "seconds": 3
+  },
+  {
+   "name": "windshield-crack",
+   "prompt": "a car windshield glass cracking: one sharp crisp crack then a thin splintering line spreading slowly, outside, close, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "plastic-scraper-ice",
+   "prompt": "a plastic ice scraper scraping a thin layer of frost off a car windshield, three slow crisp strokes, outside, quiet morning, no music, no voices",
+   "seconds": 3
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/winter-street-dusk.mp3",
+   "at": 0,
+   "vol": 0.1,
+   "dur": 4.6,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/kettle-pour-icy-glass.mp3",
+   "at": "L0:حار-0.2",
+   "vol": 0.18,
+   "dur": 2.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/windshield-crack.mp3",
+   "at": "L0:ينكسر",
+   "vol": 0.22
+  },
+  {
+   "file": "gen/evaporation-hiss.mp3",
+   "at": "L1",
+   "vol": 0.1,
+   "dur": 2.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/windshield-crack.mp3",
+   "at": "L1:ويتشقق",
+   "vol": 0.15
+  },
+  {
+   "file": "gen/city-night-still.mp3",
+   "at": "L2",
+   "vol": 0.1,
+   "dur": 8,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/ice-crystals-forming.mp3",
+   "at": "L2:يجمد",
+   "vol": 0.14,
+   "dur": 2.5,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/ice-skin-crackle.mp3",
+   "at": "L3:الهوى",
+   "vol": 0.12,
+   "dur": 2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:3",
+   "vol": 0.08
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:الصفر",
+   "vol": 0.07
+  },
+  {
+   "file": "gen/rooftop-winter-night.mp3",
+   "at": "L5",
+   "vol": 0.1,
+   "dur": 4.2,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/wool-air-hush.mp3",
+   "at": "L5:البطانية",
+   "vol": 0.1,
+   "dur": 2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/blanket-spread.mp3",
+   "at": "L6:غطي",
+   "vol": 0.16,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L6:سقف",
+   "vol": 0.07
+  },
+  {
+   "file": "gen/car-defrost-fan.mp3",
+   "at": "L7:التدفئة-0.2",
+   "vol": 0.1,
+   "dur": 3,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/plastic-scraper-ice.mp3",
+   "at": "L7:بمكشطة",
+   "vol": 0.18,
+   "dur": 2.5,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L7:بلاستيك",
+   "vol": 0.07
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L8:كريتيفيا",
+   "vol": 0.12
+  },
+  {
+   "file": "gen/city-night-still.mp3",
+   "at": "L6",
+   "vol": 0.1,
+   "dur": 4.6,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/car-idle-cold.mp3",
+   "at": "L7",
+   "vol": 0.1,
+   "dur": 4,
+   "fadeOut": 0.6
+  }
+ ]
+}
