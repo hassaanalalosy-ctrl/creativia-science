@@ -8,7 +8,7 @@ Each run creates **at most one reel (with the day's two stories) + one post, plu
 
 ## 1. Setup
 - Attach `hassaanalalosy-ctrl/creativia-science` with push access (add_repo) and `git clone --depth 1` it to `/home/claude/creativia-science`.
-- Read `guide/CINE.md` (and its reference reel `posts/2026-11-30-cooler-secret/`), `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `log/insights.md`, `log/posted.md` and `log/schedule.json`.
+- Read `guide/CINE.md` (and its reference reel `posts/2026-11-30-cooler-secret/`), `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `log/topics.md` (if it exists), `log/insights.md`, `log/posted.md` and `log/schedule.json`.
 - Load the Metricool tools with ToolSearch (query "metricool"). Brand/blog id: **7909822** (the "Creativia Science" brand: Instagram @creativia.sci + its Facebook Page; never use 7656023, that is @creativia.mag), timezone Asia/Baghdad.
 
 ## 2. Pick the slots (or stop)
@@ -98,5 +98,5 @@ Two or three lines in Arabic: the slot date, the topic, number of slides (or "ر
 ## Extra posts (huge trends, same day)
 Every run, before the slot work, check the last 24 hours of science and tech news. If something is a truly HUGE trend that everyone is talking about (owner's example: a flying car shown by a big company; also a landmark discovery, a major space mission moment, a Nobel science prize) and it is confirmed by reliable outlets, make ONE extra post about it **for today**: a `single` post or a short carousel (fast to make), scheduled today at 12:00 Asia/Baghdad, or at the next full hour if 12:00 has passed, never within an hour of another post or reel (15:00, 18:00 on post days, 21:00); skip it if no hour is free before 22:00. On Instagram and Facebook like every post, no stories. Log it with key `<date>-extra`. Say clearly what is confirmed and what is only a claim or a prototype. At most 3 extra posts in any 7 days; skip if nothing is clearly huge (most days nothing is).
 
-## Results review (every 15 days)
-A separate scheduled task reviews the results every 15 days (`guide/REVIEW.md`) and writes `log/insights.md`. Read it before choosing topics, hooks and formats, and follow its "Do more" / "Do less" lines (they never override the plan, the voice or the identity).
+## Results review (every Thursday night)
+A separate scheduled task reviews the results every Thursday night (`guide/REVIEW.md`), rewrites the topic plan `log/topics.md` and writes `log/insights.md`. **When `log/topics.md` exists, take the next reel's topic and first line from its "Next 7 reels" (the first one not used yet), and mark it `used <date>` there.** Only a truly fresh Iraqi event of that day may go before it. Check its facts yourself all the same. When the list is empty, choose with `log/insights.md`. Read it before choosing topics, hooks and formats, and follow its "Do more" / "Do less" lines (they never override the plan, the voice or the identity).

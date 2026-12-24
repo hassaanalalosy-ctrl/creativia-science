@@ -1,14 +1,14 @@
-# Results review — every 15 days (scheduled task)
+# Results review — every Thursday night (scheduled task)
 
 Repository: `hassaanalalosy-ctrl/creativia-science` (@creativia.sci only; never touch @creativia.mag, Metricool brand 7656023).
 Metricool brand/blog id: **7909822**, timezone Asia/Baghdad.
 
-## Goal
-Find what makes the audience watch, save, share and comment, and turn it into concrete rules the daily task follows.
+## Goal (owner, 24 Dec 2026)
+**100,000 views on a reel.** The topics and the way of writing are changed every week until we find what gets there. The best reel so far (24 Dec 2026) is 16,278 Instagram views, so report the distance honestly and never promise the number.
 
 ## Steps
 1. Attach the repo with push access (add_repo), `git clone --depth 1` it, read `log/schedule.json`, `log/posted.md`, the last `log/insights.md` and the reel specs (`posts/*/reel.json`) and post specs (`posts/*/spec.json`) of the last 30 days.
-2. Load the Metricool tools (ToolSearch "metricool"). Call getAnalyticsAvailableMetrics for Instagram and Facebook, then getAnalyticsDataByMetrics for the last 15 days and the 15 days before that (for comparison): per post and per reel — reach, views/plays, average watch time or retention if available, likes, comments, saves, shares, follows gained. Also the account's follower growth.
+2. Load the Metricool tools (ToolSearch "metricool"). Call getAnalyticsAvailableMetrics for Instagram and Facebook, then getAnalyticsDataByMetrics for the last 7 days and the 7 days before that (for comparison), plus the reels of the week before, because reels keep growing after a few days: per post and per reel — reach, views/plays, average watch time or retention if available, likes, comments, saves, shares, follows gained. Also the account's follower growth.
 3. Match every published item to its spec (by date and id) to know its topic, science category, format (reel / carousel type / single), mode (light/dark), hook line (the first beat `show` of a reel, the cover title of a post), length, music mood, posting day.
 4. Analyse:
    - **Hooks**: which first lines got the most views and the best watch time? What do the winners have in common (question / "what if" / number / myth / shock)? Quote the top 3 and the weakest 3.
@@ -17,12 +17,16 @@ Find what makes the audience watch, save, share and comment, and turn it into co
    - **Formats**: reels vs carousels vs single posts; light vs dark; reel length vs watch time.
    - **Timing**: anything clear about weekdays.
    Only call something a pattern if it appears in at least 2 items. Say when the data is too small to conclude.
-5. Write `log/insights.md` (replace the previous content, keep a short "previous period" summary line at the bottom):
+5. **Decide and change (no approval needed for topics and writing).** Take the best reel of the last 14 days on each network.
+   - If any reel passed 100,000 views: work out what it did (topic, first line, first picture, story shape, ending) and plan more of exactly that.
+   - If not: rewrite `log/topics.md`. Drop the topic types and hook shapes that stayed under the median of their week twice, keep what beat it, and add new ones to test.
+   `log/topics.md` holds: `## This week's bet` (one sentence: what we are testing and why), `## Next 7 reels` (for each: topic, exact first line in light Iraqi, first picture, the reason a viewer would send it or comment, 2 sources), `## Dropped` (topic or hook, its numbers, the date) and `## Tests so far` (one line per week: the bet, best views, median views, verdict). About 4 of the 7 follow what already works and 3 are new tests. Change only one or two things a week, so the numbers can tell what worked. Never repeat something in `Dropped` or a topic in `log/posted.md`. Leave out reels that are already scheduled.
+6. Write `log/insights.md` (replace the previous content, keep a short "previous period" summary line at the bottom):
    - `## Do more` and `## Do less` — short, concrete lines the daily task can follow (e.g. "hooks that start with a number", "more space topics", "fewer myth carousels").
    - `## Best hooks` and `## Topics people asked for`.
    - `## Suggestions for the owner` — anything that would change the plan, the posting time, the voice, the identity or the volume. These are NEVER applied automatically.
    Commit "Insights <date>" and push.
-6. Reply in Arabic (this is what the owner reads): 5 to 8 short lines — the period's numbers in one line (reach, views, followers gained, top post), the 2 or 3 strongest findings, what the daily task will now do more and less, and any suggestion that needs his decision.
+7. Reply in Arabic only (this is what the owner reads), 6 to 9 short lines — the best reel and its views against the 100,000 goal, the median, last week's bet and whether it worked, the 2 or 3 strongest findings, what the daily task will now do more and less, and any suggestion that needs his decision.
 
 ## Limits
-Do not change the schedule, posting time, number of reels/posts, the voice, the music library or the identity. Do not create, edit or delete Metricool posts.
+Topics, hooks and the shape of the script may change every week. Do not change the schedule, posting time, number of reels/posts, the voice, the music library, the drawing style or the identity. Do not create, edit or delete Metricool posts.
