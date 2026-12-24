@@ -64,7 +64,7 @@
       if (t > T.sec) h = S.tag(540, 1600, 'ثواني… أو كم دقيقة', t - T.sec, { size: 60, c: '#7DE89A' }); return h;
     } },
     { from: 'L7-0.1', enter: { type: 'whipR' }, draw(lt, t) { // what to do: breathe, then one finger
-      const f = S.ease(t, T.finger - .75, T.finger - .15), c = camera([{ t: T.L7, x: 540, y: 760, z: 1.5 }, { t: T.finger - .8, x: 540, y: 760, z: 1.56 }, { t: T.finger - .1, x: 745, y: 1115, z: 2.5 }, { t: at('L8'), x: 745, y: 1105, z: 2.7 }], t, E.inout); bed(c);
+      const f = S.ease(t, T.finger - .75, T.finger - .15), c = camera([{ t: T.L7, x: 540, y: 760, z: 1.5 }, { t: T.finger - .8, x: 540, y: 760, z: 1.56 }, { t: T.finger - .1, x: 745, y: 1070, z: 2.5 }, { t: at('L8'), x: 745, y: 1068, z: 2.7 }], t, E.inout); bed(c);
       const w = t > T.finger - .1 ? Math.sin((t - T.finger) * 9) * .2 - .1 : 0, ex = t > T.breathe; man(t, { open: t > T.breathe ? .12 : 1, look: [0, 0], brow: ex ? .2 : .8, browA: ex ? .2 : .8, mouth: ex ? 'grin' : 'wavy' }, { rate: .4, r: { wig: w } });
       if (ex && f < .6) for (let k = 0; k < 2; k++) { const u = ((t - T.breathe) * .7 + k * .5) % 1; ctx.save(); ctx.globalAlpha = Math.sin(u * 3.14) * (1 - f); [K, '#fff'].forEach((q, i) => L(`M${590 + u * 60} ${748 - k * 16} c40 -26 70 20 110 -6 c20 -14 6 -36 -12 -26`, i ? 9 : 22, q)); ctx.restore(); }
       night(.14); if (f > .9) { const p = S.pop(t, T.finger); [[-1, 0], [0, -1], [1, 0]].forEach((q, i) => 0); L(`M676 1076 l${-20 * p} ${10 * p} M686 1092 l${-10 * p} ${22 * p}`, 7, '#FFD23E'); }
@@ -72,7 +72,8 @@
     } },
     { from: 'L8-0.1', enter: { type: 'whipL' }, draw(lt, t) { // staying up late, on his back; the shadow waits
       const c = camera([{ t: at('L8'), x: 540, y: 880, z: 1.2 }, { t: at('L9'), x: 540, y: 900, z: 1.1 }], t, E.inout); bed(c); const dc = t > T.doc - .1;
-      man(t, { open: dc ? Math.max(.1, S.blink(t)) : .55, look: dc ? [0, 0] : [.8, .4], brow: .2, mouth: dc ? 'smile' : 'flat' }, { r: { x: 335, y: 60, r: 12, pose: 'grip', flip: 1, over: 1, el: 1 }, hold: () => G(338, 0, 8, 1 / .62, 1 / .62, () => { const g = ctx.createRadialGradient(-20, -40, 10, -20, -40, 260); g.addColorStop(0, 'rgba(150,200,255,.55)'); g.addColorStop(1, 'rgba(150,200,255,0)'); ctx.fillStyle = g; ctx.fillRect(-300, -320, 600, 600); P('M-44 -96 L44 -96 C54 -96 54 -86 54 -80 L54 66 C54 78 48 82 40 82 L-40 82 C-50 82 -54 76 -54 66 L-54 -80 C-54 -92 -52 -96 -44 -96Z', '#2B2458', 9); S.kreti(0, -30, 56); }) });
+      man(t, { open: dc ? Math.max(.1, S.blink(t)) : .55, look: dc ? [0, 0] : [.8, .4], brow: .2, mouth: dc ? 'smile' : 'flat' }, { r: { x: 366, y: 66, r: -40, pose: 'hold', flip: -1, over: 1, el: 1 }, hold: () => G(338, 0, 8, 1 / .62, 1 / .62, () => { P('M-44 -96 L44 -96 C54 -96 54 -86 54 -80 L54 66 C54 78 48 82 40 82 L-40 82 C-50 82 -54 76 -54 66 L-54 -80 C-54 -92 -52 -96 -44 -96Z', '#2B2458', 9); S.kreti(0, -30, 56); }) });
+      G(690, 740, 0, 1, 1, () => { const g = ctx.createRadialGradient(-20, -40, 10, -20, -40, 260); g.addColorStop(0, 'rgba(150,200,255,.4)'); g.addColorStop(1, 'rgba(150,200,255,0)'); ctx.fillStyle = g; ctx.fillRect(-300, -320, 600, 600); });
       const p = S.pop(t, T.back - .3); if (p > 0) S.shade(208, 1430 - 150 * Math.min(1.1, p), .5, t, { cute: 1, look: [.9, -.6], mouth: 'grin', rot: 8 }); night(.24);
       let h = ''; if (t > T.late && t < T.doc) h += S.tag(300, 1560, 'السهر', t - T.late, { c: '#FF8A8A', size: 64, rot: -3 }); if (t > T.back && t < T.doc) h += S.tag(760, 1560, 'على الظهر', t - T.back, { c: '#FF8A8A', size: 64, rot: 3 }); if (t > T.doc) h += S.tag(540, 1580, 'يتكرر؟ اسأل طبيب', t - T.doc, { c: '#7DE89A', size: 66 }); return h;
     } },

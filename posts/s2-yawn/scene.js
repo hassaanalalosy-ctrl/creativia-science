@@ -5,7 +5,7 @@
   const face = (y, t, o = {}) => Object.assign(y > .02 ? { yawn: y, open: y > .35 ? 0 : 1 - y * 2, squeeze: true, brow: y, browA: .5 * y, tear: y > .85 } : { open: S.blink(t, o.seed || 0) }, y > .02 ? {} : { mouth: o.mouth || 'flat' }, o);
   // the man on the sofa; neck base (540, 960)
   function sofa(t, y, o = {}) {
-    const x = o.x || 540, s = o.s || .66; S.soft(x, 1400, 170, 30, .35); const p = Object.assign({ l: { x: -236, y: 250, r: -20, pose: 'open' }, r: { x: 236, y: 250, r: 20, pose: 'open' } }, o.p); S.person(x, 960 - y * 12, s, Object.assign(p, { h: 440, head: face(y, t, o.h || {}), hr: (o.hr || 0) - y * 5 })); S.legs(x, 960, s, { c: o.c }); }
+    const x = o.x || 540, s = o.s || .66; S.soft(x, 1400, 170, 30, .35); const p = Object.assign({ l: { x: -122, y: 440, r: 168, pose: 'open', over: 1, el: .9 }, r: { x: 122, y: 440, r: -168, pose: 'open', over: 1, el: .9 }, mid: () => S.legs(0, 0, 1, { c: o.c }) }, o.p); S.person(x, 960 - y * 12, s, Object.assign(p, { h: 440, head: face(y, t, o.h || {}), hr: (o.hr || 0) - y * 5 })); }
   const badge = (x, y) => S.kreti(x, y, 90);
 
   CINE.scenes = [
@@ -58,7 +58,7 @@
     } },
     { from: 'L9-0.1', enter: { type: 'pull', x: 540, y: 1100 }, draw(lt, t) { // everybody has caught it
       const c = camera([{ t: T.L9, x: 540, y: 1050, z: 1.14 }, { t: T.end + 1.2, x: 540, y: 1050, z: 1.06 }], t, E.inout); S.set('living', c); const a = yw(t, T.share - .3, 2.2), b = yw(t, T.share + .2, 2.4), d = yw(t, T.follow, 2.2);
-      sofa(t, a, { x: 330, s: .6, h: { mouth: 'smile', look: [.4, .1] }, p: { l: { x: -250, y: -10, r: -14, pose: 'point' }, r: { x: 200, y: 260, r: 20, pose: 'open' } } });
+      sofa(t, a, { x: 330, s: .6, h: { mouth: 'smile', look: [.4, .1] }, p: { l: { x: -250, y: -10, r: -14, pose: 'point' } } });
       sofa(t, b, { x: 750, s: .6, c: '#7A4BD0', h: { hair: 'curly', stache: false, mouth: 'grin', brow: b ? 1 : .6, seed: 1.2, look: [-.5, 0] }, p: { shirt: '#3F9A8A', shirtS: '#2B7466' } });
       S.soft(540, 1560, 190, 36, .4); S.dog(540, 1380, .74, t, { yawn: d, open: d > .3 ? 0 : S.blink(t, 2) });
       return t > T.follow ? S.word(540, 1590, 'كريتيفيا ساينس', t - T.follow, { size: 100, w: 28, c: '#fff' }) + S.tag(540, 1700, '<span style="direction:ltr;display:inline-block">@creativia.sci</span>', t - T.follow - .2, { size: 46, c: '#D9C2FF' }) : t > T.sec ? S.word(540, 1640, 'بأي ثانية؟', t - T.sec, { size: 150, w: 32, rot: -3 }) : '';

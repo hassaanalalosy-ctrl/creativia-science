@@ -17,10 +17,16 @@
 
   // ---- hands: one drawn shape, a thumb and three fingers, the wrist at the bottom (0, 78)
   const HANDS = {
-    open(wig) {
+    // holding something: the hand comes from the side and three fingers lie across the front of the object; the thumb is behind it
+    // (draw 'holdBack' first, then the object, then the hand)
+    hold() {
+      P('M-26 58 C-44 46 -52 26 -52 4 L-50 -58 C-50 -82 -18 -84 -17 -62 L-17 -70 C-17 -95 17 -95 17 -70 L17 -60 C18 -82 50 -80 50 -56 L50 4 C50 28 42 46 26 58Z', HANDS.skin, 12); L('M-17 -62 L-17 -20 M17 -60 L17 -20', 9);
+    },
+    holdBack() { P('M-30 44 C-62 30 -84 2 -84 -34 C-84 -66 -48 -68 -46 -38 L-40 10Z', HANDS.skin, 12); },
+    open(wig, back) {
       const a = wig || 0, r = (x, y) => { const s = Math.sin(a), c = Math.cos(a), X = x + 23, Y = y + 21; return `${(X * c - Y * s - 23).toFixed(1)} ${(X * s + Y * c - 21).toFixed(1)}`; };
       P(`M-25 58 C-30 44 -46 38 -62 26 C-84 10 -96 -10 -82 -23 C-68 -34 -54 -18 -39 -8 C-41 -30 ${r(-57, -60)} ${r(-55, -82)} C${r(-52, -102)} ${r(-26, -103)} ${r(-20, -83)} C${r(-15, -66)} -12 -48 -7 -34 C-8 -56 -11 -80 -7 -100 C-3 -120 26 -120 29 -99 C31 -80 27 -54 25 -33 C32 -48 41 -68 50 -81 C64 -98 88 -84 81 -61 C74 -38 61 -14 55 8 C50 34 36 44 27 58Z`, HANDS.skin, 12);
-      L('M-34 0 C-26 8 -22 18 -24 30', 6, SKS); L('M4 -14 C14 -8 26 -8 36 -14', 6, SKS);
+      if (!back) L('M-34 0 C-26 8 -22 18 -24 30', 6, SKS); if (!back) L('M4 -14 C14 -8 26 -8 36 -14', 6, SKS);
     },
     point() {
       P('M-24 58 C-42 46 -50 28 -48 6 C-46 -10 -44 -20 -42 -34 L-42 -98 C-42 -122 -8 -122 -8 -98 L-8 -36 C-4 -50 22 -50 26 -32 C34 -44 58 -38 56 -16 C58 20 46 44 26 58Z', HANDS.skin, 12); L('M-8 -34 L-8 -8 M26 -30 L27 -6', 9);
@@ -37,7 +43,7 @@
   };
   function hand(x, y, r = 0, s = 1, pose = 'open', flip = 1, o = {}) {
     HANDS.skin = o.skin || SK;
-    G(x, y, r, s * flip, s, () => { HANDS[pose](o.wig); if (o.cuff !== false) P('M-36 52 C-18 44 18 44 36 52 L35 78 C16 71 -16 71 -35 78Z', o.cuffC || PUS, 12); });
+    G(x, y, r, s * flip, s, () => { HANDS[pose](o.wig, Math.abs(r) > 45); if (o.cuff !== false) P('M-36 52 C-18 44 18 44 36 52 L35 78 C16 71 -16 71 -35 78Z', o.cuffC || PUS, 12); });
   }
 
   // ---- head. o: open (lids 0..1.15), look [x, y], brow (lift 0..1), browA (worry + / anger -), mouth, hair, stache, glasses, sweat, blink
@@ -94,6 +100,8 @@
     const a = (h.r || 0) * Math.PI / 180, s = h.s || 1, dn = [-Math.sin(a), Math.cos(a)], wx = h.x + dn[0] * 66 * s, wy = h.y + dn[1] * 66 * s, D = Math.hypot(wx - sx, wy - sy), k = Math.min(230, 60 + D * .42), el = h.el === undefined ? 1 : h.el;
     return `M${sx} ${sy} C${(sx + side * 104 * el).toFixed(1)} ${(sy + 40 * el).toFixed(1)} ${(wx + dn[0] * k).toFixed(1)} ${(wy + dn[1] * k).toFixed(1)} ${wx.toFixed(1)} ${wy.toFixed(1)}`;
   }
+  // which side the thumb is on: a raised hand shows its palm, thumb towards the head; a hand lying down shows its back
+  const side = (h, k) => Math.abs(h.r || 0) > 45 ? k : -k;
   function person(x, y, s, o = {}) {
     const sh = o.shirt || PU, shs = o.shirtS || PUS, h = o.h || 420, l = o.l, r = o.r;
     G(x, y, 0, s * (o.flip ? -1 : 1), s, () => {
@@ -111,8 +119,8 @@
       // no seam where a front arm meets the chest: the sleeve and the body are one shape
       if (over.length) { ctx.save(); ctx.clip(p2(T)); [[l, -1], [r, 1]].forEach(([q, k]) => { if (q && q.over) C(k * 128, 74, 48, sh, 0); }); ctx.restore(); }
       if (late) hd();
-      if (l) hand(l.x, l.y, l.r || 0, l.s || 1, l.pose || 'open', l.flip || 1, { skin: o.skin, cuffC: shs, wig: l.wig });
-      if (r) hand(r.x, r.y, r.r || 0, r.s || 1, r.pose || 'open', r.flip === undefined ? -1 : r.flip, { skin: o.skin, cuffC: shs, wig: r.wig });
+      if (l) hand(l.x, l.y, l.r || 0, l.s || 1, l.pose || 'open', l.flip || side(l, 1), { skin: o.skin, cuffC: shs, wig: l.wig });
+      if (r) hand(r.x, r.y, r.r || 0, r.s || 1, r.pose || 'open', r.flip || side(r, -1), { skin: o.skin, cuffC: shs, wig: r.wig });
       if (o.after) o.after();
     });
   }
