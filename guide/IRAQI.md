@@ -152,4 +152,4 @@ Words the voice may read the Standard way: give them short vowels or a shadda in
 | اكتبلنا | **اكتب النا** | اكتبلنا |
 | احتفل… بس بدون (a bare command that starts with hamzat wasl) | **تگدر تحتفل بدون رصاص** | تقدر تحتفل بدون رصاص |
 - Same rule for every word like them: a verb glued to «لنا / لي / لك» is written as two words (دز النا، گول لي), and a command that opens a line and starts with a silent alif (احتفل، انتظر، استعمل) is turned into «تگدر ت…» or «لازم ت…». Add every new word the owner reports to this table and search all scheduled reels for it.
-
+- **A question is one breath**: no comma and no dots inside it, or the voice stops in the middle: «بس رصاصته وين تنزل؟», never «بس رصاصته، وين تنزل؟» (owner, 25 Dec 2026). Put a comma or … only where a person would really stop to breathe.
