@@ -1,0 +1,198 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "ينزف أنفك وترجع راسك لورا؟ هذا غلط!",
+ "category": "جسم الإنسان/صحة",
+ "lines": [
+  {
+   "say": "ينزف أنفك بالشتا… وترجّع راسك لورا؟ هذا غلط!",
+   "show": "{ينزف|bad} أنفك {بالشتا…|cool} وترجع راسك {لورا؟|bad} هذا {غلط!|bad}"
+  },
+  {
+   "say": "من ترجّع راسك، الدم ينزل للبلعوم… وممكن يسبب سعال أو تقيؤ.",
+   "show": "من ترجع راسك، {الدم|bad} ينزل {للبلعوم…|bad} وممكن يسبب سعال أو {تقيؤ.|bad}"
+  },
+  {
+   "say": "بس ليش الأنف ينزف بالشتا؟",
+   "show": "بس ليش الأنف {ينزف|bad} {بالشتا؟|cool}"
+  },
+  {
+   "say": "التدفئة تخلي هوى البيت جاف… والأنف يجف من الداخل.",
+   "show": "{التدفئة|heat} تخلي هوى البيت {جاف…|heat} والأنف {يجف|bad} من الداخل."
+  },
+  {
+   "say": "وأغلب النزيف يجي من عروق صغيرة بمقدمة الأنف… قريبة من السطح.",
+   "show": "وأغلب {النزيف|bad} يجي من {عروق|bad} صغيرة بمقدمة الأنف… {قريبة|bad} من السطح."
+  },
+  {
+   "say": "زين، شنسوي؟ اجلس، ونزّل راسك شوية لگدّام.",
+   "show": "زين، شنسوي؟ {اجلس،|good} ونزل راسك شوية {لقدام.|good}"
+  },
+  {
+   "say": "واضغط على الجزء الطري من الأنف…",
+   "show": "{واضغط|good} على الجزء {الطري|good} من الأنف…"
+  },
+  {
+   "say": "بين عشرة و خمسطعش دقيقة، بلا ما تفلت… وتنفس من فمك.",
+   "show": "بين {10|good} و {15|good} دقيقة، بلا ما تفلت… وتنفس من {فمك.|good}"
+  },
+  {
+   "say": "وحتى ما يرجع: رطّب هوى الغرفة، وحط شوية فازلين داخل الأنف.",
+   "show": "وحتى ما يرجع: {رطب|water} هوى الغرفة، وحط شوية {فازلين|good} داخل الأنف."
+  },
+  {
+   "say": "إذا ضغطت تقريباً عشرين دقيقة وما وگف، أو صار بعد ضربة… روح للطوارئ.",
+   "show": "إذا ضغطت تقريباً {20|bad} دقيقة وما وقف، أو صار بعد {ضربة…|bad} روح {للطوارئ.|bad}"
+  },
+  {
+   "say": "احفظ الفيديو، وشاركه ويا أهلك… وتابعنا على كريتيفيا ساينس!",
+   "show": "احفظ الفيديو، {وشاركه|good} ويا أهلك… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"
+  }
+ ],
+ "duration": "L10:end+1.8",
+ "coverAt": "L0:غلط+0.5",
+ "music": {
+  "file": "leberch-ambient-cinematic-628167.mp3",
+  "volume": 0.1
+ },
+ "sfxGen": [
+  {
+   "name": "drop-on-tissue",
+   "prompt": "a few small drops of liquid falling one by one onto a soft paper tissue, very soft damp taps, close, quiet room, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "jar-lid-unscrew",
+   "prompt": "a small plastic jar lid being unscrewed and lifted off, two soft twists and a light pop, close, quiet, no music, no voices",
+   "seconds": 2
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/heater-flame-room.mp3",
+   "at": 0,
+   "vol": 0.12,
+   "dur": 6,
+   "fadeIn": 0.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": "L0:ينزف+0.3",
+   "vol": 0.1
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L0:غلط",
+   "vol": 0.09
+  },
+  {
+   "file": "gen/body-fluid-ambience.mp3",
+   "at": "L1",
+   "vol": 0.12,
+   "dur": 4.5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/stomach-gurgle.mp3",
+   "at": "L1:تقيؤ-0.2",
+   "vol": 0.14,
+   "dur": 1.8,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/heater-flame-room.mp3",
+   "at": "L2",
+   "vol": 0.1,
+   "dur": 5.5,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/evaporation-hiss.mp3",
+   "at": "L3:جاف-0.3",
+   "vol": 0.1,
+   "dur": 2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/dry-skin-crackle.mp3",
+   "at": "L3:الداخل-0.2",
+   "vol": 0.14,
+   "dur": 1.8,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/heartbeat-slow.mp3",
+   "at": "L4:عروق",
+   "vol": 0.12,
+   "dur": 3.5,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": "L4:السطح",
+   "vol": 0.13
+  },
+  {
+   "file": "gen/drop-on-tissue.mp3",
+   "at": "L5:لقدام+0.3",
+   "vol": 0.16,
+   "dur": 1.6,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L7:10",
+   "vol": 0.07
+  },
+  {
+   "file": "gen/clock-tick-bedroom.mp3",
+   "at": "L7:10+0.4",
+   "vol": 0.1,
+   "dur": 3,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/cold-nose-inhale.mp3",
+   "at": "L7:فمك-0.3",
+   "vol": 0.08,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/humidifier-mist.mp3",
+   "at": "L8:رطب-0.2",
+   "vol": 0.12,
+   "dur": 2.6,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/jar-lid-unscrew.mp3",
+   "at": "L8:فازلين-0.3",
+   "vol": 0.15,
+   "dur": 1.6,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L9:20",
+   "vol": 0.08
+  },
+  {
+   "file": "gen/ambulance-night.mp3",
+   "at": "L9:للطوارئ-0.6",
+   "vol": 0.08,
+   "dur": 2.6,
+   "fadeIn": 0.4,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "universfield-soft-bell-ding-485895.mp3",
+   "at": "L10:كريتيفيا",
+   "vol": 0.12
+  }
+ ]
+}
