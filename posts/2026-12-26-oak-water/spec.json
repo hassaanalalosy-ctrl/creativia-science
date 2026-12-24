@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-26-oak-water",
+ "topic": "Transpiration: a large oak tree can give off about 151,000 litres (40,000 gallons) of water a year through its leaves; transpiration supplies about 10% of the moisture in the atmosphere (USGS; NOAA JetStream)",
+ "category": "نبات",
+ "mode": "light",
+ "sources": [
+  "https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle",
+  "https://www.noaa.gov/jetstream/ll-leaf"
+ ],
+ "slides": [
+  {
+   "type": "single",
+   "badge": "اختيار اليوم",
+   "art": {
+    "row": [
+     {
+      "name": "tree"
+     },
+     "→",
+     {
+      "name": "cloud"
+     }
+    ]
+   },
+   "title": "شجرة بلوط كبيرة تطلق نحو 151 ألف لتر ماء في السنة!",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "دورة الماء"
+   },
+   "kreti": true,
+   "note": "مدهش!"
+  }
+ ],
+ "caption": "الشجرة تتعرّق أيضاً! ✦\n\nتمتص الشجرة الماء من التربة بجذورها، فيصعد في ساقها وأغصانها حتى الأوراق، ثم يخرج منها بخاراً من ثقوب دقيقة اسمها الثغور. تُسمّى هذه العملية «النتح».\n\nوبحسب هيئة المسح الجيولوجي الأمريكية، قد تطلق شجرة بلوط كبيرة نحو 151 ألف لتر من الماء في السنة الواحدة. وتقول الإدارة الوطنية للمحيطات والغلاف الجوي إن النتح يمدّ الهواء بنحو 10% من رطوبته، ويأتي معظم الباقي من المحيطات والبحار.\n\nوهذا البخار يصعد إلى الجو ويصبح جزءاً من دورة الماء التي تصنع الغيوم والمطر.\n\nهل لاحظت أن الجو تحت الأشجار أبرد وأرطب في الصيف؟ 👇\n\nالمصادر: USGS · NOAA\nرسم توضيحي: كريتيفيا ساينس\n\n#كريتيفيا_ساينس #علوم #معلومات #نبات #طبيعة #دورة_الماء #science #nature #plants"
+}
