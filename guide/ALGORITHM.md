@@ -7,6 +7,7 @@ Read before choosing a topic, writing a script or reviewing the week. Goal: **10
 - Look at **rates, not totals** (Mosseri, Sept 2026). First 3 seconds decide (Instagram for Creators).
 - **At most 5 hashtags** on Instagram (@creators, Dec 2025); they help search, not reach. Put the searched words in the caption sentence.
 - **AI label (2 Dec 2026)**: unlabelled realistic AI images, video or *realistic-sounding audio* cannot be recommended on Instagram and Facebook; repeated cases can cost the whole profile. Cartoons are exempt; a cloned voice probably is not. Meta says the label itself does not reduce reach (TechCrunch 2 Dec 2026, MediaNama).
+- **Owner decision, 25 Dec 2026 (fixed rules):** every Instagram reel is sent with `isAiGenerated: true`, and every Instagram caption (reels and posts) has at most 5 hashtags. Metricool has no such field for Facebook, so the label there can only be added by hand in the app.
 - Trial reels need 200 followers on a professional account (Buffer, Nov 2026).
 - TikTok: follower count and past hits are not direct factors (TikTok newsroom).
 

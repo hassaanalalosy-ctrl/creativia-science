@@ -73,7 +73,7 @@ Call createScheduledPost with blogId 7909822, date `<slot date>T<slot time>:00+0
 - `providers`: `[{"network":"instagram"},{"network":"facebook"}]` — the same post goes to both.
 - `instagramData`: `{"type":"POST"}`; `facebookData`: `{"type":"POST"}`
 - `text`: the caption (reels: Arabic caption of 2–4 short lines with a question that invites comments, then at most 5 hashtags); `publicationDate`: `{"dateTime":"<slot date>T<slot time>:00","timezone":"Asia/Baghdad"}`
-- **Reels:** `media` = the pinned URL of `posts/<id>/reel.mp4`, `videoThumbnailUrl` = the pinned URL of `posts/<id>/reel-cover.jpg`, `instagramData` = `{"type":"REEL","showReelOnFeed":true}` (music is already inside the video; never send audioConfiguration), `facebookData` = `{"type":"REEL","title":"<reel title>"}`.
+- **Reels:** `media` = the pinned URL of `posts/<id>/reel.mp4`, `videoThumbnailUrl` = the pinned URL of `posts/<id>/reel-cover.jpg`, `instagramData` = `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}` (**owner, 25 Dec 2026: `isAiGenerated` is ALWAYS true on every reel**, because the narrator is a cloned AI voice and Meta stops recommending unlabelled realistic AI audio; after creating, check that the answer says `isAiGenerated: true`; music is already inside the video; never send audioConfiguration), `facebookData` = `{"type":"REEL","title":"<reel title>"}`.
 - **Stories (two more createScheduledPost calls, with the 21:00 reel of that date):**
   - Quick fact at `<slot>T13:00:00+03:00`: `media` = pinned URL of `story-fact.png`, `providers` = instagram + facebook, `instagramData` = `{"type":"STORY"}`, `facebookData` = `{"type":"STORY"}`, no `text`, `"draft": false, "autoPublish": true`.
   - New-post alert at `<slot>T21:15:00+03:00`: same, with `story-alert.png`.
