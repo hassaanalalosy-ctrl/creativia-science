@@ -8,7 +8,7 @@ Each run creates **at most one reel (with the day's two stories) + one post, plu
 
 ## 1. Setup
 - Attach `hassaanalalosy-ctrl/creativia-science` with push access (add_repo) and `git clone --depth 1` it to `/home/claude/creativia-science`.
-- Read `style2/README.md`, `guide/CINE.md` (reference reels `posts/s2-tea-iron/` and `posts/s2-wash-chicken/`), `log/style-notes.md`, `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `log/topics.md` (if it exists), `log/insights.md`, `log/posted.md` and `log/schedule.json`.
+- Read `style2/README.md`, `guide/CINE.md` (reference reels `posts/s2-tea-iron/` and `posts/s2-wash-chicken/`), `log/style-notes.md`, `guide/ALGORITHM.md` (answer its 5 questions before every script), `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `log/topics.md` (if it exists), `log/insights.md`, `log/posted.md` and `log/schedule.json`.
 - Load the Metricool tools with ToolSearch (query "metricool"). Brand/blog id: **7909822** (the "Creativia Science" brand: Instagram @creativia.sci + its Facebook Page; never use 7656023, that is @creativia.mag), timezone Asia/Baghdad.
 
 ## 2. Pick the slots (or stop)
@@ -72,7 +72,7 @@ Call createScheduledPost with blogId 7909822, date `<slot date>T<slot time>:00+0
 - `media`: raw URLs pinned to the commit that holds the rendered files (`sha=$(git log -1 --format=%H -- posts/<id>)`): `https://raw.githubusercontent.com/hassaanalalosy-ctrl/creativia-science/<sha>/posts/<id>/slides/NN.png` in order. Never use `main` in these URLs (it is cached and can serve an old version).
 - `providers`: `[{"network":"instagram"},{"network":"facebook"}]` — the same post goes to both.
 - `instagramData`: `{"type":"POST"}`; `facebookData`: `{"type":"POST"}`
-- `text`: the caption (reels: Arabic caption of 2–4 short lines with a question that invites comments, then 5–8 hashtags); `publicationDate`: `{"dateTime":"<slot date>T<slot time>:00","timezone":"Asia/Baghdad"}`
+- `text`: the caption (reels: Arabic caption of 2–4 short lines with a question that invites comments, then at most 5 hashtags); `publicationDate`: `{"dateTime":"<slot date>T<slot time>:00","timezone":"Asia/Baghdad"}`
 - **Reels:** `media` = the pinned URL of `posts/<id>/reel.mp4`, `videoThumbnailUrl` = the pinned URL of `posts/<id>/reel-cover.jpg`, `instagramData` = `{"type":"REEL","showReelOnFeed":true}` (music is already inside the video; never send audioConfiguration), `facebookData` = `{"type":"REEL","title":"<reel title>"}`.
 - **Stories (two more createScheduledPost calls, with the 21:00 reel of that date):**
   - Quick fact at `<slot>T13:00:00+03:00`: `media` = pinned URL of `story-fact.png`, `providers` = instagram + facebook, `instagramData` = `{"type":"STORY"}`, `facebookData` = `{"type":"STORY"}`, no `text`, `"draft": false, "autoPublish": true`.

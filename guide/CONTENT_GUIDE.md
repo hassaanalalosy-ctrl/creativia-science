@@ -90,7 +90,7 @@ Optional: `"fit": "contain"` on `inner`/`single` to show a whole image without c
 2. 2 to 3 short paragraphs: the fact, how we know it, why it matters.
 3. A question inviting comments + 👇
 4. Sources in original spelling: "المصادر: NASA · Nature" (journal or institute names, not long URLs).
-5. 5 to 9 hashtags: always #كريتيفيا_ساينس first, plus Arabic tags (#علوم #معلومات #فضاء ...) and 2 to 4 English ones (#science #space ...).
+5. At most 5 hashtags (Instagram limit since Dec 2025): always #كريتيفيا_ساينس first, plus 2 to 3 Arabic tags (#علوم #معلومات #فضاء ...) and 1 English one (#science #space ...).
 
 ## Explanatory illustrations (owner rule: always)
 Science must be explained and simplified with **vector illustrations** in the Creativia Science dreamy style. Use them in every post and every reel, wherever a picture explains the idea better than words.

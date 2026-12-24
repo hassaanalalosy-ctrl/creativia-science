@@ -45,7 +45,7 @@ Always set `"engine": 2`. 18 to 45 seconds, 5 to 8 scenes. Titles under ~35 char
 - Badges: معلومة علمية · ماذا لو؟ · خرافة أم حقيقة؟ · خبر علمي · كيف يعمل؟
 - Kreti poses: point, jump, think, wave. Use Kreti in 2 to 3 scenes only (he always wears his lab goggles).
 - Sound effects are added automatically per scene type; set `"sfx": [[sec, "role", volume], ...]` on a scene only to override.
-- Caption: same rules as posts (hook line ✦, the facts written out, sources, a question 👇, 5 to 9 hashtags starting with #كريتيفيا_ساينس).
+- Caption: same rules as posts (hook line ✦, the facts written out, sources, a question 👇, at most 5 hashtags starting with #كريتيفيا_ساينس).
 
 ## Story reels — engine 3 (APPROVED by the owner, Nov 2026; use it for every reel)
 Reference: `posts/test-tunnel-2/reel.json` (the approved test). Always `"engine": 3`.
