@@ -1,0 +1,42 @@
+{
+ "engine": 5, "voice": true, "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "رصاصة الاحتفال… وين تروح؟",
+ "category": "سلامة/فيزياء",
+ "lines": [
+  {"say": "رصاصة تنضرب للسما بالاحتفال… وين تروح؟ ترجع… وممكن تقتل!", "show": "{رصاصة|gold} تنضرب للسما بالاحتفال… وين تروح؟ {ترجع…|bad} وممكن {تقتل!|bad}"},
+  {"say": "رصاصة البندقية تصعد تقريباً ثلاث كيلومترات… أكثر من ثلاث مرات برج خليفة!", "show": "رصاصة البندقية تصعد تقريباً {3|gold} {كيلومتر…|gold} أكثر من {ثلاث|light} {مرات|light} برج خليفة!"},
+  {"say": "فوق تِخلَص سرعتها… توقف لحظة، وترجع تنزل.", "show": "فوق تخلص سرعتها… {توقف|cool} لحظة، وترجع {تنزل.|bad}"},
+  {"say": "وسرعتها توصل لأكثر من ثلاثمية كيلومتر بالساعة… وهاي السرعة ممكن تخترق الجمجمة!", "show": "وسرعتها توصل لأكثر من {300|bad} {كيلومتر|bad} بالساعة… وهاي السرعة ممكن {تخترق|bad} {الجمجمة!|bad}"},
+  {"say": "وإذا انضربت مايلة؟ ترجع أسرع… وتنزل بعيد.", "show": "وإذا انضربت {مايلة؟|heat} ترجع {أسرع…|bad} وتنزل {بعيد.|heat}"},
+  {"say": "يعني اللي يتأذى، ممكن يكون واحد بحيّ ثاني… ما مسوّي شي.", "show": "يعني اللي يتأذى، ممكن يكون واحد {بحي|heat} {ثاني…|heat} ما مسوي شي."},
+  {"say": "وبليلة رأس السنة الماضية، وزارة الصحة العراقية سجّلت ثلاثة وأربعين إصابة بطلق ناري!", "show": "وبليلة رأس السنة الماضية، وزارة الصحة العراقية سجلت {43|bad} {إصابة|bad} بطلق ناري!"},
+  {"say": "زين، شنسوي؟ لا تضرب بالهوى… وإذا سمعت رَمي، ادخل تحت سقف.", "show": "زين، شنسوي؟ لا {تضرب|bad} {بالهوى…|bad} وإذا سمعت رمي، {ادخل|good} تحت {سقف.|good}"},
+  {"say": "شارك الفيديو قبل رأس السنة، ممكن تنقذ واحد… وتابعنا على كريتيفيا ساينس!", "show": "{شارك|good} الفيديو قبل رأس السنة، ممكن {تنقذ|good} واحد… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"}
+ ],
+ "duration": "L8:end+1.8", "coverAt": "L0:ترجع+0.5",
+ "music": {"file": "leberch-ambient-cinematic-628167.mp3", "volume": 0.1},
+ "sfxGen": [
+  {"name": "fireworks-city-far", "prompt": "distant new year fireworks over a city at night, soft muffled booms and crackles far away, no music, no voices", "seconds": 7},
+  {"name": "bullet-rise-whistle", "prompt": "a small metal object flying up fast into the night sky, thin whoosh fading away with height, no gunshot, no music, no voices", "seconds": 2.5},
+  {"name": "bullet-fall-whistle", "prompt": "a small tumbling metal object falling fast from the sky, fluttering whistle getting closer and louder, no music, no voices", "seconds": 3},
+  {"name": "bullet-hits-plastic", "prompt": "a small heavy metal object punches through a plastic chair and hits a concrete roof: one sharp crack and a short metal ping, no music, no voices", "seconds": 1.5},
+  {"name": "high-altitude-wind", "prompt": "thin cold wind very high in the night sky, calm and empty, no music, no voices", "seconds": 5}
+ ],
+ "sfx": [
+  {"file": "gen/fireworks-city-far.mp3", "at": 0, "vol": 0.14, "dur": 5.4, "fadeIn": 0.1, "fadeOut": 0.6},
+  {"file": "gen/bullet-rise-whistle.mp3", "at": "L0:تنضرب", "vol": 0.2},
+  {"file": "gen/bullet-fall-whistle.mp3", "at": "L0:تروح", "vol": 0.18, "dur": 1.2},
+  {"file": "gen/bullet-hits-plastic.mp3", "at": "L0:ترجع+0.05", "vol": 0.26},
+  {"file": "gen/bullet-rise-whistle.mp3", "at": "L1", "vol": 0.18},
+  {"file": "47313572-ui-pop-sound-316482.mp3", "at": "L1:ثلاث", "vol": 0.08},
+  {"file": "gen/high-altitude-wind.mp3", "at": "L2", "vol": 0.17, "dur": 4.4, "fadeIn": 0.3, "fadeOut": 0.4},
+  {"file": "gen/bullet-fall-whistle.mp3", "at": "L3", "vol": 0.2, "fadeIn": 0.2, "fadeOut": 0.4},
+  {"file": "gen/heartbeat-slow.mp3", "at": "L3:تخترق-0.4", "vol": 0.16, "dur": 2, "fadeOut": 0.4},
+  {"file": "gen/fireworks-city-far.mp3", "at": "L4", "vol": 0.11, "dur": 6.2, "fadeIn": 0.3, "fadeOut": 0.6},
+  {"file": "gen/bullet-fall-whistle.mp3", "at": "L4:أسرع-0.4", "vol": 0.13, "dur": 2, "fadeOut": 0.3},
+  {"file": "gen/ambulance-night.mp3", "at": "L6", "vol": 0.1, "dur": 4, "fadeIn": 0.4, "fadeOut": 0.8},
+  {"file": "universfield-soft-bell-ding-485895.mp3", "at": "L6:43", "vol": 0.08},
+  {"file": "gen/fireworks-city-far.mp3", "at": "L7:ادخل", "vol": 0.05, "dur": 6, "fadeIn": 0.4, "fadeOut": 1},
+  {"file": "universfield-soft-bell-ding-485895.mp3", "at": "L8:كريتيفيا", "vol": 0.14}
+ ]
+}

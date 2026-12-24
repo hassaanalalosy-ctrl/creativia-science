@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "جسم الإنسان",
+ "alert": {
+  "title": "ماذا يحدث إذا حبست العطسة؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "جسم الإنسان",
+  "icon": "eye",
+  "icon2": "lungs",
+  "title": "جزء من عينك يتنفس الهواء!",
+  "lines": 1,
+  "body": "القرنية بلا أوعية دموية، وتأخذ معظم أكسجينها من الهواء مباشرة.",
+  "art": {
+   "row": [
+    {
+     "name": "eye"
+    }
+   ]
+  },
+  "credit": "المصدر: West Texas A&M University · SIU Histology"
+ }
+}

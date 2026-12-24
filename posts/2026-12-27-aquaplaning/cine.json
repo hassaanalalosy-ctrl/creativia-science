@@ -1,0 +1,42 @@
+{
+ "engine": 5, "voice": true, "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تسوق بالمطر والسيارة فجأة تطوف؟ لا تضغط البريك!",
+ "category": "سيارات/فيزياء",
+ "lines": [
+  {"say": "تسوق بالمطر والسيارة فجأة تْطوف؟ لا تضغط البريك!", "show": "تسوق {بالمطر|water} والسيارة فجأة {تطوف؟|water} لا {تضغط|bad} {البريك!|bad}"},
+  {"say": "شلون سيارة وزنها أكثر من طن… تْطوف على شوية مي؟", "show": "شلون سيارة وزنها أكثر من {طن…|heat} تطوف على {شوية|water} {مي؟|water}"},
+  {"say": "التاير بيه خطوط… وظيفتها تطلّع المي من تحته.", "show": "التاير بيه {خطوط…|good} وظيفتها تطلع {المي|water} من تحته."},
+  {"say": "وبسرعة ثمانين، التاير الجديد يطلّع لحد ثلاثين لتر… بثانية وحدة!", "show": "وبسرعة {80،|heat} التاير الجديد يطلع لحد {30|water} {لتر…|water} بثانية {وحدة!|water}"},
+  {"say": "بس إذا تسرع، أو التاير ممسوح… ما يلحق يطلّعه.", "show": "بس إذا {تسرع،|bad} أو التاير {ممسوح…|bad} ما يلحق يطلعه."},
+  {"say": "والمي يدخل تحت التاير… ويرفعه عن الشارع!", "show": "{والمي|water} يدخل تحت التاير… {ويرفعه|bad} عن الشارع!"},
+  {"say": "وإذا ضغطت بريك قوي، ممكن السيارة تدور بيك.", "show": "وإذا ضغطت {بريك|bad} {قوي،|bad} ممكن السيارة {تدور|bad} بيك."},
+  {"say": "زين، شنسوي؟ ارفع رجلك عن البنزين بهدوء… وخلّي المقود ثابت.", "show": "زين، شنسوي؟ {ارفع|good} {رجلك|good} عن البنزين بهدوء… وخلي المقود {ثابت.|good}"},
+  {"say": "وقبل المطر، بدّل التاير الممسوح… وبالمطر سوق أبطأ.", "show": "وقبل المطر، {بدل|good} التاير الممسوح… وبالمطر سوق {أبطأ.|good}"},
+  {"say": "احفظ الفيديو، وشاركه ويا كل واحد يسوق بالمطر… وتابعنا على كريتيفيا ساينس!", "show": "احفظ الفيديو، {وشاركه|good} ويا كل واحد يسوق بالمطر… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"}
+ ],
+ "duration": "L9:end+1.8", "coverAt": "L0:تطوف+0.4",
+ "music": {"file": "nastelbom-ambient-ambient-music-623746.mp3", "volume": 0.1},
+ "sfxGen": [
+  {"name": "highway-rain-drive", "prompt": "a car driving fast on a wet highway in heavy rain, steady tyre spray and rain, heard from the roadside, no music, no voices", "seconds": 6},
+  {"name": "car-hits-puddle", "prompt": "a car hits a deep puddle at speed: one big heavy water splash, spray falling, no music, no voices", "seconds": 2.5},
+  {"name": "water-jet-grooves", "prompt": "strong water jets squirting out through narrow channels, fast pulsing pressurised spray, close, no music, no voices", "seconds": 4},
+  {"name": "bottles-fill-fast", "prompt": "many plastic water bottles filling up very fast one after another, bubbling glugs rising in pitch, no music, no voices", "seconds": 2.5},
+  {"name": "tyre-shop-day", "prompt": "a small tyre repair shop: an impact wrench burst far away, a rubber tyre bounced once on concrete, no music, no voices", "seconds": 4}
+ ],
+ "sfx": [
+  {"file": "gen/highway-rain-drive.mp3", "at": 0, "vol": 0.18, "dur": 5.6, "fadeIn": 0.1, "fadeOut": 0.6},
+  {"file": "gen/car-hits-puddle.mp3", "at": "L0:فجأة", "vol": 0.24},
+  {"file": "gen/car-float-creak.mp3", "at": "L1:تطوف", "vol": 0.14, "dur": 1.8, "fadeOut": 0.4},
+  {"file": "gen/water-jet-grooves.mp3", "at": "L2", "vol": 0.17, "dur": 3.4, "fadeIn": 0.2, "fadeOut": 0.5},
+  {"file": "gen/bottles-fill-fast.mp3", "at": "L3:30-0.5", "vol": 0.2},
+  {"file": "universfield-soft-bell-ding-485895.mp3", "at": "L3:وحدة", "vol": 0.08},
+  {"file": "gen/tyre-deep-water.mp3", "at": "L4", "vol": 0.2, "dur": 5.6, "fadeIn": 0.2, "fadeOut": 0.6},
+  {"file": "gen/tyre-skid-wet-short.mp3", "at": "L6:تدور-0.3", "vol": 0.2},
+  {"file": "gen/rain-car-roof-inside.mp3", "at": "L7", "vol": 0.15, "dur": 5, "fadeIn": 0.2, "fadeOut": 0.6},
+  {"file": "gen/wiper-sweep.mp3", "at": "L7+0.3", "vol": 0.12},
+  {"file": "gen/tyre-shop-day.mp3", "at": "L8", "vol": 0.14, "dur": 2.4, "fadeOut": 0.4},
+  {"file": "gen/highway-rain-drive.mp3", "at": "L8:وبالمطر", "vol": 0.09, "dur": 2.6, "fadeIn": 0.2, "fadeOut": 0.8},
+  {"file": "gen/light-rain-garden.mp3", "at": "L9", "vol": 0.12, "dur": 5, "fadeIn": 0.3, "fadeOut": 1},
+  {"file": "universfield-soft-bell-ding-485895.mp3", "at": "L9:كريتيفيا", "vol": 0.14}
+ ]
+}

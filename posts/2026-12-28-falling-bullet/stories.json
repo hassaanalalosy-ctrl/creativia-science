@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "سلامة",
+ "alert": {
+  "title": "أين تذهب رصاصة الاحتفال؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "dna",
+  "icon2": "microscope",
+  "title": "قرن وحيد القرن مثل أظافرك!",
+  "lines": 1,
+  "body": "يتكون كله تقريباً من الكيراتين، وهو نفس بروتين الشعر والأظافر.",
+  "art": {
+   "row": [
+    {
+     "name": "dna"
+    }
+   ]
+  },
+  "credit": "المصدر: Ohio University · Save the Rhino"
+ }
+}

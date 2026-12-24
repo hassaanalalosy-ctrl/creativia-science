@@ -1,0 +1,43 @@
+{
+ "engine": 5, "voice": true, "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "احترق الدهن وانت تطبخ؟ لا تصب عليه مي!",
+ "category": "سلامة/فيزياء",
+ "lines": [
+  {"say": "احترق الدهن وانت تطبخ؟ لا تصب عليه مي… يصير كرة نار!", "show": "احترق {الدهن|gold} وانت تطبخ؟ لا تصب عليه {مي…|water} يصير {كرة|bad} {نار!|bad}"},
+  {"say": "ليش؟ مو المي يطفّي النار؟", "show": "ليش؟ مو {المي|water} يطفي {النار؟|heat}"},
+  {"say": "المي أثقل من الدهن… ينزل تحته فوراً.", "show": "{المي|water} {أثقل|water} من الدهن… ينزل تحته فوراً."},
+  {"say": "وهناك الحرارة عالية جداً… والمي يصير بخار بلحظة!", "show": "وهناك {الحرارة|heat} عالية جداً… والمي يصير {بخار|light} بلحظة!"},
+  {"say": "والبخار ياخذ مكان أكبر من المي بألف وسبعمية مرة!", "show": "{والبخار|light} ياخذ مكان أكبر من المي بـ {1700|bad} {مرة!|bad}"},
+  {"say": "يدفع الدهن المشتعل للهوى… والنار ممكن توصل للسقف!", "show": "يدفع الدهن {المشتعل|heat} للهوى… والنار ممكن توصل {للسقف!|bad}"},
+  {"say": "زين، شنسوي؟ طفّي الطباخ… ولا تحرّك المقلاة.", "show": "زين، شنسوي؟ {طفي|good} {الطباخ…|good} ولا {تحرك|bad} المقلاة."},
+  {"say": "غطّيها بغطاء معدن، ودخّله من الجنب… بلا هوى، النار تنطفي.", "show": "{غطيها|good} بغطاء {معدن،|good} ودخله من الجنب… بلا هوى، النار {تنطفي.|good}"},
+  {"say": "وخلّي الغطاء لحد ما تبرد.", "show": "وخلي {الغطاء|good} لحد ما {تبرد.|cool}"},
+  {"say": "وإذا كبرت النار؟ اطلع، وسِدّ الباب وراك… واتصل بالدفاع المدني.", "show": "وإذا كبرت {النار؟|bad} {اطلع،|good} وسد {الباب|good} وراك… واتصل {بالدفاع|good} {المدني.|good}"},
+  {"say": "احفظ الفيديو، وشاركه ويا كل واحد يطبخ… وتابعنا على كريتيفيا ساينس!", "show": "احفظ الفيديو، {وشاركه|good} ويا كل واحد يطبخ… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"}
+ ],
+ "duration": "L10:end+1.8", "coverAt": "L0:نار+0.5",
+ "music": {"file": "nastelbom-ambient-ambient-music-623746.mp3", "volume": 0.1},
+ "sfxGen": [
+  {"name": "pan-oil-fire", "prompt": "a small oil fire burning in a frying pan on a kitchen stove, steady soft flames with light crackle, close, no music, no voices", "seconds": 6},
+  {"name": "oil-water-fireball", "prompt": "water thrown on burning oil: a sudden violent sizzle then one big deep fire whoosh, indoors kitchen, no music, no voices", "seconds": 3},
+  {"name": "metal-lid-slide-pan", "prompt": "a metal lid sliding across the rim of a frying pan and settling closed, flames smothered with a soft puff, kitchen, no music, no voices", "seconds": 2}
+ ],
+ "sfx": [
+  {"file": "gen/pan-oil-fire.mp3", "at": 0, "vol": 0.16, "dur": 3.6, "fadeIn": 0.1, "fadeOut": 0.5},
+  {"file": "gen/water-pour-glass.mp3", "at": "L0:تصب", "vol": 0.12, "dur": 1.3, "fadeOut": 0.3},
+  {"file": "gen/oil-water-fireball.mp3", "at": "L0:كرة-0.35", "vol": 0.24, "dur": 2.4, "fadeOut": 0.8},
+  {"file": "gen/thick-liquid-slow.mp3", "at": "L2:أثقل", "vol": 0.14, "dur": 2.4, "fadeOut": 0.5},
+  {"file": "gen/evaporation-hiss.mp3", "at": "L3:بخار-0.1", "vol": 0.18, "dur": 2, "fadeOut": 0.5},
+  {"file": "gen/evaporation-hiss.mp3", "at": "L4", "vol": 0.12, "dur": 2.4, "fadeOut": 0.5},
+  {"file": "47313572-ui-pop-sound-316482.mp3", "at": "L4:1700", "vol": 0.08},
+  {"file": "gen/oil-water-fireball.mp3", "at": "L5:المشتعل-0.6", "vol": 0.22, "dur": 3, "fadeOut": 0.9},
+  {"file": "gen/pan-oil-fire.mp3", "at": "L6", "vol": 0.12, "dur": 4.6, "fadeIn": 0.2, "fadeOut": 0.4},
+  {"file": "gen/heater-switch-click.mp3", "at": "L6:طفي+0.2", "vol": 0.18},
+  {"file": "gen/pan-oil-fire.mp3", "at": "L7", "vol": 0.1, "dur": 2.6, "fadeIn": 0.2, "fadeOut": 0.8},
+  {"file": "gen/metal-lid-slide-pan.mp3", "at": "L7:غطيها+0.1", "vol": 0.2},
+  {"file": "gen/clock-tick-bedroom.mp3", "at": "L8", "vol": 0.1, "dur": 1.8, "fadeOut": 0.4},
+  {"file": "gen/room-door-close.mp3", "at": "L9:الباب+0.1", "vol": 0.2},
+  {"file": "gen/kitchen-night-quiet.mp3", "at": "L10", "vol": 0.1, "dur": 5, "fadeIn": 0.4, "fadeOut": 1},
+  {"file": "universfield-soft-bell-ding-485895.mp3", "at": "L10:كريتيفيا", "vol": 0.14}
+ ]
+}

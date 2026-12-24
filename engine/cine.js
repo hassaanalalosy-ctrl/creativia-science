@@ -85,7 +85,7 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
 <script>${lib}</script><script>${fs.readFileSync(path.join(__dirname, 'cine-runtime.js'), 'utf8')}</script>
 <script>${fs.readFileSync(path.join(dir, 'scene.js'), 'utf8')}</script></body></html>`;
   const tmp = path.join(__dirname, '_tmp'); fs.mkdirSync(tmp, { recursive: true });
-  const file = path.join(tmp, 'cine.html'); fs.writeFileSync(file, html);
+  const file = path.join(tmp, `cine-${path.basename(dir)}.html`); fs.writeFileSync(file, html);
 
   const browser = await puppeteer.launch({ executablePath: process.env.CHROME_PATH || undefined, args: ['--no-sandbox', '--allow-file-access-from-files'] });
   const page = await browser.newPage();
@@ -102,10 +102,10 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   if (spec.transitionSounds !== false) for (const x of await page.evaluate(() => window.cineTransitions())) if (TRS[x.type] && x.sound && x.t > 0.1) spec.sfx = (spec.sfx || []).concat({ file: TRS[x.type], at: x.t - (x.type === 'zoom' ? 0.35 : 0.12), vol: x.vol || 0.16, auto: true });
   if (process.env.FRAMES) {
     const out = path.join(dir, 'frames'); fs.mkdirSync(out, { recursive: true });
-    for (const s of process.env.FRAMES.split(',')) { const x = anchor(isNaN(+s) ? s : +s); await seekAt(x); await el.screenshot({ path: path.join(out, `f-${s.replace(/[^\w.-]/g, '_')}.jpg`), type: 'jpeg', quality: 88 }); }
+    for (const [n, s] of process.env.FRAMES.split(',').entries()) { const x = anchor(isNaN(+s) ? s : +s); await seekAt(x); await el.screenshot({ path: path.join(out, `f-${String(n).padStart(2, '0')}-${s.replace(/[^\w.-]/g, '_')}.jpg`), type: 'jpeg', quality: 88 }); }
     await browser.close(); return;
   }
-  const silent = path.join(tmp, 'cine-silent.mp4');
+  const silent = path.join(tmp, `cine-silent-${path.basename(dir)}.mp4`);
   const frames = Math.round(total * FPS);
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', silent], { stdio: ['pipe', 'inherit', 'inherit'] });

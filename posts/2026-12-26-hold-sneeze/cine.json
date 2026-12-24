@@ -1,0 +1,43 @@
+{
+ "engine": 5, "voice": true, "voiceId": "sF6WikvVDXayF64N9CRT",
+ "title": "تحبس العطسة؟ لا تسويها!",
+ "category": "جسم الإنسان",
+ "lines": [
+  {"say": "تجيك العطسة وتسد أنفك وفمك؟ لا تسويها… ممكن تشق بلعومك!", "show": "تجيك {العطسة|cool} وتسد أنفك وفمك؟ لا تسويها… ممكن {تشق|bad} {بلعومك!|bad}"},
+  {"say": "العطسة أصلاً تنظّف أنفك… تطلّع الغبار والجراثيم لبرا.", "show": "العطسة أصلاً {تنظف|good} أنفك… تطلع الغبار {والجراثيم|germ} لبرا."},
+  {"say": "وإذا سدّيت أنفك وفمك مع بعض… وين يروح الضغط؟", "show": "وإذا {سديت|bad} أنفك وفمك مع بعض… وين يروح {الضغط؟|heat}"},
+  {"say": "يرجع للداخل… ويزيد لحد عشرين مرة!", "show": "يرجع {للداخل…|heat} ويزيد لحد {20|bad} {مرة!|bad}"},
+  {"say": "واحد ببريطانيا سوّاها وهو يسوق… وانشقّت قصبته الهوائية!", "show": "واحد ببريطانيا سواها وهو يسوق… {وانشقت|bad} قصبته الهوائية!"},
+  {"say": "شق صغير، ميليمترين بس… والهوى تسرّب لداخل رگبته.", "show": "شق صغير، {2|bad} {مليمتر|bad} بس… {والهوى|cool} تسرب لداخل رقبته."},
+  {"say": "تعافى بلا عملية، والحالة نادرة جداً… بس الأطباء حذّروا منها.", "show": "{تعافى|good} بلا عملية، والحالة نادرة جداً… بس الأطباء {حذروا|bad} منها."},
+  {"say": "زين، شنسوي؟ خلّي العطسة تطلع… بمنديل، أو بداخل كوعك.", "show": "زين، شنسوي؟ خلي العطسة {تطلع…|good} {بمنديل،|good} أو بداخل {كوعك.|good}"},
+  {"say": "مو بإيدك… لأن الجراثيم تنتقل وياها.", "show": "مو {بإيدك…|bad} لأن {الجراثيم|germ} تنتقل وياها."},
+  {"say": "احفظ الفيديو، وشاركه ويا واحد دايماً يحبس عطسته… وتابعنا على كريتيفيا ساينس!", "show": "احفظ الفيديو، {وشاركه|good} ويا واحد دايماً يحبس عطسته… وتابعنا على {كريتيفيا|brand} {ساينس!|brand}"}
+ ],
+ "duration": "L9:end+1.8", "coverAt": "L0:تشق+0.5",
+ "music": {"file": "leberch-ambient-cinematic-628167.mp3", "volume": 0.1},
+ "sfxGen": [
+  {"name": "library-room-quiet", "prompt": "a quiet library reading room, very soft room tone, one distant page turn, no music, no voices", "seconds": 6},
+  {"name": "sneeze-held-nose", "prompt": "a man starts to sneeze and holds it in with a pinched nose and closed mouth: a short sharp inhale then a muffled stifled pop, close, no music, no speech", "seconds": 2},
+  {"name": "pressure-build-tube", "prompt": "air pressure building inside a closed rubber tube, a slow rising tight creak and low hiss, no music, no voices", "seconds": 3},
+  {"name": "air-leak-tiny", "prompt": "a tiny air leak from a small tear, thin soft hiss with small bubbles crackling, close, no music, no voices", "seconds": 3},
+  {"name": "sneeze-into-tissue", "prompt": "a man sneezes once into a paper tissue, soft and natural, indoors, no music, no speech", "seconds": 2}
+ ],
+ "sfx": [
+  {"file": "gen/library-room-quiet.mp3", "at": 0, "vol": 0.1, "dur": 5, "fadeIn": 0.2, "fadeOut": 0.6},
+  {"file": "gen/sneeze-held-nose.mp3", "at": "L0:وتسد-0.5", "vol": 0.24},
+  {"file": "gen/vessel-squeeze-swell.mp3", "at": "L0:تشق-0.2", "vol": 0.18, "dur": 1.6, "fadeOut": 0.4},
+  {"file": "gen/sneeze-indoor.mp3", "at": "L1:تنظف-0.2", "vol": 0.22},
+  {"file": "gen/pressure-build-tube.mp3", "at": "L2:سديت", "vol": 0.17, "dur": 2.8, "fadeOut": 0.4},
+  {"file": "gen/heartbeat-slow.mp3", "at": "L3", "vol": 0.14, "dur": 2.4, "fadeOut": 0.4},
+  {"file": "47313572-ui-pop-sound-316482.mp3", "at": "L3:20", "vol": 0.08},
+  {"file": "gen/car-cabin-drive.mp3", "at": "L4", "vol": 0.12, "dur": 3.6, "fadeIn": 0.2, "fadeOut": 0.4},
+  {"file": "gen/sneeze-held-nose.mp3", "at": "L4:يسوق-0.3", "vol": 0.22},
+  {"file": "gen/air-leak-tiny.mp3", "at": "L5:شق+0.2", "vol": 0.2, "dur": 3, "fadeOut": 0.5},
+  {"file": "gen/lab-room-quiet.mp3", "at": "L6", "vol": 0.1, "dur": 3.6, "fadeIn": 0.3, "fadeOut": 0.6},
+  {"file": "gen/sneeze-into-tissue.mp3", "at": "L7:بمنديل-0.3", "vol": 0.2},
+  {"file": "gen/sneeze-into-tissue.mp3", "at": "L7:كوعك+0.05", "vol": 0.14},
+  {"file": "gen/library-room-quiet.mp3", "at": "L7", "vol": 0.09, "dur": 6, "fadeIn": 0.3, "fadeOut": 0.8},
+  {"file": "universfield-soft-bell-ding-485895.mp3", "at": "L9:كريتيفيا", "vol": 0.14}
+ ]
+}

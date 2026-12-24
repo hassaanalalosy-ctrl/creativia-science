@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "سيارات",
+ "alert": {
+  "title": "لماذا تطفو السيارة في المطر؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "heart",
+  "icon2": "brain",
+  "title": "نجم البحر بلا دماغ وبلا دم!",
+  "lines": 1,
+  "body": "يضخ ماء البحر داخل جسمه بدل الدم، ليوصل الغذاء إلى أذرعه.",
+  "art": {
+   "row": [
+    {
+     "name": "drop"
+    }
+   ]
+  },
+  "credit": "المصدر: NOAA · Smithsonian Ocean"
+ }
+}
