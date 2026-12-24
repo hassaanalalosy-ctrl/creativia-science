@@ -256,5 +256,7 @@
     for (let pass = 0; pass < 2; pass++) for (let k = 0; k < n; k++) { const u = (t * .8 + k / n) % 1, e = Math.min(1, u + .1), a = f(u), m = f((u + e) / 2), b = f(e), al = Math.min(1, Math.sin(u * Math.PI) * 2.2); ctx.save(); ctx.globalAlpha *= al; L(`M${a[0]} ${a[1]} Q${m[0]} ${m[1]} ${b[0]} ${b[1]}`, pass ? w : w + 16, pass ? c : K); ctx.restore(); }
   }
   const kreti = (x, y, w, r = 0) => G(x, y, r, 1, 1, () => ctx.drawImage(window.KRETI_IMG, -w / 2, -w / 2, w, w));
-  CINE.S2 = { legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
+  // the front of the stage's podium: draw people first, then S.over('stage', S.PODIUM), so they stand behind it
+  const PODIUM = 'M74 1412 A466 112 0 0 1 1006 1412 L1006 1930 L74 1930Z M172 1368 A368 84 0 0 1 908 1368 L908 1500 L172 1500Z';
+  CINE.S2 = { PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
 })();

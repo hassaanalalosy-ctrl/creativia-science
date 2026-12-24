@@ -1,0 +1,199 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "حرامي باستكان الجاي",
+ "category": "أكل/جسم الإنسان",
+ "images": {
+  "dining": "style2/plates/dining.jpg",
+  "gut": "style2/plates/gut.jpg",
+  "stage": "style2/plates/stage.jpg"
+ },
+ "lines": [
+  {
+   "say": "اكو حرامي باستكان الچاي مالك… ويسرق من غداك!",
+   "show": "اكو {حرامي|bad} باستكان الجاي مالك… ويسرق من {غداك!|gold}"
+  },
+  {
+   "say": "شنو يسرق؟ الحديد اللي بالفاصوليا والعدس والخضرة. ودمك يحتاجه!",
+   "show": "شنو يسرق؟ {الحديد|gold} اللي بالفاصوليا والعدس والخضرة. ودمك يحتاجه!"
+  },
+  {
+   "say": "الحديد يوصل للأمعاء، ويريد يدخل للدم… بس الچاي بيه مادة اسمها التانين.",
+   "show": "{الحديد|gold} يوصل للأمعاء، ويريد يدخل للدم… بس الجاي بيه مادة اسمها {التانين.|bad}"
+  },
+  {
+   "say": "تمسك الحديد… وما تخليه يدخل!",
+   "show": "{تمسك|bad} الحديد… وما تخليه يدخل!"
+  },
+  {
+   "say": "بتجربة سوّوها، الچاي ويا الأكل قلّل امتصاص الحديد سبعة وثلاثين بالمية!",
+   "show": "بتجربة سووها، الجاي ويا الأكل قلل امتصاص الحديد {37%!|bad}"
+  },
+  {
+   "say": "يعني نترك الچاي؟ لا طبعاً! احنا بالعراق!",
+   "show": "يعني نترك الجاي؟ {لا|gold} {طبعاً!|gold} احنا بالعراق!"
+  },
+  {
+   "say": "بس انتظر ساعة بعد الأكل… والتأثير يقل تقريباً للنص.",
+   "show": "بس انتظر {ساعة|good} بعد الأكل… والتأثير يقل تقريباً {للنص.|good}"
+  },
+  {
+   "say": "واعصر ليمون على أكلك. فيتامين سي يساعد الحديد يدخل!",
+   "show": "واعصر {ليمون|gold} على أكلك. فيتامين سي {يساعد|good} الحديد يدخل!"
+  },
+  {
+   "say": "وهذا مهم أكثر للحامل، ولكل واحد عنده فقر دم.",
+   "show": "وهذا مهم أكثر {للحامل،|gold} ولكل واحد عنده {فقر|bad} {دم.|bad}"
+  },
+  {
+   "say": "تشرب الچاي ويا الأكل لو بعده؟ اكتبلنا… وشاركه ويا اللي يصبّه قبل ما تخلّص أكلك! وتابعنا على كريتيفيا ساينس!",
+   "show": "تشرب الجاي {ويا|gold} الأكل لو {بعده؟|gold} اكتبلنا… {وشاركه|good} ويا اللي يصبه قبل ما تخلص أكلك! وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L9:end+1.4",
+ "coverAt": "L0:غداك+0.4",
+ "music": {
+  "file": "atlasaudio-upbeat-swing-625742.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/toon-tea-pop.mp3",
+   "at": 0.12,
+   "vol": 0.5
+  },
+  {
+   "file": "gen/toon-thief-tiptoe.mp3",
+   "at": "L0:ويسرق",
+   "vol": 0.45,
+   "dur": 1.6,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L0:غداك",
+   "vol": 0.25
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:الحديد",
+   "vol": 0.35
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:الحديد+0.16",
+   "vol": 0.3
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:الحديد+0.32",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/flood-water-rush.mp3",
+   "at": "L2:الجاي-0.1",
+   "vol": 0.25,
+   "dur": 1.8,
+   "fadeIn": 0.1,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/toon-handcuffs.mp3",
+   "at": "L3:تمسك+0.1",
+   "vol": 0.5
+  },
+  {
+   "file": "gen/toon-gate-slam.mp3",
+   "at": "L3:يدخل-0.05",
+   "vol": 0.6
+  },
+  {
+   "file": "gen/toon-thief-tiptoe.mp3",
+   "at": "L4:قلل",
+   "vol": 0.35,
+   "dur": 1.8,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:37",
+   "vol": 0.4
+  },
+  {
+   "file": "gen/clock-tick-bedroom.mp3",
+   "at": "L6:ساعة-0.2",
+   "vol": 0.4,
+   "dur": 2.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L6:للنص",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/lemon-squeeze.mp3",
+   "at": "L7:ليمون",
+   "vol": 0.4,
+   "dur": 1.6,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L7:فيتامين",
+   "vol": 0.3
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L8:للحامل",
+   "vol": 0.25
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L8:فقر",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/tea-pour-istikan.mp3",
+   "at": "L9:يصبه",
+   "vol": 0.4,
+   "dur": 1.4,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L9:تخلص",
+   "vol": 0.2
+  }
+ ],
+ "sfxGen": [
+  {
+   "name": "toon-thief-tiptoe",
+   "prompt": "cartoon thief tiptoeing sneakily, light plucky footsteps, playful, no music, no voices",
+   "seconds": 2
+  },
+  {
+   "name": "toon-tea-pop",
+   "prompt": "small cork-like pop out of a glass with a tiny splash of liquid, single, no music, no voices",
+   "seconds": 1
+  },
+  {
+   "name": "toon-handcuffs",
+   "prompt": "metal handcuffs clicking shut twice, close, crisp, no music, no voices",
+   "seconds": 1
+  },
+  {
+   "name": "toon-gate-slam",
+   "prompt": "wooden gate slamming down with a heavy thud, single hit, no music, no voices",
+   "seconds": 1.2
+  },
+  {
+   "name": "tea-pour-istikan",
+   "prompt": "hot tea poured into a small glass, close, gentle, no music, no voices",
+   "seconds": 2.5
+  }
+ ]
+}
