@@ -1222,5 +1222,149 @@
     "seconds": 2,
     "made": "2026-12-24",
     "for": "2026-12-24-winter-nosebleed"
+  },
+  {
+    "name": "pan-oil-fire",
+    "file": "gen/pan-oil-fire.mp3",
+    "prompt": "a small oil fire burning in a frying pan on a kitchen stove, steady soft flames with light crackle, close, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-24",
+    "for": "2026-12-25-oil-fire"
+  },
+  {
+    "name": "oil-water-fireball",
+    "file": "gen/oil-water-fireball.mp3",
+    "prompt": "water thrown on burning oil: a sudden violent sizzle then one big deep fire whoosh, indoors kitchen, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-24",
+    "for": "2026-12-25-oil-fire"
+  },
+  {
+    "name": "metal-lid-slide-pan",
+    "file": "gen/metal-lid-slide-pan.mp3",
+    "prompt": "a metal lid sliding across the rim of a frying pan and settling closed, flames smothered with a soft puff, kitchen, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-24",
+    "for": "2026-12-25-oil-fire"
+  },
+  {
+    "name": "library-room-quiet",
+    "file": "gen/library-room-quiet.mp3",
+    "prompt": "a quiet library reading room, very soft room tone, one distant page turn, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-24",
+    "for": "2026-12-26-hold-sneeze"
+  },
+  {
+    "name": "sneeze-held-nose",
+    "file": "gen/sneeze-held-nose.mp3",
+    "prompt": "a man starts to sneeze and holds it in with a pinched nose and closed mouth: a short sharp inhale then a muffled stifled pop, close, no music, no speech",
+    "seconds": 2,
+    "made": "2026-12-24",
+    "for": "2026-12-26-hold-sneeze"
+  },
+  {
+    "name": "pressure-build-tube",
+    "file": "gen/pressure-build-tube.mp3",
+    "prompt": "air pressure building inside a closed rubber tube, a slow rising tight creak and low hiss, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-24",
+    "for": "2026-12-26-hold-sneeze"
+  },
+  {
+    "name": "air-leak-tiny",
+    "file": "gen/air-leak-tiny.mp3",
+    "prompt": "a tiny air leak from a small tear, thin soft hiss with small bubbles crackling, close, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-24",
+    "for": "2026-12-26-hold-sneeze"
+  },
+  {
+    "name": "sneeze-into-tissue",
+    "file": "gen/sneeze-into-tissue.mp3",
+    "prompt": "a man sneezes once into a paper tissue, soft and natural, indoors, no music, no speech",
+    "seconds": 2,
+    "made": "2026-12-24",
+    "for": "2026-12-26-hold-sneeze"
+  },
+  {
+    "name": "highway-rain-drive",
+    "file": "gen/highway-rain-drive.mp3",
+    "prompt": "a car driving fast on a wet highway in heavy rain, steady tyre spray and rain, heard from the roadside, no music, no voices",
+    "seconds": 6,
+    "made": "2026-12-24",
+    "for": "2026-12-27-aquaplaning"
+  },
+  {
+    "name": "car-hits-puddle",
+    "file": "gen/car-hits-puddle.mp3",
+    "prompt": "a car hits a deep puddle at speed: one big heavy water splash, spray falling, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-24",
+    "for": "2026-12-27-aquaplaning"
+  },
+  {
+    "name": "water-jet-grooves",
+    "file": "gen/water-jet-grooves.mp3",
+    "prompt": "strong water jets squirting out through narrow channels, fast pulsing pressurised spray, close, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-24",
+    "for": "2026-12-27-aquaplaning"
+  },
+  {
+    "name": "bottles-fill-fast",
+    "file": "gen/bottles-fill-fast.mp3",
+    "prompt": "many plastic water bottles filling up very fast one after another, bubbling glugs rising in pitch, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-24",
+    "for": "2026-12-27-aquaplaning"
+  },
+  {
+    "name": "tyre-shop-day",
+    "file": "gen/tyre-shop-day.mp3",
+    "prompt": "a small tyre repair shop: an impact wrench burst far away, a rubber tyre bounced once on concrete, no music, no voices",
+    "seconds": 4,
+    "made": "2026-12-24",
+    "for": "2026-12-27-aquaplaning"
+  },
+  {
+    "name": "fireworks-city-far",
+    "file": "gen/fireworks-city-far.mp3",
+    "prompt": "distant new year fireworks over a city at night, soft muffled booms and crackles far away, no music, no voices",
+    "seconds": 7,
+    "made": "2026-12-24",
+    "for": "2026-12-28-falling-bullet"
+  },
+  {
+    "name": "bullet-rise-whistle",
+    "file": "gen/bullet-rise-whistle.mp3",
+    "prompt": "a small metal object flying up fast into the night sky, thin whoosh fading away with height, no gunshot, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-24",
+    "for": "2026-12-28-falling-bullet"
+  },
+  {
+    "name": "bullet-fall-whistle",
+    "file": "gen/bullet-fall-whistle.mp3",
+    "prompt": "a small tumbling metal object falling fast from the sky, fluttering whistle getting closer and louder, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-24",
+    "for": "2026-12-28-falling-bullet"
+  },
+  {
+    "name": "bullet-hits-plastic",
+    "file": "gen/bullet-hits-plastic.mp3",
+    "prompt": "a small heavy metal object punches through a plastic chair and hits a concrete roof: one sharp crack and a short metal ping, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-24",
+    "for": "2026-12-28-falling-bullet"
+  },
+  {
+    "name": "high-altitude-wind",
+    "file": "gen/high-altitude-wind.mp3",
+    "prompt": "thin cold wind very high in the night sky, calm and empty, no music, no voices",
+    "seconds": 5,
+    "made": "2026-12-24",
+    "for": "2026-12-28-falling-bullet"
   }
 ]
