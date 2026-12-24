@@ -140,3 +140,9 @@ Words the voice may read the Standard way: give them short vowels or a shadda in
 - Put the topic word first when a line turns to a new idea ("وأحسن حماية اللقاح" after a list of symptoms, not "واللقاح أحسن حماية").
 - No translated tails: "بس أهم شي، انتبه للعلامات" is Baghdadi; "…، هذا أهم شي" is a translation.
 - In `show`, a colon after "تكول" or "يكولون" keeps the quote's caption chunk from leaving one word alone on a line.
+
+## Say it the way a person tells it (owner, 25 Dec 2026)
+- He rejected «هذا يرمي للسما… ويگول: احتفل!» ("not logical, express yourself better") and wrote it himself: **«هذا من يريد يحتفل، يرمي بالسما…»**. The habit and its reason in one natural sentence, no invented quote, no pieces glued with «و».
+- Before the voice, test every line: (1) would somebody say exactly this to a friend at a table? (2) does each sentence say who does what, and why? (3) does the next sentence follow from it (من… / لأن… / بس… / لهذا…)? (4) never put a word in a character's mouth that he would not say. If a line fails, rewrite the whole sentence, not one word.
+- The first line is written three ways, and the clearest one is chosen, not the cleverest.
+

@@ -1,7 +1,7 @@
 (function () {
   const { ctx, clamp, lerp, E, at, camera } = CINE, S = CINE.S2, { G, P, L, C, K } = S;
   const A = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, at(v)]));
-  const T = A({ yel: 'L0:احتفل', down: 'L0:تنزل', L1: 'L1', stop: 'L1:توقف', L2: 'L2', ret: 'L2:وترجع', sp: 'L2:300', skull: 'L2:الجمجمة', L3: 'L3', tea: 'L3:يشرب', hit: 'L3:مسوي', L4: 'L4', num: 'L4:43', L5: 'L5', no: 'L5:بدون', roof: 'L5:سقف', L6: 'L6', share: 'L6:وشاركه', fol: 'L6:وتابعنا', end: 'L6:end' });
+  const T = A({ yel: 'L0:يرمي', down: 'L0:تنزل', L1: 'L1', stop: 'L1:توقف', L2: 'L2', ret: 'L2:وترجع', sp: 'L2:300', skull: 'L2:الجمجمة', L3: 'L3', tea: 'L3:يشرب', hit: 'L3:مسوي', L4: 'L4', num: 'L4:43', L5: 'L5', no: 'L5:بدون', roof: 'L5:سقف', L6: 'L6', share: 'L6:وشاركه', fol: 'L6:وتابعنا', end: 'L6:end' });
   const FW = ['#FFD23E', '#FF6B8A', '#7FE0FF', '#7DE89A', '#C9A0FF'], works = (t, a = 1) => { for (let k = 0; k < 5; k++) { const u = (t * .62 + k * .21) % 1.25; S.firework([210, 860, 520, 930, 130][k], [640, 560, 760, 860, 900][k], [150, 170, 130, 120, 110][k] * a, u, FW[k]); } };
   const shot = t => { let f = 0, up = 0; [.32, .92, 1.6, 2.3].forEach(a => { const u = (t - a) / .22; if (u >= 0 && u < 1) f = 1 - u; const v = (t - a) / .5; if (v >= 0 && v < 1) up = Math.max(up, v); }); return [f, up]; };
   const bandaged = (x, y, s, t, o) => S.person(x, y, s, Object.assign({ h: 440, l: { x: -214, y: 640, r: 178 }, r: { x: 60, y: 210, r: -58, pose: 'open', over: 1 } }, o, { head: Object.assign({ stache: false, bandage: 1, mouth: 'sad', browA: .9, brow: .6 }, o.head) }));
