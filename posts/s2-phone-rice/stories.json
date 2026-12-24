@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "تكنولوجيا",
+ "alert": {
+  "title": "هاتفك وقع في الماء؟ لا للأرز!",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "eye",
+  "icon2": "brain",
+  "title": "عين النعامة أكبر من دماغها!",
+  "lines": 1,
+  "body": "عرض عينها نحو 5 سنتيمترات، وهي أكبر عين بين حيوانات اليابسة.",
+  "art": {
+   "row": [
+    {
+     "name": "eye"
+    }
+   ]
+  },
+  "credit": "المصدر: Guinness World Records · Live Science"
+ }
+}

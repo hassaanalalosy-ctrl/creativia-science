@@ -93,7 +93,7 @@ if N=='bath': # a bath at night: the tub in front, tiles and a round window behi
     cyl(-1.7,2.9,2.9,.035,2.2,mat('#E8C060',.25,.9),0); cyl(-1.7,2.5,4.0,.035,.8,mat('#E8C060',.25,.9),0,(math.pi/2,0,0)); cyl(-1.7,2.1,3.93,.28,.08,mat('#E8C060',.25,.9),.02)
     W=mat('#FBF6EE',.18,coat=1); o=box(0,.9,.62,3.7,1.7,1.15,W,.42); box(0,.9,1.17,3.86,1.86,.14,W,.07); box(0,.9,1.2,3.3,1.3,.12,mat('#8FD8F0',.1,coat=1),.05)
     for x in (-1.5,1.5): sph(x,.1,.1,.17,mat('#E8C060',.25,.9))
-    box(2.55,1.9,.35,.7,.6,.7,mat('#A8683E',.5,bump=.12,bs=9),.04); lamp(2.6,1.9,.72,38); plant(-2.6,2.3,0,1.35); card('kreti',1.15,-.005,.62,.34,.7)
+    box(2.55,1.9,.35,.7,.6,.7,mat('#A8683E',.5,bump=.12,bs=9),.04); lamp(2.6,1.9,.72,38); plant(-2.6,2.3,0,1.35); card('kreti',.75,-.005,.85,.34,.7)
     light('AREA',-3,-2.5,4.2,230,'#FFE6C4',2.2,(0,2,1)); light('AREA',3.2,-1,4,110,'#A8C8FF',2,(0,2,1.2)); world('#B8D0D8',.5); cam((0,-4.6,1.95),(0,2,1.72),36,6,2.6)
 if N=='sink': # the kitchen counter with a sink, seen from the other side
     box(0,4.2,4,12,.1,9,mat('#F0C070',.85,bump=.08,bs=60),0); tiles(-3.6,3.6,1.0,2.3,4.1,.32,['#FFF6E6','#F6EAD4'])
@@ -126,7 +126,7 @@ if N=='roof': # New Year's Eve on a Baghdad roof
     sph(-3.6,23,14.2,.95,mat('#FFF1C4',.5,em=2.2),(1,.3,1))
     # a string of party bulbs
     for k in range(13): x=-3+k*.5; sph(x,.35,3.05-.35*math.sin((k%6)/6*math.pi)*1.0,.07,mat(['#FF6B6B','#FFD23E','#5ED0FF','#7DE89A'][k%4],.3,em=5))
-    card('kreti',-1.35,.375,.62,.42,.7)
+    card('kreti',-1.05,.375,.62,.36,.7)
     light('AREA',-3,-3,4,150,'#FFD8A8',2,(0,1,1)); light('AREA',4,-1,6,160,'#8FA8FF',3,(0,2,1)); light('AREA',0,3.5,3.4,60,'#FFB070',3,(0,8,1)); world('#26306E',1.0); cam((0,-4.9,2.1),(0,2,2.35),33,6,3.2)
 if N=='car': # looking in through the windscreen of a parked car on a cold morning
     s0=mat('#3B4C78',.85,bump=.15,bs=60); s1=mat('#4A5E92',.85,bump=.15,bs=60)
@@ -136,7 +136,7 @@ if N=='car': # looking in through the windscreen of a parked car on a cold morni
     box(0,.35,3.02,3.7,1.3,.16,F,.07); [box(q*1.86,.25,2.05,.17,.3,2.2,F,.06,(0,q*.10,0)) for q in (-1,1)]
     box(0,.2,.95,3.6,.75,.2,I,.08); box(0,-.25,.72,4.3,.7,.5,F,.16); box(0,-1.1,.35,4.4,1.6,.75,F,.28); box(0,-1.0,.74,.7,1.2,.03,mat('#D65C48',.25,coat=1),.02)
     for x in (-1.0,0,1.0): box(x,.12,1.07,.5,.2,.06,mat('#14151E',.5),.02)
-    cyl(0,.75,2.78,.02,.2,I,0); box(0,.7,2.66,.62,.05,.2,I,.05); card('kreti',0,-1.93,.45,.3,.7)
+    cyl(0,.75,2.78,.02,.2,I,0); box(0,.7,2.66,.62,.05,.2,I,.05); None
     [sph(q*1.55,-1.85,.42,.27,mat('#FFF3C4',.2,em=3),(1,.4,1)) for q in (-1,1)]
     bump_plane(0,2,-.05,30,30,mat('#DDE8F4',.9,bump=.2,bs=10),.05,1); 
     for x,y,h in ((-4.2,7,4.4),(-2.2,8,3.4),(2.6,7.5,4.8),(4.6,8,3.8),(.3,9,3.0)): box(x,y,h/2,1.9,1.5,h,mat(R.choice(['#C9A0A8','#A8B8D8','#D8B8A0']),.85),.03)

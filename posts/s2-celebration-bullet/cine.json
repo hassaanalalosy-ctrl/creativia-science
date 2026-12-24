@@ -1,0 +1,132 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "رصاصة الاحتفال وين تنزل؟",
+ "category": "سلامة/فيزياء",
+ "images": {
+  "roof": "style2/plates/roof.jpg",
+  "dining": "style2/plates/dining.jpg",
+  "stage": "style2/plates/stage.jpg",
+  "living": "style2/plates/living.jpg"
+ },
+ "lines": [
+  {
+   "say": "رصاصة الاحتفال تصعد للسما… تعرف وين تنزل؟",
+   "show": "رصاصة الاحتفال تصعد للسما… تعرف وين {تنزل؟|bad}"
+  },
+  {
+   "say": "تصعد تقريباً ثلاث كيلومترات… وفوق، توگَف لحظة.",
+   "show": "تصعد تقريباً {3|gold} {كيلومترات…|gold} وفوق، توقف لحظة."
+  },
+  {
+   "say": "وترجع! وبسرعة ممكن تعبر ثلاثمية كيلومتر بالساعة… تكفي تخترق الجمجمة.",
+   "show": "{وترجع!|bad} وبسرعة ممكن تعبر {300|bad} {كيلومتر|bad} بالساعة… تكفي تخترق الجمجمة."
+  },
+  {
+   "say": "واللي يتأذى، ممكن يكون واحد جالس بحيّ ثاني… يشرب چايه، وما مسوّي شي!",
+   "show": "واللي يتأذى، ممكن يكون واحد جالس بحي ثاني… يشرب جايه، وما مسوي شي!"
+  },
+  {
+   "say": "بليلة رأس السنة الماضية، وزارة الصحة سجّلت ثلاثة وأربعين إصابة بطلق ناري.",
+   "show": "بليلة رأس السنة الماضية، وزارة الصحة سجلت {43|bad} {إصابة|bad} بطلق ناري."
+  },
+  {
+   "say": "احتفل… بس بدون رصاص! وإذا سمعت رمي، ادخل تحت سقف.",
+   "show": "{احتفل…|good} بس بدون {رصاص!|bad} وإذا سمعت رمي، ادخل تحت {سقف.|good}"
+  },
+  {
+   "say": "تسمعون رمي بمنطقتكم؟ اكتبلنا… وشاركه بگروب العائلة قبل رأس السنة… وتابعنا على كريتيفيا ساينس!",
+   "show": "تسمعون رمي {بمنطقتكم؟|gold} اكتبلنا… {وشاركه|good} بكروب العائلة قبل رأس السنة… وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L6:end+1.4",
+ "coverAt": "L0:تنزل",
+ "music": {
+  "file": "kulakovka-upbeat-funk-614901.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/fireworks-city-far.mp3",
+   "at": 0.05,
+   "vol": 0.35,
+   "dur": 3.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/bullet-rise-whistle.mp3",
+   "at": 0.45,
+   "vol": 0.25,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/high-altitude-wind.mp3",
+   "at": "L1:تصعد",
+   "vol": 0.25,
+   "dur": 3.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:توقف",
+   "vol": 0.3
+  },
+  {
+   "file": "gen/bullet-fall-whistle.mp3",
+   "at": "L2:وترجع",
+   "vol": 0.35,
+   "dur": 2.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L2:الجمجمة",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/bullet-hits-plastic.mp3",
+   "at": "L3:مسوي-0.08",
+   "vol": 0.5
+  },
+  {
+   "file": "gen/ambulance-night.mp3",
+   "at": "L4:بليلة",
+   "vol": 0.16,
+   "dur": 3.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:43",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/fireworks-city-far.mp3",
+   "at": "L5:احتفل",
+   "vol": 0.28,
+   "dur": 2.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/room-door-close.mp3",
+   "at": "L5:ادخل",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/fireworks-city-far.mp3",
+   "at": "L6:تسمعون",
+   "vol": 0.2,
+   "dur": 4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L6:وشاركه",
+   "vol": 0.28
+  }
+ ]
+}

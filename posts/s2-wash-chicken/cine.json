@@ -1,0 +1,140 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "لا تغسل الدجاج قبل الطبخ",
+ "category": "مطبخ/صحة",
+ "images": {
+  "sink": "style2/plates/sink.jpg",
+  "stage": "style2/plates/stage.jpg",
+  "kitchen": "style2/plates/kitchen.jpg",
+  "dining": "style2/plates/dining.jpg"
+ },
+ "lines": [
+  {
+   "say": "تغسل الدجاج قبل الطبخ؟ انت دتسبّح مطبخك بالبكتيريا!",
+   "show": "تغسل {الدجاج|gold} قبل الطبخ؟ انت دتسبح مطبخك {بالبكتيريا!|bad}"
+  },
+  {
+   "say": "المي ما يقتلها… بس يطيّرها! على المغسلة، والمواعين، وحتى السلطة.",
+   "show": "المي ما يقتلها… بس {يطيرها!|bad} على المغسلة، والمواعين، وحتى السلطة."
+  },
+  {
+   "say": "بتجربة، ستين بالمية من اللي غسلوا الدجاج، طلعت البكتيريا بمغسلتهم.",
+   "show": "بتجربة، {60%|bad} من اللي غسلوا الدجاج، طلعت البكتيريا بمغسلتهم."
+  },
+  {
+   "say": "وواحد من كل سبعة… بقت بمغسلته حتى بعد ما نظّفها!",
+   "show": "{وواحد|bad} من كل {سبعة…|bad} بقت بمغسلته حتى بعد ما نظفها!"
+  },
+  {
+   "say": "زين، شنو يقتلها؟ النار! أربعة وسبعين درجة، بداخل الدجاجة.",
+   "show": "زين، شنو يقتلها؟ {النار!|heat} {74|heat} درجة، بداخل الدجاجة."
+  },
+  {
+   "say": "يعني من الكيس للقدر فوراً… وبعدها اغسل إيدك بالصابون عشرين ثانية.",
+   "show": "يعني من الكيس {للقدر|good} فوراً… وبعدها اغسل {إيدك|good} بالصابون 20 ثانية."
+  },
+  {
+   "say": "منو ببيتكم يغسل الدجاج؟ شاركه وياه… وتابعنا على كريتيفيا ساينس!",
+   "show": "منو ببيتكم يغسل {الدجاج؟|gold} شاركه وياه… وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L6:end+1.4",
+ "coverAt": "L1:تطير",
+ "music": {
+  "file": "atlasaudio-upbeat-swing-625742.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/bathroom-tap-turn.mp3",
+   "at": 0.05,
+   "vol": 0.35,
+   "dur": 1.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/water-pour-glass.mp3",
+   "at": 0.4,
+   "vol": 0.22,
+   "dur": 3.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/cells-multiply.mp3",
+   "at": "L0:بالبكتيريا-0.15",
+   "vol": 0.4,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/toon-shadow-creep.mp3",
+   "at": "L1:يطيرها",
+   "vol": 0.35,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:المغسلة",
+   "vol": 0.25
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:والمواعين",
+   "vol": 0.25
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:السلطة",
+   "vol": 0.28
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L2:60",
+   "vol": 0.25
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:سبعة",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/pan-oil-fire.mp3",
+   "at": "L4:النار",
+   "vol": 0.3,
+   "dur": 2.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L4:74",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/toon-thud-blanket.mp3",
+   "at": "L5:للقدر",
+   "vol": 0.4
+  },
+  {
+   "file": "gen/hands-wash-soap.mp3",
+   "at": "L5:إيدك-0.3",
+   "vol": 0.35,
+   "dur": 2.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L6:منو",
+   "vol": 0.25
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L6:شاركه",
+   "vol": 0.28
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "موبايلك وقع بالمي؟ لا تخليه بالتمن",
+ "category": "تكنولوجيا",
+ "images": {
+  "dining": "style2/plates/dining.jpg",
+  "stage": "style2/plates/stage.jpg",
+  "living": "style2/plates/living.jpg"
+ },
+ "lines": [
+  {
+   "say": "موبايلك وگع بالمي؟ لا تخلّيه بالتِمّن!",
+   "show": "موبايلك وقع {بالمي؟|cool} لا تخليه {بالتمن!|bad}"
+  },
+  {
+   "say": "حتى شركة أبل تقول: لا! لأن أجزاء صغيرة من التِمّن، ممكن تدخل بيه وتضرّه.",
+   "show": "حتى شركة أبل تقول: {لا!|bad} لأن أجزاء صغيرة من التمن، ممكن تدخل بيه وتضره."
+  },
+  {
+   "say": "زين، شنسوي؟ طفّيه، وخلّي فتحة الشحن لِتَحِت، واضربه بهدوء على إيدك… حتى ينزل المي.",
+   "show": "زين، شنسوي؟ {طفيه،|good} وخلي فتحة الشحن لتحت، واضربه بهدوء على إيدك… حتى ينزل المي."
+  },
+  {
+   "say": "بعدها خليه بمكان بيه هوى… لا سشوار، ولا صوبة!",
+   "show": "بعدها خليه بمكان بيه {هوى…|good} لا {سشوار،|bad} ولا {صوبة!|bad}"
+  },
+  {
+   "say": "ولا تشحنه فوراً! انتظر نص ساعة على الأقل… وإذا بعده رطب، ممكن يحتاج يوم كامل.",
+   "show": "{ولا|bad} {تشحنه|bad} فوراً! انتظر نص {ساعة|good} على الأقل… وإذا بعده رطب، ممكن يحتاج {يوم|good} كامل."
+  },
+  {
+   "say": "والتِمّن؟ للفاصوليا، مو للموبايل! شاركه ويا اللي دايماً يوگّع موبايله… وتابعنا على كريتيفيا ساينس!",
+   "show": "والتمن؟ {للفاصوليا،|gold} مو للموبايل! {شاركه|good} ويا اللي دايماً يوقع موبايله… وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L5:end+1.4",
+ "coverAt": "L0:بالتمن+0.3",
+ "music": {
+  "file": "zephiramusic-lofi-gaming-606302.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": 0.1,
+   "vol": 0.45
+  },
+  {
+   "file": "gen/toon-thud-blanket.mp3",
+   "at": "L0:بالتمن",
+   "vol": 0.4
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L1:لا",
+   "vol": 0.28
+  },
+  {
+   "file": "gen/sand-footsteps-slow.mp3",
+   "at": "L1:أجزاء",
+   "vol": 0.35,
+   "dur": 2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/phone-power-off.mp3",
+   "at": "L2:طفيه",
+   "vol": 0.4
+  },
+  {
+   "file": "gen/water-drops-evaporate.mp3",
+   "at": "L2:واضربه",
+   "vol": 0.3,
+   "dur": 2.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/desk-fan-hum.mp3",
+   "at": "L3:بعدها",
+   "vol": 0.3,
+   "dur": 3.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/hair-dryer-warm.mp3",
+   "at": "L3:سشوار-0.1",
+   "vol": 0.25,
+   "dur": 1,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L3:صوبة",
+   "vol": 0.24
+  },
+  {
+   "file": "gen/wire-spark-buzz.mp3",
+   "at": "L4:تشحنه",
+   "vol": 0.2,
+   "dur": 0.8,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/clock-tick-bedroom.mp3",
+   "at": "L4:نص",
+   "vol": 0.35,
+   "dur": 2.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L4:يوم",
+   "vol": 0.25
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L5:للفاصوليا",
+   "vol": 0.32
+  },
+  {
+   "file": "gen/phone-power-on.mp3",
+   "at": "L5:شاركه",
+   "vol": 0.25
+  }
+ ]
+}

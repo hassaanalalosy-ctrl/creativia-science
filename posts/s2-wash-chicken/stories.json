@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "مطبخ",
+ "alert": {
+  "title": "هل تغسل الدجاج قبل الطبخ؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "dna",
+  "icon2": "microscope",
+  "title": "فضلات الومبت مكعبة!",
+  "lines": 1,
+  "body": "أمعاء هذا الحيوان الأسترالي مرنة بدرجات مختلفة، فتتشكل فضلاته مكعبات.",
+  "art": {
+   "row": [
+    {
+     "name": "dna"
+    }
+   ]
+  },
+  "credit": "المصدر: Soft Matter · Smithsonian"
+ }
+}

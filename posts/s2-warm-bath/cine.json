@@ -1,0 +1,143 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "تنام أسرع؟ اسبح بمي دافي",
+ "category": "جسم الإنسان/نوم",
+ "images": {
+  "bath": "style2/plates/bath.jpg",
+  "bed": "style2/plates/bed.jpg",
+  "brain": "style2/plates/brain.jpg",
+  "stage": "style2/plates/stage.jpg"
+ },
+ "lines": [
+  {
+   "say": "تريد تنام أسرع؟ اسبح بمي دافي… حتى جسمك يبرد!",
+   "show": "تريد تنام أسرع؟ اسبح بمي {دافي…|heat} حتى جسمك {يبرد!|cool}"
+  },
+  {
+   "say": "شلون مي دافي ويبرّد؟ اسمع!",
+   "show": "شلون مي {دافي|heat} {ويبرد؟|cool} اسمع!"
+  },
+  {
+   "say": "حتى تنام، حرارة جسمك من الداخل لازم تنزل شوية.",
+   "show": "حتى تنام، حرارة جسمك من الداخل لازم {تنزل|cool} شوية."
+  },
+  {
+   "say": "والمي الدافي يخلّي الدم يروح للإيدين والرجلين… ومنهم تطلع الحرارة.",
+   "show": "والمي الدافي يخلي {الدم|bad} يروح للإيدين والرجلين… ومنهم تطلع {الحرارة.|heat}"
+  },
+  {
+   "say": "يعني مِن تطلع من الحمّام، جسمك يبدي يبرد… ودماغك يفهمها: وقت النوم!",
+   "show": "يعني من تطلع من الحمام، جسمك يبدي {يبرد…|cool} ودماغك يفهمها: وقت {النوم!|gold}"
+  },
+  {
+   "say": "راجعوا دراسات كثيرة: اللي سبحوا قبل النوم بساعة أو ساعتين، ناموا أسرع بمعدّل عشر دقايق تقريباً.",
+   "show": "راجعوا دراسات كثيرة: اللي سبحوا قبل النوم بساعة أو ساعتين، ناموا أسرع بمعدل {10|gold} {دقايق|gold} تقريباً."
+  },
+  {
+   "say": "بس مو مي يحرق… ولا تسبح وتنام فوراً. انتظر ساعة!",
+   "show": "بس مو مي {يحرق…|bad} ولا تسبح وتنام فوراً. انتظر {ساعة!|good}"
+  },
+  {
+   "say": "انت تسبح بالليل لو الصبح؟ اكتبلنا… وشاركه ويا اللي ما يجيه نوم! وتابعنا على كريتيفيا ساينس!",
+   "show": "انت تسبح {بالليل|gold} لو {الصبح؟|gold} اكتبلنا… {وشاركه|good} ويا اللي ما يجيه نوم! وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L7:end+1.4",
+ "coverAt": "L0:يبرد+0.3",
+ "music": {
+  "file": "zephiramusic-lofi-house-611107.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/warm-water-basin.mp3",
+   "at": 0.05,
+   "vol": 0.3,
+   "dur": 4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/cool-breeze-magic.mp3",
+   "at": "L0:يبرد",
+   "vol": 0.4,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:شلون",
+   "vol": 0.3
+  },
+  {
+   "file": "gen/clock-tick-bedroom.mp3",
+   "at": "L2:حتى",
+   "vol": 0.25,
+   "dur": 3,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/heartbeat-slow.mp3",
+   "at": "L3:الدم-0.2",
+   "vol": 0.35,
+   "dur": 3.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/body-fluid-ambience.mp3",
+   "at": "L3:الدم",
+   "vol": 0.15,
+   "dur": 3,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/toon-lever-clunk.mp3",
+   "at": "L4:النوم-0.1",
+   "vol": 0.5
+  },
+  {
+   "file": "gen/clock-tick-bedroom.mp3",
+   "at": "L5:قبل",
+   "vol": 0.3,
+   "dur": 2.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L5:10",
+   "vol": 0.28
+  },
+  {
+   "file": "gen/shower-hot-steam.mp3",
+   "at": "L6:مو",
+   "vol": 0.25,
+   "dur": 1.8,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L6:يحرق",
+   "vol": 0.22
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L6:انتظر",
+   "vol": 0.22
+  },
+  {
+   "file": "gen/blanket-spread.mp3",
+   "at": "L7:انت",
+   "vol": 0.25,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L7:وشاركه",
+   "vol": 0.28
+  }
+ ]
+}

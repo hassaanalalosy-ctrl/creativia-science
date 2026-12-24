@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "سيارات",
+ "alert": {
+  "title": "هل تستهلك التدفئة الوقود؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "dna",
+  "icon2": "brain",
+  "title": "ثعالب البحر تتماسك بالأيدي!",
+  "lines": 1,
+  "body": "تنام طافية على ظهرها، وقد يمسك بعضها يد بعض كي لا تبتعد.",
+  "art": {
+   "row": [
+    {
+     "name": "drop"
+    }
+   ]
+  },
+  "credit": "المصدر: Live Science · Reader’s Digest"
+ }
+}

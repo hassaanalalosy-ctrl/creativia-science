@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "سلامة",
+ "alert": {
+  "title": "أين تنزل رصاصة الاحتفال؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "فضاء",
+  "icon": "bolt",
+  "icon2": "brain",
+  "title": "غروب المريخ أزرق!",
+  "lines": 1,
+  "body": "غباره الناعم يمرر الضوء الأزرق أكثر من غيره حول الشمس.",
+  "art": {
+   "row": [
+    {
+     "name": "planet"
+    }
+   ]
+  },
+  "credit": "المصدر: NASA/JPL · Texas A&M University"
+ }
+}
