@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "جسم الإنسان",
+ "alert": {
+  "title": "هل تصمد دون أن تتثاءب؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "heart",
+  "icon2": "brain",
+  "title": "نجم البحر بلا دم!",
+  "lines": 1,
+  "body": "ولا دماغ أيضاً. يضخ ماء البحر في جسمه بدل الدم.",
+  "art": {
+   "row": [
+    {
+     "name": "drop"
+    }
+   ]
+  },
+  "credit": "المصدر: NOAA · Smithsonian Ocean"
+ }
+}

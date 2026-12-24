@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "أكل",
+ "alert": {
+  "title": "من يسرق الحديد من غدائك؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "dna",
+  "icon2": "brain",
+  "title": "القرش أقدم من الأشجار!",
+  "lines": 1,
+  "body": "آثاره الأولى عمرها نحو 450 مليون سنة، وأول الأشجار نحو 385 مليوناً.",
+  "art": {
+   "row": [
+    {
+     "name": "earth"
+    }
+   ]
+  },
+  "credit": "المصدر: BBC Wildlife · EarthDate"
+ }
+}

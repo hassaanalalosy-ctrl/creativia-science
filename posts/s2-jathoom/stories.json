@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "نوم",
+ "alert": {
+  "title": "تستيقظ وجسمك لا يتحرك؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "جسم الإنسان",
+  "icon": "eye",
+  "icon2": "brain",
+  "title": "عينك تتنفس الهواء!",
+  "lines": 1,
+  "body": "القرنية بلا أوعية دموية، وتأخذ أكسجينها من الهواء.",
+  "art": {
+   "row": [
+    {
+     "name": "eye"
+    }
+   ]
+  },
+  "credit": "المصدر: West Texas A&M University · SIU Histology"
+ }
+}
