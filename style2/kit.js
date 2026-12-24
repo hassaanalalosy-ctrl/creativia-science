@@ -42,7 +42,7 @@
     }
   };
   function hand(x, y, r = 0, s = 1, pose = 'open', flip = 1, o = {}) {
-    HANDS.skin = o.skin || SK;
+    HANDS.skin = o.skin || SK; if (pose === 'gun' || pose === 'wrap') return;
     G(x, y, r, s * flip, s, () => { HANDS[pose](o.wig, Math.abs(r) > 45); if (o.cuff !== false) P('M-36 52 C-18 44 18 44 36 52 L35 78 C16 71 -16 71 -35 78Z', o.cuffC || PUS, 12); });
   }
 
@@ -333,12 +333,32 @@
   const COUNTER = 'M-10 1232 L1090 1232 L1090 1930 L-10 1930Z', BAY = 'M-10 1186 L1090 1186 L1090 1930 L-10 1930Z'; // the counter of hospital, shop, room, lab, cafe, class, patio; the front of the car of 'garage'
   // the end: only the handle, on one plate (the voice and the caption already say the name)
   const brand = q => tag(540, 1660, `<span style="direction:ltr;display:inline-flex;align-items:center;gap:22px"><img src="${window.KRETI_SRC}" style="width:84px;height:84px">@creativia.sci</span>`, q, { size: 66, c: '#fff', bg: '#5B2FB0' });
-  function gun(x, y, s, r = 0, o = {}) { // a cartoon pistol held up, barrel to the sky; the fist goes over (0, 0)
-    G(x, y, r, s, s, () => { P('M-30 26 C-44 14 -46 -14 -34 -26 L70 -30 C92 -30 98 -14 96 2 C94 20 84 30 66 30Z', '#5A3A2A', 12); P('M-40 -34 L-40 -236 C-40 -254 34 -254 34 -236 L34 -34Z', '#4A5168', 14); fill('M8 -40 L8 -240 C24 -242 28 -240 28 -232 L28 -40Z', '#343A4E'); L('M-26 -64 L18 -64 M-26 -88 L18 -88 M-26 -112 L18 -112', 8, '#2B3042'); P('M-26 -250 L20 -250 L18 -272 L-24 -272Z', '#2B3042', 10); L('M36 -52 C76 -56 80 -34 40 -30', 11);
-      const f = o.flash || 0; if (f > 0) { ctx.save(); ctx.globalAlpha *= Math.min(1, f * 1.6); const k = .7 + .5 * (1 - f); G(-3, -330, 0, k, k, () => { P('M0 -120 L26 -46 L92 -78 L54 -10 L112 30 L38 34 L0 64 L-38 34 L-112 30 L-54 -10 L-92 -78 L-26 -46Z', '#FFD23E', 13); C(0, 0, 32, '#FFF8E0', 0); }); ctx.restore(); } });
+  // ---- a real grip (owner, 25 Dec 2026: "the hand comes out in front of the gun, it must be behind it"): the palm is BEHIND the thing,
+  // the thing is in front of the palm, and only the finger tips come over its upper edge, with the thumb on the near side.
+  // Hand units: the handle lies flat through (0, 0), about 76 thick; the wrist is at the bottom (0, 78).
+  const finger = (d, w = 32) => { L(d, w + 22); L(d, w, HANDS.skin); };
+  const wrapBack = () => P('M-27 60 C-58 50 -74 24 -72 -8 C-72 -44 -54 -62 -20 -62 L62 -62 C88 -60 94 -30 88 0 C82 34 58 52 27 60Z', HANDS.skin, 12);
+  const wrapFront = (n = 3) => { for (let k = n - 1; k >= 0; k--) finger(`M${10 + k * 35} -50 C${12 + k * 35} -34 ${10 + k * 35} -16 ${6 + k * 35} -4`); finger('M-22 50 C-48 40 -60 22 -52 0', 30); };
+  HANDS.wrap = () => {}; HANDS.gun = () => {};
+  function grab(x, y, r, thing, o = {}) { HANDS.skin = o.skin || SK; const s = o.s || 1, f = o.flip || 1; G(x, y, r, s * f, s, () => { wrapBack(); P('M-36 52 C-18 44 18 44 36 52 L35 78 C16 71 -16 71 -35 78Z', o.cuffC || PUS, 12); }); thing(); HANDS.skin = o.skin || SK; G(x, y, r, s * f, s, () => wrapFront(o.n)); }
+  // something flat that faces us (a phone, a book, a card): the hand is behind it, and only tips show on its edges.
+  // wrist [x, y, r]; tips: [[x, y, angle]] on the far edge, thumb: [x, y, angle] on the near edge; the arm's pose is 'wrap' at the same x, y, r
+  function behindHold(w, thing, tips, thumb, o = {}) { const tip = (q, wd) => G(q[0], q[1], q[2], 1, 1, () => finger('M22 0 L-16 0', wd)); HANDS.skin = o.skin || SK;
+    G(w[0], w[1], w[2], 1, 1, () => { P('M-30 58 C-52 40 -58 0 -54 -60 L54 -60 C58 0 52 40 30 58Z', HANDS.skin, 12); P('M-36 52 C-18 44 18 44 36 52 L35 78 C16 71 -16 71 -35 78Z', o.cuffC || PUS, 12); }); thing(); HANDS.skin = o.skin || SK; tips.forEach(q => tip(q, 28)); if (thumb) tip(thumb, 32); }
+  function gun(x, y, r = 0, o = {}) { // the pistol, barrel to the sky, in his fist; call it in person({after}) with the arm's pose 'gun'
+    const f = o.flash || 0; HANDS.skin = o.skin || SK;
+    G(x, y, r, 1, 1, () => {
+      wrapBack(); P('M-36 52 C-18 44 18 44 36 52 L35 78 C16 71 -16 71 -35 78Z', o.cuffC || PUS, 12);
+      finger('M34 -66 C14 -74 -8 -74 -24 -66', 26); // the first finger, on the trigger
+      L('M-46 -40 L-46 -104 M-46 -104 C-6 -112 22 -92 20 -44', 25); L('M-46 -104 C-6 -112 22 -92 20 -44', 9, '#5B6480'); // trigger guard
+      P('M-52 -36 L104 -44 C118 -44 124 -36 124 -24 L122 30 C122 42 114 48 102 46 L-52 34Z', '#5A3A2A', 13); L('M96 -30 L94 32', 8, '#3E261A'); // the handle, through the hand
+      P('M-122 -262 C-122 -276 -52 -276 -52 -262 L-48 44 C-48 60 -122 60 -122 44Z', '#4A5168', 14); fill('M-78 -262 L-62 -262 L-58 46 L-78 48Z', '#343A4E'); L('M-110 -4 L-66 -4 M-110 16 L-66 16 M-110 -24 L-66 -24', 8, '#2B3042'); P('M-104 -270 L-74 -270 L-76 -292 L-102 -292Z', '#2B3042', 10); L('M-108 -240 L-108 -70', 9, '#7A84A0');
+      wrapFront(3);
+      if (f > 0) { ctx.save(); ctx.globalAlpha *= Math.min(1, f * 1.6); const k = .7 + .5 * (1 - f); G(-89, -350, 0, k, k, () => { P('M0 -120 L26 -46 L92 -78 L54 -10 L112 30 L38 34 L0 64 L-38 34 L-112 30 L-54 -10 L-92 -78 L-26 -46Z', '#FFD23E', 13); C(0, 0, 32, '#FFF8E0', 0); }); ctx.restore(); }
+    });
   }
   // the man who fires into the air: cap, stubble, scar, gold tooth and gold chain
   const thug = (x, y, s, o = {}) => person(x, y, s, Object.assign({ shirt: '#3A3F55', shirtS: '#262A3C', collar: false, h: 900 }, o, { front() { P('M-70 0 C-44 50 44 50 70 0 L54 -10 L-54 -10Z', o.skin || '#D9A070', 12); L('M-92 14 C-60 120 60 120 92 14', 26); L('M-92 14 C-60 120 60 120 92 14', 11, '#FFC83E'); C(0, 104, 26, '#FFC83E', 11); if (o.front) o.front(); }, skin: '#D9A070', skinS: '#B87C4E', head: Object.assign({ hair: 'cap', stubble: 1, scar: 1, browA: -1.1, mouth: 'evil', hairC: '#23232F' }, o.head) }));
   const ltr = s => `<span style="direction:ltr;display:inline-block">${s}</span>`;
-  CINE.S2 = { COUNTER, BAY, gun, thug, germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
+  CINE.S2 = { COUNTER, BAY, behindHold, grab, gun, thug, germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
 })();

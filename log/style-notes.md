@@ -1,5 +1,6 @@
 # Style 2: what we learned (read before every reel, add to it after)
 ## Mistakes already made: check for them
+- **A hand drawn in front of the thing it holds** (gun, phone screen): the palm is behind it, only the finger tips show (owner, 25 Dec; `S.gun`, `S.grab`, `S.behindHold`).
 - **The same purple studio in every reel** for numbers and explanations (owner, 25 Dec: "it is the same scenes, it must change"). Every scene now has a real place (style2/README.md).
 - **A story that cannot happen**: a bullet falling on a man inside his house; an engine standing on a podium (owner, 25 Dec).
 - **A harmless hero where the story needs a bad guy** (owner, 25 Dec: the one who fires must look evil and hold the gun).

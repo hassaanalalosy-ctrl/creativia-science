@@ -6,6 +6,11 @@
 - Sets with a counter (hospital, shop, room, lab, cafe, class, patio): draw the people, then `S.over(name, S.COUNTER)`, then the things on the counter.
 - **Logic check**: could this really happen here? A falling bullet reaches a man on a roof, not a man in his sitting room. An engine is inside a car, not on a table.
 - **Cast people with a character**: the one who does the wrong thing looks like it (`S.thug`: cap, stubble, scar, gold tooth, gold chain, and `S.gun` that fires into the air), and he pays for it at the end (he hides under a frying pan).
+## What a hand holds (owner, 25 Dec 2026: "the hand comes out in front of the gun, it must be behind it")
+Decide first which side of the thing we see, then choose the grip; enlarge it and compare it with a real hand:
+- **A handle seen from the side** (gun, pan, hammer, knife, spoon): the palm is BEHIND, the handle passes in front of it, only three finger tips come over the upper edge and the thumb lies on the near side. `S.gun(x, y, r, {flash})`, or `S.grab(x, y, r, thing)` for anything else, called in `after()`, with the arm's pose `gun` / `wrap` at the same x, y, r.
+- **A flat thing whose face we see** (phone screen, card, book, paper): the hand is BEHIND it, tips on the edges only, never over the screen: `S.behindHold([x, y, r], thing, tips, thumb)` in `after()`, arm pose `wrap`.
+- **A round thing he holds up to himself** (tea glass, lemon, steering wheel): we see his fingers across the front: pose `hold` + `holdBack`.
 ## Texts never get in each other's way (owner, 25 Dec 2026)
 - `S.word` and `S.tag` hide by themselves when they only repeat the caption (`label: 1` keeps a name tag). Use a big word only for a number or for something the voice does not say; at most one on the screen.
 - Behind the captions (y 230-520) keep the picture calm: no moon, lamp, window, frame, tool or cloud there.
