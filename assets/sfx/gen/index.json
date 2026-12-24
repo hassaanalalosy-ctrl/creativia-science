@@ -1446,5 +1446,45 @@
     "seconds": 3,
     "made": "2026-12-24",
     "for": "s2-yawn"
+  },
+  {
+    "name": "toon-thief-tiptoe",
+    "file": "gen/toon-thief-tiptoe.mp3",
+    "prompt": "cartoon thief tiptoeing sneakily, light plucky footsteps, playful, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-24",
+    "for": "s2-tea-iron"
+  },
+  {
+    "name": "toon-tea-pop",
+    "file": "gen/toon-tea-pop.mp3",
+    "prompt": "small cork-like pop out of a glass with a tiny splash of liquid, single, no music, no voices",
+    "seconds": 1,
+    "made": "2026-12-24",
+    "for": "s2-tea-iron"
+  },
+  {
+    "name": "toon-handcuffs",
+    "file": "gen/toon-handcuffs.mp3",
+    "prompt": "metal handcuffs clicking shut twice, close, crisp, no music, no voices",
+    "seconds": 1,
+    "made": "2026-12-24",
+    "for": "s2-tea-iron"
+  },
+  {
+    "name": "toon-gate-slam",
+    "file": "gen/toon-gate-slam.mp3",
+    "prompt": "wooden gate slamming down with a heavy thud, single hit, no music, no voices",
+    "seconds": 1.2,
+    "made": "2026-12-24",
+    "for": "s2-tea-iron"
+  },
+  {
+    "name": "tea-pour-istikan",
+    "file": "gen/tea-pour-istikan.mp3",
+    "prompt": "hot tea poured into a small glass, close, gentle, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-24",
+    "for": "s2-tea-iron"
   }
 ]
