@@ -1,5 +1,13 @@
 # Cine reels — engine 5 (the owner's chosen style, 29 Nov 2026)
 
+> ## THE STYLE NOW: style 2 (owner, 25 Dec 2026: "I like this style, keep it running, always keep developing it and look for what is wrong")
+> Every reel is **outlined 2D cartoon characters acting a small story inside a 3D rendered set**. Read `style2/README.md` first; it wins over anything below about how things look (no gradient worlds, no style shots, no photos, no old captions). What stays from this file: the voice, the Iraqi rules, sound levels, varied transitions, camera beats, safe zone, the review before render, making and publishing.
+> - Start from a finished reel: copy the shape of `posts/s2-tea-iron/` and `posts/s2-wash-chicken/` (`cine.json` with `"kit": true, "capStyle": "outline", "images": {...}`, and `scene.js` using `CINE.S2`).
+> - **Script**: a story with a character, a small joke and a twist, never the old formula "تسوي كذا؟ هذا غلط!" plus a lecture. 7-10 short lines, 30-45 s. The first picture already shows the problem. Near the end, one real question people want to answer in the comments, and a reason to send it to somebody.
+> - Big outlined words (`S.word`) only for the one thing to remember in a scene, at y 1530-1690.
+> - **Before the push, enlarge every hand and every face** (crop the stills to y 470-1550): thumb on the right side, fingers round the object, arms from the shoulders, no caption over a face, nothing cut off, no person cut flat at the waist without a table or podium in front.
+> - **Keep developing it**: read `log/style-notes.md` before starting; after each reel add what you got wrong and one thing to try next (a new set, a new character, a better camera move, a better joke). Each reel tries exactly one new thing, and the rest follows what works.
+
 Every reel is made in this style unless it needs real photos (then a story reel, engine 3, `guide/REELS.md`, at most about 4 a month).
 The cartoon engine 4 (`guide/ANIMATION.md`) and its presenter character are retired for new reels.
 Engine: `engine/cine.js` (driver: timing from the voice, frames, audio) + `engine/cine-runtime.js` (captions, transitions, helpers).

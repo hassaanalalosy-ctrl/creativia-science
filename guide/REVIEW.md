@@ -21,12 +21,13 @@ Metricool brand/blog id: **7909822**, timezone Asia/Baghdad.
    - If any reel passed 100,000 views: work out what it did (topic, first line, first picture, story shape, ending) and plan more of exactly that.
    - If not: rewrite `log/topics.md`. Drop the topic types and hook shapes that stayed under the median of their week twice, keep what beat it, and add new ones to test.
    `log/topics.md` holds: `## This week's bet` (one sentence: what we are testing and why), `## Next 7 reels` (for each: topic, exact first line in light Iraqi, first picture, the reason a viewer would send it or comment, 2 sources), `## Dropped` (topic or hook, its numbers, the date) and `## Tests so far` (one line per week: the bet, best views, median views, verdict). About 4 of the 7 follow what already works and 3 are new tests. Change only one or two things a week, so the numbers can tell what worked. Never repeat something in `Dropped` or a topic in `log/posted.md`. Leave out reels that are already scheduled.
-6. Write `log/insights.md` (replace the previous content, keep a short "previous period" summary line at the bottom):
+6. **Look at the style too** (owner, 25 Dec 2026: keep developing it and find what is wrong). Take 8 frames from each reel of the week, enlarge hands, faces and captions, note mistakes, and see where people leave (average watch time against the scene at that second). Write the 3 most useful changes at the top of `log/style-notes.md`. The style itself stays style 2.
+7. Write `log/insights.md` (replace the previous content, keep a short "previous period" summary line at the bottom):
    - `## Do more` and `## Do less` — short, concrete lines the daily task can follow (e.g. "hooks that start with a number", "more space topics", "fewer myth carousels").
    - `## Best hooks` and `## Topics people asked for`.
    - `## Suggestions for the owner` — anything that would change the plan, the posting time, the voice, the identity or the volume. These are NEVER applied automatically.
    Commit "Insights <date>" and push.
-7. Reply in Arabic only (this is what the owner reads), 6 to 9 short lines — the best reel and its views against the 100,000 goal, the median, last week's bet and whether it worked, the 2 or 3 strongest findings, what the daily task will now do more and less, and any suggestion that needs his decision.
+8. Reply in Arabic only (this is what the owner reads), 6 to 9 short lines — the best reel and its views against the 100,000 goal, the median, last week's bet and whether it worked, the 2 or 3 strongest findings, what the daily task will now do more and less, and any suggestion that needs his decision.
 
 ## Limits
 Topics, hooks and the shape of the script may change every week. Do not change the schedule, posting time, number of reels/posts, the voice, the music library, the drawing style or the identity. Do not create, edit or delete Metricool posts.

@@ -3,17 +3,17 @@
 This repository is for **@creativia.sci only**. Never touch the `creativia-content` repository or the @creativia.mag Metricool brand from this task.
 
 Plan (owner, 11 Dec 2026, to save usage: one reel was taking about 6% of the weekly limit): **one reel every day at 21:00 Asia/Baghdad**, **one post every day at 15:00** (carousel mostly, a single post now and then), **2 stories every day**, and an **extra post for a truly huge trend**. (Before 11 Dec: two reels a day at 15:00 and 21:00 and posts on Tuesday and Friday at 18:00; slots already filled under that plan stay as they are.) Everything goes to Instagram AND Facebook.
-Reels are **cine reels (engine 5, `guide/CINE.md`)**: Iraqi dialect, narrator the owner's cloned voice "Hassaan", no presenter character. A story reel (engine 3, `guide/REELS.md`) only when the topic needs real photos or direct information (about 4 a month). The cartoon engine 4 (`guide/ANIMATION.md`) is retired.
+Reels are **style 2 reels (owner, 25 Dec 2026): cartoon characters in a 3D set, `style2/README.md` + `guide/CINE.md` (engine 5)**: light Iraqi dialect, narrator the owner's cloned voice "Hassaan". A story reel (engine 3, `guide/REELS.md`) only when the topic needs real photos or direct information (about 4 a month). The cartoon engine 4 (`guide/ANIMATION.md`) is retired.
 Each run creates **at most one reel (with the day's two stories) + one post, plus at most one extra post**. Do not edit or delete anything else in Metricool.
 
 ## 1. Setup
 - Attach `hassaanalalosy-ctrl/creativia-science` with push access (add_repo) and `git clone --depth 1` it to `/home/claude/creativia-science`.
-- Read `guide/CINE.md` (and its reference reel `posts/2026-11-30-cooler-secret/`), `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `log/topics.md` (if it exists), `log/insights.md`, `log/posted.md` and `log/schedule.json`.
+- Read `style2/README.md`, `guide/CINE.md` (reference reels `posts/s2-tea-iron/` and `posts/s2-wash-chicken/`), `log/style-notes.md`, `guide/CONTENT_GUIDE.md`, `guide/REELS.md`, `log/topics.md` (if it exists), `log/insights.md`, `log/posted.md` and `log/schedule.json`.
 - Load the Metricool tools with ToolSearch (query "metricool"). Brand/blog id: **7909822** (the "Creativia Science" brand: Instagram @creativia.sci + its Facebook Page; never use 7656023, that is @creativia.mag), timezone Asia/Baghdad.
 
 ## 2. Pick the slots (or stop)
 Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with this key may be posts), `<date>@post` = the post (15:00 every day from 13 Dec 2026; older ones were Tuesday and Friday at 18:00). `<date>@15` keys are old 15:00 reels: do not create new ones.
-- Starting from tomorrow (Baghdad date; today too if the slot is more than 4 hours away), walk forward up to 7 days and list the empty slot keys in time order.
+- Starting from tomorrow (Baghdad date; today too if the slot is more than 4 hours away), walk forward up to 7 days for posts and **up to 3 days for reels** (owner's weekly review changes the topics every Thursday night, so reels are never made far ahead), and list the empty slot keys in time order. No empty reel slot within 3 days: make no reel today, only the post.
 - Take the first **empty reel slot** (section 3R) and the first **empty `@post` slot** (section 3, 15:00 that day; a different topic and category from the reel).
 - If nothing is empty, stop: reply in one Arabic line "الجدول مكتمل حتى <last filled date>، لا جديد اليوم" and end the run without changes.
 - Post format comes from the content guide's rotation (carousels mostly, a single post now and then).
@@ -28,7 +28,7 @@ Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with 
 - Open every rendered slide image with the Read tool and check it: text not cut off, no overlapping elements, images loaded, numbers in English digits, credits present. If something is wrong, fix the spec and re-render (delete rendered.json, push).
 
 ## 3R. Make a reel (one per run)
-- **Cine reel (default)**: follow `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Drawn motion graphics only: no photos and no `media` (owner, 12 Dec 2026). 6–8 scenes (owner: fewer scenes to save usage).
+- **Style 2 reel (always)**: follow `style2/README.md` and `guide/CINE.md` exactly (topic, Iraqi script, the world in `scene.js`, sounds), write `posts/<id>/cine.json` + `posts/<id>/scene.js`, check stills locally, then continue with the render, polling, 20-frame check and Metricool steps below. Drawn motion graphics only: no photos and no `media` (owner, 12 Dec 2026). 6–8 scenes (owner: fewer scenes to save usage).
 - Stories (section 3S) go with the 21:00 reel only.
 - For a story reel (only when real photos are needed):
 - Choose a topic as `guide/REELS.md` says, and write `posts/<id>/reel.json` as a **story reel, `"engine": 3`** (see REELS.md, reference `posts/test-tunnel-2/reel.json`), music from the library, `"voice": true`, `"voiceId": "sF6WikvVDXayF64N9CRT"` (the owner's cloned voice "Hassaan", Iraqi), and every beat with an Iraqi `say` and a plain `show`.
@@ -90,6 +90,7 @@ GitHub's raw links on `main` are cached for a few minutes, so after a re-render 
 ## 5. Record and clean up
 - Add `"<slot key>": "<id>"` to `log/schedule.json` (keys as in section 2) and a line to `log/posted.md`: `- <slot> · <category> · <Arabic one-line topic> · <id>`.
 - Delete `posts/*/slides` folders of posts whose slot date is more than 30 days ago (Metricool keeps its own copy).
+- After a reel, add to `log/style-notes.md`: what was wrong and fixed, and one idea to try next (short; keep the file under 60 lines, merge old lines).
 - Commit "Schedule <id>" and push.
 
 ## 6. Reply (this is what the owner sees in the notification)

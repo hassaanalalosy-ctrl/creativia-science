@@ -4,14 +4,14 @@ Last review: 2026-12-24 (Metricool read at about 21:45 Baghdad; winter-nosebleed
 ## This week's bet (24 Dec 2026)
 **Backwards advice that works ("do the opposite of what you think, and here is why"), and 3 of the 7 reels cut to about 35 s (6 lines, 6 scenes).** Why: this hook shape is the only one that came first in its week 3 times on Instagram (frost-plants 16,278, camel-advice 4,837, warm-socks 3,574, the best IG reel of 12-17→12-23), and the paradox breath-hot-cold was the best TikTok video of the week (3,455). Average watch time stays at 12–25 s on 43–50 s reels, so the length test checks if a shorter reel is watched to the end more and pushed further. Only two things change: the hook shape (all 7) and the length (reels 5, 6, 7 only), so the numbers can tell them apart.
 
-Still open: the style 2 bet (outlined characters in a 3D set). Its 3 reels are waiting for the owner's approval in another session and none is published, so it could not be judged this week. Do not plan or make these topics: الجاثوم (sleep paralysis) · الجاي بعد الغدا (tea and iron) · التثاؤب (yawning).
+Style 2 (outlined characters in a 3D set) was approved by the owner on 25 Dec and is now the style of every reel. The reels of 25 Dec to 1 Jan are made and scheduled: tea and iron, sleep paralysis, yawning, warm bath, washing chicken, falling bullet (30 Dec), wet phone, car heater. Next free reel slot: 2 Jan. Judge from 31 Dec whether style 2 beats the median of the old style (1,804 on Instagram). Do not plan or make these topics: الجاثوم (sleep paralysis) · الجاي بعد الغدا (tea and iron) · التثاؤب (yawning).
 
 ## Next 7 reels (from 29 Dec; 25–28 Dec are already scheduled)
 Each: the first line says the backwards advice in the first 2 seconds, then the "why", then what to do tonight. Captions end with one short question with named options. Check every fact against the sources before writing.
 
 **Follow what works (usual length, 40–45 s):**
 
-1. **Warm bath to sleep faster** (body / sleep; follows warm-socks)
+1. **(used 2026-12-28, s2-warm-bath) Warm bath to sleep faster** (body / sleep; follows warm-socks)
    - First line: «تريد تنام أسرع؟ اسبح بمي دافي… حتى جسمك يبرد!»
    - First picture: a steamy bathroom at night, then the same person in bed with a clock.
    - Why share: everybody has someone who cannot sleep; it sounds backwards like warm-socks.
@@ -32,7 +32,7 @@ Each: the first line says the backwards advice in the first 2 seconds, then the 
    - Key facts (say exactly): if he can cough, tell him to keep coughing; if he cannot cough, speak or breathe, then up to 5 back blows, then up to 5 abdominal thrusts, and call the ambulance.
    - Sources: British Red Cross, first aid for choking · NHS 111 Wales, Choking
 
-4. **The car heater is almost free** (cars, 1 Jan)
+4. **(used 2027-01-01, s2-car-heater) The car heater is almost free** (cars, 1 Jan)
    - First line: «تطفي التدفئة بالسيارة حتى توفر بنزين؟ هي أصلاً ببلاش!»
    - First picture: a fuel gauge next to the heater knob, cold breath inside the car.
    - Why share: a daily habit; drivers argue about it.
@@ -41,14 +41,14 @@ Each: the first line says the backwards advice in the first 2 seconds, then the 
 
 **New test: same hook shape, short reel (about 35 s, 6 lines, 6 scenes):**
 
-5. **Do not wash raw chicken** (kitchen / health)
+5. **(used 2026-12-29, s2-wash-chicken) Do not wash raw chicken** (kitchen / health)
    - First line: «تغسل الدجاج قبل الطبخ؟ هاي أخطر خطوة بمطبخك!»
    - First picture: raw chicken under the tap, drops flying onto the salad next to it.
    - Why share and comment: almost every Iraqi kitchen washes chicken; it starts an argument.
    - Key facts: washing does not remove the bacteria, the splashes spread them up to the sink and the food around; cooking to 74 °C kills them; wash hands and the board.
    - Sources: USDA FSIS "Washing raw poultry: our science, your choice" (2019 study) · Consumer Reports "Should you wash raw chicken?"
 
-6. **Wet phone: not in rice** (technology)
+6. **(used 2026-12-31, s2-phone-rice) Wet phone: not in rice** (technology)
    - First line: «موبايلك وگع بالمي؟ لا تذبه بالتمن!»
    - First picture: a phone sinking in a bowl of rice.
    - Why share: everyone knows the rice trick; Apple itself says no.

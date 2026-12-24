@@ -266,5 +266,61 @@
   const kreti = (x, y, w, r = 0) => G(x, y, r, 1, 1, () => ctx.drawImage(window.KRETI_IMG, -w / 2, -w / 2, w, w));
   // the front of the stage's podium: draw people first, then S.over('stage', S.PODIUM), so they stand behind it
   const PODIUM = 'M74 1412 A466 112 0 0 1 1006 1412 L1006 1930 L74 1930Z M172 1368 A368 84 0 0 1 908 1368 L908 1500 L172 1500Z';
-  CINE.S2 = { PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
+  // ---- added 25 Dec 2026 for the second week
+  function germ(x, y, s, t, o = {}) { // a small green microbe
+    const c = o.col || '#7DCB4E', n = 9; const path = new Path2D(), q = []; for (let i = 0; i < n; i++) { const a = i / n * 6.2832, r = 92 + 9 * Math.sin(t * 5 + i * 2.1 + (o.ph || 0)); q.push([Math.cos(a) * r, Math.sin(a) * r]); }
+    q.forEach((v, i) => { const w = q[(i + 1) % n], l = q[n - 1]; if (!i) path.moveTo((l[0] + v[0]) / 2, (l[1] + v[1]) / 2); path.quadraticCurveTo(v[0] * 1.08, v[1] * 1.08, (v[0] + w[0]) / 2, (v[1] + w[1]) / 2); }); path.closePath();
+    G(x, y, (o.rot || 0) + wob(t, .9, o.ph || 0) * 5, s, s, () => { for (let i = 0; i < n; i++) { const a = (i + .5) / n * 6.2832; L(`M${Math.cos(a) * 80} ${Math.sin(a) * 80} L${Math.cos(a) * 118} ${Math.sin(a) * 118}`, 24); L(`M${Math.cos(a) * 80} ${Math.sin(a) * 80} L${Math.cos(a) * 118} ${Math.sin(a) * 118}`, 9, c); C(Math.cos(a) * 122, Math.sin(a) * 122, 12, c, 8); }
+      fill(path, c); ctx.save(); ctx.clip(path); C(20, 70, 110, 'rgba(20,40,20,.26)', 0, 60); C(-34, -48, 26, 'rgba(255,255,255,.5)', 0, 15); ctx.restore(); L(path, 12); face(Object.assign({ lid: c, mouth: 'smile' }, o.face || {})); });
+  }
+  function chicken(x, y, s, o = {}) { // a whole raw (or cooked: o.done 0..1) chicken
+    const mix = (a, b, u) => '#' + [1, 3, 5].map(i => Math.round(lerp(parseInt(a.slice(i, i + 2), 16), parseInt(b.slice(i, i + 2), 16), u)).toString(16).padStart(2, '0')).join(''), u = o.done || 0, c = mix('#FBD9C0', '#D9853B', u), d = mix('#EFB595', '#B4601F', u);
+    G(x, y, o.rot || 0, s, s, () => {
+      P('M150 -40 C210 -70 246 -96 262 -92 C290 -108 306 -80 288 -66 C304 -52 284 -30 266 -44 C240 -30 210 0 176 22Z', c, 13); C(276, -72, 15, '#FFF8EC', 9);
+      P('M-196 20 C-206 -90 -110 -150 10 -142 C120 -136 206 -80 202 6 C200 90 110 116 0 116 C-110 116 -190 96 -196 20Z', c, 14); fill('M-184 40 C-120 90 100 100 190 34 C176 96 90 108 0 108 C-100 108 -172 92 -184 40Z', d, .8);
+      P('M60 70 C90 10 170 -10 210 20 C250 44 330 40 344 28 C368 16 384 44 364 56 C380 74 350 88 336 74 C300 84 240 108 190 112 C130 118 70 112 60 70Z', c, 13); C(358, 54, 16, '#FFF8EC', 9);
+      P('M-120 6 C-150 40 -140 84 -96 86 C-50 90 -10 70 6 34', c, 12); L('M-90 -100 C-50 -118 0 -120 40 -112', 11, 'rgba(255,255,255,.6)');
+      if (o.face) G(-60, -34, 0, .9, .9, () => face(Object.assign({ lid: c }, o.face)));
+    });
+  }
+  function phone(x, y, s, t, o = {}) { // a phone with a face on its screen
+    const l = o.l || [-190, 90], r = o.r || [190, 90], wk = o.walk ? wob(t, 2) * 24 : 0;
+    G(x, y, o.rot || 0, s, s, () => {
+      if (o.limbs !== false) { limb(`M-56 220 L${-60 + wk} 300`, '#5A6478', 24); limb(`M56 220 L${60 - wk} 300`, '#5A6478', 24); C(-70 + wk, 308, 40, '#8A55E6', 11, 22); C(70 - wk, 308, 40, '#8A55E6', 11, 22); [l, r].forEach((h, i) => { const k = i ? 1 : -1; limb(`M${k * 116} 30 C${k * 170} 60 ${h[0] - k * 10} ${h[1] + 50} ${h[0]} ${h[1]}`, '#5A6478', 24); C(h[0], h[1], 26, '#C9D3DE', 11); }); }
+      const b = new Path2D(); b.roundRect(-134, -236, 268, 472, 44); fill(b, '#39435C'); L(b, 15); const sc = new Path2D(); sc.roundRect(-108, -208, 216, 416, 24); fill(sc, o.off ? '#1B2030' : o.scr || '#6FC8F5'); L(sc, 9); ctx.save(); ctx.clip(sc); if (!o.off) fill('M-108 60 C-40 20 40 100 108 50 L108 208 L-108 208Z', 'rgba(255,255,255,.22)'); fill('M-108 -208 L10 -208 L-60 208 L-108 208Z', 'rgba(255,255,255,.12)'); ctx.restore();
+      C(0, -186, 9, K, 0); P('M-34 226 L34 226 L34 246 L-34 246Z', '#C9D3DE', 9); G(0, -36, 0, 1.35, 1.35, () => face(Object.assign({ lid: o.off ? '#1B2030' : o.scr || '#6FC8F5' }, o.off ? { open: 0, mouth: 'flat', brows: false } : {}, o.face || {})));
+      if (o.wet) for (let k = 0; k < 6; k++) { const u = (t * .7 + k / 6) % 1; G([-96, 70, -30, 104, -120, 24][k], -200 + u * 430, 0, .5, .5, () => { ctx.globalAlpha *= Math.min(1, (1 - u) * 3); P('M0 -46 C-28 0 -22 28 0 28 C24 28 26 0 0 -46Z', '#8FD8FF', 14); }); }
+    });
+  }
+  function bullet(x, y, s, t, o = {}) { // the falling bullet (only the metal head), nose towards rot 0 = up
+    G(x, y, o.rot || 0, s, s, () => { if (o.trail) { const g = ctx.createLinearGradient(0, 60, 0, 60 + o.trail); g.addColorStop(0, 'rgba(255,220,140,.85)'); g.addColorStop(1, 'rgba(255,220,140,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(-58, 90); ctx.lineTo(58, 90); ctx.lineTo(12, 60 + o.trail); ctx.lineTo(-12, 60 + o.trail); ctx.fill(); }
+      P('M0 -170 C46 -110 74 -40 74 30 L74 104 L-74 104 L-74 30 C-74 -40 -46 -110 0 -170Z', '#D98A3E', 14); fill('M20 -128 C48 -80 66 -30 66 30 L66 96 L26 96 C40 20 40 -60 20 -128Z', '#A85F20'); fill('M-22 -110 C-44 -70 -54 -30 -56 10 C-44 -20 -34 -60 -22 -110Z', '#FFC98A'); L('M-70 62 L70 62', 9); G(0, 8, o.faceRot || 0, .72, .72, () => face(Object.assign({ lid: '#D98A3E' }, o.face || {}))); });
+  }
+  function engine(x, y, s, t, o = {}) { // a car engine: red cover, grey block, a belt fan; o.heat 0..1 glows, o.off sleeps
+    const h = o.heat || 0, j = o.off ? 0 : Math.sin(t * 38) * 2.4;
+    G(x + j, y, o.rot || 0, s, s, () => {
+      if (h) { ctx.save(); const g = ctx.createRadialGradient(0, 0, 80, 0, 0, 380); g.addColorStop(0, `rgba(255,120,40,${.6 * h})`); g.addColorStop(1, 'rgba(255,120,40,0)'); ctx.fillStyle = g; ctx.fillRect(-400, -400, 800, 800); ctx.restore(); }
+      P('M-196 -70 L196 -70 L216 40 L176 190 L-176 190 L-216 40Z', '#9AA8B8', 15); fill('M60 -62 L190 -62 L208 40 L170 182 L30 182Z', '#7B899B'); P('M-176 -176 L176 -176 C196 -176 204 -162 204 -146 L204 -70 L-204 -70 L-204 -146 C-204 -162 -196 -176 -176 -176Z', h > .5 ? '#FF6B3D' : '#D8483E', 14); [-120, -40, 40, 120].forEach(k => { P(`M${k - 20} -176 L${k - 16} -214 L${k + 16} -214 L${k + 20} -176Z`, '#C9D3DE', 11); L(`M${k} -214 L${k} -236`, 13); });
+      L('M-184 -128 L184 -128', 9, 'rgba(255,255,255,.35)'); G(0, 40, 0, 1.35, 1.35, () => face(Object.assign({ lid: '#9AA8B8' }, o.off ? { open: 0, mouth: 'flat', brows: false } : {}, o.face || {})));
+      C(-214, 90, 62, '#39435C', 13); for (let k = 0; k < 4; k++) G(-214, 90, (o.off ? 20 : t * 700) + k * 90, 1, 1, () => C(28, 0, 24, '#C9D3DE', 8, 12)); C(-214, 90, 13, '#FFC83E', 8); C(170, 170, 18, '#C8503E', 9);
+    });
+  }
+  function drop(x, y, s, t, o = {}) { // a water drop; o.hot 0..1 carries heat
+    const h = o.hot || 0; G(x, y, (o.rot || 0) + wob(t, 1, o.ph || 0) * 4, s, s, () => { P('M0 -150 C-24 -96 -96 -46 -92 22 C-90 74 -46 98 0 98 C46 98 90 74 92 22 C96 -46 24 -96 0 -150Z', h > .5 ? '#FF9A4A' : '#5FC3F5', 12); fill('M-84 26 C-82 68 -44 90 0 90 C44 90 82 68 84 26 C50 60 -40 62 -84 26Z', h > .5 ? '#E8702A' : '#3E9ED8'); fill('M-8 -92 C-34 -62 -60 -40 -66 -10 C-48 -34 -24 -52 -8 -92Z', 'rgba(255,255,255,.7)'); G(0, 10, 0, .9, .9, () => face(Object.assign({ brows: false, lid: h > .5 ? '#FF9A4A' : '#5FC3F5' }, o.face || {}))); });
+  }
+  function thermo(x, y, s, v, o = {}) { // a standing thermometer, v 0..1
+    const c = o.c || (v > .5 ? '#FF5D4A' : '#5AC8FF'); G(x, y, o.rot || 0, s, s, () => { P('M-38 -230 C-38 -280 38 -280 38 -230 L38 100 C80 130 76 220 0 220 C-76 220 -80 130 -38 100Z', '#fff', 14); C(0, 156, 44, c, 0); const h = 40 + v * 270; ctx.lineCap = 'round'; L(`M0 150 L0 ${100 - h + 30}`, 34, c); for (let k = 0; k < 6; k++) L(`M38 ${-200 + k * 52} L14 ${-200 + k * 52}`, 8); });
+  }
+  function firework(x, y, r, u, c) { if (u <= 0 || u >= 1) return; ctx.save(); ctx.globalAlpha *= 1 - Math.pow(u, 3); for (let k = 0; k < 12; k++) { const a = k / 12 * 6.2832, q = E.out(u), i = r * q * .45, e = r * q; L(`M${x + Math.cos(a) * i} ${y + Math.sin(a) * i + 40 * u * u} L${x + Math.cos(a) * e} ${y + Math.sin(a) * e + 60 * u * u}`, 14 * (1 - u) + 3, c); } ctx.restore(); }
+  function behind(fn, dy = 0) { ctx.save(); ctx.beginPath(); ctx.rect(-200, -200, 1500, 1660); ctx.clip(); fn(); ctx.restore(); over('stage', PODIUM); } // people standing behind the stage's podium
+  // the man in the bed of the 'bed' set, seen from above; h: head options, o: l, r, rate, hold
+  function inBed(t, h, o = {}) {
+    const br = wob(t, o.rate || .3) * 6, l = Object.assign({ x: -300, y: 330, r: 172, pose: 'open', over: 1, el: .8 }, o.l), r = Object.assign({ x: 300, y: 330, r: -172, pose: 'open', over: 1, el: .8 }, o.r), B = '#3FA7A0', y = 170 + br, bl = `M-484 ${y + 20} C-300 ${y - 20} 300 ${y - 20} 484 ${y + 20} L500 1010 C300 1040 -300 1040 -500 1010Z`;
+    soft(540, 700, 230, 200, .28); person(540, 800, .62, { l, r, head: Object.assign({ hair: 'messy' }, h), hr: o.hr || 0, mid() { P(bl, B, 20); ctx.save(); ctx.clip(p2(bl)); for (let k = 0; k < 5; k++) fill(`M-520 ${430 + k * 130} C-200 ${400 + k * 130} 200 ${400 + k * 130} 520 ${430 + k * 130} L520 ${470 + k * 130} C200 ${440 + k * 130} -200 ${440 + k * 130} -520 ${470 + k * 130}Z`, '#2C7F7C', .55); ctx.restore(); L(bl, 20); P(`M-492 ${y + 14} C-300 ${y - 34} 300 ${y - 34} 492 ${y + 14} L488 ${y + 104} C300 ${y + 60} -300 ${y + 60} -488 ${y + 104}Z`, '#F4F0FF', 18); if (o.hold) o.hold(); } });
+  }
+  const tint = (c) => { ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = c; ctx.fillRect(-300, -300, 1800, 2600); ctx.restore(); };
+  const pt = (c, x, y) => [540 + (x - c.x) * c.z, 960 + (y - c.y) * c.z]; // picture point -> screen point, for words and tags (c = what set() returned)
+  const brand = q => word(540, 1590, 'كريتيفيا ساينس', q, { size: 104, w: 28, c: '#fff' }) + tag(540, 1700, '<span style="direction:ltr;display:inline-block">@creativia.sci</span>', q - .2, { size: 48, c: '#D9C2FF' });
+  const ltr = s => `<span style="direction:ltr;display:inline-block">${s}</span>`;
+  CINE.S2 = { germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
 })();
