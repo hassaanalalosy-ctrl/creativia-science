@@ -49,6 +49,7 @@
   // ---- head. o: open (lids 0..1.15), look [x, y], brow (lift 0..1), browA (worry + / anger -), mouth, hair, stache, glasses, sweat, blink
   const MOUTH = {
     smile: () => { P('M-24 90 C10 108 70 108 104 86 C100 130 74 148 40 148 C4 148 -20 126 -24 90Z', '#7A1E2C'); fill('M-14 98 C20 110 66 110 94 94 L92 106 C60 120 14 120 -10 110Z', '#fff'); },
+    evil: () => { P('M-40 84 C0 104 70 104 116 70 C112 126 84 146 40 146 C0 146 -30 126 -40 84Z', '#7A1E2C'); fill('M-32 92 C4 110 70 108 108 82 C104 102 98 116 88 126 C60 136 14 134 -10 124 C-22 116 -28 104 -32 92Z', '#fff'); L('M2 104 L2 130 M32 106 L32 134 M62 102 L62 132 M-32 108 C10 122 70 122 104 100', 6); fill('M34 108 L60 106 L60 130 L34 132Z', '#FFC23E'); },
     grin: () => L('M-20 98 C10 124 70 124 98 94', 13),
     flat: () => L('M-10 106 C20 102 60 102 88 106', 13),
     sad: () => L('M-10 116 C16 92 62 92 90 114', 13),
@@ -64,6 +65,7 @@
   function head(x, y, s = 1, o = {}, r = 0) {
     const skin = o.skin || SK, sh = o.skinS || SKS, hc = o.hairC || HAIR, open = o.open === undefined ? 1 : o.open, lk = o.look || [0, 0], bl = (o.brow || 0) * 26, ba = o.browA || 0;
     G(x, y, r, (o.flip ? -1 : 1) * s, s, () => {
+      if (window.__FACES) { const m = ctx.getTransform(); window.__FACES.push({ x: m.e, y: m.f, r: 190 * Math.hypot(m.c, m.d) }); }
       const ya = o.yawn || 0, jaw = ya * 46;
       if (o.hair === 'scarf') P('M-206 -20 C-220 -190 -110 -276 14 -272 C150 -270 226 -170 214 -10 C222 90 214 190 176 250 C90 300 -90 300 -160 250 C-204 180 -208 80 -206 -20Z', o.scarf || '#E8705A');
       else { C(-172, 20, 34, skin, 13, 44); L('M-182 6 C-166 14 -168 32 -180 38', 8, sh); }
@@ -76,6 +78,10 @@
       if (hr === 'quiff') { P('M-182 -30 C-206 -170 -130 -262 -10 -262 C30 -300 130 -290 150 -236 C196 -220 206 -160 184 -112 C150 -150 96 -160 40 -150 C-20 -140 -80 -150 -116 -128 C-128 -96 -128 -60 -140 -24 C-152 -14 -170 -14 -182 -30Z', hc); L('M-90 -214 C-50 -240 0 -236 30 -226 M40 -262 C80 -262 108 -244 116 -220', 9, o.hairL || HAIRL); }
       if (hr === 'messy') { P('M-182 -30 C-214 -120 -200 -190 -150 -216 C-190 -240 -170 -270 -120 -250 C-110 -300 -60 -300 -40 -268 C-10 -316 50 -310 56 -272 C100 -306 150 -280 142 -238 C196 -240 204 -190 184 -160 C206 -140 198 -112 184 -100 C160 -140 120 -128 96 -156 C70 -130 30 -132 10 -160 C-20 -128 -70 -130 -92 -152 C-108 -110 -126 -70 -140 -24 C-152 -14 -170 -14 -182 -30Z', hc); L('M-130 -200 C-110 -226 -80 -236 -56 -232 M20 -264 C40 -270 60 -262 70 -246', 9, o.hairL || HAIRL); }
       if (hr === 'curly') { const pts = [[-170, -70, 40], [-168, -130, 48], [-130, -188, 54], [-66, -226, 58], [10, -240, 60], [84, -226, 56], [146, -184, 50], [178, -128, 42]]; pts.forEach(q => C(q[0], q[1], q[2], hc, 13)); pts.forEach(q => C(q[0], q[1], q[2] - 7, hc, 0)); fill('M-150 -90 C-140 -190 -40 -220 20 -218 C110 -216 160 -160 170 -120 C100 -160 -60 -170 -150 -90Z', hc); pts.slice(1, 7).forEach(q => L(`M${q[0] - 18} ${q[1] - 12} C${q[0] - 8} ${q[1] - 28} ${q[0] + 12} ${q[1] - 28} ${q[0] + 20} ${q[1] - 12}`, 8, o.hairL || HAIRL)); }
+      if (hr === 'cap') { P('M-186 -64 C-206 -200 -110 -274 20 -270 C140 -268 206 -200 190 -96 C100 -132 -60 -134 -186 -64Z', o.capC || '#23232F', 14); P('M20 -138 C110 -156 220 -132 268 -92 C200 -84 90 -90 20 -106Z', o.capC || '#23232F', 13); L('M-120 -190 C-80 -232 -20 -240 20 -238', 10, '#4A4A5E'); }
+      if (o.stubble) { ctx.save(); ctx.globalAlpha *= .5; fill('M-160 30 C-150 130 -100 172 10 174 C110 172 160 130 172 30 C140 60 120 74 96 74 C60 60 10 60 -40 76 C-90 80 -130 60 -160 30Z', '#4A3A44'); ctx.restore(); }
+      if (o.scar) { L('M112 34 L146 86 M116 66 L142 52 M124 86 L152 72', 7, '#A8503E'); }
+      if (o.bandage) { P('M-172 -92 C-80 -150 100 -156 182 -104 L186 -166 C110 -214 -80 -210 -172 -150Z', '#FFFDF6', 12); L('M-110 -170 L-90 -122 M-20 -190 L-10 -142 M80 -188 L82 -140', 7, '#D8D0C4'); C(110, -160, 17, '#FF5D6C', 0, 13); }
       // eyes
       const eye = (ex, rx, ry) => {
         if (open <= .12) { L(`M${ex - rx * .8} -34 C${ex - rx * .4} ${-34 + (o.squeeze ? -26 : 16)} ${ex + rx * .4} ${-34 + (o.squeeze ? -26 : 16)} ${ex + rx * .8} -34`, 13); return; }
@@ -85,7 +91,7 @@
       };
       eye(-34, 50, 56); eye(98, 46, 54);
       if (o.glasses) { ctx.lineWidth = 13; ctx.strokeStyle = o.glasses; ctx.beginPath(); ctx.ellipse(-34, -36, 66, 70, 0, 0, 7); ctx.stroke(); ctx.beginPath(); ctx.ellipse(104, -36, 60, 68, 0, 0, 7); ctx.stroke(); L('M32 -44 L44 -44 M-100 -44 L-150 -36', 13, o.glasses); }
-      const by = -bl; L(`M-92 ${-118 + by + ba * 14} C-70 ${-142 + by + ba * 4} -30 ${-140 + by - ba * 8} -6 ${-122 + by - ba * 18} M62 ${-126 + by - ba * 18} C90 ${-146 + by - ba * 6} 124 ${-138 + by + ba * 6} 142 ${-112 + by + ba * 14}`, o.hair === 'scarf' ? 14 : 20, hc);
+      const by = -bl + (hr === 'cap' ? 44 : 0); L(`M-92 ${-118 + by + ba * 14} C-70 ${-142 + by + ba * 4} -30 ${-140 + by - ba * 8} -6 ${-122 + by - ba * 18} M62 ${-126 + by - ba * 18} C90 ${-146 + by - ba * 6} 124 ${-138 + by + ba * 6} 142 ${-112 + by + ba * 14}`, o.hair === 'scarf' ? 14 : 20, hc);
       if (o.yawn !== undefined) yawnMouth(ya); else (MOUTH[o.mouth || 'smile'])();
       if (o.stache !== false) G(0, -ya * 14, 0, 1, 1, () => P('M36 44 C14 28 -34 34 -56 66 C-24 72 8 72 36 62 C64 72 96 70 128 62 C106 32 60 28 36 44Z', hc, 8));
       P('M28 -10 C54 -4 66 22 48 36 C34 44 12 40 10 26', skin, 11);
@@ -241,8 +247,12 @@
   }
   function burst(x, y, r, n, c, rot = 0) { let d = ''; for (let i = 0; i < n * 2; i++) { const a = i / (n * 2) * 6.2832, q = i % 2 ? r * .76 : r; d += (i ? 'L' : 'M') + (Math.cos(a) * q).toFixed(1) + ' ' + (Math.sin(a) * q).toFixed(1); } G(x, y, rot, 1, 1, () => P(d + 'Z', c, 14)); }
   // outlined word drawn in the world (short: numbers, one or two words). Uses html so Arabic joins stay clean.
-  const word = (x, y, txt, q, o = {}) => q <= 0 ? '' : `<div style="position:absolute;left:${x}px;top:${y}px;translate:-50% -50%;direction:rtl;white-space:nowrap;font-weight:900;font-size:${o.size || 120}px;color:${o.c || '#FFD23E'};-webkit-text-stroke:${o.w || 24}px ${K};paint-order:stroke fill;transform:rotate(${o.rot || 0}deg) scale(${(o.k || 1) * E.spring(q, 15, .55)});${o.a !== undefined ? `opacity:${o.a};` : ''}">${txt}</div>`;
-  const tag = (x, y, txt, q, o = {}) => q <= 0 ? '' : `<div style="position:absolute;left:${x}px;top:${y}px;translate:-50% -50%;direction:rtl;white-space:nowrap;font-weight:800;font-size:${o.size || 46}px;color:${o.c || '#fff'};background:${o.bg || K};padding:10px 30px 14px;border-radius:24px;border:8px solid ${K};transform:rotate(${o.rot || 0}deg) scale(${E.spring(q, 15, .6)})">${txt}</div>`;
+  // a word that only repeats what the caption says right now is not drawn (owner, 25 Dec 2026: the texts got in each other's way);
+  // numbers always stay, and `label: 1` keeps a name tag that points at somebody
+  const norm = s => s.replace(/<[^>]*>/g, ' ').replace(/[ً-ْٰـ،,.!؟?…:«»"×{}]/g, ' ').replace(/\|[a-z]+/g, ' ').split(/\s+/).filter(Boolean);
+  const dup = (txt, o) => { if (o.label || /\d|×/.test(txt)) return false; const t = window.__T || 0, D = window.CINE_DATA.lines, i = D.findIndex(l => t < l.end + .35), l = D[i < 0 ? D.length - 1 : i], h = new Set(l.words.flatMap(w => norm(w.w))), n = norm(txt); return n.length > 0 && n.every(w => h.has(w) || (w.length > 3 && [...h].some(k => k.includes(w)))); };
+  const word = (x, y, txt, q, o = {}) => q <= 0 || dup(txt, o) ? '' : `<div style="position:absolute;left:${x}px;top:${y}px;translate:-50% -50%;direction:rtl;white-space:nowrap;font-weight:900;font-size:${o.size || 120}px;color:${o.c || '#FFD23E'};-webkit-text-stroke:${o.w || 24}px ${K};paint-order:stroke fill;transform:rotate(${o.rot || 0}deg) scale(${(o.k || 1) * E.spring(q, 15, .55)});${o.a !== undefined ? `opacity:${o.a};` : ''}">${txt}</div>`;
+  const tag = (x, y, txt, q, o = {}) => q <= 0 || dup(txt, o) ? '' : `<div style="position:absolute;left:${x}px;top:${y}px;translate:-50% -50%;direction:rtl;white-space:nowrap;font-weight:800;font-size:${o.size || 46}px;color:${o.c || '#fff'};background:${o.bg || K};padding:10px 30px 14px;border-radius:24px;border:8px solid ${K};transform:rotate(${o.rot || 0}deg) scale(${E.spring(q, 15, .6)})">${txt}</div>`;
 
   // ---- the set: a rendered still under a camera. cam = {x, y, z} in 1080x1920 picture units
   function set(name, cam = { x: 540, y: 960, z: 1 }) {
@@ -320,7 +330,15 @@
   }
   const tint = (c) => { ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = c; ctx.fillRect(-300, -300, 1800, 2600); ctx.restore(); };
   const pt = (c, x, y) => [540 + (x - c.x) * c.z, 960 + (y - c.y) * c.z]; // picture point -> screen point, for words and tags (c = what set() returned)
-  const brand = q => word(540, 1590, 'كريتيفيا ساينس', q, { size: 104, w: 28, c: '#fff' }) + tag(540, 1700, '<span style="direction:ltr;display:inline-block">@creativia.sci</span>', q - .2, { size: 48, c: '#D9C2FF' });
+  const COUNTER = 'M-10 1232 L1090 1232 L1090 1930 L-10 1930Z', BAY = 'M-10 1186 L1090 1186 L1090 1930 L-10 1930Z'; // the counter of hospital, shop, room, lab, cafe, class, patio; the front of the car of 'garage'
+  // the end: only the handle, on one plate (the voice and the caption already say the name)
+  const brand = q => tag(540, 1660, `<span style="direction:ltr;display:inline-flex;align-items:center;gap:22px"><img src="${window.KRETI_SRC}" style="width:84px;height:84px">@creativia.sci</span>`, q, { size: 66, c: '#fff', bg: '#5B2FB0' });
+  function gun(x, y, s, r = 0, o = {}) { // a cartoon pistol held up, barrel to the sky; the fist goes over (0, 0)
+    G(x, y, r, s, s, () => { P('M-30 26 C-44 14 -46 -14 -34 -26 L70 -30 C92 -30 98 -14 96 2 C94 20 84 30 66 30Z', '#5A3A2A', 12); P('M-40 -34 L-40 -236 C-40 -254 34 -254 34 -236 L34 -34Z', '#4A5168', 14); fill('M8 -40 L8 -240 C24 -242 28 -240 28 -232 L28 -40Z', '#343A4E'); L('M-26 -64 L18 -64 M-26 -88 L18 -88 M-26 -112 L18 -112', 8, '#2B3042'); P('M-26 -250 L20 -250 L18 -272 L-24 -272Z', '#2B3042', 10); L('M36 -52 C76 -56 80 -34 40 -30', 11);
+      const f = o.flash || 0; if (f > 0) { ctx.save(); ctx.globalAlpha *= Math.min(1, f * 1.6); const k = .7 + .5 * (1 - f); G(-3, -330, 0, k, k, () => { P('M0 -120 L26 -46 L92 -78 L54 -10 L112 30 L38 34 L0 64 L-38 34 L-112 30 L-54 -10 L-92 -78 L-26 -46Z', '#FFD23E', 13); C(0, 0, 32, '#FFF8E0', 0); }); ctx.restore(); } });
+  }
+  // the man who fires into the air: cap, stubble, scar, gold tooth and gold chain
+  const thug = (x, y, s, o = {}) => person(x, y, s, Object.assign({ shirt: '#3A3F55', shirtS: '#262A3C', collar: false, h: 900 }, o, { front() { P('M-70 0 C-44 50 44 50 70 0 L54 -10 L-54 -10Z', o.skin || '#D9A070', 12); L('M-92 14 C-60 120 60 120 92 14', 26); L('M-92 14 C-60 120 60 120 92 14', 11, '#FFC83E'); C(0, 104, 26, '#FFC83E', 11); if (o.front) o.front(); }, skin: '#D9A070', skinS: '#B87C4E', head: Object.assign({ hair: 'cap', stubble: 1, scar: 1, browA: -1.1, mouth: 'evil', hairC: '#23232F' }, o.head) }));
   const ltr = s => `<span style="direction:ltr;display:inline-block">${s}</span>`;
-  CINE.S2 = { germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
+  CINE.S2 = { COUNTER, BAY, gun, thug, germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
 })();

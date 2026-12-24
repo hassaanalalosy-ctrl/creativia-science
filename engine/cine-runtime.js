@@ -185,6 +185,7 @@
   window.CINE = { W, H, ctx, rng, clamp, lerp, E, C, ICON, at, num, rise, label, layer, film, camera, applyCam, endCard, style, media, data: D, scenes: [], TL: window.__TOONLIB };
   window.cineTransitions = () => { const S = window.CINE.scenes; return S.map(s => ({ t: at(s.from), type: (s.enter && s.enter.type) || 'cut', sound: !(s.enter && s.enter.sound === false), vol: s.enter && s.enter.vol })); };
   window.seek = function (t) {
+    window.__T = t; window.__FACES = []; // for the kit's duplicate-word rule and the text check
     const S = window.CINE.scenes;
     if (!S._starts) S._starts = S.map(s => at(s.from));
     let i = 0; for (let k = 0; k < S.length; k++) if (t >= S._starts[k]) i = k;

@@ -8,7 +8,8 @@
  "category": "سيارات",
  "images": {
   "car": "style2/plates/car.jpg",
-  "stage": "style2/plates/stage.jpg"
+  "garage": "style2/plates/garage.jpg",
+  "dash": "style2/plates/dash.jpg"
  },
  "lines": [
   {

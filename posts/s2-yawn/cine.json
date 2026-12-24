@@ -9,7 +9,10 @@
  "images": {
   "living": "style2/plates/living.jpg",
   "brain": "style2/plates/brain.jpg",
-  "stage": "style2/plates/stage.jpg"
+  "bus": "style2/plates/bus.jpg",
+  "room": "style2/plates/room.jpg",
+  "hospital": "style2/plates/hospital.jpg",
+  "garage": "style2/plates/garage.jpg"
  },
  "lines": [
   {

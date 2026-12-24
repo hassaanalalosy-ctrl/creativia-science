@@ -8,8 +8,11 @@
  "category": "تكنولوجيا",
  "images": {
   "dining": "style2/plates/dining.jpg",
-  "stage": "style2/plates/stage.jpg",
-  "living": "style2/plates/living.jpg"
+  "shop": "style2/plates/shop.jpg",
+  "sink": "style2/plates/sink.jpg",
+  "majlis": "style2/plates/majlis.jpg",
+  "room": "style2/plates/room.jpg",
+  "patio": "style2/plates/patio.jpg"
  },
  "lines": [
   {

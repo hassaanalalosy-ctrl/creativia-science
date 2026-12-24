@@ -103,6 +103,24 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   // every scene entry gets its own transition sound (made once by engine/sfxgen.js), quiet, unless the spec turns it off
   const TRS = { zoom: 'gen/tr-zoom.mp3', pull: 'gen/tr-pull.mp3', whipL: 'gen/tr-whip.mp3', whipR: 'gen/tr-whip.mp3', whipU: 'gen/tr-whip-up.mp3', whipD: 'gen/tr-whip.mp3', iris: 'gen/tr-iris.mp3', reveal: 'gen/tr-reveal.mp3', morph: 'gen/tr-morph.mp3', dip: 'gen/tr-dip.mp3' };
   if (spec.transitionSounds !== false) for (const x of await page.evaluate(() => window.cineTransitions())) if (TRS[x.type] && x.sound && x.t > 0.1) spec.sfx = (spec.sfx || []).concat({ file: TRS[x.type], at: x.t - (x.type === 'zoom' ? 0.35 : 0.12), vol: x.vol || 0.16, auto: true });
+  // CHECK=1: walk through the reel and report text that overlaps other text, a face, or the frame edge (owner, 25 Dec 2026)
+  if (process.env.CHECK) {
+    const bad = {}; const step = +process.env.CHECK > 1 ? 1 / +process.env.CHECK : 0.2;
+    for (let x = 0.1; x < total; x += step) {
+      await seekAt(x);
+      const r = await page.evaluate(() => {
+        const box = e => { const b = e.getBoundingClientRect(); return { x: b.left, y: b.top, r: b.right, b: b.bottom, n: e.textContent.trim().slice(0, 24) }; };
+        const vis = e => { let o = 1; for (let n = e; n && n.id !== 'stage'; n = n.parentElement) o *= +getComputedStyle(n).opacity; return o > 0.3; };
+        const caps = [...document.querySelectorAll('#cap *')].filter(e => !e.children.length && e.textContent.trim() && vis(e)).map(box), ui = ['uiA', 'uiB'].map(i => [...document.getElementById(i).querySelectorAll('div')].filter(e => e.style.position === 'absolute' && e.textContent.trim() && vis(e)).map(box));
+        const hit = (a, b, m = 0) => Math.min(a.r, b.r) - Math.max(a.x, b.x) > m && Math.min(a.b, b.b) - Math.max(a.y, b.y) > m, out = [];
+        ui.forEach(l => l.forEach((a, i) => { l.slice(i + 1).forEach(b => hit(a, b, 6) && out.push(`TEXT ON TEXT ${a.n} / ${b.n}`)); caps.forEach(b => hit(a, b, 6) && out.push(`TEXT ON CAPTION ${a.n}`)); if (a.x < 24 || a.r > 1056 || a.b > 1800) out.push(`TEXT AT THE EDGE ${a.n}`); }));
+        const F = window.__FACES.map(f => ({ x: f.x - f.r * .8, r: f.x + f.r * .8, y: f.y - f.r * .75, b: f.y + f.r * .8 }));
+        F.forEach(f => { caps.forEach(c => hit(c, f, 14) && out.push('CAPTION ON FACE')); ui.flat().forEach(c => hit(c, f, 14) && out.push(`TEXT ON FACE ${c.n}`)); }); return out;
+      });
+      new Set(r).forEach(k => (bad[k] = bad[k] || []).push(+x.toFixed(1)));
+    }
+    Object.entries(bad).forEach(([k, v]) => console.log('CHECK', k, v.length > 1 ? `${v[0]}..${v[v.length - 1]} (${v.length})` : v[0])); if (!Object.keys(bad).length) console.log('CHECK ok'); await browser.close(); return;
+  }
   if (process.env.FRAMES) {
     const out = path.join(dir, 'frames'); fs.mkdirSync(out, { recursive: true });
     for (const [n, s] of process.env.FRAMES.split(',').entries()) { const x = anchor(isNaN(+s) ? s : +s); await seekAt(x); await el.screenshot({ path: path.join(out, `f-${String(n).padStart(2, '0')}-${s.replace(/[^\w.-]/g, '_')}.jpg`), type: 'jpeg', quality: 88 }); }

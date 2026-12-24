@@ -8,9 +8,9 @@
  "category": "مطبخ/صحة",
  "images": {
   "sink": "style2/plates/sink.jpg",
-  "stage": "style2/plates/stage.jpg",
+  "lab": "style2/plates/lab.jpg",
   "kitchen": "style2/plates/kitchen.jpg",
-  "dining": "style2/plates/dining.jpg"
+  "patio": "style2/plates/patio.jpg"
  },
  "lines": [
   {

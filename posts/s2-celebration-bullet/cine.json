@@ -7,15 +7,16 @@
  "title": "رصاصة الاحتفال وين تنزل؟",
  "category": "سلامة/فيزياء",
  "images": {
+  "alley": "style2/plates/alley.jpg",
+  "terrace": "style2/plates/terrace.jpg",
+  "hospital": "style2/plates/hospital.jpg",
   "roof": "style2/plates/roof.jpg",
-  "dining": "style2/plates/dining.jpg",
-  "stage": "style2/plates/stage.jpg",
-  "living": "style2/plates/living.jpg"
+  "majlis": "style2/plates/majlis.jpg"
  },
  "lines": [
   {
-   "say": "رصاصة الاحتفال تصعد للسما… تعرف وين تنزل؟",
-   "show": "رصاصة الاحتفال تصعد للسما… تعرف وين {تنزل؟|bad}"
+   "say": "هذا يرمي للسما… ويگول: احتفل! بس رصاصته، وين تنزل؟",
+   "show": "هذا يرمي للسما… ويقول: {احتفل!|gold} بس رصاصته، وين {تنزل؟|bad}"
   },
   {
    "say": "تصعد تقريباً ثلاث كيلومترات… وفوق، توگَف لحظة.",
@@ -26,8 +27,8 @@
    "show": "{وترجع!|bad} وبسرعة ممكن تعبر {300|bad} {كيلومتر|bad} بالساعة… تكفي تخترق الجمجمة."
   },
   {
-   "say": "واللي يتأذى، ممكن يكون واحد جالس بحيّ ثاني… يشرب چايه، وما مسوّي شي!",
-   "show": "واللي يتأذى، ممكن يكون واحد جالس بحي ثاني… يشرب جايه، وما مسوي شي!"
+   "say": "وبحيّ ثاني، اكو واحد واگف بسطح بيته… يشرب چايه، وما مسوّي شي!",
+   "show": "وبحي ثاني، اكو واحد واقف بسطح بيته… يشرب جايه، وما مسوي شي!"
   },
   {
    "say": "بليلة رأس السنة الماضية، وزارة الصحة سجّلت ثلاثة وأربعين إصابة بطلق ناري.",
@@ -43,23 +44,30 @@
   }
  ],
  "duration": "L6:end+1.4",
- "coverAt": "L0:تنزل",
+ "coverAt": "L0:احتفل+0.1",
  "music": {
   "file": "kulakovka-upbeat-funk-614901.mp3",
   "volume": 0.08
  },
  "sfx": [
   {
+   "file": "gen/toon-celebration-shots.mp3",
+   "at": 0.25,
+   "vol": 0.4,
+   "dur": 2.4,
+   "fadeOut": 0.3
+  },
+  {
    "file": "gen/fireworks-city-far.mp3",
    "at": 0.05,
-   "vol": 0.35,
+   "vol": 0.14,
    "dur": 3.2,
    "fadeOut": 0.4
   },
   {
    "file": "gen/bullet-rise-whistle.mp3",
-   "at": 0.45,
-   "vol": 0.25,
+   "at": 1.0,
+   "vol": 0.18,
    "dur": 1.4,
    "fadeOut": 0.4
   },
@@ -117,16 +125,31 @@
    "vol": 0.35
   },
   {
-   "file": "gen/fireworks-city-far.mp3",
-   "at": "L6:تسمعون",
-   "vol": 0.2,
-   "dur": 4,
-   "fadeOut": 0.4
-  },
-  {
    "file": "47313572-ui-pop-sound-316482.mp3",
    "at": "L6:وشاركه",
    "vol": 0.28
+  },
+  {
+   "file": "gen/toon-pan-tink.mp3",
+   "at": "L6:تسمعون+0.5",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/toon-pan-tink.mp3",
+   "at": "L6:اكتبلنا+0.3",
+   "vol": 0.3
+  }
+ ],
+ "sfxGen": [
+  {
+   "name": "toon-celebration-shots",
+   "prompt": "two single pistol shots fired outdoors at night in a city street, medium distance, short echo, no voices",
+   "seconds": 2.5
+  },
+  {
+   "name": "toon-pan-tink",
+   "prompt": "small metal object falls on a frying pan, one bright cartoon tink and a short ring",
+   "seconds": 1.2
   }
  ]
 }

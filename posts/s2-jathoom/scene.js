@@ -64,7 +64,7 @@
       if (t > T.sec) h = S.tag(540, 1600, 'ثواني… أو كم دقيقة', t - T.sec, { size: 60, c: '#7DE89A' }); return h;
     } },
     { from: 'L7-0.1', enter: { type: 'whipR' }, draw(lt, t) { // what to do: breathe, then one finger
-      const f = S.ease(t, T.finger - .75, T.finger - .15), c = camera([{ t: T.L7, x: 540, y: 760, z: 1.5 }, { t: T.finger - .8, x: 540, y: 760, z: 1.56 }, { t: T.finger - .1, x: 745, y: 1070, z: 2.5 }, { t: at('L8'), x: 745, y: 1068, z: 2.7 }], t, E.inout); bed(c);
+      const f = S.ease(t, T.finger - .75, T.finger - .15), c = camera([{ t: T.L7, x: 540, y: 760, z: 1.5 }, { t: T.finger - .4, x: 540, y: 750, z: 1.5 }, { t: T.finger - .1, x: 745, y: 1070, z: 2.5 }, { t: at('L8'), x: 745, y: 1068, z: 2.7 }], t, E.inout); bed(c);
       const w = t > T.finger - .1 ? Math.sin((t - T.finger) * 9) * .2 - .1 : 0, ex = t > T.breathe; man(t, { open: t > T.breathe ? .12 : 1, look: [0, 0], brow: ex ? .2 : .8, browA: ex ? .2 : .8, mouth: ex ? 'grin' : 'wavy' }, { rate: .4, r: { wig: w } });
       if (ex && f < .6) for (let k = 0; k < 2; k++) { const u = ((t - T.breathe) * .7 + k * .5) % 1; ctx.save(); ctx.globalAlpha = Math.sin(u * 3.14) * (1 - f); [K, '#fff'].forEach((q, i) => L(`M${590 + u * 60} ${748 - k * 16} c40 -26 70 20 110 -6 c20 -14 6 -36 -12 -26`, i ? 9 : 22, q)); ctx.restore(); }
       night(.14); if (f > .9) { const p = S.pop(t, T.finger); [[-1, 0], [0, -1], [1, 0]].forEach((q, i) => 0); L(`M676 1076 l${-20 * p} ${10 * p} M686 1092 l${-10 * p} ${22 * p}`, 7, '#FFD23E'); }
@@ -81,7 +81,7 @@
       const c = camera([{ t: T.L9, x: 540, y: 860, z: 1.24 }, { t: T.end + 1.2, x: 540, y: 900, z: 1.12 }], t, E.inout); bed(c); const q = S.pop(t, T.L9 + .15);
       man(t, { open: Math.max(.1, S.blink(t)), look: [0, t > T.write && t < T.follow ? .8 : 0], mouth: 'smile', brow: .5 }, { r: { x: 330, y: 60, r: 20, pose: 'thumb', flip: -1, over: 1, el: 1 } });
       S.soft(500, 1240, 170, 50, .4); S.shade(500, 1140, .62 * Math.min(1.08, q), t, { cute: 1, arms: 1, mouth: 'smile', look: [0, -.3], rot: S.wob(t, 1) * 5 }); night(.08);
-      return t > T.follow ? S.word(540, 1560, 'كريتيفيا ساينس', t - T.follow, { size: 104, w: 28, c: '#fff' }) + S.tag(540, 1690, '<span style="direction:ltr;display:inline-block">@creativia.sci</span>', t - T.follow - .2, { size: 50, c: '#D9C2FF' }) : t > T.write ? S.word(540, 1600, 'شنو شفت؟', t - T.write, { size: 150, w: 32, rot: -3 }) : '';
+      return t > T.follow ? S.brand(t - T.follow) : t > T.write ? S.word(540, 1600, 'شنو شفت؟', t - T.write, { size: 150, w: 32, rot: -3 }) : '';
     } }
   ];
   function S2pt(c, x, y) { return [clamp(540 + (x - clamp(c.x, 540 / c.z, 1080 - 540 / c.z)) * c.z, 210, 870), 960 + (y - clamp(c.y, 960 / c.z, 1920 - 960 / c.z)) * c.z]; }

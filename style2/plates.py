@@ -43,15 +43,15 @@ if N=='brain': # the control room inside the head
 if N=='dining': # after lunch: the table in front, the sitting room behind
     box(0,4.2,4,12,.1,9,mat('#E99A7A',.85,bump=.08,bs=60),0); box(0,4.13,.35,9,.06,.7,cream,.02); 
     for i in range(-8,9): box(i*.6,2,-.03,.59,8,.05,mat(R.choice(['#C98E5E','#D39A6A','#BE8354']),.4),.005)
-    box(-1.55,4.1,2.25,1.7,.1,1.9,cream,.04); box(-1.55,4.05,2.25,1.45,.03,1.65,mat('#BFE4FF',.2,em=1.7),.01); box(-1.55,4.0,2.25,.06,.06,1.65,cream,0); box(-1.55,4.0,2.25,1.45,.06,.06,cream,0)
+    box(-1.55,4.1,2.0,1.7,.1,1.6,cream,.04); box(-1.55,4.05,2.0,1.45,.03,1.35,mat('#BFE4FF',.2,em=1.7),.01); box(-1.55,4.0,2.0,.06,.06,1.35,cream,0); box(-1.55,4.005,2.0,1.45,.06,.062,cream,0)
     for sx in (-2.45,-.65):
-        for k in range(6): cyl(sx+(k-2.5)*.09,3.92,2.15,.065,2.5,mat('#2F8F8A',.8),0)
-    cyl(-1.55,3.92,3.42,.03,2.5,mat('#D9A24A',.3,.7),.01,(0,math.pi/2,0))
+        for k in range(6): cyl(sx+(k-2.5)*.09,3.92,1.85,.065,2.1,mat('#2F8F8A',.8),0)
+    cyl(-1.55,3.92,2.93,.03,2.5,mat('#D9A24A',.3,.7),.01,(0,math.pi/2,0))
     S=mat('#6A58C8',.85,bump=.15,bs=60); S2=mat('#8372DC',.85,bump=.15,bs=60); box(.9,3.45,.45,2.7,.9,.5,S,.12); box(.9,3.8,.95,2.7,.32,.85,S,.14)
     for x in (.25,1.55): box(x,3.35,.75,1.2,.75,.22,S2,.1)
     for x in (-.55,2.35): box(x,3.4,.68,.32,.95,.6,S,.13)
     box(.15,3.4,1.05,.5,.18,.5,mat('#FFC83E',.8),.12,(-.2,.12,0)); box(1.75,3.4,1.05,.5,.18,.5,mat('#FF7A5A',.8),.12,(-.2,-.15,0))
-    frame(.55,4.1,2.45,.62,.8,'#FFF3DC'); frame(1.6,4.1,2.55,.8,.6,'#2F6A78'); card('kreti',.55,4.03,2.45,.42,.5); lamp(2.75,3.6,.95,35); box(2.75,3.6,.47,.6,.5,.95,wood,.03); plant(-2.75,3.6,0,1.7)
+    frame(.55,4.1,2.2,.62,.8,'#FFF3DC'); frame(1.6,4.1,2.25,.8,.6,'#2F6A78'); card('kreti',.55,4.03,2.2,.42,.5); lamp(2.75,3.6,.95,35); box(2.75,3.6,.47,.6,.5,.95,wood,.03); plant(-2.75,3.6,0,1.7)
     box(0,.35,.93,4.2,1.7,.1,mat('#B06A3C',.32,bump=.1,bs=10,coat=.4),.04); [cyl(x,.9,.45,.06,.9,wood) for x in (-1.8,1.8)]
     cyl(-.02,.25,.985,.95,.012,mat('#F4E6D0',.8,bump=.2,bs=80),.003)
     light('AREA',-4,-.5,3.6,330,'#FFF0D8',2,(0,2,.9)); light('AREA',-1.4,3.7,2.6,45,'#CFEAFF',1.4,(0,0,1)); light('AREA',3.5,-2,3.4,90,'#FFD2B8',2,(0,2,1)); world('#F0DCD0',.5); cam((0,-3.5,1.95),(0,2,1.62),35,5.4,2.2)
@@ -73,7 +73,7 @@ if N=='living': # evening, sofa straight on
     S=mat('#F0A83A',.85,bump=.15,bs=60); S2=mat('#F8BC58',.85,bump=.15,bs=60); box(0,2.3,.42,3.5,1.0,.5,S,.13); box(0,2.7,1.0,3.5,.34,1.0,S,.16)
     for x in (-.86,.86): box(x,2.15,.74,1.62,.85,.24,S2,.11); box(x,2.52,1.12,1.6,.2,.72,S2,.12)
     for x in (-1.88,1.88): box(x,2.25,.68,.34,1.05,.72,S,.14)
-    frame(-.95,3.1,2.55,.75,.95,'#F6E3C0'); frame(.1,3.1,2.7,.85,.62,'#7A4BD0'); frame(1.1,3.1,2.5,.6,.8,'#E8705A'); card('kreti',.1,3.03,2.7,.42,.6)
+    frame(-1.2,3.1,2.05,.62,.62,'#F6E3C0'); frame(0,3.1,2.1,.7,.55,'#7A4BD0'); frame(1.2,3.1,2.05,.55,.62,'#E8705A'); card('kreti',0,3.03,2.1,.34,.6)
     lamp(-2.45,2.7,.72,70); box(-2.45,2.7,.36,.6,.55,.72,wood,.03); plant(2.5,2.6,0,1.5); box(0,3.02,1.95,2.6,.26,.05,wood,.01) if 0 else None
     light('AREA',-3,-2,4,190,'#FFDDB0',2.2,(0,2,.8)); light('AREA',3.4,-1,3,70,'#A8B8FF',2,(0,2,1)); light('AREA',0,1.5,4.2,40,'#FFE0B8',1.5,(0,2.8,1)); world('#B8B0C8',.42); cam((0,-4.6,1.65),(0,2,1.58),38,6.6,2.4)
 if N=='stage': # a plain set for the infographic moments
@@ -89,7 +89,6 @@ def tiles(x0,x1,z0,z1,y,s,cs):
 if N=='bath': # a bath at night: the tub in front, tiles and a round window behind
     box(0,3.2,4,12,.1,9,mat('#6FB7B0',.8),0); tiles(-3.2,3.2,-.1,3.1,3.1,.4,['#BFE3DC','#CDEBE4','#B2DAD3']); box(0,3.02,3.16,8,.12,.1,mat('#F6E8CE',.5),.02)
     for i in range(-8,9): box(i*.6,1,-.03,.59,8,.05,mat(R.choice(['#E8E2D6','#DCD5C6']),.3,coat=.4),.005)
-    cyl(1.25,3.06,3.9,.62,.14,mat('#F6E8CE',.4),.04,(math.pi/2,0,0)); cyl(1.25,2.99,3.9,.5,.05,mat('#2A3A86',.3,em=.9),.01,(math.pi/2,0,0)); sph(1.38,2.94,4.0,.15,mat('#FFF3C4',.4,em=3),(1,.2,1))
     cyl(-1.7,2.9,2.9,.035,2.2,mat('#E8C060',.25,.9),0); cyl(-1.7,2.5,4.0,.035,.8,mat('#E8C060',.25,.9),0,(math.pi/2,0,0)); cyl(-1.7,2.1,3.93,.28,.08,mat('#E8C060',.25,.9),.02)
     W=mat('#FBF6EE',.18,coat=1); o=box(0,.9,.62,3.7,1.7,1.15,W,.42); box(0,.9,1.17,3.86,1.86,.14,W,.07); box(0,.9,1.2,3.3,1.3,.12,mat('#8FD8F0',.1,coat=1),.05)
     for x in (-1.5,1.5): sph(x,.1,.1,.17,mat('#E8C060',.25,.9))
@@ -141,5 +140,147 @@ if N=='car': # looking in through the windscreen of a parked car on a cold morni
     bump_plane(0,2,-.05,30,30,mat('#DDE8F4',.9,bump=.2,bs=10),.05,1); 
     for x,y,h in ((-4.2,7,4.4),(-2.2,8,3.4),(2.6,7.5,4.8),(4.6,8,3.8),(.3,9,3.0)): box(x,y,h/2,1.9,1.5,h,mat(R.choice(['#C9A0A8','#A8B8D8','#D8B8A0']),.85),.03)
     light('AREA',-3.5,-4,5,420,'#FFF0E0',3,(0,1,1.5)); light('AREA',4,-2,4,200,'#BFD8FF',3,(0,1,1.5)); light('AREA',0,.3,2.9,28,'#FFE8D0',1.2,(0,1.4,1.4)); world('#BFD6F0',.9); cam((0,-5.6,2.0),(0,1,1.72),38,6.6,4)
+# ---- places added 25 Dec 2026 (owner: every scene in a real place of the story, never the same studio)
+W3=lambda c,b=.08: mat(c,.85,bump=b,bs=60)
+def room3(wall,floor,skirt='#F6E8CE',y=4.2):
+    box(0,y,4,12,.1,9,W3(wall),0); box(0,y-.07,.35,9,.06,.7,mat(skirt,.6),.02)
+    for i in range(-8,9): box(i*.6,2,-.03,.59,8,.05,mat(R.choice(floor),.4),.005)
+def front(top,body,coat=.4): # a counter right in front of us; its back edge is at y 1232 of the picture, so people stand behind it with S.over(name, S.COUNTER)
+    box(0,.35,.93,5.2,1.7,.1,mat(top,.32,bump=.08,bs=10,coat=coat),.03); box(0,.38,.42,5.0,1.5,.92,mat(body,.6),.03)
+def eye(l1='#FFF0D8',l2='#FFD2B8',w='#F0DCD0',e=1): light('AREA',-4,-.5,3.6,330*e,l1,2,(0,2,.9)); light('AREA',3.5,-2,3.4,110*e,l2,2,(0,2,1)); world(w,.5*e); cam((0,-3.5,1.95),(0,2,1.62),35,5.4,2.4)
+def window(x,z,w,h,y,c='#BFE4FF',em=1.7,fr='#F6E8CE'): box(x,y,z,w+.24,.1,h+.24,mat(fr,.5),.04); box(x,y-.05,z,w,.03,h,mat(c,.2,em=em),.01); box(x,y-.09,z,.05,.05,h,mat(fr,.5),0); box(x,y-.085,z,w,.05,.052,mat(fr,.5),0)
+def shelf(x,y,z,w,c='#A8683E'): box(x,y,z,w,.32,.06,mat(c,.5,bump=.12,bs=9),.015)
+def flask(x,y,z,c,s=1): sph(x,y,z+.13*s,.13*s,mat(c,.12,coat=1,em=.25)); cyl(x,y,z+.3*s,.045*s,.2*s,mat('#E4F4FF',.1,coat=1),.01); cyl(x,y,z+.41*s,.06*s,.03*s,mat('#E4F4FF',.1,coat=1),.01)
+if N=='alley': # a street at night, party lights across it
+    box(0,8,-.05,3.4,26,.1,mat('#4A4660',.8,bump=.25,bs=30),0); [box(q*2.5,8,.03,1.7,26,.16,mat('#8A7A90',.8,bump=.15,bs=20),.03) for q in (-1,1)]
+    for k in range(6): box(0,-1+k*3,.005,.12,1.3,.01,mat('#F6E8CE',.7),0)
+    cs=['#C9704E','#D9A05E','#8A5A8E','#4E7A9A','#B8586A','#D98A5A']
+    for q in (-1,1):
+        for k in range(6):
+            h=R.uniform(4.2,7); y=1.2+k*3.0; box(q*4.3,y,h/2,2.2,2.94,h,mat(cs[(k+(q>0)*3)%6],.85,bump=.1,bs=30),.03)
+            for z in (2.7,4.0,5.2):
+                for dy in (-.75,.6):
+                    if z<h-.5: box(q*3.2,y+dy,z,.06,.62,.75,mat('#FFD27A',.4,em=2.2) if R.random()>.4 else mat('#2A2F5A',.3),.02); box(q*3.18,y+dy,z-.42,.16,.72,.06,mat('#F0CFA0',.7),.01)
+            box(q*3.2,y,.95,.08,1.5,1.7,mat(R.choice(['#2F8F8A','#5A4488','#A8683E']),.5),.03); o=box(q*2.85,y,2.0,.8,2.0,.06,mat(['#E8503E','#FFC83E','#3FA7A0'][k%3],.7),.02,(0,q*.35,0))
+    box(0,19,1.9,3.0,.5,3.8,mat('#7A4A7A',.9),.05); sph(0,19.2,3.9,1.25,mat('#2FA8A0',.3,coat=.6),(1,1,1.05)); [box(x,18.7,z,.4,.05,.6,mat('#FFD27A',.4,em=2.2),.02) for x in (-.9,0,.9) for z in (1.2,2.4)]; 
+    for r in range(4):
+        y=1.6+r*2.6
+        for k in range(15): u=k/14; sph(-3.1+6.2*u,y,3.75-.75*math.sin(u*math.pi)+.1*r,.075,mat(['#FF6B6B','#FFD23E','#5ED0FF','#7DE89A'][(k+r)%4],.3,em=6))
+    B=mat('#3F7FD8',.25,coat=1); box(-1.95,5.2,.5,1.35,2.9,.55,B,.16); box(-1.95,5.4,1.0,1.15,1.6,.6,mat('#BFE4FF',.15,coat=1),.18); box(-1.95,5.4,1.32,1.1,1.4,.08,B,.05); [sph(-1.95+q*.45,3.72,.55,.13,mat('#FFF3C4',.2,em=5),(1,.4,1)) for q in (-1,1)]; [cyl(-1.95+q*.62,4.3,.28,.28,.2,mat('#1C1C28',.6),.04,(0,math.pi/2,0)) for q in (-1,1)]
+    for k in range(60): sph(R.uniform(-9,9),24,R.uniform(6,18),R.uniform(.03,.06),mat('#FFFFFF',.4,em=5))
+    card('kreti',2.95,3.1,1.35,.5,.8,(math.pi/2,0,-.9)); light('AREA',-2,-2.5,4.5,170,'#FFC88A',2,(0,2,1)); light('AREA',3,-1,4,130,'#9A8AFF',2.5,(0,3,1)); light('POINT',0,5,3.2,260,'#FFB070',1); light('POINT',0,10,3.4,320,'#FF9A8A',1); world('#2A2A78',1.0); cam((0,-3.6,1.55),(0,6,2.05),31,6,2.8)
+if N=='terrace': # somebody's own roof: washing line, water tank, stairs room, a small tea table
+    for i in range(-7,8):
+        for j in range(-3,6): box(i*.7,j*.7,-.03,.68,.68,.05,mat(R.choice(['#C98A62','#D39A70','#BC7E58']),.7,bump=.08,bs=20),.008)
+    PW=mat('#E8C08A',.85,bump=.2,bs=22); box(0,3.6,.5,12,.3,1.0,PW,.03); box(0,3.6,1.04,12,.42,.09,mat('#F6DDB4',.7),.03)
+    box(-2.05,3.2,1.35,1.7,1.5,2.7,mat('#D9986A',.85,bump=.15,bs=22),.03); box(-2.05,3.1,2.76,1.95,1.8,.12,mat('#F6DDB4',.7),.03); box(-1.95,2.42,1.0,.85,.06,1.95,mat('#2F8F8A',.5),.03); sph(-1.66,2.36,1.0,.045,mat('#E8C060',.25,.9)); sph(-1.95,2.36,2.3,.1,mat('#FFE2A0',.4,em=9)); light('POINT',-1.95,2.0,2.25,70,'#FFC27A',.15)
+    for dx in (-.42,.42): cyl(2.2+dx,3.3,.55,.05,1.1,mat('#6A7488',.4,.6))
+    cyl(2.2,3.3,1.65,.62,1.15,mat('#3F8FD0',.35,coat=.5),.06); [cyl(2.2,3.3,1.3+k*.24,.635,.05,mat('#2F72B0',.4),.01) for k in range(4)]; cyl(2.2,3.3,2.27,.25,.12,mat('#2F72B0',.4),.03)
+    cyl(1.05,3.55,1.4,.03,.8,mat('#8A93A8',.4,.6)); o=sph(1.05,3.45,1.95,.42,mat('#E8EEF6',.4),(1,.28,1)); o.rotation_euler=(.35,0,.3); cyl(1.0,3.2,1.98,.02,.4,mat('#8A93A8',.4,.6),0,(1.3,0,.2))
+    for x in (-1.0,2.9): cyl(x,2.3,1.35,.04,2.7,mat('#8A5A3A',.6))
+    cyl(.95,2.3,2.62,.012,3.9,mat('#F6E8CE',.6),0,(0,math.pi/2,0))
+    for x,w,h,c in ((-.55,.5,.62,'#FF7A6B'),(.12,.62,.5,'#FFF3DC'),(.85,.46,.7,'#5AC8D8'),(1.5,.55,.56,'#FFC83E'),(2.2,.5,.66,'#A97BF0')): box(x,2.3,2.6-h/2,w,.03,h,mat(c,.9,bump=.3,bs=8),.02,(R.uniform(-.06,.06),0,R.uniform(-.05,.05))); [box(x+q*w*.36,2.27,2.62,.03,.05,.1,mat('#A8683E',.6),.005) for q in (-1,1)]
+    cs=['#8A5A7A','#B9785A','#7A6AA8','#C98E5E']
+    for y,n in ((9,9),(14,13)):
+        for k in range(n):
+            x=(k-(n-1)/2)*1.9+R.uniform(-.3,.3); h=R.uniform(1.2,2.8)+(y-9)*.2; box(x,y,h/2,1.5,1.4,h,mat(R.choice(cs),.85),.02)
+            for z in (h-.45,h-1.0):
+                for dx in (-.4,0,.4): box(x+dx,y-.71,z,.2,.03,.26,mat('#FFD27A',.4,em=2.4) if R.random()>.4 else mat('#2A2F5A',.3),.01)
+    for k in range(90): sph(R.uniform(-12,12),24,R.uniform(4.5,18),R.uniform(.02,.055),mat('#FFFFFF',.4,em=5))
+    sph(4.2,23,15.6,.9,mat('#FFF1C4',.5,em=2.2),(1,.3,1))
+    cyl(.62,.15,.8,.52,.06,mat('#F6E8CE',.35,coat=.5),.02); cyl(.62,.15,.4,.05,.8,mat('#8A5A3A',.5)); cyl(.62,.15,.03,.3,.05,mat('#8A5A3A',.5),.02); card('kreti',-1.95,2.38,1.45,.3,.5)
+    light('AREA',-3,-2.5,4,150,'#FFD0A0',2,(0,1.5,1)); light('AREA',4,-1,5,170,'#8FA8FF',3,(0,2,1)); world('#2C2A80',1.0); cam((0,-3.9,1.75),(0,2,1.78),33,5.4,3)
+if N=='hospital': # the emergency desk at night
+    room3('#8FD0C8',['#DDE8EC','#CFDDE4'],'#FFFFFF'); box(0,4.12,1.05,9,.05,.16,mat('#3FA7A0',.5),.01)
+    for q in (-1,1): box(q*.52,4.05,1.15,.98,.08,2.3,mat('#F4FAFC',.4),.03); box(q*.52,3.99,1.65,.42,.04,.7,mat('#BFE4FF',.2,em=1.1),.05); box(q*.12,3.97,1.05,.05,.06,.5,mat('#C9D3DE',.3,.8),.02)
+    box(0,4.02,3.02,2.75,.12,.95,mat('#20253C',.4),.06); box(0,3.95,3.02,2.6,.03,.8,mat('#0E1122',.5),.04)
+    box(-1.75,4.05,2.45,.7,.1,.7,mat('#FF4A55',.4,em=1.6),.08); box(-1.75,3.98,2.45,.42,.04,.14,mat('#FFFFFF',.4,em=2),.02); box(-1.75,3.98,2.45,.14,.04,.42,mat('#FFFFFF',.4,em=2),.02)
+    box(1.75,3.5,.55,1.0,.7,.12,mat('#FFFFFF',.7),.05); box(1.75,3.5,.42,1.05,.72,.08,mat('#7FA8C8',.4,.5),.02); box(1.75,3.75,.95,.9,.1,.75,mat('#7FA8C8',.4,.5),.04); cyl(2.1,3.3,1.5,.02,2.0,mat('#C9D3DE',.3,.8)); box(2.1,3.28,2.35,.26,.08,.38,mat('#CDEBFF',.2,coat=1),.08)
+    for x in (-2.1,-1.6): box(x,3.7,.5,.44,.45,.08,mat('#F0A83A',.6),.04); box(x,3.9,.85,.44,.07,.55,mat('#F0A83A',.6),.04)
+    front('#F4FAFC','#3FA7A0'); box(-1.05,.5,1.13,.62,.05,.42,mat('#2A2F48',.4),.03,(-.12,0,.15)); box(-1.05,.6,1.0,.16,.16,.06,mat('#2A2F48',.4),.02); card('kreti',.5,-.44,.3,.3,.5); eye('#F4FAFF','#BFE0FF','#CFE6EE')
+if N=='garage': # a car seen from the front with its bonnet open: the engine sits in the bay (S.over('garage', S.BAY))
+    box(0,5.2,4,14,.1,9,W3('#6A7FA8'),0); box(0,3,-.05,14,14,.1,mat('#7C8698',.6,bump=.2,bs=14),0)
+    for k in range(4): cyl(-2.35,4.6,.18+k*.32,.48,.3,mat('#23232F',.7),.09)
+    box(2.3,4.7,.8,1.0,.6,1.6,mat('#E8503E',.35,coat=.6),.04); [box(2.3,4.38,.35+k*.32,.88,.04,.26,mat('#C8402E',.35,coat=.6),.02) for k in range(4)]
+    F=mat('#FFC23E',.22,coat=1); FD=mat('#E0A020',.3,coat=.6); DK=mat('#23283C',.7); MT=mat('#C9D3DE',.25,.8)
+    box(0,2.5,1.62,2.3,.1,.9,mat('#BFE4FF',.15,coat=1,em=.35),.1,(-.5,0,0)); box(0,2.95,2.1,2.35,1.2,.12,F,.06)
+    [box(q*1.32,.95,.72,.34,2.1,.62,F,.14) for q in (-1,1)]; box(0,.95,.35,2.5,1.9,.1,DK,0); box(0,1.95,.75,2.5,.1,.75,DK,.02); [box(q*1.13,.95,.72,.06,1.9,.5,DK,.01) for q in (-1,1)]
+    h=box(0,1.72,2.02,2.62,.1,1.95,F,.07,(.2,0,0)); h2=box(0,1.65,2.02,2.4,.06,1.72,FD,.05,(.2,0,0)); [box(q*.62,1.6,2.02,.08,.05,1.5,mat('#C08818',.4),.02,(.2,0,q*.0)) for q in (-1,1)]; box(0,1.6,2.55,1.3,.05,.08,mat('#C08818',.4),.02,(.2,0,0)); cyl(1.1,1.35,1.5,.025,1.25,MT,0,(.55,0,0))
+    box(0,-.05,.62,2.96,.42,.52,F,.16); box(0,-.24,.6,1.25,.1,.3,DK,.05); [box(0,-.3,.5+k*.07,1.18,.03,.025,MT,.008) for k in range(4)]; box(0,-.12,.24,3.05,.5,.24,mat('#E8EEF6',.25,.6),.1)
+    [ (cyl(q*1.05,-.24,.64,.2,.12,MT,.03,(math.pi/2,0,0)), sph(q*1.05,-.28,.64,.165,mat('#FFF9E0',.15,em=1.5),(1,.4,1))) for q in (-1,1)]; [cyl(q*1.28,.35,.2,.36,.26,mat('#1C1C28',.7),.08,(0,math.pi/2,0)) for q in (-1,1)]; card('kreti',0,-.385,.245,.17,.5)
+    light('AREA',-3.5,-3.5,4.5,380,'#FFF0DC',2.5,(0,1,.9)); light('AREA',3.8,-2,3.5,150,'#BFD0FF',2.5,(0,1,1)); light('AREA',0,1.2,4.6,120,'#FFF6E0',1.6,(0,.9,.6)); world('#C8D0E4',.5); cam((0,-5.2,1.95),(0,1,1.42),36,5.6,3.4)
+if N=='dash': # the dashboard from the driver's seat: a round dial on the left, a big button on the right, drawn later
+    for k in range(6): x=(k-2.5)*2.3; box(x,12,2.4+(k%3)*.9,1.9,1.5,5+(k%3)*1.8,mat(['#C9A0A8','#A8B8D8','#D8B8A0'][k%3],.85),.03)
+    box(0,8,-.4,30,20,.1,mat('#DDE8F4',.9),0); D0=mat('#3A4468',.75,bump=.12,bs=80); D1=mat('#4C5A88',.7,bump=.12,bs=80); DK=mat('#20253C',.6); MT=mat('#C9D3DE',.25,.8)
+    [box(q*1.02,.5,1.95,.13,.16,1.7,D0,.05,(.35,q*.28,0)) for q in (-1,1)]; box(0,.75,2.62,2.6,.5,.2,D0,.08); box(0,.52,2.42,.46,.05,.15,DK,.05); cyl(0,.55,2.53,.015,.14,DK,0)
+    box(0,.35,1.36,3.0,.75,.16,D1,.08); box(0,.12,1.02,3.0,.4,.6,D0,.1); box(0,.02,.55,3.0,.4,.5,D1,.1)
+    for x,z,r in ((-.27,1.06,.235),(.3,1.06,.2)): cyl(x,-.1,z,r+.03,.08,MT,.02,(math.pi/2,0,0)); cyl(x,-.14,z,r,.05,mat('#F4EEE0',.5) if x<0 else DK,.01,(math.pi/2,0,0))
+    for x in (-.32,0,.32): box(x,-.18,.62,.26,.05,.14,DK,.03); [box(x,-.21,.575+k*.03,.23,.02,.008,MT,.002) for k in range(4)]
+    card('kreti',.02,-.085,1.27,.09,.6); light('AREA',-2,-2.5,3.2,95,'#FFF0E0',1.6,(0,.2,1)); light('AREA',2.2,-1.5,2.6,45,'#BFD8FF',1.6,(0,.2,1)); light('AREA',0,3,4.5,160,'#E4F0FF',3,(0,.4,1)); world('#BFD6F0',.9); cam((0,-1.95,1.42),(0,.3,1.27),36,1.9,6)
+if N=='shop': # a phone repair shop
+    room3('#3E4C8A',['#8A7AB0','#7C6CA4']); box(0,4.1,1.85,3.3,.06,1.9,mat('#4F60A8',.7),.03)
+    for r,z in enumerate((1.12,1.68,2.24)):
+        shelf(0,3.9,z,3.2,'#F0B45A')
+        for k in range(8): x=-1.4+k*.4; c=R.choice(['#FF7A6B','#5AC8D8','#FFD23E','#7DE89A','#F4F0FF','#C98AF0']); box(x,3.85,z+.24,.2,.05,.4,mat('#20253C',.3),.03,(-.1,0,0)); box(x,3.82,z+.245,.165,.02,.34,mat(c,.3,em=.7),.015,(-.1,0,0))
+    box(-.0,4.0,3.0,1.5,.1,.42,mat('#FF6B8A',.4,em=1.1),.2); box(0,3.94,3.0,.2,.05,.36,mat('#FFFFFF',.4,em=2),.04); box(0,3.9,3.01,.15,.03,.26,mat('#FF6B8A',.4,em=1.1),.02)
+    for x,c in ((-2.1,'#FFC83E'),(2.1,'#5ED0C0')): cyl(x*.85,3.0,3.35,.012,1.6,mat('#20253C',.5),0); cyl(x*.85,3.0,2.62,.26,.24,mat(c,.4,coat=.6),.02,r2=.08); sph(x*.85,3.0,2.5,.1,mat('#FFF3C4',.4,em=8)); light('POINT',x*.85,2.8,2.35,45,'#FFD8A0',.15)
+    front('#F0B45A','#5A4488'); cyl(-1.12,.75,1.05,.13,.16,mat('#5ED0C0',.4,coat=.5),.02); [cyl(-1.12+k*.05-.07,.75,1.22,.015,.34,mat(c,.4),0,(0,.18*(k-1.5),0)) for k,c in enumerate(['#E8503E','#C9D3DE','#FFC83E','#5A6478'])]; card('kreti',1.05,.9,1.13,.24,.5); eye('#FFE8D0','#B8B0FF','#8A90D0')
+if N=='room': # the bedside table at night
+    room3('#4E5AA0',['#9A6A4E','#8C5E44']); window(1.05,2.42,1.35,1.4,4.12,'#1E2A78',.8); sph(1.3,3.98,2.62,.2,mat('#FFF1C4',.5,em=2.4),(1,.2,1)); [sph(1.05+R.uniform(-.6,.6),4.0,2.42+R.uniform(-.6,.6),.02,mat('#FFFFFF',.4,em=5)) for k in range(12)]
+    for sx in (.12,1.98): [cyl(sx+(k-1.5)*.1,3.9,2.3,.07,2.4,mat('#E8705A',.85),0) for k in range(4)]
+    box(-.75,3.7,1.0,3.0,.2,1.7,mat('#C98652',.5,bump=.12,bs=9),.12); box(-.75,2.5,.55,2.8,2.3,.5,mat('#F4F0FF',.85),.18); box(-.75,2.0,.72,2.86,1.7,.34,mat('#3FA7A0',.9,bump=.3,bs=12),.16); [box(-.75+q*.68,3.25,1.0,1.1,.5,.36,mat('#FFF8EE',.85),.16,(-.25,0,0)) for q in (-1,1)]
+    [frame(x,4.1,z,.5,.62,c) for x,z,c in ((-1.5,2.4,'#FFD23E'),(-.75,2.5,'#FF7A6B'))]; front('#B8764A','#8A5232'); lamp(-1.12,.8,.98,40); eye('#FFD8A8','#9AA8FF','#5A60B0',.62)
+if N=='lab': # a science lab
+    room3('#F2D9A8',['#E8E2F0','#DAD2E8'],'#FFFFFF'); window(1.2,2.75,1.3,1.5,4.12)
+    for z in (1.5,2.25,3.0):
+        shelf(-.95,3.95,z,2.1,'#FFFFFF')
+        for k in range(5): flask(-1.75+k*.4,3.9,z+.03,['#FF6B8A','#5AC8FF','#FFD23E','#7DE89A','#A97BF0'][(k*2+int(z*4))%5],R.uniform(.85,1.25))
+    box(1.35,3.5,.55,1.5,.6,1.1,mat('#5AA8D8',.5),.04); B=mat('#F4F0FF',.35,coat=.6); box(1.35,3.4,1.15,.5,.4,.08,mat('#39435C',.4),.03); box(1.5,3.5,1.45,.12,.14,.6,B,.05); cyl(1.32,3.4,1.68,.08,.42,B,.02,(0,-.5,0)); cyl(1.2,3.4,1.42,.05,.2,mat('#39435C',.4),.01,(0,-.5,0))
+    front('#FFFFFF','#5AA8D8'); [cyl(-1.15+k*.14,.75,1.12,.035,.3,mat(c,.12,coat=1,em=.3),.01) for k,c in enumerate(['#FF6B8A','#FFD23E','#7DE89A'])]; box(-1.01,.75,1.06,.5,.14,.05,mat('#A8683E',.5),.01); card('kreti',.5,-.44,.3,.3,.5); eye('#FFF6E8','#D8E4FF','#EEE6F0')
+if N=='cafe': # an old Baghdad tea house
+    box(0,4.2,4,12,.1,9,mat('#B8583E',.9,bump=.1,bs=40),0)
+    for r in range(26):
+        for k in range(-7,8): box(k*.52+(r%2)*.26,4.13,.12+r*.19,.49,.05,.16,mat(R.choice(['#C96A48','#B85A3E','#D27A54','#C06040']),.85),.012)
+    for i in range(-8,9):
+        for j in range(8): box(i*.5,-.2+j*.5,-.03,.49,.49,.05,mat('#2F6A78' if (i+j)%2 else '#F0DDB8',.4,coat=.3),.005)
+    for x in (-1.15,1.15): box(x,4.05,2.2,1.5,.12,2.5,mat('#F0DDB8',.6),.03); cyl(x,4.08,3.45,.75,.12,mat('#F0DDB8',.6),.02,(math.pi/2,0,0)); box(x,3.98,2.1,1.2,.08,2.3,mat('#1F5A60',.5),.02); cyl(x,4.0,3.25,.6,.08,mat('#1F5A60',.5),.02,(math.pi/2,0,0)); [shelf(x,3.8,z,1.15) for z in (1.6,2.4)]
+    BR=mat('#E8B23A',.22,.85)
+    for x in (-1.15,1.15): cyl(x,3.75,1.85,.2,.42,BR,.05,r2=.14); sph(x,3.75,2.1,.15,BR); cyl(x,3.75,2.28,.04,.12,BR); cyl(x+.24,3.7,1.85,.035,.16,BR,0,(0,1.2,0))
+    for x in (-1.5,-1.15,-.8,.8,1.15,1.5): cyl(x,3.75,2.56,.07,.24,mat(R.choice(['#E8503E','#5AC8D8','#FFF3DC']),.4,coat=.6),.02,r2=.05)
+    for x,z in ((-1.5,3.5),(0,3.85),(1.5,3.5)): cyl(x,2.6,z+.9,.012,1.6,mat('#5A3A2A',.5),0); sph(x,2.6,z,.2,mat('#FFC86A',.3,em=3.2),(1,1,1.25)); cyl(x,2.6,z+.25,.12,.08,BR,.01); light('POINT',x,2.3,z-.1,45,'#FFB860',.2)
+    front('#8A4A2A','#5E3020'); box(0,.35,.985,1.7,1.2,.012,mat('#2F8F8A',.8,bump=.2,bs=60),.003); box(0,.35,.99,1.5,1.0,.012,mat('#F0DDB8',.8),.003); card('kreti',0,4.0,2.9,.36,.6); eye('#FFD8A0','#FF9A7A','#D8A080',.75)
+if N=='bus': # a city bus from the front, seats facing us
+    box(0,2.5,-.03,3.0,10,.06,mat('#5A6A88',.6),0); [box(q*1.55,2.5,.55,.1,10,1.2,mat('#FFC83E',.5),.02) for q in (-1,1)]; [box(q*1.6,2.5,1.75,.04,10,1.3,mat('#BFE4FF',.2,em=1.5),0) for q in (-1,1)]; [box(q*1.55,-1+k*1.6,1.75,.1,.14,1.3,mat('#F4F0FF',.4),.02) for q in (-1,1) for k in range(6)]
+    box(0,2.5,2.95,3.3,10,.12,mat('#F4F0FF',.6),.02); [box(q*1.3,2.5,2.65,.5,10,.5,mat('#F4F0FF',.6),.12,(0,q*.5,0)) for q in (-1,1)]; [box(0,.5+k*1.7,2.87,.5,.9,.05,mat('#FFF6DC',.4,em=3),.02) for k in range(4)]
+    box(0,7.3,1.5,3.3,.1,3.2,mat('#FFC83E',.5),0); box(0,7.2,1.95,2.3,.05,1.0,mat('#BFE4FF',.2,em=1.3),.1)
+    Y=mat('#FF8A3D',.35,coat=.6); [cyl(q*.95,2.5,2.42,.022,10,Y,0,(math.pi/2,0,0)) for q in (-1,1)]
+    for r,y in enumerate((.9,2.6,4.3)):
+        for q in (-1,1):
+            c,c2=[('#3F6FD8','#5A8AF0'),('#2F8F8A','#46B0A8'),('#7A4BD0','#9A6AE8')][r]; box(q*.86,y,.95,1.08,.2,1.25,mat(c,.8,bump=.1,bs=60),.12); [box(q*.86+d*.26,y-.1,1.0,.46,.1,1.0,mat(c2,.8,bump=.1,bs=60),.07) for d in (-1,1)]; box(q*.86,y-.4,.42,1.08,.75,.2,mat(c2,.8,bump=.1,bs=60),.08)
+        cyl(.27,y,1.5,.025,2.9,Y,0)
+    card('kreti',0,7.12,2.62,.42,.6); light('AREA',-1.0,-3,2.6,120,'#FFF0DC',1.6,(0,2,1)); light('AREA',1.4,-2.5,2.4,70,'#D0E0FF',1.6,(0,2,1)); world('#D8E6F4',.6); cam((0,-3.4,1.72),(0,3,1.36),32,4.6,3.2)
+if N=='class': # a school room with a blackboard
+    room3('#F6C9A0',['#C98E5E','#BE8354']); box(0,4.1,2.55,3.5,.1,2.0,mat('#A8683E',.5,bump=.12,bs=9),.04); box(0,4.03,2.55,3.3,.04,1.8,mat('#2F6A5A',.85,bump=.05,bs=40),.01); box(0,3.95,1.56,3.0,.16,.05,mat('#A8683E',.5),.01); [box(-.4+k*.25,3.92,1.6,.14,.04,.04,mat(c,.7),.01) for k,c in enumerate(['#FFFFFF','#FFD23E','#FF8AA0'])]
+    front('#D9995E','#A8683E'); books(-1.42,.8,.98,5,.9); cyl(1.02,.75,1.02,.06,.08,mat('#39435C',.4)); sph(1.02,.75,1.24,.2,mat('#5AB0E8',.35,coat=.6)); sph(1.05,.66,1.27,.14,mat('#7DCB6E',.5),(1,.7,1)); card('kreti',.5,-.44,.3,.26,.5); eye()
+if N=='majlis': # another family's sitting room, evening, sofa straight on (same frame as 'living')
+    box(0,3.2,4,12,.1,9,W3('#C8604E'),0); box(0,3.12,.3,9,.06,.6,cream,.02)
+    for i in range(-8,9): box(i*.6,1,-.03,.59,8,.05,mat(R.choice(['#E0C49A','#D6B88C','#E8CEA6']),.4),.005)
+    box(0,.95,.01,4.0,2.4,.03,mat('#2F4A8A',.95,bump=.6,bs=90),.01); box(0,.95,.02,3.5,1.95,.03,mat('#F0DDB8',.95,bump=.6,bs=90),.01); box(0,.95,.03,3.1,1.6,.03,mat('#B83E4E',.95,bump=.6,bs=90),.01); [cyl(k*.75,.95,.045,.2,.02,mat('#FFC83E',.95),.01,(0,0,0),v=4) for k in (-1,0,1)]
+    S=mat('#2F8F8A',.85,bump=.15,bs=60); S2=mat('#46ABA4',.85,bump=.15,bs=60); box(0,2.3,.42,3.5,1.0,.5,S,.08); box(0,2.7,1.0,3.5,.34,1.0,S,.1)
+    for x in (-.86,.86): box(x,2.15,.74,1.62,.85,.24,S2,.08); box(x,2.5,1.1,.62,.2,.6,mat('#FFC83E' if x<0 else '#F0DDB8',.85),.12,(-.15,0,.2*x))
+    for x in (-1.88,1.88): box(x,2.25,.68,.34,1.05,.72,S,.1)
+    [frame(x,3.1,2.25,w,.5,c) for x,w,c in ((-1.25,.5,'#FFC83E'),(0,1.0,'#3FA7A0'),(1.25,.5,'#F0DDB8'))]; [cyl(q*.72,3.05,2.35,.08,.16,mat('#FFE2A0',.4,em=5),.02,r2=.12) for q in (-1,1)]
+    lamp(2.5,2.7,.72,60); box(2.5,2.7,.36,.6,.55,.72,wood,.03); plant(-2.5,2.6,0,1.4); card('kreti',-1.88,1.71,.75,.24,.5)
+    light('AREA',-3,-2,4,190,'#FFDDB0',2.2,(0,2,.8)); light('AREA',3.4,-1,3,80,'#A8B8FF',2,(0,2,1)); world('#C8B0B0',.42); cam((0,-4.6,1.65),(0,2,1.58),38,6.6,2.4)
+if N=='patio': # lunch outside, by day (same table edge as 'dining')
+    box(0,14,-.05,40,24,.1,mat('#8CCB6A',.9,bump=.3,bs=30),0); box(0,3.9,.75,14,.2,1.5,mat('#F0D0A0',.85,bump=.2,bs=22),.03); box(0,3.9,1.54,14,.34,.1,mat('#FFF0D0',.7),.03)
+    for i in range(-7,8):
+        for j in range(5): box(i*.7,.3+j*.7,-.02,.68,.68,.05,mat(R.choice(['#E8C8A0','#DDB98E']),.7),.01)
+    for x,h in ((-2.0,3.9),(1.75,4.6)):
+        for k in range(14): cyl(x+.03*math.sin(k),5.6,k*h/14,.17-.003*k,h/11,mat('#A8764A' if k%2 else '#94663E',.8),.02,r2=.2)
+        for k in range(22): a=k*2.4; d=V((math.cos(a),math.sin(a)*.6,R.uniform(-.15,.75))).normalized(); q=d.to_track_quat('Z','Y').to_euler(); o=sph(x+d.x*.85,5.6+d.y*.85,h+d.z*.75,.2,mat(R.choice(['#3F9A4A','#56B358','#2F8440']),.5),(.62,.14,4.4)); o.rotation_euler=q
+        [sph(x+R.uniform(-.3,.3),5.35,h-.2+R.uniform(-.25,.1),.09,mat('#C8703A',.4)) for _ in range(9)]
+    [ (box(x,3.7,1.85,.5,.3,.3,mat('#E07A4A',.6),.04), [sph(x+R.uniform(-.25,.25),3.65,2.1+R.uniform(0,.22),.1,mat(R.choice(['#FF6B8A','#FFD23E','#FFFFFF','#4E9F42']),.6)) for _ in range(12)]) for x in (-.75,.55)]
+    front('#FFF3DC','#3FA7A0'); box(0,.35,.984,5.2,.5,.01,mat('#5AC8D8',.7),.002); card('kreti',.5,-.44,.3,.3,.5); light('SUN',-4,-5,8,3.2,'#FFF0D0',.05,(0,2,0)); light('AREA',3.5,-2,3.4,90,'#CFE4FF',2,(0,2,1)); world('#8FD0F8',1.0); cam((0,-3.5,1.95),(0,2,1.62),35,5.4,2.6)
 go('_'+N,int(sys.argv[2]) if len(sys.argv)>2 and sys.argv[2].isdigit() else 24)
 if '--lo' not in sys.argv: from PIL import Image; Image.open(f'{HERE}/_{N}_r.png').convert('RGB').save(f'{HERE}/plates/{N}.jpg',quality=93)
