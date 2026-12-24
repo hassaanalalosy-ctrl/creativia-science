@@ -44,7 +44,7 @@
   }
  ],
  "duration": "L6:end+1.4",
- "coverAt": "L0:يرمي+0.3",
+ "coverAt": 1.5,
  "music": {
   "file": "kulakovka-upbeat-funk-614901.mp3",
   "volume": 0.08
