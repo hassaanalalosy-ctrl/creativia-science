@@ -1486,5 +1486,21 @@
     "seconds": 2.5,
     "made": "2026-12-24",
     "for": "s2-tea-iron"
+  },
+  {
+    "name": "toon-celebration-shots",
+    "file": "gen/toon-celebration-shots.mp3",
+    "prompt": "two single pistol shots fired outdoors at night in a city street, medium distance, short echo, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-24",
+    "for": "s2-celebration-bullet"
+  },
+  {
+    "name": "toon-pan-tink",
+    "file": "gen/toon-pan-tink.mp3",
+    "prompt": "small metal object falls on a frying pan, one bright cartoon tink and a short ring",
+    "seconds": 1.2,
+    "made": "2026-12-24",
+    "for": "s2-celebration-bullet"
   }
 ]
