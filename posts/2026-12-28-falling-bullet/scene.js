@@ -219,7 +219,7 @@
     add(() => { glow(400, 1300, 1000, 'rgba(255,190,110,A)', 0.2); }); }
   function safe(lt, t) {
     const T0 = at('L7'), tx = at('L7:تضرب') - T0, ti = at('L7:ادخل') - T0, tr = at('L7:سقف') - T0, sh = clamp((lt - tr + 0.15) / 0.4);
-    const c = camera([{ x: 540, y: 60, z: 1.0 }, { t: Math.max(0.5, tx), x: 540, y: 20, z: 1.12 }, { t: Math.max(tx + 0.8, ti + 0.3), x: 460, y: 1130, z: 1.06 }, { t: tr + 0.4, x: 480, y: 960, z: 0.86 }], lt);
+    const c = camera([{ x: 540, y: 60, z: 1.0 }, { t: Math.max(0.5, tx), x: 540, y: 20, z: 1.12 }, { t: Math.max(tx + 0.6, ti - 0.45), x: 540, y: 26, z: 1.18 }, { t: Math.max(tx + 0.8, ti + 0.3), x: 460, y: 1130, z: 1.06 }, { t: tr + 0.4, x: 480, y: 960, z: 0.86 }], lt);
     ctx.fillStyle = '#0A0C30'; ctx.fillRect(0, 0, W, H);
     withCam(c, () => { ctx.fillStyle = lin(ctx, 0, -1200, 0, 300, '#050720', '#1E1E56'); ctx.fillRect(-600, -1400, 2400, 1720); ctx.save(); ctx.translate(0, -1300); stars(lt); ctx.restore(); fireworks(lt, [[120, -420, 170, 0.4], [960, -380, 190, 1.7]], 0.55); room(lt, true);
       const b = clamp((ti - lt) / 0.4); if (b > 0) { ctx.globalAlpha = b; add(() => glow(540, 20, 420, 'rgba(255,120,110,A)', 0.4)); bullet(540, 20, 3.1, 0.5); const k = E.back(clamp((lt - tx + 0.1) / 0.35)); if (k > 0) { ctx.strokeStyle = 'rgba(40,0,8,.7)'; ctx.lineWidth = 46 * k; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(540, 20, 250, 0, TAU); ctx.moveTo(540 - 177, 20 - 177); ctx.lineTo(540 + 177, 20 + 177); ctx.stroke(); ctx.strokeStyle = C.bad; ctx.lineWidth = 30 * k; ctx.stroke(); } ctx.globalAlpha = 1; }
