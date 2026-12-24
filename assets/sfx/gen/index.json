@@ -1206,5 +1206,21 @@
     "seconds": 3,
     "made": "2026-12-23",
     "for": "2026-12-23-frost-windshield"
+  },
+  {
+    "name": "drop-on-tissue",
+    "file": "gen/drop-on-tissue.mp3",
+    "prompt": "a few small drops of liquid falling one by one onto a soft paper tissue, very soft damp taps, close, quiet room, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-24",
+    "for": "2026-12-24-winter-nosebleed"
+  },
+  {
+    "name": "jar-lid-unscrew",
+    "file": "gen/jar-lid-unscrew.mp3",
+    "prompt": "a small plastic jar lid being unscrewed and lifted off, two soft twists and a light pop, close, quiet, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-24",
+    "for": "2026-12-24-winter-nosebleed"
   }
 ]
