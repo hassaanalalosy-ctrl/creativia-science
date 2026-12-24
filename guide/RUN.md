@@ -2,7 +2,7 @@
 
 This repository is for **@creativia.sci only**. Never touch the `creativia-content` repository or the @creativia.mag Metricool brand from this task.
 
-Plan (owner, 11 Dec 2026, to save usage: one reel was taking about 6% of the weekly limit): **one reel every day at 21:00 Asia/Baghdad**, **one post every day at 15:00** (carousel mostly, a single post now and then), **2 stories every day**, and an **extra post for a truly huge trend**. (Before 11 Dec: two reels a day at 15:00 and 21:00 and posts on Tuesday and Friday at 18:00; slots already filled under that plan stay as they are.) Everything goes to Instagram AND Facebook.
+Plan (owner, 11 Dec 2026, to save usage: one reel was taking about 6% of the weekly limit): **one reel every day at 21:00 Asia/Baghdad**, **three posts a week: Sunday, Tuesday and Thursday at 15:00** (owner, 25 Dec 2026; it was one a day; carousel mostly, strongest topics only), **2 stories every day**, and an **extra post for a truly huge trend**. (Before 11 Dec: two reels a day at 15:00 and 21:00 and posts on Tuesday and Friday at 18:00; slots already filled under that plan stay as they are.) Everything goes to Instagram AND Facebook.
 Reels are **style 2 reels (owner, 25 Dec 2026): cartoon characters in a 3D set, `style2/README.md` + `guide/CINE.md` (engine 5)**: light Iraqi dialect, narrator the owner's cloned voice "Hassaan". A story reel (engine 3, `guide/REELS.md`) only when the topic needs real photos or direct information (about 4 a month). The cartoon engine 4 (`guide/ANIMATION.md`) is retired.
 Each run creates **at most one reel (with the day's two stories) + one post, plus at most one extra post**. Do not edit or delete anything else in Metricool.
 
@@ -12,8 +12,8 @@ Each run creates **at most one reel (with the day's two stories) + one post, plu
 - Load the Metricool tools with ToolSearch (query "metricool"). Brand/blog id: **7909822** (the "Creativia Science" brand: Instagram @creativia.sci + its Facebook Page; never use 7656023, that is @creativia.mag), timezone Asia/Baghdad.
 
 ## 2. Pick the slots (or stop)
-Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with this key may be posts), `<date>@post` = the post (15:00 every day from 13 Dec 2026; older ones were Tuesday and Friday at 18:00). `<date>@15` keys are old 15:00 reels: do not create new ones.
-- Starting from tomorrow (Baghdad date; today too if the slot is more than 4 hours away), walk forward up to 7 days for posts and **up to 3 days for reels** (owner's weekly review changes the topics every Thursday night, so reels are never made far ahead), and list the empty slot keys in time order. No empty reel slot within 3 days: make no reel today, only the post.
+Slot keys in `log/schedule.json`: `<date>` = the 21:00 reel (older entries with this key may be posts), `<date>@post` = the post (15:00 on Sundays, Tuesdays and Thursdays only, from 27 Dec 2026; the posts of 25 and 26 Dec stay). `<date>@15` keys are old 15:00 reels: do not create new ones.
+- Starting from tomorrow (Baghdad date; today too if the slot is more than 4 hours away), walk forward up to 7 days for posts (**only dates that are a Sunday, Tuesday or Thursday; every other day has no post slot and must stay empty**; check the weekday with `date -d`) and **up to 3 days for reels** (owner's weekly review changes the topics every Thursday night, so reels are never made far ahead), and list the empty slot keys in time order. No empty reel slot within 3 days: make no reel today, only the post.
 - Take the first **empty reel slot** (section 3R) and the first **empty `@post` slot** (section 3, 15:00 that day; a different topic and category from the reel).
 - If nothing is empty, stop: reply in one Arabic line "الجدول مكتمل حتى <last filled date>، لا جديد اليوم" and end the run without changes.
 - Post format comes from the content guide's rotation (carousels mostly, a single post now and then).

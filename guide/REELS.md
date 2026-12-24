@@ -1,6 +1,6 @@
 # Reels
 
-About 20 reels per month: every day except the post days (3, 6, 9, 12, 15, 18, 21, 24, 27, 30), which are carousels or single posts. One feed post every day.
+One reel every day at 21:00 and three feed posts a week (Sunday, Tuesday, Thursday at 15:00) — owner, 25 Dec 2026; see `guide/RUN.md`.
 Reel types (owner, 29 Nov 2026): **cine reels (engine 5, `guide/CINE.md`) for almost every reel** and **a few story reels (engine 3, this file, about 4 a month)** only for topics that need real photos or direct information. Narrator for both: the owner's cloned voice "Hassaan" `sF6WikvVDXayF64N9CRT`, Iraqi dialect. Narration costs about 500 to 800 ElevenLabs credits per reel (about 10,000 to 16,000 a month), from the Starter plan's 30,000 shared with @creativia.mag.
 **Every reel has a voiceover** in Iraqi dialect (owner, 29 Nov 2026), narrator the owner's cloned voice "Hassaan" `sF6WikvVDXayF64N9CRT` — see "Voice reels" below. Music plays under the voice.
 
