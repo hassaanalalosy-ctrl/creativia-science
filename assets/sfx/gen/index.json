@@ -1366,5 +1366,85 @@
     "seconds": 5,
     "made": "2026-12-24",
     "for": "2026-12-28-falling-bullet"
+  },
+  {
+    "name": "toon-shadow-creep",
+    "file": "gen/toon-shadow-creep.mp3",
+    "prompt": "small cartoon monster sneaking on soft fabric, low playful creepy scuttle, no music, no voices",
+    "seconds": 2,
+    "made": "2026-12-24",
+    "for": "s2-jathoom"
+  },
+  {
+    "name": "toon-thud-blanket",
+    "file": "gen/toon-thud-blanket.mp3",
+    "prompt": "soft heavy cartoon thud landing on a mattress with blanket and springs, single hit, no music, no voices",
+    "seconds": 1.2,
+    "made": "2026-12-24",
+    "for": "s2-jathoom"
+  },
+  {
+    "name": "toon-lever-clunk",
+    "file": "gen/toon-lever-clunk.mp3",
+    "prompt": "big wall power lever pulled down with a chunky clunk and electric power-down, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-24",
+    "for": "s2-jathoom"
+  },
+  {
+    "name": "toon-lever-stuck",
+    "file": "gen/toon-lever-stuck.mp3",
+    "prompt": "stuck metal lever rattling and squeaking, cartoon struggle, no music, no voices",
+    "seconds": 1.5,
+    "made": "2026-12-24",
+    "for": "s2-jathoom"
+  },
+  {
+    "name": "toon-poof",
+    "file": "gen/toon-poof.mp3",
+    "prompt": "soft cartoon magic poof with a tiny squeak, single, no music, no voices",
+    "seconds": 1,
+    "made": "2026-12-24",
+    "for": "s2-jathoom"
+  },
+  {
+    "name": "man-big-yawn",
+    "file": "gen/man-big-yawn.mp3",
+    "prompt": "a man doing one long deep sleepy yawn, close microphone, no words, no music",
+    "seconds": 3,
+    "made": "2026-12-24",
+    "for": "s2-yawn"
+  },
+  {
+    "name": "toon-dog-yawn",
+    "file": "gen/toon-dog-yawn.mp3",
+    "prompt": "small dog yawning with a cute high squeak at the end, close, no music, no voices",
+    "seconds": 1.8,
+    "made": "2026-12-24",
+    "for": "s2-yawn"
+  },
+  {
+    "name": "toon-stamp",
+    "file": "gen/toon-stamp.mp3",
+    "prompt": "big rubber stamp slammed on paper, single heavy hit, no music, no voices",
+    "seconds": 1,
+    "made": "2026-12-24",
+    "for": "s2-yawn"
+  },
+  {
+    "name": "cool-breeze-magic",
+    "file": "gen/cool-breeze-magic.mp3",
+    "prompt": "fresh cool breeze whoosh with light airy shimmer, soft, no music, no voices",
+    "seconds": 2.5,
+    "made": "2026-12-24",
+    "for": "s2-yawn"
+  },
+  {
+    "name": "desk-fan-hum",
+    "file": "gen/desk-fan-hum.mp3",
+    "prompt": "small electric desk fan humming softly, steady, no music, no voices",
+    "seconds": 3,
+    "made": "2026-12-24",
+    "for": "s2-yawn"
   }
 ]
