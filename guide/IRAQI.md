@@ -146,3 +146,10 @@ Words the voice may read the Standard way: give them short vowels or a shadda in
 - Before the voice, test every line: (1) would somebody say exactly this to a friend at a table? (2) does each sentence say who does what, and why? (3) does the next sentence follow from it (من… / لأن… / بس… / لهذا…)? (4) never put a word in a character's mouth that he would not say. If a line fails, rewrite the whole sentence, not one word.
 - The first line is written three ways, and the clearest one is chosen, not the cleverest.
 
+## The voice says these wrong (owner heard it, 25 Dec 2026): write them another way in `say`
+| Never in `say` | Write in `say` | On screen (`show`) |
+|---|---|---|
+| اكتبلنا | **اكتب النا** | اكتبلنا |
+| احتفل… بس بدون (a bare command that starts with hamzat wasl) | **تگدر تحتفل بدون رصاص** | تقدر تحتفل بدون رصاص |
+- Same rule for every word like them: a verb glued to «لنا / لي / لك» is written as two words (دز النا، گول لي), and a command that opens a line and starts with a silent alif (احتفل، انتظر، استعمل) is turned into «تگدر ت…» or «لازم ت…». Add every new word the owner reports to this table and search all scheduled reels for it.
+
