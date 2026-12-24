@@ -77,12 +77,15 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   const lib = styles + '\n' + fs.readFileSync(path.join(__dirname, 'toon-lib.js'), 'utf8').replace(/\}\)\(\);\s*$/, 'window.__TOONLIB={actorAt,drawActor,charDefs,LOOKS,POSES,STYLE_H};})();');
   const kreti = 'data:image/svg+xml;base64,' + Buffer.from(mark({ size: 240, gradient: true, cut: '#FFFDF7' }).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')).toString('base64');
   const fonts = ['rubik/500', 'rubik/700', 'rubik/800', 'rubik/900'].map(f => `<link rel="stylesheet" href="file://${path.join(ROOT, 'node_modules/@fontsource', f)}.css">`).join('');
-  const data = { lines: lines.map(l => ({ start: l.start, end: l.end, words: l.words })), duration: total };
+  const data = { lines: lines.map(l => ({ start: l.start, end: l.end, words: l.words })), duration: total, capStyle: spec.capStyle, capTop: spec.capTop };
+  // style 2 (style2/README.md): still plates listed in "images" {name: repo path}, and the character kit when "kit" is true
+  const IMGS = Object.fromEntries(Object.entries(spec.images || {}).map(([k, f]) => [k, `data:image/${/png$/.test(f) ? 'png' : 'jpeg'};base64,` + fs.readFileSync(path.join(ROOT, f)).toString('base64')]));
+  const kit = spec.kit ? fs.readFileSync(path.join(ROOT, 'style2', 'kit.js'), 'utf8') : '';
   const html = `<!doctype html><html lang="ar"><head><meta charset="utf-8">${fonts}
 <style>body{margin:0;background:#000}#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Rubik}#world,#uiA,#uiB,#cap{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}</style></head>
 <body><div id="stage"><canvas id="world" width="1080" height="1920"></canvas><div id="uiA"></div><div id="uiB"></div><div id="cap"></div></div>
-<script>window.TOON={shots:[]};window.KRETI={poster:'',jar:'',mark:''};window.CINE_DATA=${JSON.stringify(data)};window.CINE_MEDIA=${JSON.stringify(MEDIA)};window.KRETI_SRC=${JSON.stringify(kreti)};window.KRETI_IMG=new Image();window.KRETI_IMG.src=window.KRETI_SRC;</script>
-<script>${lib}</script><script>${fs.readFileSync(path.join(__dirname, 'cine-runtime.js'), 'utf8')}</script>
+<script>window.TOON={shots:[]};window.KRETI={poster:'',jar:'',mark:''};window.CINE_DATA=${JSON.stringify(data)};window.CINE_MEDIA=${JSON.stringify(MEDIA)};window.KRETI_SRC=${JSON.stringify(kreti)};window.KRETI_IMG=new Image();window.KRETI_IMG.src=window.KRETI_SRC;window.CINE_IMG={};for(const [k,v] of Object.entries(${JSON.stringify(IMGS)})){const i=new Image();i.src=v;window.CINE_IMG[k]=i;}</script>
+<script>${lib}</script><script>${fs.readFileSync(path.join(__dirname, 'cine-runtime.js'), 'utf8')}</script><script>${kit}</script>
 <script>${fs.readFileSync(path.join(dir, 'scene.js'), 'utf8')}</script></body></html>`;
   const tmp = path.join(__dirname, '_tmp'); fs.mkdirSync(tmp, { recursive: true });
   const file = path.join(tmp, `cine-${path.basename(dir)}.html`); fs.writeFileSync(file, html);
@@ -94,7 +97,7 @@ const strip = s => s.replace(/^\{|\|[a-z]+\}$/g, '').replace(/[ً-ْٰـ]/g, '')
   await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 });
   await page.goto('file://' + file, { waitUntil: 'networkidle0' });
   await page.evaluateHandle('document.fonts.ready');
-  await page.waitForFunction('window.KRETI_IMG.complete');
+  await page.waitForFunction('window.KRETI_IMG.complete && Object.values(window.CINE_IMG).every(i => i.complete)');
   const el = await page.$('#stage');
   const seekAt = x => page.evaluate(async v => { window.seek(v); for (let k = 0; k < 3 && window.__mediaWait.length; k++) { const w = window.__mediaWait; window.__mediaWait = []; await Promise.all(w); window.seek(v); } }, x);
   // every scene entry gets its own transition sound (made once by engine/sfxgen.js), quiet, unless the spec turns it off

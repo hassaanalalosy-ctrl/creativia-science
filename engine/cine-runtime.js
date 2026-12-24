@@ -106,6 +106,12 @@
     let g = null; for (const c of CH[k]) if (c[0].t <= t + 0.05) g = c;
     if (!g) return '';
     const out = clamp((t - (tEnd - 0.16)) / 0.16);
+    // style 2 captions (cine.json "capStyle": "outline"): big outlined words that pop in, each in its final place
+    if (D.capStyle === 'outline') {
+      const o = g.map(w => { const u = clamp((t - w.t + 0.05) / 0.2), ww = w.w.replace(/[ٌ-ْٰ]/g, ''), txt = /^[\d.,%°+\-×]+$/.test(bare(ww)) ? num(ww) : ww;
+        return `<span style="display:inline-block;color:${w.c ? (w.c === 'bad' ? '#FF6B6B' : w.c === 'good' ? '#7DE89A' : '#FFD23E') : '#fff'};visibility:${u > 0 ? 'visible' : 'hidden'};transform:scale(${(0.6 + 0.4 * E.back(u)).toFixed(3)})">${txt}</span>`; }).join(' ');
+      return `<div style="position:absolute;left:70px;right:70px;top:${D.capTop || 270}px;text-align:center;direction:rtl;font-weight:900;font-size:92px;line-height:1.3;-webkit-text-stroke:22px #2B1A20;paint-order:stroke fill;opacity:${1 - out}">${o}</div>`;
+    }
     const html = g.filter(w => w.t <= t + 0.04).map(w => {
       const col = w.c ? C[w.c] : '#fff', ww = w.w.replace(/[ٌ-ْٰ]/g, ''), txt = /^[\d.,%°+\-×]+$/.test(bare(ww)) ? num(ww) : ww;
       const b = (1 - clamp((t - w.t + 0.04) / 0.13)) * 7;

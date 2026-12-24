@@ -1,0 +1,177 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "تتحدى ما تتثاوب؟",
+ "category": "جسم الإنسان/دماغ",
+ "images": {
+  "living": "style2/plates/living.jpg",
+  "brain": "style2/plates/brain.jpg",
+  "stage": "style2/plates/stage.jpg"
+ },
+ "lines": [
+  {
+   "say": "هذا الفيديو راح يخليك تتثاوب… تتحدّى؟",
+   "show": "هذا الفيديو راح يخليك {تتثاوب…|gold} {تتحدى؟|bad}"
+  },
+  {
+   "say": "ركّز بوجهه… لا تغمّض عينك.",
+   "show": "ركز بوجهه… لا تغمض عينك."
+  },
+  {
+   "say": "حسّيت بيها؟ بالتجارب، تقريباً نص الناس يتثاوبون من يشوفون غيرهم.",
+   "show": "حسيت بيها؟ بالتجارب، تقريباً {نص|gold} {الناس|gold} يتثاوبون من يشوفون غيرهم."
+  },
+  {
+   "say": "حتى كلبك ممكن ياخذها منك!",
+   "show": "حتى {كلبك|gold} ممكن ياخذها منك!"
+  },
+  {
+   "say": "وممكن تجيك حتى من تقرا الكلمة… تثاؤب.",
+   "show": "وممكن تجيك حتى من تقرا الكلمة… {تثاؤب.|gold}"
+  },
+  {
+   "say": "زين، ليش نتثاوب؟ لأن ناقصنا أوكسجين؟ لا، هاي خرافة!",
+   "show": "زين، ليش نتثاوب؟ لأن ناقصنا أوكسجين؟ {لا،|bad} هاي {خرافة!|bad}"
+  },
+  {
+   "say": "اكو فكرة أقوى، بس بعدها مو مؤكّدة… التثاؤب يبرّد دماغك!",
+   "show": "اكو فكرة أقوى، بس بعدها مو مؤكدة… التثاؤب {يبرد|good} دماغك!"
+  },
+  {
+   "say": "مثل السيارة من تحمى: هوى بارد يدخل، وحرارة تطلع.",
+   "show": "مثل السيارة من تحمى: هوى {بارد|good} يدخل، {وحرارة|bad} تطلع."
+  },
+  {
+   "say": "يعني مو كل تثاؤب من الملل… يمكن دماغك ديبرّد نفسه!",
+   "show": "يعني مو كل تثاؤب من الملل… يمكن دماغك {ديبرد|good} نفسه!"
+  },
+  {
+   "say": "اكتبلنا، بأي ثانية تثاوبت؟ وشاركه ويا واحد ما يصمد… وتابعنا على كريتيفيا ساينس!",
+   "show": "اكتبلنا، بأي {ثانية|gold} تثاوبت؟ {وشاركه|good} ويا واحد ما يصمد… وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L9:end+1.4",
+ "coverAt": "L0:تتحدى",
+ "music": {
+  "file": "zephiramusic-lofi-reel-588906.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/man-big-yawn.mp3",
+   "at": "L1:لا-0.6",
+   "vol": 0.3,
+   "dur": 3,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L0:تتحدى",
+   "vol": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L2:نص",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/toon-dog-yawn.mp3",
+   "at": "L3:ممكن",
+   "vol": 0.45
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L4:تثاؤب",
+   "vol": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L5:أوكسجين",
+   "vol": 0.3
+  },
+  {
+   "file": "gen/toon-stamp.mp3",
+   "at": "L5:خرافة",
+   "vol": 0.55
+  },
+  {
+   "file": "gen/evaporation-hiss.mp3",
+   "at": "L6:فكرة",
+   "vol": 0.2,
+   "dur": 1.8,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/cool-breeze-magic.mp3",
+   "at": "L6:يبرد",
+   "vol": 0.45,
+   "dur": 2.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/car-idle-cold.mp3",
+   "at": "L7:مثل",
+   "vol": 0.2,
+   "dur": 2.8,
+   "fadeIn": 0.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/cool-breeze-magic.mp3",
+   "at": "L7:بارد",
+   "vol": 0.3,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/desk-fan-hum.mp3",
+   "at": "L8:يعني",
+   "vol": 0.3,
+   "dur": 3,
+   "fadeIn": 0.2,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L9:ثانية",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/man-big-yawn.mp3",
+   "at": "L9:وشاركه",
+   "vol": 0.12,
+   "dur": 2.2,
+   "fadeOut": 0.5
+  }
+ ],
+ "sfxGen": [
+  {
+   "name": "man-big-yawn",
+   "prompt": "a man doing one long deep sleepy yawn, close microphone, no words, no music",
+   "seconds": 3
+  },
+  {
+   "name": "toon-dog-yawn",
+   "prompt": "small dog yawning with a cute high squeak at the end, close, no music, no voices",
+   "seconds": 1.8
+  },
+  {
+   "name": "toon-stamp",
+   "prompt": "big rubber stamp slammed on paper, single heavy hit, no music, no voices",
+   "seconds": 1
+  },
+  {
+   "name": "cool-breeze-magic",
+   "prompt": "fresh cool breeze whoosh with light airy shimmer, soft, no music, no voices",
+   "seconds": 2.5
+  },
+  {
+   "name": "desk-fan-hum",
+   "prompt": "small electric desk fan humming softly, steady, no music, no voices",
+   "seconds": 3
+  }
+ ]
+}
