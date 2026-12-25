@@ -74,3 +74,8 @@ Each: the first line says the backwards advice in the first 2 seconds, then the 
 - 17→23 Dec (winter routine, no live event, all at 21:00): best IG 3,574 (warm-socks), best FB 5,364 (cold-tyre), best TikTok 3,455 (breath-hot-cold). IG median 1,804 (flat), FB median 1,433 (×4), TikTok median 1,349 (×3). Verdict: Facebook and TikTok grew, Instagram did not; nothing near 100,000.
 - 24 Dec style 2 bet: not published yet, not judged.
 - From 29 Dec: backwards advice in all 7 + about 35 s in 3. First look 31 Dec, verdict 7 Jan.
+
+## Owner's topic, script waiting for his final yes (25 Dec 2026): skin cannot feel water (body)
+Do not make or schedule it until he approves the text and the day (proposed: 3 Jan, choking moves to 4 Jan).
+الصرصور يكدر يسوي شي جسمك ما يكدر عليه. / يحس بالمي! / راح تفكر اني أحس بالمي بالمطر، ودست بالمي واني لابس جواريب وأعرف شنو إحساسه. / بس جلدك يحس بالحر والبرد والضغط والألم، وما بيه ولا شي يحس بالمي. / اللي دتحسه هو شي بارد وديضغط على جلدك. / ودماغك يتوقع هذا مي، ولأن غالباً توقعه صحيح انت ما منتبه. / بس تكدر تجرب هذا الموضوع. / البس كفوف وخلي إيدك بمي بارد، راح يجيك إحساس إيدك مبللة مع إنو هي ناشفة. / ونفس الشي من تلم الغسيل بالشتا، تلزم القميص بارد وما تعرف نشف لو بعده. / والعكس هم يصير، العلماء خلوا شي مبلل ودافي على ظهر ناس وما عرفوا هو مبلل، لأن ماكو برودة. / فمن تدوس بالمي وانت لابس جواريب وتتخبل، انت فعلياً بس دتحس بالبرودة. / إذا عندك واحد يضوج من يتبلل دزله هذا الريل، وتابعنا على كريتيفيا ساينس.
+Sources: Filingeri & Havenith 2015, Temperature (PMC4843859) · Filingeri et al. 2015, Skin Research and Technology (warm wet on the back of 7 people) · Live Science "Can humans sense wetness?" (cockroach, dry cold probe felt wet by 5 of 9). The glove test has no study of its own found yet: say «راح يجيك إحساس», no number.

@@ -39,6 +39,9 @@ Lesson: a shorter hook with only the surprise; the second line answers it at onc
 
 **His seventh edit (phone, car heater; ours were written in his manner):** he took out «راح تكول خل أشحنه وأشوف اشتغل لو لا» and «وراح تكول شغلتها وطلع هوى بارد» ("مالها داعي") and put the fact straight: «ولا تخليه على الشحن مباشرة، انتظر نص ساعة على الأقل» · «أول ما تشغل السيارة راح يطلع هوى بارد…». Rule: «راح تسأل / راح تكول» at most once in a script, and only for the question every viewer really has at that point (a warm bath that cools you). Never as decoration.
 
+**His eighth edit (skin cannot feel water, 25 Dec), ours → his:** «راح تكول شنو هالحجي» → «راح تفكر» · «وأعرف المي شلون» → «وأعرف شنو إحساسه» · «ديحزر» → «يتوقع» · «انت ما تنتبه» → «انت ما منتبه» · «بس تكدر تضحك عليه» → «بس تكدر تجرب هذا الموضوع» · «راح تحسها تبللت» → «راح يجيك إحساس إيدك مبللة مع إنو هي ناشفة» (ناشفة, not يابسة, for a hand) · «رجلك بردت، ودماغك حزر» (a wise-sounding closer) → «انت فعلياً بس دتحس بالبرودة» · «يتخبل من الجواريب المبللة» → «يضوج من يتبلل».
+Also: a thing or animal in the last lines must have been in the first lines (he rejected a cockroach that appeared only at the end). When he sends a video and says "the same way as theirs", keep the order of its story, in our own words and examples.
+
 **He passed our jathoom draft with «ما بيه شي»** (posts/s2-jathoom/cine.json): it is a second model, in our words.
 
 What to learn from his edit:
