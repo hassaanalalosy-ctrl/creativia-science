@@ -153,3 +153,17 @@ Words the voice may read the Standard way: give them short vowels or a shadda in
 | احتفل… بس بدون (a bare command that starts with hamzat wasl) | **تگدر تحتفل بدون رصاص** | تقدر تحتفل بدون رصاص |
 - Same rule for every word like them: a verb glued to «لنا / لي / لك» is written as two words (دز النا، گول لي), and a command that opens a line and starts with a silent alif (احتفل، انتظر، استعمل) is turned into «تگدر ت…» or «لازم ت…». Add every new word the owner reports to this table and search all scheduled reels for it.
 - **A question is one breath**: no comma and no dots inside it, or the voice stops in the middle: «بس رصاصته وين تنزل؟», never «بس رصاصته، وين تنزل؟» (owner, 25 Dec 2026). Put a comma or … only where a person would really stop to breathe.
+
+## Grammar and hook shapes checked against outside sources (25 Dec 2026)
+Owner asked for Iraqi dialect skills online. Two were worth using (both MIT), rewritten here in our own words. **Every rule above, and every owner correction, wins over this section.**
+From `majdghithan/agent-skills` (skills/lahja, Iraqi guide; it cites a Georgetown textbook and a thesis on Iraqi negation):
+- **Now or usually?** Bare verb = habit («نشرب جاي» we drink tea). دـ / دا = happening this moment («دنشرب جاي»). On-screen action happening now takes دـ; a general fact does not.
+- After راح، لازم، يريد، يكدر the verb is bare, even with «هسه»: «راح أشوفه هسه», never «راح داشوفه».
+- Negation comes before دا: «ما ديصير», never «دا ما يصير».
+- **اللي only after a definite noun**: «الرجال اللي يشرب»; after an indefinite one drop it: «اكو رجال يشرب», never «اكو رجال اللي يشرب».
+- لا + verb for a prohibition («لا تشحنه»). ما…ش and the بـ prefix (بكتب) are not Baghdadi.
+From `Temhja/hus-instagram-iq` (Baghdad agency; Reels in Iraqi). Opening shapes that suit science, as candidates for the three first lines:
+- محد يكلك إن {truth that bothers} · {نتيجة} مو بسبب {what people think}، السبب {real one} · {what looks worse} هو اللي {is better} · هذا ضد هذا، واحد ربح · أتراهن وياك إن {something the viewer has at home} · start from the middle of the scene.
+- Traps: a "secret" everybody knows; a made-up percentage (say أغلب only when a source does); a bet most viewers would win; giving the answer in the first 3 seconds.
+- Delete on sight: في عالم اليوم، لا يخفى على أحد، من الجدير بالذكر، يُعتبر، بشكل كبير (put the number)، العديد من (put the number)، اكتشف سر.
+Not used: `salmandev/arabic-skills-library` (empty template); `mediabubble-adv/mediaBubble` arabic-iraqi (says Baghdadis use ما…ش, wrong); `9nndr/iraqi-dialect-dictionary` and `hussainhade12345-max` lexicon (word lists, partly machine-made: a word found there still needs the owner's ear).
