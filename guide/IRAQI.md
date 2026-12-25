@@ -19,6 +19,17 @@ He rejected two scripts of ours on this topic ("not nice, you can tell it is AI"
 
 **Scope (owner, 25 Dec 2026, 03:33): "the way you wrote it was nice; I fixed how the sentences fit together, not the whole script."** So keep our hooks, the idea with a character (the tea thief), the turns and the surprise. Do NOT flatten a script into plain advice. What must change is the joints: each sentence grows out of the one before it, in words he would use. Where a point below sounds stricter than this, this wins.
 
+**His second edit (tea reel, same night), ours → his:**
+| Ours | His |
+|---|---|
+| اكو حرامي باستكان الجاي مالك… ويسرق من غداك! | اكو حرامي يبوك من غداك! |
+| شنو يسرق؟ الحديد اللي بالفاصوليا والعدس والخضرة. ودمك يحتاجه! | الجاي اللي تشربه ورا الأكل يبوك الحديد. |
+| …ويريد يدخل للدم… بس الجاي بيه مادة | …ويريد يدخل للدم بس الجاي بيه مادة (no stop) |
+| تمسك الحديد… | تلزم الحديد |
+| يعني نترك الجاي؟ | يعني شنو نترك الجاي؟ |
+| فيتامين سي يساعد الحديد يدخل! | فيتامين سي يساعد الجسم يمتص الحديد |
+Lesson: a shorter hook with only the surprise; the second line answers it at once in one plain sentence (no «شنو يسرق؟» plus a list); fewer «…» and «!»; يبوك not يسرق, تلزم not تمسك. The rest of our script he kept.
+
 What to learn from his edit:
 1. **One person talks to «you» from start to end.** Every line is the viewer's own hand and what happens to it. A character is welcome when it is the idea of the reel; a passing one with a quoted line («خبير البيت»، «جيبوا المعجون!») broke the flow and he took it out.
 2. **Whole joined sentences**, with و، وإذا، فراح, the way speech runs. Ours were clipped slogan pieces («مي الحنفية. عشرين دقيقة.»، «القدر راح، بس…»): that chopping, and the small question before every fact («زين والثلج؟»), is what reads as AI.
