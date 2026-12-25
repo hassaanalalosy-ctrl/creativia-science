@@ -1,7 +1,7 @@
 (function () {
   const { ctx, clamp, lerp, E, at, camera } = CINE, S = CINE.S2, { G, P, L, C, K } = S;
   const A = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, at(v)]));
-  const T = A({ rice: 'L0:بالتمن', L1: 'L1', no: 'L1:لا', bits: 'L1:أجزاء', L2: 'L2', off: 'L2:طفيه', port: 'L2:فتحة', tap: 'L2:واضربه', out: 'L2:ينزل', L3: 'L3', air: 'L3:هوى', dry: 'L3:سشوار', heat: 'L3:صوبة', L4: 'L4', nc: 'L4:تشحنه', half: 'L4:نص', day: 'L4:يوم', L5: 'L5', bean: 'L5:للفاصوليا', share: 'L5:شاركه', fol: 'L5:وتابعنا', end: 'L5:end' });
+  const T = A({ rice: 'L0:بالتمن', L1: 'L1', no: 'L1:لا', bits: 'L1:أجزاء', L2: 'L2', off: 'L2:طفيه', port: 'L2:فتحة', tap: 'L2:واضربه', out: 'L2:ينزل', L3: 'L3', air: 'L3:هوى', dry: 'L3:سشوار', heat: 'L3:صوبة', L4: 'L4', nc: 'L4:الشحن', half: 'L4:نص', day: 'L4:يوم', L5: 'L5', bean: 'L5:للمرك', share: 'L5:دزله', fol: 'L5:وتابعنا', end: 'L5:end' });
   const TOP2 = 'M-10 1226 L1090 1226 L1090 1930 L-10 1930Z', TOP = 'M-10 1232 L1090 1232 L1090 1930 L-10 1930Z M62 1350 C62 1190 1010 1190 1010 1350 Z', RED = '#FF6B6B', GR = '#7DE89A';
   const grain = (x, y, r, s, t, o = {}) => G(x, y, r, s, s, () => { C(0, 0, 34, '#FFF8E6', 11, 74); C(-10, -26, 8, '#fff', 0, 20); if (o.face) G(0, -6, 0, .42, .42, () => S.face({ mouth: o.mouth || 'smile', look: o.look || [0, 0], lid: '#FFF8E6' })); });
   function bowl(x, y, s, front) { G(x, y, 0, s, s, () => { if (!front) { P('M-300 -20 C-280 -150 -120 -196 0 -190 C130 -196 280 -150 300 -20Z', '#FFF8E6', 14); const r = CINE.rng(3); for (let k = 0; k < 34; k++) { const a = r() * 3.14, q = .3 + r() * .6; L(`M${Math.cos(a) * 280 * q} ${-24 - Math.sin(a) * 160 * q} l${r() * 24 - 12} ${r() * 14 - 7}`, 8, '#E3CFA0'); } } else { P('M-320 -34 C-310 110 -180 170 0 170 C180 170 310 110 320 -34 C180 0 -180 0 -320 -34Z', '#3F9A8A', 15); L('M-262 34 C-220 100 -150 128 -70 136', 14, '#6CC4B4'); S.kreti(60, 76, 90); } }); }
@@ -46,7 +46,7 @@
     { from: 'L5-0.1', enter: { type: 'whipD' }, draw(lt, t) {
       S.set('patio', camera([{ t: T.L5, x: 540, y: 970, z: 1.1 }, { t: T.end + 1.2, x: 540, y: 970, z: 1.02 }], t, E.inout)); const s = t > T.bean - .2;
       S.person(540, 905, .82, { h: 440, l: { x: -214, y: 560, r: 178 }, r: { x: 262, y: lerp(560, 0, S.ease(t, T.bean - .2, T.bean + .15, E.out)), r: 14, pose: 'thumb', flip: -1 }, head: { mouth: 'smile', open: S.blink(t), look: [s ? 0 : -.5, s ? 0 : .9], brow: .4 } }); S.over('patio', S.COUNTER); S.soft(400, 1410, 240, 34, .35); S.plate(400, 1384, .92); S.soft(830, 1452, 120, 24, .35); S.phone(830, 1270, .56, t, { l: [-190, -60 + S.wob(t, 1.6) * 20], r: [190, -60 - S.wob(t, 1.6) * 20], face: { mouth: 'smile', open: S.blink(t, 1), look: [-.6, 0] } });
-      return t > T.fol ? S.brand(t - T.fol) : s ? S.word(540, 1630, 'مو للموبايل!', t - at('L5:مو'), { size: 150, w: 34, rot: -3 }) : '';
+      return t > T.fol ? S.brand(t - T.fol) : s && t < T.share - .3 ? S.word(540, 1630, 'مو للموبايل!', t - at('L5:مو'), { size: 150, w: 34, rot: -3 }) : '';
     } }
   ];
 })();

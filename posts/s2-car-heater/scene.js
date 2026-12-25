@@ -1,7 +1,7 @@
 (function () {
   const { ctx, clamp, lerp, E, at, camera } = CINE, S = CINE.S2, { G, P, L, C, K } = S;
   const A = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, at(v)]));
-  const T = A({ off: 'L0:توفر', free: 'L0:ببلاش', L1: 'L1', hot: 'L1:يحمى', wat: 'L1:مي', take: 'L1:الحرارة', L2: 'L2', lost: 'L2:للهوى', heat: 'L2:التدفئة', me: 'L2:إلك', L3: 'L3', fan: 'L3:المروحة', L4: 'L4', ac: 'L4:التبريد', comp: 'L4:الكمبريسر', L5: 'L5', min: 'L5:دقيقة', cold: 'L5:البارد', L6: 'L6', coat: 'L6:قبوط', share: 'L6:وشاركه', fol: 'L6:وتابعنا', end: 'L6:end' });
+  const T = A({ off: 'L0:توفر', free: 'L0:ببلاش', L1: 'L1', hot: 'L1:يحمى', wat: 'L1:مي', take: 'L1:الحرارة', L2: 'L2', lost: 'L2:للهوى', heat: 'L2:فالتدفئة', me: 'L2:منها', L3: 'L3', fan: 'L3:كهرباء', L4: 'L4', ac: 'L4:التبريد', comp: 'L4:الكمبريسر', L5: 'L5', min: 'L5:دقيقة', cold: 'L5:المحرك', L6: 'L6', coat: 'L6:يطفيها', share: 'L6:دزله', fol: 'L6:وتابعنا', end: 'L6:end' });
   const DASH = 'M-10 1186 L1090 1186 L1090 1930 L-10 1930Z', GR = '#7DE89A', RED = '#FF6B6B';
   function wheel() { G(0, 300, 0, 1.75, 1.45, () => { L('M-112 0 A112 112 0 0 1 112 0', 44); L('M-112 0 A112 112 0 0 1 112 0', 20, '#4A4E66'); }); }
   function snow(t) { const r = CINE.rng(9); for (let k = 0; k < 46; k++) { const x0 = r() * 1080, sp = .1 + r() * .12, s = 5 + r() * 9, y = ((r() + t * sp) % 1) * 1960 - 20; ctx.fillStyle = 'rgba(255,255,255,.9)'; ctx.beginPath(); ctx.arc(x0 + Math.sin(t + k) * 24, y, s, 0, 7); ctx.fill(); } }
@@ -55,8 +55,8 @@
     } },
     { from: 'L6-0.1', enter: { type: 'iris', x: 540, y: 960 }, draw(lt, t) {
       S.set('car', camera([{ t: T.L6, x: 540, y: 960, z: 1.12 }, { t: T.end + 1.2, x: 540, y: 960, z: 1.02 }], t, E.inout)); const q = t > T.coat - .3; driver(t, { mouth: 'smile', open: S.blink(t), look: [-.8, 0], brow: .4 });
-      S.person(305 + Math.sin(t * 44) * 2.5, 1010, .62, { h: 460, shirt: '#3F6FD8', shirtS: '#2F4FA8', collar: false, l: { x: -90, y: 190, r: 50, pose: 'open', over: 1 }, r: { x: 90, y: 230, r: -50, pose: 'open', over: 1 }, mid() { P('M-78 -14 C-60 40 60 40 78 -14 C92 30 70 92 0 92 C-70 92 -92 30 -78 -14Z', '#E8705A', 14); L('M-48 34 L-44 72 M-16 44 L-15 82 M16 44 L15 82 M48 34 L44 72', 8, '#FFF3DC'); }, head: { hair: 'curly', stache: false, mouth: 'zip', look: [q ? 0 : .8, 0], brow: .8, browA: .8, open: S.blink(t, 1), blush: .6 } }); S.over('car', DASH); S.kreti(180, 1330, 84, -6); warm(t);
-      return t > T.fol ? S.brand(t - T.fol) : t > T.share ? S.word(540, 1600, 'يطفيها ويرجف؟', t - T.share, { size: 130, w: 32, rot: -3 }) : S.word(540, 1600, 'تدفئة لو قبوط؟', t - T.L6 - .4, { size: 130, w: 32 });
+      S.person(305 + Math.sin(t * 44) * 2.5, 1010, .62, { h: 460, shirt: '#3F6FD8', shirtS: '#2F4FA8', collar: false, l: { x: -90, y: 190, r: 50, pose: 'open', over: 1 }, r: { x: 90, y: 230, r: -50, pose: 'open', over: 1 }, mid() { P('M-78 -14 C-60 40 60 40 78 -14 C92 30 70 92 0 92 C-70 92 -92 30 -78 -14Z', '#E8705A', 14); L('M-48 34 L-44 72 M-16 44 L-15 82 M16 44 L15 82 M48 34 L44 72', 8, '#FFF3DC'); }, head: { hair: 'curly', glasses: '#39435C', mouth: 'zip', look: [q ? 0 : .8, 0], brow: .8, browA: .8, open: S.blink(t, 1), blush: .6 } }); S.over('car', DASH); S.kreti(180, 1330, 84, -6); warm(t);
+      return t > T.fol ? S.brand(t - T.fol) : t > T.coat && t < T.share + .4 ? S.word(540, 1600, 'ويرجف!', t - T.coat, { size: 150, w: 32, rot: -3 }) : '';
     } }
   ];
 })();

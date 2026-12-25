@@ -37,6 +37,8 @@ Lesson: a shorter hook with only the surprise; the second line answers it at onc
 
 **His sixth edit (falling bullet), written by us in his manner first, ours → his:** «عبالك راحت بالهوى وخلصت، بس هي تصعد…» → «الرصاصة من تصعد بالسما ما تتبخر» (one short surprising truth beats explaining what the viewer thinks) · «راح تكول المنطقة جبيرة وشلون تصيب واحد» → cut (the viewer's voice only where he would really ask, not in every script) · «زين واللي واكف…» → «وممكن توكع على واحد واكف بسطح بيتهم ديشرب جاي وما مسوي شي، شنو ذنبه؟» (joined to the line before) · «ادخل جوا السكف» → «ادخل بالبيت». The ending («إذا عندك صديق يرمي بالمناسبات دزله هذا الريل») he kept.
 
+**His seventh edit (phone, car heater; ours were written in his manner):** he took out «راح تكول خل أشحنه وأشوف اشتغل لو لا» and «وراح تكول شغلتها وطلع هوى بارد» ("مالها داعي") and put the fact straight: «ولا تخليه على الشحن مباشرة، انتظر نص ساعة على الأقل» · «أول ما تشغل السيارة راح يطلع هوى بارد…». Rule: «راح تسأل / راح تكول» at most once in a script, and only for the question every viewer really has at that point (a warm bath that cools you). Never as decoration.
+
 **He passed our jathoom draft with «ما بيه شي»** (posts/s2-jathoom/cine.json): it is a second model, in our words.
 
 What to learn from his edit:
