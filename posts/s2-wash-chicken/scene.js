@@ -1,6 +1,6 @@
 (function () {
   const { ctx, clamp, lerp, E, at, camera } = CINE, S = CINE.S2, { G, P, L, C, K } = S;
-  const A = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, at(v)])), T = A({ bac: 'L0:بالبكتيريا', L1: 'L1', fly: 'L1:يطيرها', sink: 'L1:المغسلة', plates: 'L1:والمواعين', salad: 'L1:السلطة', L2: 'L2', num: 'L2:60', L3: 'L3', one: 'L3:سبعة', L4: 'L4', fire: 'L4:النار', deg: 'L4:74', L5: 'L5', pot: 'L5:للقدر', wash: 'L5:إيدك', L6: 'L6', share: 'L6:شاركه', fol: 'L6:وتابعنا', end: 'L6:end' });
+  const A = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, at(v)])), T = A({ bac: 'L0:بالبكتيريا', L1: 'L1', fly: 'L1:يطيرها', sink: 'L1:المغسلة', plates: 'L1:والمواعين', salad: 'L1:السلطة', L2: 'L2', num: 'L2:60', L3: 'L3', one: 'L3:سبعة', L4: 'L4', fire: 'L4:النار', deg: 'L4:74', L5: 'L5', pot: 'L5:للجدر', wash: 'L5:إيدك', L6: 'L6', share: 'L6:شاركه', fol: 'L6:وتابعنا', end: 'L6:end' });
   const TOP = 'M-10 1226 L1090 1226 L1090 1930 L-10 1930Z', GC = ['#7DCB4E', '#C77DE0', '#F2B63C', '#5FC7C0'];
   const cook = (t, o = {}) => S.person(540, 905, .82, Object.assign({ h: 440, apron: true }, o));
   function tap(t, on) { S.tube('M706 1262 L706 1060 C706 950 560 950 560 1040 L560 1070', '#C9D3DE', 34, 12); S.C(706, 1268, 46, '#C9D3DE', 12, 20); S.tube('M720 1120 L790 1096', '#C9D3DE', 18, 10); if (on) { const w = 20 + S.wob(t, 5) * 3; P(`M${560 - w} 1080 L${560 + w} 1080 L${560 + w + 6} 1262 L${560 - w - 6} 1262Z`, '#8FD8FF', 11); L(`M${556} 1092 L${554} 1250`, 8, 'rgba(255,255,255,.8)'); } }
@@ -40,7 +40,7 @@
       S.over('sink', TOP); S.soft(540, 1420, 230, 34, .35);
       { const px = 540, py = 1330; P(`M${px - 190} ${py - 80} L${px + 190} ${py - 80} L${px + 172} ${py + 90} C${px + 166} ${py + 116} ${px - 166} ${py + 116} ${px - 172} ${py + 90}Z`, '#8A55E6', 14); L(`M${px - 150} ${py - 30} L${px - 142} ${py + 60}`, 14, '#B892F5'); P(`M${px - 206} ${py - 104} L${px + 206} ${py - 104} L${px + 206} ${py - 74} L${px - 206} ${py - 74}Z`, '#A97BF0', 12); S.kreti(px + 10, py + 14, 90); }
       if (w) S.clock(900, 1330, .56 * Math.max(0, S.pop(t, T.wash - .3)), 20 * S.ease(t, T.wash, at('L5:ثانية')), { arc: true, hr: 12 });
-      return w ? S.word(540, 1690, S.ltr('20') + ' ثانية', t - T.wash + .2, { size: 170, w: 34, c: '#7DE89A' }) : t > T.pot ? S.word(540, 1610, 'للقدر فوراً!', t - T.pot, { size: 150, w: 34, c: '#7DE89A', rot: -3 }) : '';
+      return w ? S.word(540, 1690, S.ltr('20') + ' ثانية', t - T.wash + .2, { size: 170, w: 34, c: '#7DE89A' }) : t > T.pot ? S.word(540, 1610, 'للجدر فوراً!', t - T.pot, { size: 150, w: 34, c: '#7DE89A', rot: -3 }) : '';
     } },
     { from: 'L6-0.1', enter: { type: 'whipL' }, draw(lt, t) {
       S.set('patio', camera([{ t: T.L6, x: 540, y: 970, z: 1.08 }, { t: T.end + 1.2, x: 540, y: 970, z: 1.02 }], t, E.inout)); const sh = t > T.share - .2;
