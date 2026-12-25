@@ -17,12 +17,14 @@ He rejected two scripts of ours on this topic ("not nice, you can tell it is AI"
 > وإذا الحرك أكبر من كفك أو صار أبيض، روح للمستشفى.
 > وبالنهاية، المعجون للأسنان مو للحروق.
 
-What he does, and what ours did wrong:
-1. **One person talks to «you» from start to end.** Every line is the viewer's own hand and what happens to it. No invented character, no quoted lines («خبير البيت»، «جيبوا المعجون!»), no nickname for a thing («البرودة كذابة»).
+**Scope (owner, 25 Dec 2026, 03:33): "the way you wrote it was nice; I fixed how the sentences fit together, not the whole script."** So keep our hooks, the idea with a character (the tea thief), the turns and the surprise. Do NOT flatten a script into plain advice. What must change is the joints: each sentence grows out of the one before it, in words he would use. Where a point below sounds stricter than this, this wins.
+
+What to learn from his edit:
+1. **One person talks to «you» from start to end.** Every line is the viewer's own hand and what happens to it. A character is welcome when it is the idea of the reel; a passing one with a quoted line («خبير البيت»، «جيبوا المعجون!») broke the flow and he took it out.
 2. **Whole joined sentences**, with و، وإذا، فراح, the way speech runs. Ours were clipped slogan pieces («مي الحنفية. عشرين دقيقة.»، «القدر راح، بس…»): that chopping, and the small question before every fact («زين والثلج؟»), is what reads as AI.
 3. **Each case opens with «وإذا»** and says its result at once: وإذا سويت هيج، يصير هيج.
 4. **Then one very short blunt line** («انت غلطان!»). One or two in a script, not every line.
-5. Plain words, no metaphor, no clever joke. The last line closes the topic simply; it does not show off.
+5. Plain words. The last line closes the topic simply.
 6. One strong idea per line and no second explanation of it.
 Test: if a line sounds like a headline, an advert or a wise saying, write what he would say to a friend.
 Words: **جدر** (never قدر for the pot) · **عبالك** (never تحسب / تحسبها; never add «خلصت» to it) · احتركت، دتنحرك، الحرك (in `say` with گ: احترگت، دتنحرگ، الحرگ) · خلي عليه (put on it) · جوا المي · بالغلط · «فراح» is his own link, allowed.
