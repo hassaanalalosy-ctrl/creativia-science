@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-27-animal-myths-2",
+ "topic": "3 animal myths: bulls cannot see red and react to the cape's movement, bats are not blind, a camel's hump stores fat not water",
+ "category": "حيوانات",
+ "mode": "light",
+ "sources": [
+  "https://www.livescience.com/33700-bulls-charge-red.html",
+  "https://www.wtamu.edu/~cbaird/sq/2012/12/12/what-is-it-about-red-that-makes-bulls-so-angry/",
+  "https://uk.news.yahoo.com/fact-check-commonly-believed-color-020000975.html",
+  "https://www.usgs.gov/faqs/are-bats-blind",
+  "https://www.livescience.com/55986-are-bats-really-blind.html",
+  "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+  "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+  "https://www.livescience.com/32366-why-do-camels-have-humps.html"
+ ],
+ "slides": [
+  {"type": "cover", "badge": "خرافة أم حقيقة؟", "title": "خرافات الحيوانات: هل يكره الثور اللون الأحمر؟", "note": "هل تصدق؟", "pose": "think",
+   "chips": [{"icon": "dna", "label": "حيوانات"}, {"icon": "spark", "label": "خرافات"}]},
+  {"type": "text", "tag": "الخرافة 1", "tagIcon": "star", "title": "الثور يغضب من اللون الأحمر",
+   "points": ["خرافة: الثور لا يرى اللون الأحمر أصلاً", "ما يثيره هو حركة القماش أمامه", "في تجربة، طارد الثور رجالاً يتحركون وتجاهل رجلاً واقفاً بملابس حمراء"], "note": "مدهش!"},
+  {"type": "text", "tag": "الخرافة 2", "tagIcon": "star", "title": "الخفافيش عمياء",
+   "points": ["خرافة: الخفافيش ليست عمياء", "لها عيون صغيرة حساسة ترى في الضوء الخافت", "وكثير منها يجمع بين البصر وتحديد الأماكن بالصدى"]},
+  {"type": "text", "tag": "الخرافة 3", "tagIcon": "drop", "title": "سنام الجمل مليء بالماء",
+   "points": ["خرافة: السنام مخزن للدهن لا للماء", "يحول الجمل هذا الدهن إلى طاقة حين يقل الطعام", "ويستطيع أن يشرب نحو 75 لتراً من الماء في مرة واحدة"], "note": "احفظها!"},
+  {"type": "inner", "art": {"row": [{"name": "eye", "h": 150}, "+", {"name": "moon", "h": 130}]},
+   "title": "عيون الخفافيش ترى في العتمة",
+   "body": "عيون الخفافيش صغيرة لكنها حساسة جداً، فترى في ضوء خافت نعتبره نحن ظلاماً تاماً.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس", "chip": {"icon": "star", "label": "بصر الخفافيش"}, "kreti": false},
+  {"type": "end"}
+ ],
+ "caption": "هل يغضب الثور حقاً حين يرى اللون الأحمر؟ ✦\n\nالثور لا يرى الأحمر أصلاً، وما يثيره هو حركة القماش. في تجربة شهيرة طارد الثور رجالاً يتحركون، وتجاهل رجلاً واقفاً بملابس حمراء.\n\nوالخفافيش ليست عمياء: عيونها صغيرة لكنها حساسة، وكثير منها يجمع بين البصر وتحديد الأماكن بالصدى.\n\nأما سنام الجمل فمخزن للدهن لا للماء، يحوله الجمل إلى طاقة حين يقل الطعام، ويستطيع أن يشرب نحو 75 لتراً من الماء في مرة واحدة.\n\nأي خرافة كنت تصدقها: الثور، أم الخفاش، أم الجمل؟ 👇\n\nالمصادر: USGS · Library of Congress · Natural History Museum · Live Science · West Texas A&M University\n\n#كريتيفيا_ساينس #علوم #معلومات #حيوانات #science"
+}
