@@ -30,6 +30,9 @@ He rejected two scripts of ours on this topic ("not nice, you can tell it is AI"
 | فيتامين سي يساعد الحديد يدخل! | فيتامين سي يساعد الجسم يمتص الحديد |
 Lesson: a shorter hook with only the surprise; the second line answers it at once in one plain sentence (no «شنو يسرق؟» plus a list); fewer «…» and «!»; يبوك not يسرق, تلزم not تمسك. The rest of our script he kept.
 
+**His third edit (yawn reel), ours → his:** «هذا الفيديو» → «هذا الريل» · «مو مؤكدة» → «مو أكيدة» · «مثل السيارة من تحمى: هوى بارد يدخل، وحرارة تطلع» → «يعني يشتغل مثل الراديتر بالسيارة، هوى بارد يدخل والحرارة تطلع» (name the exact familiar thing) · «…من تقرا الكلمة… تثاؤب» → «من تقرا كلمة تثاؤب» · the side fact about the dog was cut · the ending asks one easy thing («اكتبلنا بالتعليقات إذا تثاوبت من شفت الريل»), not two.
+**He passed our jathoom draft with «ما بيه شي»** (posts/s2-jathoom/cine.json): it is a second model, in our words.
+
 What to learn from his edit:
 1. **One person talks to «you» from start to end.** Every line is the viewer's own hand and what happens to it. A character is welcome when it is the idea of the reel; a passing one with a quoted line («خبير البيت»، «جيبوا المعجون!») broke the flow and he took it out.
 2. **Whole joined sentences**, with و، وإذا، فراح, the way speech runs. Ours were clipped slogan pieces («مي الحنفية. عشرين دقيقة.»، «القدر راح، بس…»): that chopping, and the small question before every fact («زين والثلج؟»), is what reads as AI.

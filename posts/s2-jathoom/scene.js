@@ -1,6 +1,6 @@
 (function () {
   const { ctx, C, clamp, lerp, E, at, camera } = CINE, S = CINE.S2, { G, P, L } = S, K = S.K;
-  const T = Object.fromEntries(Object.entries({ thing: 'L0:واكو', chest: 'L0:صدرك', name: 'L1:الجاثوم', you: 'L2:دماغك', off: 'L3:يطفي', run: 'L3:تركض', L4: 'L4', eye: 'L4:تفتح', stuck: 'L4:طافية', dream: 'L5:بقايا', safe: 'L6:يأذيك', go: 'L6:ويروح', sec: 'L6:بثواني', L7: 'L7', breathe: 'L7:تنفس', finger: 'L7:إصبع', late: 'L8:السهر', back: 'L8:النوم', doc: 'L8:اسأل', L9: 'L9', write: 'L9:اكتبلنا', follow: 'L9:وتابعنا', end: 'L9:end' }).map(([k, v]) => [k, at(v)]));
+  const T = Object.fromEntries(Object.entries({ thing: 'L0:وتحس', chest: 'L0:صدرك', name: 'L1:الجاثوم', dr: 'L2:وتحلم', you: 'L2:دماغك', off: 'L2:يوكف', run: 'L3:تركض', L4: 'L4', eye: 'L4:تكعد', stuck: 'L4:صاحي', dream: 'L5:بقايا', L7: 'L6', breathe: 'L6:تنفس', finger: 'L6:إصبع', L8: 'L7', go: 'L7:يروح', sec: 'L7:بثواني', back: 'L8:ظهرك', late: 'L8:تسهر', doc: 'L8:روح', L9: 'L9', safe: 'L9:يأذي', write: 'L9:اكتبلنا', follow: 'L9:وتابعنا', end: 'L9:end' }).map(([k, v]) => [k, at(v)]));
   const night = a => { ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = `rgba(120,120,215,${a})`; ctx.fillRect(-200, -200, 1500, 2400); ctx.restore(); };
   const BL = '#3FA7A0', BS = '#2C7F7C';
   // the man lying under his blanket, seen from above; neck base at (540, 800) in picture units
@@ -43,10 +43,10 @@
       return t > T.name ? S.word(540, 1610, 'الجاثوم', t - T.name, { size: 190, w: 34, rot: -3 }) : '';
     } },
     { from: 'L2-0.1', enter: { type: 'zoom', x: 540, y: 690 }, draw(lt, t) { // who did it? the brain, at the switch
-      const c = camera([{ t: 0, x: 540, y: 960, z: 1 }, { t: T.you - .15, x: 540, y: 950, z: 1.02 }, { t: T.you + .15, x: 550, y: 930, z: 1.1, ease: E.out }, { t: at('L3') - .1, x: 550, y: 930, z: 1.12 }, { t: at('L3') + .4, x: 540, y: 1000, z: 1.05 }, { t: T.off + .5, x: 560, y: 1000, z: 1.1 }, { t: T.run, x: 540, y: 900, z: 1.2 }, { t: at('L4'), x: 540, y: 880, z: 1.26 }], t, E.inout); S.set('brain', c);
-      const u = 1 - S.ease(t, T.off + .05, T.off + .28, E.in), caught = t > T.you && t < at('L3') - .05, hold = t > at('L3') + .1;
-      room(t, { mode: t < T.off + .3 ? 'dream' : 'sleep', u, hold, x: hold ? lerp(560, 600, S.ease(t, at('L3') + .1, at('L3') + .5)) : 560, l: caught ? [-236, -70] : [-222, 60], r: caught ? [236, -70] : [222, 60], rot: hold ? 3 * (1 - u) : S.wob(t, .8) * 3, sq: caught ? .16 * Math.exp(-(t - T.you) * 6) * Math.cos((t - T.you) * 22) : 0, face: caught ? { mouth: 'grin', look: [0, 0], open: 1.15, pupil: 7 } : hold ? { mouth: 'grin', browA: -1, look: [.9, .1], open: 1 } : { mouth: 'whistle', look: [S.wob(t, .5), -.7] } });
-      let h = ''; if (t < T.you) h += S.word(540 + S.wob(t, .6) * 14, 1010, '؟', t - at('L2:منو'), { size: 200, w: 34 });
+      const c = camera([{ t: at('L2') - .1, x: 540, y: 960, z: 1 }, { t: T.you - .1, x: 540, y: 990, z: 1.05 }, { t: T.off + .4, x: 560, y: 1000, z: 1.12 }, { t: T.run, x: 540, y: 900, z: 1.2 }, { t: at('L4'), x: 540, y: 880, z: 1.26 }], t, E.inout); S.set('brain', c);
+      const u = 1 - S.ease(t, T.off + .05, T.off + .28, E.in), caught = false, hold = t > T.dr + .25;
+      room(t, { mode: t < T.off + .3 ? 'dream' : 'sleep', u, hold, x: hold ? lerp(560, 600, S.ease(t, T.dr + .25, T.dr + .6)) : 560, l: caught ? [-236, -70] : [-222, 60], r: caught ? [236, -70] : [222, 60], rot: hold ? 3 * (1 - u) : S.wob(t, .8) * 3, sq: caught ? .16 * Math.exp(-(t - T.you) * 6) * Math.cos((t - T.you) * 22) : 0, face: caught ? { mouth: 'grin', look: [0, 0], open: 1.15, pupil: 7 } : hold ? { mouth: 'grin', browA: -1, look: [.9, .1], open: 1 } : { mouth: 'whistle', look: [S.wob(t, .5), -.7] } });
+      let h = '';
       if (t > T.off + .3) h += S.tag(...S2pt(c, KN[0], 1040), 'العضلات: طافية', t - T.off - .3, { c: '#FF8A8A', size: 42 });
       return h;
     } },
@@ -56,19 +56,27 @@
       return st ? S.tag(...S2pt(c, KN[0] - 10, 1030), 'علك!', t - T.stuck, { c: '#FFD23E', rot: 5 }) : '';
     } },
     { from: 'L5-0.1', enter: { type: 'pull', x: 540, y: 690 }, draw(lt, t) { // the black thing is a leftover of the dream
-      const c = camera([{ t: at('L5'), x: 540, y: 860, z: 1.3 }, { t: T.dream + .2, x: 540, y: 900, z: 1.16 }, { t: T.safe, x: 540, y: 900, z: 1.2 }, { t: at('L6:end'), x: 540, y: 940, z: 1.08 }], t, E.inout); bed(c);
-      const cute = t > T.dream, k = S.pop(t, T.dream), go = S.ease(t, T.go, at('L6:end') + .1, E.inout); man(t, { open: cute ? Math.max(.1, S.blink(t)) : 1.1, look: cute ? [go * .9, .8 - go * .9] : [0, .95], brow: cute ? .3 : 1, browA: cute ? .3 : .9, mouth: t > T.safe ? 'grin' : 'wavy' }, { rate: .45 });
-      const x = 540 + go * 420, y = 1130 - Math.sin(go * 3) * 170 + go * 60, s = cute ? lerp(.92, .6, clamp(k)) * (1 - go * .55) : .92; ctx.save(); ctx.globalAlpha *= 1 - S.ease(go, .82, 1); if (!go) S.soft(540, y + 110, 180, 50, .45); S.shade(x, y, s, t, { cute, arms: 1, mouth: t > T.safe ? 'smile' : 'o', look: [0, -.4], rot: go * 14 + S.wob(t, .5) * 3 }); ctx.restore();
+      const c = camera([{ t: at('L5'), x: 540, y: 860, z: 1.3 }, { t: T.dream + .2, x: 540, y: 900, z: 1.16 }, { t: at('L6'), x: 540, y: 900, z: 1.22 }], t, E.inout); bed(c);
+      const cute = t > T.dream, k = S.pop(t, T.dream), go = 0; man(t, { open: cute ? Math.max(.1, S.blink(t)) : 1.1, look: cute ? [go * .9, .8 - go * .9] : [0, .95], brow: cute ? .3 : 1, browA: cute ? .3 : .9, mouth: cute ? 'flat' : 'wavy' }, { rate: .45 });
+      const x = 540 + go * 420, y = 1130 - Math.sin(go * 3) * 170 + go * 60, s = cute ? lerp(.92, .6, clamp(k)) * (1 - go * .55) : .92; ctx.save(); ctx.globalAlpha *= 1 - S.ease(go, .82, 1); if (!go) S.soft(540, y + 110, 180, 50, .45); S.shade(x, y, s, t, { cute, arms: 1, mouth: 'o', look: [0, -.4], rot: go * 14 + S.wob(t, .5) * 3 }); ctx.restore();
       if (cute && t < T.dream + .45) { const q = (t - T.dream) / .45; for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28; S.C(540 + Math.cos(a) * (120 + 150 * E.out(q)), 1130 + Math.sin(a) * (110 + 130 * E.out(q)), 34 * (1 - q), '#B9A4F5', 10); } }
       night(cute ? .16 : .3); let h = ''; if (cute && t < at('L6') - .1) h = S.word(540, 1590, 'حلم!', t - T.dream, { size: 170, w: 32, rot: 3 });
-      if (t > T.sec) h = S.tag(540, 1600, 'ثواني… أو كم دقيقة', t - T.sec, { size: 60, c: '#7DE89A' }); return h;
+      return h;
     } },
-    { from: 'L7-0.1', enter: { type: 'whipR' }, draw(lt, t) { // what to do: breathe, then one finger
-      const f = S.ease(t, T.finger - .75, T.finger - .15), c = camera([{ t: T.L7, x: 540, y: 760, z: 1.5 }, { t: T.finger - .4, x: 540, y: 750, z: 1.5 }, { t: T.finger - .1, x: 745, y: 1070, z: 2.5 }, { t: at('L8'), x: 745, y: 1068, z: 2.7 }], t, E.inout); bed(c);
+    { from: 'L6-0.1', enter: { type: 'whipR' }, draw(lt, t) { // what to do: breathe, then one finger
+      const f = S.ease(t, T.finger - .75, T.finger - .15), c = camera([{ t: T.L7, x: 540, y: 760, z: 1.5 }, { t: T.finger - .18, x: 540, y: 750, z: 1.5 }, { t: T.finger + .1, x: 745, y: 1070, z: 2.5 }, { t: at('L7'), x: 745, y: 1068, z: 2.7 }], t, E.inout); bed(c);
       const w = t > T.finger - .1 ? Math.sin((t - T.finger) * 9) * .2 - .1 : 0, ex = t > T.breathe; man(t, { open: t > T.breathe ? .12 : 1, look: [0, 0], brow: ex ? .2 : .8, browA: ex ? .2 : .8, mouth: ex ? 'grin' : 'wavy' }, { rate: .4, r: { wig: w } });
       if (ex && f < .6) for (let k = 0; k < 2; k++) { const u = ((t - T.breathe) * .7 + k * .5) % 1; ctx.save(); ctx.globalAlpha = Math.sin(u * 3.14) * (1 - f); [K, '#fff'].forEach((q, i) => L(`M${590 + u * 60} ${748 - k * 16} c40 -26 70 20 110 -6 c20 -14 6 -36 -12 -26`, i ? 9 : 22, q)); ctx.restore(); }
       night(.14); if (f > .9) { const p = S.pop(t, T.finger); [[-1, 0], [0, -1], [1, 0]].forEach((q, i) => 0); L(`M676 1076 l${-20 * p} ${10 * p} M686 1092 l${-10 * p} ${22 * p}`, 7, '#FFD23E'); }
       return '';
+    } },
+    { from: 'L7-0.1', enter: { type: 'whipD' }, draw(lt, t) { // the black thing is a leftover of the dream
+      const c = camera([{ t: T.L8, x: 540, y: 900, z: 1.2 }, { t: at('L8'), x: 540, y: 940, z: 1.08 }], t, E.inout); bed(c);
+      const cute = true, k = 1, go = S.ease(t, T.go, at('L7:end') + .15, E.inout); man(t, { open: cute ? Math.max(.1, S.blink(t)) : 1.1, look: cute ? [go * .9, .8 - go * .9] : [0, .95], brow: cute ? .3 : 1, browA: cute ? .3 : .9, mouth: t > T.go ? 'grin' : 'wavy' }, { rate: .45 });
+      const x = 540 + go * 420, y = 1130 - Math.sin(go * 3) * 170 + go * 60, s = cute ? lerp(.92, .6, clamp(k)) * (1 - go * .55) : .92; ctx.save(); ctx.globalAlpha *= 1 - S.ease(go, .82, 1); if (!go) S.soft(540, y + 110, 180, 50, .45); S.shade(x, y, s, t, { cute, arms: 1, mouth: t > T.go ? 'smile' : 'o', look: [0, -.4], rot: go * 14 + S.wob(t, .5) * 3 }); ctx.restore();
+      if (false) { const q = (t - T.dream) / .45; for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28; S.C(540 + Math.cos(a) * (120 + 150 * E.out(q)), 1130 + Math.sin(a) * (110 + 130 * E.out(q)), 34 * (1 - q), '#B9A4F5', 10); } }
+      night(cute ? .16 : .3); let h = ''; if (false) h = S.word(540, 1590, 'حلم!', t - T.dream, { size: 170, w: 32, rot: 3 });
+      if (t > T.sec) h = S.tag(540, 1600, 'ثواني… أو كم دقيقة', t - T.sec, { size: 60, c: '#7DE89A' }); return h;
     } },
     { from: 'L8-0.1', enter: { type: 'whipL' }, draw(lt, t) { // staying up late, on his back; the shadow waits
       const c = camera([{ t: at('L8'), x: 540, y: 880, z: 1.2 }, { t: at('L9'), x: 540, y: 900, z: 1.1 }], t, E.inout); bed(c); const dc = t > T.doc - .1;
