@@ -56,7 +56,8 @@ Each: the first line says the backwards advice in the first 2 seconds, then the 
    - Sources: Apple guidance as reported by NPR (28 Feb 2024) · Popular Science "Do not put your wet iPhone in rice"
 
 7. **Burn: no ice, no toothpaste, tap water 20 min** (home / first aid)
-   - First line: «انحرقت إيدك بالطبخ؟ لا ثلج ولا معجون… مي حنفية عشرين دقيقة!»
+   - **SCRIPT IS WRITTEN: use the owner's own text word for word ("THE MODEL SCRIPT" at the top of guide/IRAQI.md). Do not rewrite or add spoken lines except the short closing (share + follow).** `say` spelling: الجدر، احترگت، دتنحرگ، الحرگ.
+   - Only in the caption: also go to hospital for a burn on the face or from electricity or chemicals; leave a ring that is stuck to the skin.
    - First picture: a hand by a hot pan, a tube of toothpaste and an ice cube beside it.
    - Why share: every home uses toothpaste or ice; useful to save.
    - Key facts: cool or lukewarm running water for 20 minutes, take off rings, cover with cling film; no ice, butter or toothpaste; see a doctor for large burns, burns on the face or hands, or on a child.

@@ -3,6 +3,30 @@
 The narrator speaks like an educated young Baghdadi talking to a friend: warm, direct, clear. Not Standard Arabic with a few Iraqi
 words sprinkled in, and not another dialect. Every line must sound like something a real Iraqi would say out loud.
 
+## THE MODEL SCRIPT: written by the owner himself (25 Dec 2026). Read it before writing any script
+He rejected two scripts of ours on this topic ("not nice, you can tell it is AI") and wrote this. Copy its **manner**, never its sentences:
+> لزمت الجدر بالغلط وشلت إيدك بسرعة وعبالك ما احتركت.
+> انت غلطان!
+> إيدك بعدها دتنحرك.
+> وإذا مثل كل الناس خليت عليه معجون أسنان، فراح تحس ببرودة وترتاح.
+> هاي البرودة بس راح تغطي الحرك، والحرارة بعدها بالداخل.
+> وإذا خليت عليها ثلج، هاي أسوأ وراح تأذي الحرك أكثر.
+> الحل سهل: خلي إيدك جوا مي الحنفية عشرين دقيقة.
+> عشرين، مو دقيقة وحدة وتمل!!
+> وإذا جنت لابس خاتم، انزعه قبل ما إيدك تورم.
+> وإذا الحرك أكبر من كفك أو صار أبيض، روح للمستشفى.
+> وبالنهاية، المعجون للأسنان مو للحروق.
+
+What he does, and what ours did wrong:
+1. **One person talks to «you» from start to end.** Every line is the viewer's own hand and what happens to it. No invented character, no quoted lines («خبير البيت»، «جيبوا المعجون!»), no nickname for a thing («البرودة كذابة»).
+2. **Whole joined sentences**, with و، وإذا، فراح, the way speech runs. Ours were clipped slogan pieces («مي الحنفية. عشرين دقيقة.»، «القدر راح، بس…»): that chopping, and the small question before every fact («زين والثلج؟»), is what reads as AI.
+3. **Each case opens with «وإذا»** and says its result at once: وإذا سويت هيج، يصير هيج.
+4. **Then one very short blunt line** («انت غلطان!»). One or two in a script, not every line.
+5. Plain words, no metaphor, no clever joke. The last line closes the topic simply; it does not show off.
+6. One strong idea per line and no second explanation of it.
+Test: if a line sounds like a headline, an advert or a wise saying, write what he would say to a friend.
+Words: **جدر** (never قدر for the pot) · **عبالك** (never تحسب / تحسبها; never add «خلصت» to it) · احتركت، دتنحرك، الحرك (in `say` with گ: احترگت، دتنحرگ، الحرگ) · خلي عليه (put on it) · جوا المي · بالغلط · «فراح» is his own link, allowed.
+
 ## Light Iraqi, not heavy local slang (owner, 29 Nov 2026, 13:16 — this overrides the tables below)
 The voice is Iraqi in its rhythm and its everyday words (هسه، شنو، اكو، شلون، ليش، مو، هاي، بس، زين، حتى، لازم، يصير), but **every word that is very local or hard for the voice to say is replaced by its Standard Arabic word**. A viewer from anywhere in the Arab world must understand every word, and the voice must say every word cleanly.
 | Never (heavy local) | Use (Standard) |
@@ -120,7 +144,7 @@ Verbs and grammar:
 - Questions start with the question word, no "هل": "شنو هي السحايا؟"، "ليش تبرد؟".
 - Imperatives to the viewer: شوف، انتبه، روح، خلي، احفظ، دز، اسأل.
 - Progressive دـ is written joined on screen, as the owner writes it: دتشوف، ديحجي، ديصير.
-- Avoid translated patterns: "هذا هو…" (say "هذا اسمه…" or drop it), "فـ / فلا" as a connector (say "يعني"), "مع + noun" for "along with", a verb hanging at the end after a comma ("…، تحميه" → "حتى تحميه").
+- Avoid translated patterns: "هذا هو…" (say "هذا اسمه…" or drop it), "فلا" as a connector (say "يعني"; his own "فراح" is fine), "مع + noun" for "along with", a verb hanging at the end after a comma ("…، تحميه" → "حتى تحميه").
 - Loanwords and words Iraqis say with g: write گ in `say` (گلاص، گاز، گعدة، تگول) so the voice says them right; on screen they stay ك.
 - Hamzas stay correct on screen (أكثر، إذا، أصلاً) even though casual Iraqi typing drops them: this is a science page (RUN.md "Language check").
 - After any wording change, re-check the sound cues and the {word|colour} highlights that point at those words.
