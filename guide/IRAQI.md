@@ -35,6 +35,8 @@ Lesson: a shorter hook with only the surprise; the second line answers it at onc
 
 **His fifth edit (washing chicken), ours → his:** «انت دتسبح مطبخك بالبكتيريا!» → «انت دتسوي حفلة مال بكتيريا بالمطبخ!» (a funny picture from ordinary life; this is what our drafts lack most: look for one per script) · «زين شلون تقتلها؟» → «لعد شلون نخلص من البكتيريا؟» · the order became: what to do first, then the number that explains it, then the hands · the ending names one person: «إذا أمك تغسل الدجاج من تطبخ، دزلها هذا الريل».
 
+**His sixth edit (falling bullet), written by us in his manner first, ours → his:** «عبالك راحت بالهوى وخلصت، بس هي تصعد…» → «الرصاصة من تصعد بالسما ما تتبخر» (one short surprising truth beats explaining what the viewer thinks) · «راح تكول المنطقة جبيرة وشلون تصيب واحد» → cut (the viewer's voice only where he would really ask, not in every script) · «زين واللي واكف…» → «وممكن توكع على واحد واكف بسطح بيتهم ديشرب جاي وما مسوي شي، شنو ذنبه؟» (joined to the line before) · «ادخل جوا السكف» → «ادخل بالبيت». The ending («إذا عندك صديق يرمي بالمناسبات دزله هذا الريل») he kept.
+
 **He passed our jathoom draft with «ما بيه شي»** (posts/s2-jathoom/cine.json): it is a second model, in our words.
 
 What to learn from his edit:
