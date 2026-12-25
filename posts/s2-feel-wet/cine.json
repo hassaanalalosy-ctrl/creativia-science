@@ -1,0 +1,219 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "جلدك ما يحس بالمي!",
+ "category": "جسم الإنسان/حواس",
+ "images": {
+  "bath": "style2/plates/bath.jpg",
+  "alley": "style2/plates/alley.jpg",
+  "hall": "style2/plates/hall.jpg",
+  "skin": "style2/plates/skin.jpg",
+  "brain": "style2/plates/brain.jpg",
+  "sink": "style2/plates/sink.jpg",
+  "yard": "style2/plates/yard.jpg",
+  "lab": "style2/plates/lab.jpg",
+  "majlis": "style2/plates/majlis.jpg"
+ },
+ "lines": [
+  {
+   "say": "الصرصور يگدر يسوّي شي جسمك ما يگدر عليه.",
+   "show": "{الصرصور|bad} يكدر يسوي شي جسمك ما يكدر عليه."
+  },
+  {
+   "say": "يگدر يحس بالمي!",
+   "show": "يكدر {يحس|cool} {بالمي!|cool}"
+  },
+  {
+   "say": "راح تفكر اني أحس بالمي بالمطر، ودِست بالمي واني لابس جواريب وأعرف شنو إحساسه.",
+   "show": "راح تفكر اني أحس بالمي بالمطر، ودست بالمي واني لابس {جواريب|gold} وأعرف شنو إحساسه."
+  },
+  {
+   "say": "بس جلدك يحس بالحر والبرد والضغط والألم، وما بيه ولا شي يحس بالمي.",
+   "show": "بس جلدك يحس {بالحر|heat} {والبرد|cool} والضغط {والألم،|gold} وما بيه {ولا|bad} {شي|bad} يحس بالمي."
+  },
+  {
+   "say": "اللي دَتحسه هو شي بارد وديضغط على جلدك.",
+   "show": "اللي دتحسه هو شي {بارد|cool} {وديضغط|gold} على جلدك."
+  },
+  {
+   "say": "ودماغك يتوقع هذا مي، ولأن غالباً توقعه صحيح انت ما منتبه.",
+   "show": "ودماغك {يتوقع|gold} هذا مي، ولأن غالباً توقعه {صحيح|good} انت ما منتبه."
+  },
+  {
+   "say": "بس تگدر تجرّب هذا الموضوع.",
+   "show": "بس تكدر {تجرب|gold} هذا الموضوع."
+  },
+  {
+   "say": "البس كفوف وخلّي إيدك بمي بارد، راح يجيك إحساس إيدك مبللة مع إنو هي ناشفة.",
+   "show": "البس {كفوف|gold} وخلي إيدك بمي {بارد،|cool} راح يجيك إحساس إيدك {مبللة|cool} مع إنو هي {ناشفة.|good}"
+  },
+  {
+   "say": "ونفس الشي من تلم الغسيل بالشتا، تلزم القميص بارد وما تعرف نشف لو بعده.",
+   "show": "ونفس الشي من تلم {الغسيل|gold} بالشتا، تلزم القميص {بارد|cool} وما تعرف نشف لو بعده."
+  },
+  {
+   "say": "والعكس هم يصير، العلماء خلّوا شي مبلل ودافي على ظهر ناس وما عرفوا هو مبلل، لأن ماكو برودة.",
+   "show": "والعكس هم يصير، العلماء خلوا شي مبلل {ودافي|heat} على ظهر ناس وما عرفوا هو {مبلل،|cool} لأن {ماكو|bad} {برودة.|bad}"
+  },
+  {
+   "say": "فمن تدوس بالمي وانت لابس جواريب وتتخبّل، انت فعلياً بس دَتحس بالبرودة.",
+   "show": "فمن تدوس بالمي وانت لابس {جواريب|gold} وتتخبل، انت فعلياً بس دتحس {بالبرودة.|cool}"
+  },
+  {
+   "say": "إذا عندك واحد يضوج من يتبلل، دِزّله هذا الريل. وتابعنا على كريتيفيا ساينس!",
+   "show": "إذا عندك {واحد|gold} يضوج من يتبلل، {دزله|good} هذا الريل. وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L11:end+1.4",
+ "coverAt": "L1:بالمي+0.3",
+ "music": {
+  "file": "zephiramusic-lofi-reel-588906.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/wet-clothes-drip.mp3",
+   "at": "L0:الصرصور",
+   "vol": 0.3,
+   "dur": 2.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": "L1:يكدر",
+   "vol": 0.5
+  },
+  {
+   "file": "gen/cool-breeze-magic.mp3",
+   "at": "L1:بالمي",
+   "vol": 0.4,
+   "dur": 2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/rain-street-night.mp3",
+   "at": "L2:راح",
+   "vol": 0.32,
+   "dur": 3.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/car-hits-puddle.mp3",
+   "at": "L2:ودست",
+   "vol": 0.3,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:بالحر",
+   "vol": 0.35
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:والبرد",
+   "vol": 0.35
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:والضغط",
+   "vol": 0.35
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L3:والألم",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/air-deflate-sad.mp3",
+   "at": "L3:ولا",
+   "vol": 0.3,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/water-drop-slow.mp3",
+   "at": "L4:شي",
+   "vol": 0.45
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L5:مي",
+   "vol": 0.35
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L5:صحيح",
+   "vol": 0.28
+  },
+  {
+   "file": "gen/sock-pull-on.mp3",
+   "at": "L7:البس",
+   "vol": 0.4,
+   "dur": 1.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/warm-water-basin.mp3",
+   "at": "L7:وخلي",
+   "vol": 0.35,
+   "dur": 2.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "humordome-fairy-sparkle-451414.mp3",
+   "at": "L7:ناشفة",
+   "vol": 0.2,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/clothes-line-breeze.mp3",
+   "at": "L8:ونفس",
+   "vol": 0.32,
+   "dur": 4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/ice-crystals-forming.mp3",
+   "at": "L8:بارد",
+   "vol": 0.28,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/shower-hot-steam.mp3",
+   "at": "L9:خلوا",
+   "vol": 0.2,
+   "dur": 3,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L9:ماكو",
+   "vol": 0.3
+  },
+  {
+   "file": "gen/car-hits-puddle.mp3",
+   "at": "L10:تدوس",
+   "vol": 0.32,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/teeth-chatter-cold.mp3",
+   "at": "L10:بالبرودة",
+   "vol": 0.28,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L11:دزله",
+   "vol": 0.35
+  }
+ ]
+}

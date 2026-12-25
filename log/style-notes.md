@@ -18,4 +18,4 @@
 ## Try next (one per reel)
 - A second person who disagrees, talking in speech bubbles. A running joke with the dog. A chase across two sets. Night to day in one shot.
 ## Places used (newest last)
-- tea-iron: dining, gut, class, cafe, majlis, living, patio · jathoom: bed, brain · yawn: living, bus, room, hospital, brain, garage · warm-bath: bath, bed, brain, room · wash-chicken: sink, lab, kitchen, patio · celebration-bullet: alley, sky, terrace, hospital, roof, majlis · phone-rice: dining, shop, sink, majlis, room, patio · car-heater: car, garage, dash
+- tea-iron: dining, gut, class, cafe, majlis, living, patio · jathoom: bed, brain · yawn: living, bus, room, hospital, brain, garage · warm-bath: bath, bed, brain, room · wash-chicken: sink, lab, kitchen, patio · celebration-bullet: alley, sky, terrace, hospital, roof, majlis · phone-rice: dining, shop, sink, majlis, room, patio · car-heater: car, garage, dash · feel-wet: bath, alley (rain), hall (new), skin (new), brain, sink, yard (new), lab, majlis

@@ -282,5 +282,36 @@ if N=='patio': # lunch outside, by day (same table edge as 'dining')
         [sph(x+R.uniform(-.3,.3),5.35,h-.2+R.uniform(-.25,.1),.09,mat('#C8703A',.4)) for _ in range(9)]
     [ (box(x,3.7,1.85,.5,.3,.3,mat('#E07A4A',.6),.04), [sph(x+R.uniform(-.25,.25),3.65,2.1+R.uniform(0,.22),.1,mat(R.choice(['#FF6B8A','#FFD23E','#FFFFFF','#4E9F42']),.6)) for _ in range(12)]) for x in (-.75,.55)]
     front('#FFF3DC','#3FA7A0'); box(0,.35,.984,5.2,.5,.01,mat('#5AC8D8',.7),.002); card('kreti',.5,-.44,.3,.3,.5); light('SUN',-4,-5,8,3.2,'#FFF0D0',.05,(0,2,0)); light('AREA',3.5,-2,3.4,90,'#CFE4FF',2,(0,2,1)); world('#8FD0F8',1.0); cam((0,-3.5,1.95),(0,2,1.62),35,5.4,2.6)
+# ---- 25 Dec 2026, "skin cannot feel water"
+if N=='hall': # the corridor by the bathroom door, seen from near the floor, with a puddle on the tiles
+    box(0,5.2,3,12,.1,7,W3('#E8B06A'),0); box(0,5.1,.28,12,.08,.56,mat('#FFF3DC',.5),.02)
+    for i in range(-7,8):
+        for j in range(-5,9): box(i*.62,j*.62,-.04,.6,.6,.08,mat('#F4EFE2' if (i+j)%2 else '#3F8F9A',.18,coat=.6),.012)
+    box(1.35,5.0,1.45,1.75,.14,2.95,mat('#FFF3DC',.5),.04); box(1.35,4.94,1.42,1.45,.1,2.72,mat('#C8503E',.45,coat=.3),.04)
+    for z in (.85,2.05): box(1.35,4.88,z,1.05,.05,.9,mat('#DE6A54',.45,coat=.3),.05)
+    sph(.82,4.8,1.4,.09,mat('#E8C060',.25,.9)); plant(-1.75,4.4,0,2.1)
+    box(1.35,3.75,.03,1.7,1.0,.07,mat('#5A7AD8',.95,bump=.7,bs=70),.03); [box(1.35,3.35+q*.8,.05,1.7,.07,.07,mat('#FFD23E',.9),.02) for q in (0,1)]
+    w=mat('#A8DCF8',.02,coat=1); [sph(x,y,.005,r,w,(1.25,.8,.035)) for x,y,r in ((0,.55,1.0),(.75,.75,.55),(-.8,.35,.5),(.35,.05,.45),(-1.45,.75,.14),(1.45,.3,.13))]
+    light('AREA',-4,-1,4,420,'#FFF0D8',2.4,(0,2,.2)); light('AREA',3.6,.5,4,190,'#CFE4FF',2,(0,3,.6)); world('#F6E4CC',.6); cam((0,-3.7,1.35),(0,2,1.12),34,4.9,2.6)
+if N=='skin': # a slice of skin: the surface on top, and five little rooms inside it (four in a row, one below)
+    box(0,9,4,30,.1,20,W3('#8FD0DC',.02),0)
+    bump_plane(0,1.0,1.42,9,4.4,mat('#F0B98C',.6,bump=.25,bs=14,coat=.15),.07,1.6)
+    box(0,1.0,1.16,9,4.0,.36,mat('#F0B98C',.6,bump=.2,bs=14),.05); box(0,1.02,.92,9,4.05,.24,mat('#E58A78',.5,bump=.2,bs=10),.05)
+    box(0,1.04,-1.3,9,4.0,4.4,mat('#F29A9A',.55,bump=.25,bs=5,coat=.2),.05)
+    for k in range(60): sph(R.uniform(-2.4,2.4),-.93,R.uniform(-3.1,.6),R.uniform(.03,.09),mat(R.choice(['#F7B0A8','#E8807E','#FFC4B4']),.45,coat=.3),(1,.35,1))
+    def cave(x,z,r,c): cyl(x,-.96,z,r+.07,.16,mat('#FFD0C0',.4,coat=.5),.06,(math.pi/2,0,0)); cyl(x,-1.03,z,r,.06,mat(c,.7,bump=.15,bs=12),.02,(math.pi/2,0,0))
+    for x,c in ((-.78,'#A83E4E'),(-.26,'#4A5AA8'),(.26,'#8A6A2E'),(.78,'#7A4AA0')): cave(x,.42,.205,c)
+    cave(0,-.42,.33,'#3A6A80')
+    for x in (-.78,-.26,.26,.78):
+        cv=D.curves.new('c','CURVE'); cv.dimensions='3D'; cv.bevel_depth=.035; sp=cv.splines.new('BEZIER'); sp.bezier_points.add(1); a,b=sp.bezier_points; q=1 if x>0 else -1; a.co=(x,-.97,.2); a.handle_right=(x,-.97,-.1); a.handle_left=(x,-.97,.3); b.co=(q*(.62+.2*(abs(x)>.5)),-.97,-2.2); b.handle_left=(q*(.5+.25*(abs(x)>.5)),-.97,-.5); b.handle_right=b.co; o=D.objects.new('c',cv); s.collection.objects.link(o); cv.materials.append(mat('#FFE08A',.35,coat=.6))
+    card('kreti',.86,-1.1,-1.02,.24,.5)
+    light('AREA',-3,-5,4,420,'#FFF4E8',2.5,(0,0,0)); light('AREA',3,-5,0,200,'#FFD8E0',3,(0,0,-1)); world('#CFECF2',.7); cam((0,-7.6,.95),(0,0,.6),60)
+if N=='yard': # washing day on a winter roof: a table in front, the town behind, pale sky (the rope is drawn by the scene)
+    PW=mat('#E8C08A',.85,bump=.2,bs=22); box(0,4.0,.55,14,.3,1.1,PW,.03); box(0,4.0,1.13,14,.42,.1,mat('#FFF0D0',.7),.03)
+    for x,y,h,c in ((-3.0,9,2.6,'#E0A080'),(-1.3,10,3.0,'#C98A8A'),(.5,9.4,2.3,'#E8BE8C'),(2.2,10,3.2,'#B08AB0'),(4.0,9,2.5,'#D89A6A')):
+        box(x,y,h/2,1.7,1.5,h,mat(c,.85,bump=.1,bs=20),.03); [box(x+dx,y-.76,z,.24,.03,.32,mat('#5A7AA8',.25),.01) for dx in (-.45,0,.45) for z in (h-.5,h-1.1)]
+    front('#B8D8E8','#5A6AB0'); card('kreti',.75,-.44,.32,.3,.5)
+    cyl(.95,.55,1.1,.34,.26,mat('#E8579A',.4,coat=.4),.03,r2=.42); [sph(.95+R.uniform(-.25,.25),.55+R.uniform(-.2,.2),1.25,.16,mat(R.choice(['#FFF3DC','#5AC8D8','#FFC83E','#A97BF0']),.9),(1,1,.6)) for _ in range(9)]
+    light('SUN',-4,-5,7,2.2,'#FFF2E0',.08,(0,2,0)); light('AREA',3.5,-2,3.4,90,'#CFE4FF',2,(0,2,1)); world('#BFDCF4',1.0); cam((0,-3.5,1.95),(0,2,1.62),35,5.4,2.6)
 go('_'+N,int(sys.argv[2]) if len(sys.argv)>2 and sys.argv[2].isdigit() else 24)
 if '--lo' not in sys.argv: from PIL import Image; Image.open(f'{HERE}/_{N}_r.png').convert('RGB').save(f'{HERE}/plates/{N}.jpg',quality=93)

@@ -69,6 +69,9 @@
       const ya = o.yawn || 0, jaw = ya * 46;
       if (o.hair === 'scarf') P('M-206 -20 C-220 -190 -110 -276 14 -272 C150 -270 226 -170 214 -10 C222 90 214 190 176 250 C90 300 -90 300 -160 250 C-204 180 -208 80 -206 -20Z', o.scarf || '#E8705A');
       else { C(-172, 20, 34, skin, 13, 44); L('M-182 6 C-166 14 -168 32 -180 38', 8, sh); }
+      if (o.back) { // seen from behind: ears, neck and hair only
+        C(180, 20, 34, skin, 13, 44); P('M-70 120 L-64 210 L74 210 L80 120Z', skin, 13); P('M-172 20 C-196 -110 -190 -230 -110 -250 C-70 -286 -20 -262 4 -280 C40 -300 90 -262 120 -252 C200 -230 206 -110 182 20 C178 90 130 122 70 114 C40 132 -30 132 -60 114 C-120 122 -170 90 -172 20Z', hc, 14); L('M-96 -196 C-70 -226 -30 -236 6 -230 M-120 -110 C-110 -130 -96 -146 -80 -156 M80 -210 C110 -196 130 -176 140 -150', 9, o.hairL || HAIRL); return;
+      }
       const J = 178 + jaw;
       if (o.hair === 'scarf') P(`M-140 -60 C-140 -160 -70 -196 20 -194 C110 -192 160 -130 156 -20 C154 100 116 ${J - 22} 10 ${J - 18} C-94 ${J - 16} -136 100 -140 -60Z`, skin);
       else P(`M-168 -60 C-172 -190 -80 -232 20 -228 C130 -224 184 -150 180 -20 C178 ${110 + jaw * .6} 130 ${J - 2} 10 ${J} C-110 ${J + 2} -162 ${110 + jaw * .6} -168 -60Z`, skin);
@@ -359,6 +362,24 @@
   }
   // the man who fires into the air: cap, stubble, scar, gold tooth and gold chain
   const thug = (x, y, s, o = {}) => person(x, y, s, Object.assign({ shirt: '#3A3F55', shirtS: '#262A3C', collar: false, h: 900 }, o, { front() { P('M-70 0 C-44 50 44 50 70 0 L54 -10 L-54 -10Z', o.skin || '#D9A070', 12); L('M-92 14 C-60 120 60 120 92 14', 26); L('M-92 14 C-60 120 60 120 92 14', 11, '#FFC83E'); C(0, 104, 26, '#FFC83E', 11); if (o.front) o.front(); }, skin: '#D9A070', skinS: '#B87C4E', head: Object.assign({ hair: 'cap', stubble: 1, scar: 1, browA: -1.1, mouth: 'evil', hairC: '#23232F' }, o.head) }));
+  // ---- 25 Dec 2026, "skin cannot feel water"
+  function roach(x, y, s, t, o = {}) { // a cockroach standing up; o.a: the two antenna tips (local), o.glow 0..1 lights them, o.l / o.r: arm ends
+    const B = '#8A4A22', D = '#5E2E14', Y = '#C98242', g = o.glow || 0, a = o.a || [[-150 + wob(t, 1.1) * 14, -330], [150 + wob(t, 1.3, 1) * 14, -330]], l = o.l || [-150, 30], r = o.r || [150, 30];
+    G(x, y, (o.rot || 0) + wob(t, .8) * 1.5, s * (o.flip ? -1 : 1), s, () => {
+      [[-1, 60], [1, 60], [-1, 104], [1, 104]].forEach((q, i) => { const w = wob(t, 1.6, i) * 6; limb(`M${q[0] * 84} ${q[1]} C${q[0] * 130} ${q[1] - 20} ${q[0] * 150} ${q[1] + 30} ${q[0] * (138 + w)} ${q[1] + 62}`, D, 13); });
+      P('M-104 -20 C-126 90 -84 206 0 214 C84 206 126 90 104 -20Z', B, 14); P('M-62 0 C-78 90 -50 172 0 180 C50 172 78 90 62 0Z', Y, 10); L('M-66 44 C-30 56 30 56 66 44 M-66 86 C-30 98 30 98 66 86 M-54 128 C-26 138 26 138 54 128', 8, D);
+      [l, r].forEach((h, i) => { const q = i ? 1 : -1; limb(`M${q * 84} 14 C${q * 130} 30 ${h[0]} ${h[1] + 44} ${h[0]} ${h[1]}`, D, 15); C(h[0], h[1], 18, Y, 9); });
+      const an = [`M-42 -150 C-60 -240 ${a[0][0] + 30} ${a[0][1] - 60} ${a[0][0]} ${a[0][1]}`, `M42 -150 C60 -240 ${a[1][0] - 30} ${a[1][1] - 60} ${a[1][0]} ${a[1][1]}`]; an.forEach(d => L(d, 25)); an.forEach(d => L(d, 9, g > .3 ? '#7FF0E0' : Y)); if (g) a.forEach(q => { ctx.save(); ctx.globalAlpha *= g; C(q[0], q[1], 17, '#7FF0E0', 8); ctx.restore(); });
+      P('M-116 -70 C-116 -150 -66 -178 0 -178 C66 -178 116 -150 116 -70 C116 -4 66 16 0 16 C-66 16 -116 -4 -116 -70Z', B, 14); ctx.save(); ctx.globalAlpha *= .6; fill('M-90 -110 C-70 -150 -30 -162 10 -160 C-20 -146 -60 -132 -78 -96Z', '#C88A5A'); ctx.restore(); G(0, -84, 0, 1.12, 1.12, () => face(Object.assign({ lid: B }, o.face || {})));
+    });
+  }
+  // the four senses of the skin: heat, cold, pressure, pain; each about 200 wide, with a face
+  const SENSE = {
+    heat: t => { const w = wob(t, 2) * 8; P(`M${w} -132 C22 -84 88 -56 90 22 C90 84 46 104 0 104 C-46 104 -90 84 -90 22 C-90 -20 -62 -38 -58 -84 C-36 -76 -24 -62 -20 -46 C-10 -70 -14 -104 ${w} -132Z`, '#FF7A2E', 12); fill('M4 -40 C16 -10 56 0 56 44 C56 80 28 92 0 92 C-28 92 -56 80 -56 44 C-56 10 -10 0 4 -40Z', '#FFC23E'); return '#FFC23E'; },
+    cold: () => { P('M-86 -76 C-86 -92 -78 -98 -62 -98 L62 -98 C78 -98 86 -92 86 -76 L86 76 C86 92 78 98 62 98 L-62 98 C-78 98 -86 92 -86 76Z', '#8FE0FF', 12); fill('M30 -90 L78 -90 L78 86 L-70 90 C10 70 40 10 30 -90Z', '#4FB4EC'); fill('M-72 -82 L-30 -86 L-66 -30Z', 'rgba(255,255,255,.9)'); return '#8FE0FF'; },
+    press: () => { L('M-34 -78 C-40 -136 40 -136 34 -78', 38); L('M-34 -78 C-40 -136 40 -136 34 -78', 14, '#C9D3DE'); P('M-62 -80 L62 -80 L98 98 L-98 98Z', '#7F8CA6', 12); fill('M24 -72 L56 -72 L88 90 L30 90Z', '#5E6A86'); return '#7F8CA6'; },
+    pain: t => { G(0, 0, wob(t, 6) * 2, 1, 1, () => { P('M20 -134 L-92 14 L-26 14 L-48 112 L88 -32 L24 -32 L60 -134Z', '#FFD23E', 13); fill('M44 -126 L10 -26 L70 -26 L-30 84 L-8 4 L-60 4Z', '#F0A83A', .45); }); return '#FFD23E'; } };
+  function sense(k, x, y, s, t, o = {}) { G(x, y, (o.rot || 0) + wob(t, 1, x) * 2, s, s, () => { const c = SENSE[k](t); G(k === 'pain' ? -2 : 0, k === 'pain' ? -18 : 4, 0, k === 'pain' ? .72 : .88, k === 'pain' ? .72 : .88, () => face(Object.assign({ lid: c, brows: false }, o.face || {}))); }); }
   const ltr = s => `<span style="direction:ltr;display:inline-block">${s}</span>`;
-  CINE.S2 = { COUNTER, BAY, behindHold, grab, gun, thug, germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
+  CINE.S2 = { roach, sense, COUNTER, BAY, behindHold, grab, gun, thug, germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
 })();
