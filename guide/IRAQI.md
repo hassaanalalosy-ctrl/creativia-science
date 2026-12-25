@@ -31,6 +31,10 @@ He rejected two scripts of ours on this topic ("not nice, you can tell it is AI"
 Lesson: a shorter hook with only the surprise; the second line answers it at once in one plain sentence (no «شنو يسرق؟» plus a list); fewer «…» and «!»; يبوك not يسرق, تلزم not تمسك. The rest of our script he kept.
 
 **His third edit (yawn reel), ours → his:** «هذا الفيديو» → «هذا الريل» · «مو مؤكدة» → «مو أكيدة» · «مثل السيارة من تحمى: هوى بارد يدخل، وحرارة تطلع» → «يعني يشتغل مثل الراديتر بالسيارة، هوى بارد يدخل والحرارة تطلع» (name the exact familiar thing) · «…من تقرا الكلمة… تثاؤب» → «من تقرا كلمة تثاؤب» · the side fact about the dog was cut · the ending asks one easy thing («اكتبلنا بالتعليقات إذا تثاوبت من شفت الريل»), not two.
+**His fourth edit (warm bath), ours → his:** «شلون مي دافي ويبرد؟ اسمع!» → «راح تسأل شلون مي دافي يخليك تبرد» (he says the viewer's question for him) · «ودماغك يفهمها: وقت النوم!» → «جسمك يدخل بوضع النوم» · «راجعوا دراسات كثيرة» → «العلماء سووا دراسات هواية» · «بس مو مي يحرق…» → «بس لا تسبح بمي يحرك وتكول مدا أنام!» (the viewer's own complaint, in his voice) · «انتظر ساعة!» → «وتنتظر ساعة على الأقل». هواية is allowed: he uses it himself (this beats the light-Iraqi table).
+
+**His fifth edit (washing chicken), ours → his:** «انت دتسبح مطبخك بالبكتيريا!» → «انت دتسوي حفلة مال بكتيريا بالمطبخ!» (a funny picture from ordinary life; this is what our drafts lack most: look for one per script) · «زين شلون تقتلها؟» → «لعد شلون نخلص من البكتيريا؟» · the order became: what to do first, then the number that explains it, then the hands · the ending names one person: «إذا أمك تغسل الدجاج من تطبخ، دزلها هذا الريل».
+
 **He passed our jathoom draft with «ما بيه شي»** (posts/s2-jathoom/cine.json): it is a second model, in our words.
 
 What to learn from his edit:

@@ -1,6 +1,6 @@
 (function () {
   const { ctx, clamp, lerp, E, at, camera } = CINE, S = CINE.S2, { G, P, L, C, K } = S;
-  const A = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, at(v)])), T = A({ cold: 'L0:يبرد', L1: 'L1', L2: 'L2', down: 'L2:تنزل', L3: 'L3', blood: 'L3:الدم', out: 'L3:تطلع', L4: 'L4', cool: 'L4:يبرد', slp: 'L4:النوم', L5: 'L5', num: 'L5:10', L6: 'L6', burn: 'L6:يحرق', wait: 'L6:انتظر', L7: 'L7', q: 'L7:لو', fol: 'L7:وتابعنا', end: 'L7:end' });
+  const A = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, at(v)])), T = A({ cold: 'L0:يبرد', L1: 'L1', L2: 'L2', down: 'L2:تنزل', L3: 'L3', blood: 'L3:الدم', out: 'L3:تطلع', L4: 'L4', cool: 'L4:يبرد', slp: 'L4:النوم', L5: 'L5', num: 'L5:10', L6: 'L6', burn: 'L6:يحرك', wait: 'L6:وتنتظر', L7: 'L7', q: 'L7:لو', fol: 'L7:وتابعنا', end: 'L7:end' });
   const FOAM = [[90, 1172, 62], [190, 1160, 74], [300, 1176, 60], [392, 1164, 70], [500, 1178, 62], [610, 1162, 72], [720, 1176, 62], [826, 1160, 76], [930, 1174, 66], [1010, 1166, 60]];
   function tub(t, who, o = {}) { // the man in the tub: chest and head, foam, a rubber duck
     who(); FOAM.forEach((q, i) => C(q[0], q[1] + S.wob(t, .5, i) * 5, q[2] + 12, K, 0)); FOAM.forEach((q, i) => { C(q[0], q[1] + S.wob(t, .5, i) * 5, q[2], o.foam || '#F4FBFF', 0); C(q[0] - 16, q[1] - 20 + S.wob(t, .5, i) * 5, q[2] * .3, '#fff', 0); }); S.over('bath', 'M-10 1186 L1090 1186 L1090 1930 L-10 1930Z');
@@ -41,14 +41,14 @@
       return n ? S.word(540, 1660, S.ltr('10') + ' دقايق', t - T.num + .1, { size: 170, w: 36, c: '#7DE89A' }) : '';
     } },
     { from: 'L6-0.1', enter: { type: 'whipU' }, draw(lt, t) {
-      const w = t > T.wait - .3, c = S.set('bath', camera([{ t: T.L6, x: 540, y: 960, z: 1.12 }, { t: T.burn, x: 540, y: 950, z: 1.22 }, { t: at('L7'), x: 540, y: 950, z: 1.14 }], t, E.inout)), sh = t > T.burn && !w ? S.shake(t, 6) : [0, 0]; ctx.translate(...sh);
+      const w = t > at('L6:لازم') - .1, c = S.set('bath', camera([{ t: T.L6, x: 540, y: 960, z: 1.12 }, { t: T.burn, x: 540, y: 950, z: 1.22 }, { t: at('L7'), x: 540, y: 950, z: 1.14 }], t, E.inout)), sh = t > T.burn && !w ? S.shake(t, 6) : [0, 0]; ctx.translate(...sh);
       steam(t, w ? '#fff' : '#FFB08A', w ? .4 : .9); tub(t, () => bather(t, w ? { mouth: 'smile', open: S.blink(t), look: [.8, 0] } : { mouth: 'panic', open: 1.15, pupil: 8, brow: 1, browA: .8, sweat: 1 + t % 1 }, { shirt: w ? S.SK : '#F58A6A', shirtS: w ? S.SKS : '#D9603F', skin: w ? S.SK : '#F58A6A', skinS: w ? S.SKS : '#D9603F' }), { foam: w ? '#F4FBFF' : '#FFE2D2', duck: 220 }); if (!w) S.tint('rgba(255,150,110,.35)');
       const q = Math.max(0, S.pop(t, T.wait - .1)); if (q) S.clock(868, 1082, .56 * q, S.ease(t, T.wait, T.wait + 1) * 60, { arc: true, hr: 10 });
-      return w ? S.word(540, 1590, 'انتظر ساعة', t - T.wait + .1, { size: 150, w: 32, c: '#7DE89A' }) : S.word(540, 1590, 'مو يحرق!', t - T.burn, { size: 170, w: 34, c: '#FF6B6B', rot: -4 });
+      return w && t < T.wait - .1 ? '' : w ? S.word(540, 1590, 'انتظر ساعة', t - T.wait + .1, { size: 150, w: 32, c: '#7DE89A' }) : S.word(540, 1590, 'مو يحرك!', t - T.burn, { size: 170, w: 34, c: '#FF6B6B', rot: -4 });
     } },
     { from: 'L7-0.1', enter: { type: 'iris', x: 540, y: 760 }, draw(lt, t) {
       S.set('bed', camera([{ t: T.L7, x: 540, y: 850, z: 1.26 }, { t: T.end + 1.2, x: 540, y: 890, z: 1.12 }], t, E.inout)); const s = t > T.fol; S.inBed(t, s ? { open: 0, mouth: 'grin' } : { open: S.blink(t), mouth: 'smile', look: [0, 0], brow: .5 }, { rate: .25, r: s ? {} : { x: 330, y: 60, r: 20, pose: 'thumb', flip: -1 } }); S.tint(`rgba(130,130,220,${s ? .3 : .12})`);
-      return s ? S.brand(t - T.fol) : t > T.q - .4 ? S.word(540, 1600, 'بالليل لو الصبح؟', t - T.q + .4, { size: 124, w: 30, rot: -3 }) : '';
+      return s ? S.brand(t - T.fol) : t > T.q - .4 ? S.word(540, 1600, 'الصبح لو بالليل؟', t - T.q + .4, { size: 124, w: 30, rot: -3 }) : '';
     } }
   ];
 })();
