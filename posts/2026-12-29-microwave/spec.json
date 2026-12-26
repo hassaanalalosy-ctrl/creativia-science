@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-29-microwave",
+ "topic": "How a microwave oven heats food: waves at about 2450 MHz make water, fat and sugar molecules vibrate; it does not cook from the inside out; stir and let it stand; invented after a melted chocolate bar",
+ "category": "فيزياء",
+ "mode": "light",
+ "sources": [
+  "https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm",
+  "https://www.fsis.usda.gov/es/node/3532",
+  "https://hyperphysics.gsu.edu/hbase/Waves/mwoven.html",
+  "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave",
+  "https://lemelson.mit.edu/resources/percy-spencer"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "badge": "كيف يعمل؟",
+   "title": "كيف يسخن الميكروويف طعامك؟",
+   "note": "انظر هنا!",
+   "pose": "jump",
+   "chips": [
+    {
+     "icon": "bolt",
+     "label": "فيزياء"
+    },
+    {
+     "icon": "spark",
+     "label": "كيف يعمل؟"
+    }
+   ]
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<rect x='40' y='60' width='320' height='200' rx='26'/>"
+      ],
+      "palette": "grey",
+      "box": [
+       40,
+       60,
+       360,
+       260
+      ],
+      "details": [
+       "<rect x='64' y='84' width='210' height='152' rx='16' fill='#1E1430'/>",
+       "<path d='M86 130 q16 -18 32 0 t32 0 t32 0 t32 0 t32 0' stroke='#FFB347' stroke-width='6' fill='none' stroke-linecap='round'/>",
+       "<path d='M86 180 q16 -18 32 0 t32 0 t32 0 t32 0 t32 0' stroke='#FFB347' stroke-width='6' fill='none' stroke-linecap='round'/>",
+       "<rect x='292' y='92' width='48' height='26' rx='8' fill='#5FD4A0'/>",
+       "<circle cx='316' cy='154' r='14' fill='#8A8FA3'/><circle cx='316' cy='200' r='14' fill='#8A8FA3'/>"
+      ],
+      "h": 190
+     },
+     "→",
+     {
+      "name": "drop",
+      "h": 120
+     }
+    ]
+   },
+   "title": "1. موجات تهز الماء",
+   "body": "يطلق الجهاز موجات بتردد نحو 2450 ميغاهرتز، يمتصها الماء والدهون والسكر في الطعام، فتهتز جزيئاتها وتنتج حرارة.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "atom",
+    "label": "داخل الجهاز"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<circle cx='200' cy='150' r='130'/>"
+      ],
+      "palette": "orange",
+      "box": [
+       70,
+       20,
+       330,
+       280
+      ],
+      "details": [
+       "<circle cx='200' cy='150' r='78' fill='#7FC8FF'/>",
+       "<circle cx='200' cy='150' r='40' fill='#4A9BE8'/>"
+      ],
+      "h": 220
+     }
+    ]
+   },
+   "title": "2. لا يطبخ من الداخل",
+   "body": "تدخل الموجات بضعة سنتيمترات فقط تحت سطح الطعام، أما مركز القطعة السميكة فيسخن ببطء بانتقال الحرارة من الأطراف.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "trend",
+    "label": "خرافة شائعة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<ellipse cx='200' cy='160' rx='170' ry='110'/>"
+      ],
+      "palette": "white",
+      "box": [
+       30,
+       50,
+       370,
+       270
+      ],
+      "details": [
+       "<ellipse cx='200' cy='160' rx='120' ry='72' fill='#FFB060'/>",
+       "<circle cx='150' cy='140' r='22' fill='#6FB8FF'/>",
+       "<circle cx='246' cy='182' r='18' fill='#6FB8FF'/>",
+       "<circle cx='232' cy='126' r='12' fill='#6FB8FF'/>"
+      ],
+      "h": 210
+     }
+    ]
+   },
+   "title": "3. لماذا تبقى بقع باردة؟",
+   "body": "الحرارة لا تتوزع بالتساوي، لذلك قلب الطعام في منتصف التسخين، واتركه 3 دقائق على الأقل لأن الطبخ يستمر.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "clock",
+    "label": "نصيحة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<path d='M90 58 Q90 40 108 40 H292 Q310 40 310 58 V232 Q290 262 262 244 Q240 274 210 248 Q180 280 150 246 Q118 268 90 236 Z'/>"
+      ],
+      "palette": "brown",
+      "box": [
+       90,
+       40,
+       310,
+       280
+      ],
+      "details": [
+       "<path d='M163 40V232M237 40V232M90 113H310M90 187H310' stroke='#5A3218' stroke-opacity='.5' stroke-width='5'/>"
+      ],
+      "h": 200
+     }
+    ]
+   },
+   "title": "4. اختراع بدأ بقطعة شوكولاتة",
+   "body": "لاحظ المهندس بيرسي سبنسر أن قطعة شوكولاتة ذابت في جيبه قرب جهاز رادار، وفي عام 1945 قدمت شركته طلب براءة للطهي بالموجات.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "star",
+    "label": "قصة الاختراع"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "الخلاصة",
+   "tagIcon": "bolt",
+   "title": "3 أشياء تذكرها",
+   "points": [
+    "الموجات تهز جزيئات الماء فيسخن الطعام",
+    "الطعام لا يصبح مشعاً بعد تسخينه",
+    "لا تضع فيه أواني معدنية أو ورق ألمنيوم"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "هل يطبخ الميكروويف الطعام من الداخل؟ لا! ✦\n\nيطلق الجهاز موجات بتردد نحو 2450 ميغاهرتز، يمتصها الماء والدهون والسكر في الطعام، فتهتز جزيئاتها وتنتج حرارة. والموجات تدخل بضعة سنتيمترات فقط، أما مركز القطعة السميكة فيسخن بانتقال الحرارة من الأطراف.\n\nلهذا تبقى بقع باردة: قلب الطعام في منتصف التسخين واتركه 3 دقائق على الأقل، فالطبخ يستمر بعد إطفاء الجهاز. والطعام لا يصبح مشعاً، لكن المعدن يعكس الموجات فلا تضعه فيه.\n\nوالفكرة بدأت حين ذابت قطعة شوكولاتة في جيب المهندس بيرسي سبنسر قرب جهاز رادار، وقدمت شركته طلب البراءة عام 1945.\n\nما أكثر طعام يبقى بارداً من الوسط عندك في الميكروويف؟ 👇\n\nالمصادر: U.S. FDA · USDA FSIS · HyperPhysics (Georgia State University) · American Physical Society · Lemelson-MIT\n\n#كريتيفيا_ساينس #علوم #فيزياء #معلومات #science"
+}
