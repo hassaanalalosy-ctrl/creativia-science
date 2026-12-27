@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-31-transparent-wood",
+ "topic": "Linköping University turns balsa wood into a transparent, flexible cellulose film whose strength relative to density rivals aluminium (Advanced Functional Materials, Nov 2026)",
+ "category": "كيمياء",
+ "mode": "light",
+ "sources": [
+  "https://www.eurekalert.org/news-releases/1154183",
+  "https://scitechdaily.com/scientists-turn-ordinary-wood-into-a-transparent-material-that-rivals-aluminum/",
+  "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "badge": "خبر علمي",
+   "title": "خشب شفاف بقوة الألمنيوم!",
+   "note": "هل تصدق؟",
+   "pose": "point",
+   "chips": [
+    {
+     "icon": "flask",
+     "label": "كيمياء"
+    },
+    {
+     "icon": "spark",
+     "label": "اكتشاف جديد"
+    }
+   ]
+  },
+  {
+   "type": "inner",
+   "image": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/e96a2318-ff30-4968-8752-228f9781cb69/Rendition/low-res/Content/Public",
+   "fit": "contain",
+   "title": "1. خشب يمكنك أن ترى عبره",
+   "body": "طور باحثون في جامعة لينشوبينغ السويدية طريقة كيميائية تحول خشب البلسا إلى غشاء رقيق شفاف ومرن.",
+   "credit": "الصورة: Thor Balkhed / جامعة لينشوبينغ",
+   "chip": {
+    "icon": "microscope",
+    "label": "السويد"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<rect x='50' y='120' width='300' height='100' rx='18'/>"
+      ],
+      "palette": "brown",
+      "box": [
+       50,
+       120,
+       350,
+       220
+      ],
+      "details": [
+       "<path d='M74 148 C140 136 200 160 326 146' stroke='#6B3E1E' stroke-opacity='.55' stroke-width='6' fill='none' stroke-linecap='round'/>",
+       "<path d='M74 176 C150 190 230 162 326 178' stroke='#6B3E1E' stroke-opacity='.55' stroke-width='6' fill='none' stroke-linecap='round'/>",
+       "<path d='M74 202 C130 196 250 210 326 200' stroke='#6B3E1E' stroke-opacity='.45' stroke-width='5' fill='none' stroke-linecap='round'/>"
+      ],
+      "h": 110
+     },
+     "→",
+     {
+      "parts": [
+       "<rect x='50' y='120' width='300' height='100' rx='18'/>"
+      ],
+      "palette": "white",
+      "box": [
+       50,
+       120,
+       350,
+       220
+      ],
+      "details": [
+       "<rect x='72' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='118' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='164' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='210' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='256' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='302' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='72' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='118' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='164' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='210' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='256' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='302' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='72' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='118' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='164' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='210' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='256' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='302' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/>"
+      ],
+      "h": 110
+     }
+    ]
+   },
+   "title": "2. يصبح الخشب أبيض",
+   "body": "تزيل أحواض كيميائية مادتي اللغنين والهيميسليلوز، فيبيض الخشب ولا يبقى منه إلا هيكل من السليلوز.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "flask",
+    "label": "الخطوة الأولى"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<rect x='50' y='120' width='300' height='100' rx='18'/>"
+      ],
+      "palette": "white",
+      "box": [
+       50,
+       120,
+       350,
+       220
+      ],
+      "details": [
+       "<rect x='72' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='118' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='164' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='210' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='256' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='302' y='138' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='72' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='118' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='164' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='210' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='256' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='302' y='166' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='72' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='118' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='164' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='210' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='256' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/><rect x='302' y='194' width='30' height='18' rx='7' fill='#C3CCEB'/>"
+      ],
+      "h": 110
+     },
+     "→",
+     {
+      "parts": [
+       "<rect x='40' y='150' width='320' height='34' rx='14'/>"
+      ],
+      "palette": "sky",
+      "box": [
+       40,
+       150,
+       360,
+       184
+      ],
+      "glassy": true,
+      "details": [
+       "<path d='M70 162 H200' stroke='#FFFFFF' stroke-opacity='.85' stroke-width='6' stroke-linecap='round'/>"
+      ],
+      "h": 70
+     }
+    ]
+   },
+   "title": "3. ينكمش من تلقاء نفسه",
+   "body": "يعدل الباحثون السليلوز كيميائياً ثم يتركونه يجف في الهواء، فينكمش ويزداد كثافة وحده، دون أي كبس آلي.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "الخطوة الثانية"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<rect x='40' y='150' width='320' height='34' rx='14'/>"
+      ],
+      "palette": "sky",
+      "box": [
+       40,
+       150,
+       360,
+       184
+      ],
+      "glassy": true,
+      "details": [
+       "<path d='M70 162 H200' stroke='#FFFFFF' stroke-opacity='.85' stroke-width='6' stroke-linecap='round'/>"
+      ],
+      "h": 70
+     },
+     "=",
+     {
+      "parts": [
+       "<rect x='40' y='150' width='320' height='34' rx='10'/>"
+      ],
+      "palette": "grey",
+      "box": [
+       40,
+       150,
+       360,
+       184
+      ],
+      "details": [
+       "<path d='M64 160 H336' stroke='#FFFFFF' stroke-opacity='.9' stroke-width='5' stroke-linecap='round'/>",
+       "<path d='M64 175 H336' stroke='#8A90A6' stroke-opacity='.6' stroke-width='4' stroke-linecap='round'/>"
+      ],
+      "h": 70
+     }
+    ]
+   },
+   "title": "4. قوي مقارنة بوزنه",
+   "body": "قوة شده مقارنة بكثافته تقارب قوة الألمنيوم، وتفوق عدة مرات قوة بلاستيك النايلون والبولي بروبيلين.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "bolt",
+    "label": "النتيجة"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "ماذا بعد؟",
+   "tagIcon": "trend",
+   "title": "3 أشياء تذكرها",
+   "points": [
+    "قد يحل يوماً محل بعض أنواع البلاستيك",
+    "ما زال بحثاً في المختبر لا منتجاً جاهزاً",
+    "يحتاج إلى طريقة أبسط وأنظف لإنتاجه بكميات كبيرة"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "خشب شفاف بقوة الألمنيوم! ✦\n\nطور باحثون في جامعة لينشوبينغ في السويد طريقة كيميائية تحول خشب البلسا الخفيف إلى غشاء رقيق شفاف ومرن، ونشروا دراستهم في مجلة Advanced Functional Materials.\n\nتزيل أحواض كيميائية مادتي اللغنين والهيميسليلوز فيبيض الخشب، ثم يعدل الباحثون السليلوز الباقي ويتركونه يجف في الهواء، فينكمش ويزداد كثافة وحده دون كبس. ويقول الباحث بيتر أولسن إن الخشب في معظمه فراغ، لذلك يصبح قوياً حين يتكثف.\n\nالنتيجة: قوة شد مقارنة بالوزن تقارب الألمنيوم، وتفوق النايلون والبولي بروبيلين عدة مرات. لكنه ما زال بحثاً في المختبر، ويحتاج الفريق إلى طريقة أبسط وأنظف قبل الإنتاج بكميات كبيرة.\n\nأين تحب أن ترى هذا الخشب الشفاف: في النوافذ أم في علب الطعام أم في الأثاث؟ 👇\n\nالمصادر: Linköping University (EurekAlert) · Advanced Functional Materials · SciTechDaily · ScienceDaily\nالصورة: Thor Balkhed / Linköping University\n\n#كريتيفيا_ساينس #علوم #كيمياء #اختراعات #science"
+}
