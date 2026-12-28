@@ -1,0 +1,256 @@
+{
+ "id": "2027-01-03-hot-pepper",
+ "topic": "What happens in your body when you eat hot chili pepper: capsaicin, TRPV1, sweating, why water fails and milk helps",
+ "category": "جسم الإنسان",
+ "mode": "light",
+ "sources": [
+  "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+  "https://www.ucsf.edu/news/2021/09/421481/david-julius-wins-nobel-prize-work-pain-sensation",
+  "https://hub.jhu.edu/magazine/2023/spring/physiology-of-chili-peppers/",
+  "https://theconversation.com/why-doesnt-water-help-with-spicy-food-what-about-milk-or-beer-226624",
+  "https://health.clevelandclinic.org/does-milk-help-with-spicy-food/",
+  "https://www.psu.edu/news/research/story/proteins-milk-not-just-fat-may-help-reduce-oral-burn-spicy-food",
+  "https://www.pbs.org/wgbh/nova/article/capsaicin-chili-peppers-physiological-effects"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "badge": "ماذا يحدث؟",
+   "title": "ماذا يحدث لجسمك عندما تأكل الفلفل الحار؟",
+   "note": "حار جداً!",
+   "pose": "think",
+   "chips": [
+    {
+     "icon": "brain",
+     "label": "جسم الإنسان"
+    },
+    {
+     "icon": "flask",
+     "label": "خطوة بخطوة"
+    }
+   ]
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<path d='M146 96 C176 80 214 90 228 130 C242 170 250 214 296 246 C304 252 300 260 288 258 C230 250 190 214 174 168 C162 134 146 120 146 96 Z'/>"
+      ],
+      "palette": "red",
+      "box": [
+       126,
+       40,
+       304,
+       262
+      ],
+      "details": [
+       "<path d='M152 92 C140 70 150 52 172 46' stroke='#3A8F3A' stroke-width='12' fill='none' stroke-linecap='round'/>",
+       "<ellipse cx='158' cy='94' rx='24' ry='13' fill='#4CAF50' transform='rotate(12 158 94)'/>"
+      ],
+      "gloss": "M170 104 C196 104 212 124 218 150",
+      "h": 170
+     }
+    ]
+   },
+   "title": "1. مادة الكابسيسين",
+   "body": "يحتوي الفلفل الحار على مادة الكابسيسين. عندما تمضغه، تلتصق بمستقبلات عصبية في فمك وظيفتها كشف الحرارة.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "microscope",
+    "label": "الكابسيسين"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<path d='M146 96 C176 80 214 90 228 130 C242 170 250 214 296 246 C304 252 300 260 288 258 C230 250 190 214 174 168 C162 134 146 120 146 96 Z'/>"
+      ],
+      "palette": "red",
+      "box": [
+       126,
+       40,
+       304,
+       262
+      ],
+      "details": [
+       "<path d='M152 92 C140 70 150 52 172 46' stroke='#3A8F3A' stroke-width='12' fill='none' stroke-linecap='round'/>",
+       "<ellipse cx='158' cy='94' rx='24' ry='13' fill='#4CAF50' transform='rotate(12 158 94)'/>"
+      ],
+      "gloss": "M170 104 C196 104 212 124 218 150",
+      "h": 150
+     },
+     "=",
+     {
+      "parts": [
+       "<path d='M200 50 C230 100 270 120 262 180 C256 230 220 256 200 256 C170 256 138 232 138 186 C138 150 160 130 170 100 C178 130 192 136 196 130 C206 110 206 80 200 50 Z'/>"
+      ],
+      "palette": "orange",
+      "box": [
+       136,
+       46,
+       266,
+       258
+      ],
+      "details": [
+       "<path d='M200 150 C216 176 230 190 226 214 C222 236 208 244 200 244 C186 244 172 232 174 212 C176 196 190 186 200 150 Z' fill='#FFD84A'/>"
+      ],
+      "h": 150
+     }
+    ]
+   },
+   "title": "2. دماغك يظن أن فمك يحترق",
+   "body": "تنبه هذه المستقبلات الدماغ عادة عند حرارة مؤلمة تزيد على نحو 42 درجة مئوية، مع أن حرارة فمك لم ترتفع.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "brain",
+    "label": "خدعة عصبية"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "brain",
+      "h": 140
+     },
+     "→",
+     {
+      "name": "drop",
+      "count": 3,
+      "h": 140
+     }
+    ]
+   },
+   "title": "3. يبدأ جسمك بالتبريد",
+   "body": "يتصرف الجسم كأنه في حر حقيقي، فتتعرق ويسيل لعابك، وقد يحمر وجهك أيضاً.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "تعرق"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<path d='M140 70 L260 70 L246 250 C245 258 155 258 154 250 Z'/>"
+      ],
+      "palette": "sky",
+      "box": [
+       136,
+       66,
+       264,
+       258
+      ],
+      "glassy": true,
+      "gloss": "M160 90 L168 230",
+      "h": 150
+     },
+     "→",
+     {
+      "parts": [
+       "<path d='M200 50 C230 100 270 120 262 180 C256 230 220 256 200 256 C170 256 138 232 138 186 C138 150 160 130 170 100 C178 130 192 136 196 130 C206 110 206 80 200 50 Z'/>"
+      ],
+      "palette": "orange",
+      "box": [
+       136,
+       46,
+       266,
+       258
+      ],
+      "details": [
+       "<path d='M200 150 C216 176 230 190 226 214 C222 236 208 244 200 244 C186 244 172 232 174 212 C176 196 190 186 200 150 Z' fill='#FFD84A'/>"
+      ],
+      "h": 150
+     }
+    ]
+   },
+   "title": "4. الماء لا يطفئ الحرقة",
+   "body": "الكابسيسين لا يذوب في الماء، فيبقى في فمك. والماء البارد يريحك ما دام في فمك فقط.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "drop",
+    "label": "الماء"
+   },
+   "kreti": false
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "parts": [
+       "<path d='M146 96 C176 80 214 90 228 130 C242 170 250 214 296 246 C304 252 300 260 288 258 C230 250 190 214 174 168 C162 134 146 120 146 96 Z'/>"
+      ],
+      "palette": "red",
+      "box": [
+       126,
+       40,
+       304,
+       262
+      ],
+      "details": [
+       "<path d='M152 92 C140 70 150 52 172 46' stroke='#3A8F3A' stroke-width='12' fill='none' stroke-linecap='round'/>",
+       "<ellipse cx='158' cy='94' rx='24' ry='13' fill='#4CAF50' transform='rotate(12 158 94)'/>"
+      ],
+      "gloss": "M170 104 C196 104 212 124 218 150",
+      "h": 150
+     },
+     "→",
+     {
+      "parts": [
+       "<path d='M140 70 L260 70 L246 250 C245 258 155 258 154 250 Z'/>"
+      ],
+      "palette": "white",
+      "box": [
+       136,
+       66,
+       264,
+       258
+      ],
+      "details": [
+       "<ellipse cx='200' cy='74' rx='58' ry='8' fill='#E6EAF5'/>"
+      ],
+      "gloss": "M160 90 L168 230",
+      "h": 150
+     }
+    ]
+   },
+   "title": "5. الحليب يخفف الحرقة",
+   "body": "يلتصق بروتين الكازين في الحليب بالكابسيسين ويبعده عن المستقبلات، وفي التجارب خفف الحليب الحرقة أكثر من الماء.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "flask",
+    "label": "الحل"
+   },
+   "kreti": false
+  },
+  {
+   "type": "text",
+   "tag": "الخلاصة",
+   "tagIcon": "flask",
+   "title": "3 أشياء تذكرها",
+   "points": [
+    "الفلفل لا يرفع حرارة فمك، بل يخدع دماغك",
+    "الماء لا يذيب الكابسيسين",
+    "الحليب واللبن أفضل من الماء"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "ماذا يحدث لجسمك عندما تأكل الفلفل الحار؟ ✦\n\nفي الفلفل الحار مادة اسمها الكابسيسين. عندما تمضغه تلتصق بمستقبلات عصبية في الفم وظيفتها كشف الحرارة المؤلمة، فيظن الدماغ أن فمك يحترق، مع أن حرارته لم ترتفع. لذلك تتعرق ويسيل لعابك وقد يحمر وجهك.\n\nاكتشف العالم ديفيد جوليوس هذا المستقبل (TRPV1) عام 1997 مستخدماً الكابسيسين نفسه، ونال عن اكتشافاته جائزة نوبل في الطب عام 2021.\n\nولماذا لا ينفع الماء؟ لأن الكابسيسين لا يذوب فيه. أما الحليب فبروتين الكازين فيه يلتصق بالكابسيسين ويبعده عن المستقبلات، وفي تجارب جامعة ولاية بنسلفانيا خفف الحليب الحرقة أكثر من الماء.\n\nماذا تشرب أنت بعد الأكل الحار: ماء أم لبن أم حليب؟ 👇\n\nالمصادر: Nobel Prize · UCSF · Johns Hopkins · The Conversation · Cleveland Clinic · Penn State\n\n#كريتيفيا_ساينس #علوم #جسم_الإنسان #معلومات #science"
+}
