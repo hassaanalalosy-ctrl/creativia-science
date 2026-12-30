@@ -1,0 +1,174 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "الحرق: لا معجون ولا ثلج",
+ "category": "صحة/إسعافات أولية",
+ "images": {
+  "sink": "style2/plates/sink.jpg",
+  "skin": "style2/plates/skin.jpg",
+  "basin": "style2/plates/basin.jpg",
+  "dining": "style2/plates/dining.jpg",
+  "hospital": "style2/plates/hospital.jpg"
+ },
+ "lines": [
+  {
+   "say": "لزمت الجدر بالغلط وشلت إيدك بسرعة وعبالك ما احترگت.",
+   "show": "لزمت {الجدر|heat} بالغلط وشلت إيدك بسرعة وعبالك ما احتركت."
+  },
+  {
+   "say": "انت غلطان!",
+   "show": "انت {غلطان!|bad}"
+  },
+  {
+   "say": "إيدك بعدها دَتنحرگ.",
+   "show": "إيدك بعدها {دتنحرك.|heat}"
+  },
+  {
+   "say": "وإذا مثل كل الناس خليت عليه معجون أسنان، فراح تحس ببرودة وترتاح.",
+   "show": "وإذا مثل كل الناس خليت عليه {معجون|gold} أسنان، فراح تحس {ببرودة|cool} وترتاح."
+  },
+  {
+   "say": "هاي البرودة بس راح تغطي الحرگ، والحرارة بعدها بالداخل.",
+   "show": "هاي البرودة بس راح {تغطي|gold} الحرك، {والحرارة|heat} بعدها بالداخل."
+  },
+  {
+   "say": "وإذا خليت عليها ثلج، هاي أسوأ وراح تأذي الحرگ أكثر.",
+   "show": "وإذا خليت عليها {ثلج،|cool} هاي {أسوأ|bad} وراح تأذي الحرك أكثر."
+  },
+  {
+   "say": "الحل سهل: خلي إيدك جوا مي الحنفية عشرين دقيقة.",
+   "show": "الحل سهل: خلي إيدك جوا {مي|water} {الحنفية|water} {20|good} {دقيقة.|good}"
+  },
+  {
+   "say": "عشرين، مو دقيقة وحدة وتمل!",
+   "show": "{20،|good} مو دقيقة {وحدة|bad} وتمل!"
+  },
+  {
+   "say": "وإذا چنت لابس خاتم، انزعه قبل ما إيدك تورم.",
+   "show": "وإذا جنت لابس {خاتم،|gold} انزعه قبل ما إيدك {تورم.|bad}"
+  },
+  {
+   "say": "وإذا الحرگ أكبر من كفك أو صار أبيض، روح للمستشفى.",
+   "show": "وإذا الحرك {أكبر|bad} من كفك أو صار {أبيض،|bad} روح {للمستشفى.|good}"
+  },
+  {
+   "say": "وبالنهاية، المعجون للأسنان مو للحروق.",
+   "show": "وبالنهاية، {المعجون|gold} للأسنان مو {للحروق.|bad}"
+  },
+  {
+   "say": "شنو تخلون ببيتكم على الحرگ؟ اكتب النا بالتعليقات.",
+   "show": "شنو تخلون ببيتكم على الحرك؟ {اكتبلنا|gold} بالتعليقات."
+  },
+  {
+   "say": "وإذا أمك بعدها تخلي معجون على الحرگ، دز الها هذا الريل، وتابعنا على كريتيفيا ساينس!",
+   "show": "وإذا {أمك|gold} بعدها تخلي معجون على الحرك، {دزلها|good} هذا الريل، وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L12:end+1.4",
+ "coverAt": "L0:احتركت+0.2",
+ "music": {
+  "file": "kulakovka-lofi-upbeat-611601.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/kitchen-night-quiet.mp3",
+   "at": 0,
+   "vol": 0.14,
+   "dur": 3.4,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/toon-pan-tink.mp3",
+   "at": "L0:الجدر",
+   "vol": 0.3
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L1:غلطان",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/kiln-furnace-roar.mp3",
+   "at": "L2",
+   "vol": 0.12,
+   "dur": 2.2,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/lotion-pump.mp3",
+   "at": "L3:معجون",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/cool-breeze-magic.mp3",
+   "at": "L3:ببرودة",
+   "vol": 0.25,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/toon-thud-blanket.mp3",
+   "at": "L4:تغطي",
+   "vol": 0.3
+  },
+  {
+   "file": "gen/ice-skin-crackle.mp3",
+   "at": "L5:ثلج",
+   "vol": 0.3,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "soundshelfstudio-ui-error-pop-515668.mp3",
+   "at": "L5:أسوأ",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/bathroom-tap-turn.mp3",
+   "at": "L6:خلي",
+   "vol": 0.3,
+   "dur": 1.2,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/hands-wash-soap.mp3",
+   "at": "L6:الحنفية",
+   "vol": 0.22,
+   "dur": 5.0,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "11325622-clock-ticking-sound-effect-240503.mp3",
+   "at": "L6:20",
+   "vol": 0.16,
+   "dur": 3.0,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/toon-pan-tink.mp3",
+   "at": "L8:انزعه",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/ambulance-night.mp3",
+   "at": "L9:للمستشفى",
+   "vol": 0.12,
+   "dur": 2.4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/toon-poof.mp3",
+   "at": "L10:المعجون",
+   "vol": 0.25
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L12:دزلها",
+   "vol": 0.22
+  }
+ ]
+}

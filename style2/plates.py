@@ -313,5 +313,15 @@ if N=='yard': # washing day on a winter roof: a table in front, the town behind,
     front('#B8D8E8','#5A6AB0'); card('kreti',.75,-.44,.32,.3,.5)
     cyl(.95,.55,1.1,.34,.26,mat('#E8579A',.4,coat=.4),.03,r2=.42); [sph(.95+R.uniform(-.25,.25),.55+R.uniform(-.2,.2),1.25,.16,mat(R.choice(['#FFF3DC','#5AC8D8','#FFC83E','#A97BF0']),.9),(1,1,.6)) for _ in range(9)]
     light('SUN',-4,-5,7,2.2,'#FFF2E0',.08,(0,2,0)); light('AREA',3.5,-2,3.4,90,'#CFE4FF',2,(0,2,1)); world('#BFDCF4',1.0); cam((0,-3.5,1.95),(0,2,1.62),35,5.4,2.6)
+# ---- 30 Dec 2026, burn first aid
+if N=='basin': # the bathroom basin: a counter in front (S.over('basin', S.COUNTER)), tiles behind, a toothbrush shelf low on the left
+    room3('#7FC8D8',['#E8E2F0','#DAD2E8'],'#FFFFFF'); tiles(-3.6,3.6,.7,1.95,4.1,.3,['#FFFFFF','#E6F4F8'])
+    shelf(-1.25,3.95,1.45,1.0,'#FFFFFF'); cyl(-1.45,3.9,1.6,.1,.24,mat('#5AC8D8',.2,coat=.8),.02)
+    for k,c in enumerate(['#FF6B8A','#FFD23E','#7DE89A']): cyl(-1.5+k*.05,3.9,1.82,.018,.34,mat(c,.4),0,(0,(k-1)*.22,0))
+    o=cyl(-.98,3.9,1.53,.06,.34,mat('#F4F8FF',.3,coat=.5),.02,(0,math.pi/2.3,0))
+    box(1.3,4.05,1.75,.08,.08,.9,mat('#C9D3DE',.25,.8),.02); box(1.3,3.95,1.55,.6,.06,.7,mat('#FF8A6B',.9,bump=.3,bs=8),.04)
+    front('#F4F8FF','#5A6AB0'); cyl(.7,.55,1.02,.36,.1,mat('#FFFFFF',.2,coat=.8),.04); cyl(.7,.55,1.05,.29,.06,mat('#D8E8F0',.2,coat=.8),.03)
+    cyl(.7,.95,1.18,.05,.3,mat('#C9D3DE',.25,.8),.01); cyl(.7,.82,1.32,.035,.26,mat('#C9D3DE',.25,.8),.01,(math.pi/2,0,0))
+    plant(-2.3,3.7,0,1.3); cyl(-1.05,.6,1.1,.09,.22,mat('#5AC8D8',.2,coat=.8),.02); card('kreti',.5,-.44,.3,.3,.5); eye('#FFF6EC','#D8ECFF','#DCEFF4')
 go('_'+N,int(sys.argv[2]) if len(sys.argv)>2 and sys.argv[2].isdigit() else 24)
 if '--lo' not in sys.argv: from PIL import Image; Image.open(f'{HERE}/_{N}_r.png').convert('RGB').save(f'{HERE}/plates/{N}.jpg',quality=93)
