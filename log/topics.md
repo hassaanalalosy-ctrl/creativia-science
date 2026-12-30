@@ -55,7 +55,7 @@ Each: the first line says the backwards advice in the first 2 seconds, then the 
    - Key facts: rice is slow and dust can get into the port; tap it gently with the port down, leave it in dry air, wait at least about 30 min to 5 h before charging; no hair dryer.
    - Sources: Apple guidance as reported by NPR (28 Feb 2024) · Popular Science "Do not put your wet iPhone in rice"
 
-7. **Burn: no ice, no toothpaste, tap water 20 min** (home / first aid)
+7. **(used 2027-01-02, s2-burn) Burn: no ice, no toothpaste, tap water 20 min** (home / first aid)
    - **SCRIPT IS WRITTEN: use the owner's own text word for word ("THE MODEL SCRIPT" at the top of guide/IRAQI.md). Do not rewrite or add spoken lines except the short closing (share + follow).** `say` spelling: الجدر، احترگت، دتنحرگ، الحرگ.
    - Only in the caption: also go to hospital for a burn on the face or from electricity or chemicals; leave a ring that is stuck to the skin.
    - First picture: a hand by a hot pan, a tube of toothpaste and an ice cube beside it.

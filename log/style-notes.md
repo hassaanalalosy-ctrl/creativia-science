@@ -11,11 +11,13 @@
 - A pasted extra `S.hand` with no arm: always give the hand to `person()`.
 - A big word or tag over a hand, a face or another word; anything within 60 px of the frame edge.
 - Worried eyebrows drawn as angry (see `browA` in style2/README.md).
+- burn (30 Dec): a pot hanging over the counter lip (put it on a board on the worktop); a hand hidden behind the tap stream (stop the stream above the hand); a ring that flew off by itself (the other hand takes it); a key action drawn too small (tube and hand at chest height); people's hair under the caption when zooming (lower them to y 965-975 and keep z under ~1.1); a person mouth 'o' does not exist (use wavy/panic). The owner's script ran 49.6 s in the real voice: over the 45 s target.
 - A number that sounds strong but misleads: 26% of people who washed chicken got bacteria on the salad, but the ones who did not wash it got 31%, so it proves nothing. Read the whole study.
 ## What works
 - The thing in the topic has a face and a problem. The number is shown with little characters, not a chart.
 - One set seen twice (start and end) with something changed.
+- A second person through the reel (burn: the mother brings the toothpaste and the ice, and at the end puts the paste back on the brush), with no quoted line.
 ## Try next (one per reel)
-- A second person who disagrees, talking in speech bubbles. A running joke with the dog. A chase across two sets. Night to day in one shot.
+- Tried in burn: the mother as a second person (no bubbles). Next: a running joke with the dog. A chase across two sets. Night to day in one shot.
 ## Places used (newest last)
-- tea-iron: dining, gut, class, cafe, majlis, living, patio · jathoom: bed, brain · yawn: living, bus, room, hospital, brain, garage · warm-bath: bath, bed, brain, room · wash-chicken: sink, lab, kitchen, patio · celebration-bullet: alley, sky, terrace, hospital, roof, majlis · phone-rice: dining, shop, sink, majlis, room, patio · car-heater: car, garage, dash · feel-wet: bath, alley (rain), hall (new), skin (new), brain, sink, yard (new), lab, majlis
+- tea-iron: dining, gut, class, cafe, majlis, living, patio · jathoom: bed, brain · yawn: living, bus, room, hospital, brain, garage · warm-bath: bath, bed, brain, room · wash-chicken: sink, lab, kitchen, patio · celebration-bullet: alley, sky, terrace, hospital, roof, majlis · phone-rice: dining, shop, sink, majlis, room, patio · car-heater: car, garage, dash · feel-wet: bath, alley (rain), hall (new), skin (new), brain, sink, yard (new), lab, majlis · burn: sink, skin, basin (new), dining, hospital
