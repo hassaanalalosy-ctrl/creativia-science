@@ -1,0 +1,127 @@
+{
+ "id": "2027-01-07-plant-myths",
+ "topic": "3 plant myths: only young sunflowers track the sun, mature heads face east; the banana plant is a giant herb with a pseudostem of leaf sheaths; the tomato is botanically a fruit but a vegetable in the 1893 US Supreme Court tariff case",
+ "category": "نبات",
+ "mode": "light",
+ "sources": [
+  "https://www.ucdavis.edu/news/sunflowers-move-clock",
+  "https://news.berkeley.edu/2016/08/04/how-sunflowers-follow-the-sun/",
+  "https://ui.adsabs.harvard.edu/abs/2016Sci...353..587A",
+  "https://www.guinnessworldrecords.com/world-records/627895-largest-banana-species",
+  "https://hort.purdue.edu/plant-id-pal/FruitNuts/banana.html",
+  "https://www.smithsonianmag.com/smart-news/even-supreme-court-maintains-tomato-vegetable-180963133/",
+  "https://www.law.cornell.edu/supremecourt/text/149/304"
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "badge": "خرافة أم حقيقة؟",
+   "title": "هل تلاحق زهرة عباد الشمس الشمس طوال عمرها؟",
+   "note": "خمن أولاً!",
+   "pose": "jump",
+   "chips": [
+    {
+     "icon": "dna",
+     "label": "نبات"
+    },
+    {
+     "icon": "spark",
+     "label": "خرافات"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "tag": "الخرافة 1",
+   "tagIcon": "star",
+   "title": "عباد الشمس يتبع الشمس طوال حياته",
+   "points": [
+    "خرافة: النبتة الصغيرة وحدها تتبع الشمس من الشرق إلى الغرب",
+    "وفي الليل تعيد رأسها نحو الشرق لتنتظر الشروق",
+    "وحين تنضج الزهرة تتوقف عن الحركة وتبقى متجهة نحو الشرق"
+   ],
+   "note": "مدهش!"
+  },
+  {
+   "type": "text",
+   "tag": "الخرافة 2",
+   "tagIcon": "drop",
+   "title": "الموز ينمو على شجرة",
+   "points": [
+    "خرافة: نبتة الموز ليست شجرة، بل عشبة في علم النبات",
+    "ساقها الظاهرة ساق كاذبة من أغماد أوراق ملتفة بعضها على بعض",
+    "وأكبر أنواعها يبلغ طوله نحو 15 متراً"
+   ]
+  },
+  {
+   "type": "text",
+   "tag": "الخرافة 3",
+   "tagIcon": "flask",
+   "title": "الطماطم من الخضراوات",
+   "points": [
+    "في علم النبات الطماطم ثمرة، لأنها تنمو من زهرة وتحمل البذور",
+    "لكن المحكمة العليا الأمريكية عدتها خضاراً عام 1893 لأغراض الرسوم الجمركية",
+    "لأن الناس يأكلونها مع الوجبة الرئيسية لا كتحلية"
+   ],
+   "note": "احفظها!"
+  },
+  {
+   "type": "inner",
+   "art": {
+    "row": [
+     {
+      "name": "sun",
+      "h": 130
+     },
+     {
+      "parts": [
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(0.0 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(25.7 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(51.4 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(77.1 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(102.9 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(128.6 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(154.3 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(180.0 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(205.7 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(231.4 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(257.1 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(282.9 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(308.6 200 120)'/>",
+       "<ellipse cx='200' cy='62' rx='15' ry='34' transform='rotate(334.3 200 120)'/>"
+      ],
+      "palette": "yellow",
+      "box": [
+       108,
+       28,
+       292,
+       262
+      ],
+      "details": [
+       "<rect x='194' y='204' width='12' height='58' rx='6' fill='#16A34A'/>",
+       "<circle cx='200' cy='120' r='42' fill='#7A4A22'/>",
+       "<circle cx='200' cy='120' r='30' fill='#5A3418'/>",
+       "<circle cx='188' cy='108' r='4' fill='#8A5530'/>",
+       "<circle cx='212' cy='112' r='4' fill='#8A5530'/>",
+       "<circle cx='196' cy='132' r='4' fill='#8A5530'/>",
+       "<circle cx='214' cy='130' r='4' fill='#8A5530'/>"
+      ],
+      "h": 170
+     }
+    ]
+   },
+   "title": "الزهرة الناضجة تواجه الشروق",
+   "body": "الزهرة المتجهة نحو الشرق تدفأ أسرع صباحاً، فتزورها الحشرات الملقحة 5 أضعاف الزهرة المتجهة نحو الغرب.",
+   "credit": "رسم توضيحي: كريتيفيا ساينس",
+   "chip": {
+    "icon": "star",
+    "label": "عباد الشمس"
+   },
+   "kreti": false
+  },
+  {
+   "type": "end"
+  }
+ ],
+ "caption": "هل تلاحق زهرة عباد الشمس الشمس طوال عمرها؟ ✦\n\nالنبتة الصغيرة وحدها تتبع الشمس من الشرق إلى الغرب ثم تعيد رأسها نحو الشرق في الليل. وحين تنضج الزهرة تتوقف وتبقى متجهة نحو الشرق، فتدفأ أسرع في الصباح وتزورها الحشرات الملقحة 5 أضعاف الزهرة المتجهة نحو الغرب.\n\nونبتة الموز ليست شجرة بل عشبة عملاقة، ساقها الظاهرة ساق كاذبة من أغماد الأوراق، وأكبر أنواعها يبلغ نحو 15 متراً.\n\nأما الطماطم فثمرة في علم النبات، لكن المحكمة العليا الأمريكية عدتها خضاراً عام 1893 لأغراض الرسوم الجمركية.\n\nأي خرافة كنت تصدقها: عباد الشمس، أم الموز، أم الطماطم؟ 👇\n\nالمصادر: UC Davis · UC Berkeley · Science · Guinness World Records · Purdue University · Smithsonian · Cornell LII\n\n#كريتيفيا_ساينس #علوم #معلومات #نباتات #science"
+}
