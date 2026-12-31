@@ -47,6 +47,7 @@ wash-chicken on TikTok: 4,401 likes, 60 comments, 7,693 shares. Against our targ
 Style 2 did not lift the typical reel on Instagram and is watched less (12.2 s vs 17.9 s). Facebook fell hard, but no car reel was posted in style 2 yet (cars carried Facebook), so style and topic cannot be told apart there. The jump came from one topic, not from the style.
 
 ## Do more
+- **A family habit people defend** (owner's reading of the chicken comments): the argument is what spread it. Answer the objection with respect, never mock the habit.
 - **A food or kitchen habit that almost every Iraqi home has, and that is wrong**: wash-chicken (sends 4.52%) and tea-iron (sends 1.89%) are the only 2 style 2 reels over 1% sends, and the 2 best on IG and TikTok among style 2. This week's bet (log/topics.md).
 - **The damage already moving on screen in the first seconds** (bacteria flying onto the salad; the gunman with the gun): wash-chicken and celebration-bullet had the lowest skip (33.2%, 33.4%) and the longest watch (20.0 s, 17.4 s) of the week. The 4 reels that opened on a calm person or a riddle (tea, jathoom, yawn, bath) had 39–45% skip and 10.5–12.5 s watch.
 - **The ending names the person to send it to, a family member**: «إذا أمك تغسل الدجاج… دِزّلها» (4.52%) and «شارك الريل ويا اللي يصبّ چاي…» (1.89%). A friend in a bad role got 0 sends on IG (bullet: «إذا عندك صديق يرمي…»), so name a family member doing a normal habit, not someone accused of a crime.
@@ -65,10 +66,12 @@ Style 2 did not lift the typical reel on Instagram and is watched less (12.2 s v
 Weakest: «تگعد بنص الليل وتريد تتحرّك وما تگدر…» 1,516 · «ينزف أنفك بالشتا وترجع راسك لورا؟ هذا غلط!» 2,597 but skip 49.8% and 9.3 s watch · «هذا الريل راح يخليك تتثاوب… تتحدى؟» 1,881, skip 45.3%.
 
 ## Topics people asked for
-- None can be reported: wash-chicken got 48 IG comments and 60 on TikTok, but Metricool gives no comment texts. Nothing invented. The owner can read them in the apps.
+- From the owner, who read the wash-chicken comments in the apps (31 Dec): mostly an argument. Lines that repeat: "unwashed chicken stays زفر", "what about the blood", "how do we cook it then", "our parents did not teach us this", "my mother will never be convinced". Some agreed; some were upset because it is a family habit, not a cooking tip.
+- Meaning: the reel spread because it challenged a habit people defend, and the argument drove sends and comments. Choose topics a family will argue about at the table, and answer the main objection with respect inside the reel.
+- Planned: 4 Jan "chicken part 2" answers the smell, the blood and the vinegar or lemon wash (log/topics.md).
 
 ## Suggestions for the owner (never applied automatically)
-1. **Read the 48 Instagram and 60 TikTok comments on the chicken reel** and send the repeated questions (for example "what about lamb or fish?", "what about vinegar and lemon?"): they are the best list of next topics we can get, and Metricool cannot read them.
+1. **Comments**: thank you for reading them (31 Dec). Please do the same when a reel gets many comments, since Metricool cannot read them.
 2. **Pin the chicken reel to the top of the Instagram and TikTok profiles** (done by hand in the apps): new followers (IG 117 → 267, TikTok 56 → 335) land on the profile now.
 3. **Facebook fell** (reel median 1,960 → 334 with style 2). The car-heater (1 Jan) and ABS (8 Jan) reels will show if it is the style or the missing cars. If cars do not bring it back, consider whether Facebook needs the AI label added by hand.
 4. **15:00 instead of 21:00** (from earlier reviews, not decided): your decision.
