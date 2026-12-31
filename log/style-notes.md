@@ -1,4 +1,8 @@
 # Style 2: what we learned (read before every reel, add to it after)
+## Top 3 changes (review of 31 Dec 2026, from 8 frames of 4 reels + Instagram watch and skip)
+1. **The damage moves in the first 2 seconds.** wash-chicken (bacteria jump from the chicken onto the salad and the plates by second 5) and celebration-bullet (the gunman with the gun in frame 1) had the lowest skip of the week (33.2%, 33.4%) and the longest watch (20.0 s, 17.4 s). warm-bath opened on a smiling man in a tub, jathoom on a calm sleeper with a tiny monster: 40–41% skip, under 12 s watch. Frame 1 must already show the habit going wrong, big, in the middle of the frame.
+2. **Stay in the real place; no brain control room.** The brain set (monitor, lever, brain in a cap) explained jathoom, warm-bath and yawn, all watched 11.6–12.5 s; warm-bath also reused the bedroom of jathoom. wash-chicken stayed in a kitchen and a lab and showed the number with 7 little sinks. Show the cause where the habit happens (inside the sponge, under the bread crust, in the pot), and change the set on every turn.
+3. **Captions of 2–4 words, never one lone word.** Frames show «وما», «هذا», «راح», «ينقلها» alone on screen (jathoom, wash-chicken): a single word means nothing to a viewer with the sound off. Group the caption by phrase.
 ## Mistakes already made: check for them
 - **A hand drawn in front of the thing it holds** (gun, phone screen): the palm is behind it, only the finger tips show (owner, 25 Dec; `S.gun`, `S.grab`, `S.behindHold`).
 - **The same purple studio in every reel** for numbers and explanations (owner, 25 Dec: "it is the same scenes, it must change"). Every scene now has a real place (style2/README.md).

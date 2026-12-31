@@ -1,5 +1,5 @@
 # How reels get views, checked against our own numbers (25 Dec 2026)
-Read before choosing a topic, writing a script or reviewing the week. Goal: **100,000 views on a reel**. Best so far 16,283 (Instagram). A target, never a promise.
+Read before choosing a topic, writing a script or reviewing the week. Goal: **100,000 views on a reel**. Passed once: wash-chicken 170,587 Instagram / 172,468 TikTok (29 Dec 2026). Next target: do it again; never a promise.
 
 ## What the platforms say
 - **Audition**: Instagram shows a public post to some non-followers; if it does better than expected it goes to a bigger group, and again. A small account can reach a very large audience (Mosseri, Sept 2026, via bazzaal.com transcription).
@@ -10,6 +10,11 @@ Read before choosing a topic, writing a script or reviewing the week. Goal: **10
 - **Owner decision, 25 Dec 2026 (fixed rules):** every Instagram reel is sent with `isAiGenerated: true`, and every Instagram caption (reels and posts) has at most 5 hashtags. Metricool has no such field for Facebook, so the label there can only be added by hand in the app.
 - Trial reels need 200 followers on a professional account (Buffer, Nov 2026).
 - TikTok: follower count and past hits are not direct factors (TikTok newsroom).
+
+## Update 31 Dec 2026 (7 new reels, 24→30 Dec)
+- **wash-chicken passed the goal**: 170,587 IG views (144,051 reach), 172,468 TikTok. Rates: sends 4.52% of reach (4× our target, the highest ever), likes 1.70%, watch 20.0 s of 45.2 s, skip 33.2%. It confirms the order above: sends first, then watch. Likes and skip were not special.
+- The 2 style 2 reels over 1% sends were both food habits at home with a family member named in the ending (wash-chicken 4.52%, tea-iron 1.89%). The other 5 reels of the week: 0–0.37%.
+- Style 2 median watch 12.2 s against 17.9 s for the last 8 old-style reels: style 2 is not watched longer by itself.
 
 ## Our Instagram numbers (49 reels, 13 Nov to 22 Dec 2026)
 | | Top 5 reels | Other 44 |
