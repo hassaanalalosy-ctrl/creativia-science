@@ -1,0 +1,182 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "غسل الدجاج 2: جواب تعليقاتكم",
+ "category": "مطبخ/صحة",
+ "images": {
+  "sink": "style2/plates/sink.jpg",
+  "kitchen": "style2/plates/kitchen.jpg",
+  "butcher": "style2/plates/butcher.jpg",
+  "living": "style2/plates/living.jpg",
+  "patio": "style2/plates/patio.jpg"
+ },
+ "lines": [
+  {
+   "say": "گلتوا لي: الدجاج إذا ما ينغسل تبقى ريحته زفرة! زين، خل نشوف.",
+   "show": "كلتولي: الدجاج إذا ما ينغسل تبقى ريحته {زفرة!|bad} زين، خل نشوف."
+  },
+  {
+   "say": "الدجاج الطازج طبيعي تكون بيه ريحة خفيفة، وهاي مو مشكلة.",
+   "show": "الدجاج {الطازج|good} طبيعي تكون بيه ريحة خفيفة، وهاي مو مشكلة."
+  },
+  {
+   "say": "وإذا ريحته حامضة يعني خربان، والغسل ما يصلّحه، لازم ترميه.",
+   "show": "وإذا ريحته {حامضة|bad} يعني خربان، والغسل ما يصلحه، لازم {ترميه.|bad}"
+  },
+  {
+   "say": "والمي الوردي اللي بالكيس مو دم، أغلبه مي شربه الدجاج وقت التبريد، وبيه شوية صبغة من اللحم.",
+   "show": "والمي {الوردي|gold} اللي بالكيس مو دم، أغلبه {مي|cool} شربه الدجاج وقت {التبريد،|cool} وبيه شوية صبغة من اللحم."
+  },
+  {
+   "say": "وإذا غسلته بالخل أو الليمون، البكتيريا هَمّ ما تموت، والمي بعده يطير على المغسلة.",
+   "show": "وإذا غسلته {بالخل|gold} أو {الليمون،|gold} {البكتيريا|bad} هم ما تموت، والمي بعده يطير على المغسلة."
+  },
+  {
+   "say": "لعد شلون؟ إذا بيه شي، امسحه بمنديل ورق مبلل، واغسل إيدك.",
+   "show": "لعد شلون؟ إذا بيه شي، امسحه {بمنديل|good} ورق مبلل، واغسل إيدك."
+  },
+  {
+   "say": "والطبخ لحد أربعة وسبعين درجة من الداخل يكمّل الشغل.",
+   "show": "والطبخ لحد {74|heat} درجة من الداخل يكمل الشغل."
+  },
+  {
+   "say": "أمك مو غلطانة، هي تعلمت هيچ، وهسه احنا نعرف أكثر.",
+   "show": "{أمك|gold} مو غلطانة، هي تعلمت هيج، وهسه احنا نعرف أكثر."
+  },
+  {
+   "say": "دِزّه لأمك، وخل نشوف تقتنع لو لا. وتابعنا على كريتيفيا ساينس!",
+   "show": "{دزه|good} لأمك، وخل نشوف تقتنع لو لا. وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L8:end+1.4",
+ "coverAt": "L0:زفرة+0.35",
+ "music": {
+  "file": "atlasaudio-upbeat-swing-625742.mp3",
+  "volume": 0.08
+ },
+ "sfx": [
+  {
+   "file": "gen/bathroom-tap-turn.mp3",
+   "at": 0.05,
+   "vol": 0.3,
+   "dur": 1.2,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/water-pour-glass.mp3",
+   "at": 0.4,
+   "vol": 0.18,
+   "dur": 3.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": 0.1,
+   "vol": 0.22
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": 0.45,
+   "vol": 0.22
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": 0.8,
+   "vol": 0.22
+  },
+  {
+   "file": "gen/cells-multiply.mp3",
+   "at": "L0:زفرة-0.2",
+   "vol": 0.35,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L1:الطازج",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/toon-poof.mp3",
+   "at": "L2:حامضة",
+   "vol": 0.3
+  },
+  {
+   "file": "gen/toon-pan-tink.mp3",
+   "at": "L2:ترميه",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/fridge-compressor-hum.mp3",
+   "at": "L3",
+   "vol": 0.12,
+   "dur": 4.0,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/ice-crystals-forming.mp3",
+   "at": "L3:التبريد",
+   "vol": 0.25,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/lemon-squeeze.mp3",
+   "at": "L4:الليمون",
+   "vol": 0.35
+  },
+  {
+   "file": "gen/bathroom-tap-turn.mp3",
+   "at": "L4:يطير-0.6",
+   "vol": 0.3,
+   "dur": 1.2,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/water-pour-glass.mp3",
+   "at": "L4:يطير",
+   "vol": 0.2,
+   "dur": 2.0,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/towel-pat-skin.mp3",
+   "at": "L5:امسحه",
+   "vol": 0.35,
+   "dur": 1.4,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/hands-wash-soap.mp3",
+   "at": "L5:واغسل",
+   "vol": 0.25,
+   "dur": 1.6,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/pan-oil-fire.mp3",
+   "at": "L6",
+   "vol": 0.28,
+   "dur": 2.6,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L6:74",
+   "vol": 0.22
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L7:أمك",
+   "vol": 0.22
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L8:دزه",
+   "vol": 0.26
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "mode": "dark",
+ "category": "مطبخ وصحة",
+ "alert": {
+  "title": "هل يبقى الدجاج زفراً إذا لم نغسله؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "فضاء",
+  "icon": "planet",
+  "icon2": "rocket",
+  "title": "على الزهرة تشرق الشمس من الغرب!",
+  "lines": 1,
+  "body": "لأن كوكب الزهرة يدور حول نفسه عكس اتجاه دوران الأرض.",
+  "art": {
+   "row": [
+    {
+     "name": "sun"
+    },
+    {
+     "name": "planet"
+    }
+   ]
+  },
+  "credit": "المصدر: NASA · Caltech IPAC"
+ }
+}

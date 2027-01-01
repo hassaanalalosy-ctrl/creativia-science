@@ -323,5 +323,17 @@ if N=='basin': # the bathroom basin: a counter in front (S.over('basin', S.COUNT
     front('#F4F8FF','#5A6AB0'); cyl(.7,.55,1.02,.36,.1,mat('#FFFFFF',.2,coat=.8),.04); cyl(.7,.55,1.05,.29,.06,mat('#D8E8F0',.2,coat=.8),.03)
     cyl(.7,.95,1.18,.05,.3,mat('#C9D3DE',.25,.8),.01); cyl(.7,.82,1.32,.035,.26,mat('#C9D3DE',.25,.8),.01,(math.pi/2,0,0))
     plant(-2.3,3.7,0,1.3); cyl(-1.05,.6,1.1,.09,.22,mat('#5AC8D8',.2,coat=.8),.02); card('kreti',.5,-.44,.3,.3,.5); eye('#FFF6EC','#D8ECFF','#DCEFF4')
+# ---- 1 Jan 2027, chicken part 2: the poultry shop
+if N=='butcher': # a poultry shop: a glass fridge of chicken behind the counter, white tiles, a scale on the right (counter in front: S.over('butcher', S.COUNTER))
+    room3('#F2D9A8',['#D8D2C8','#CCC4B8'],'#FFFFFF'); tiles(-3.6,3.6,.7,1.95,4.1,.3,['#FFFFFF','#E2F2F4']); box(0,4.08,2.0,9,.05,.12,mat('#3FA7A0',.5),.01)
+    G2=mat('#CFEFFF',.05,coat=1,em=.5); FR=mat('#E8EEF6',.3,.6)
+    box(-.55,3.55,.5,2.5,.8,1.0,mat('#3FA7A0',.5,coat=.4),.05); box(-.55,3.55,1.02,2.5,.8,.06,FR,.02); [box(-.55+q*1.22,3.2,1.35,.05,.05,.7,FR,.01) for q in (-1,1)]; box(-.55,3.55,1.7,2.5,.8,.08,FR,.03)
+    for k in range(5):
+        x=-1.5+k*.48; box(x,3.6,1.1,.42,.5,.06,mat('#FFFFFF',.3),.02); [box(x,3.55,1.1,.44,.02,.5,mat('#2A6A60',.5),.005) for _ in (0,)]
+        for j in range(3): sph(x+R.uniform(-.12,.12),3.6+R.uniform(-.12,.12),1.18,R.uniform(.07,.1),mat(R.choice(['#F7C4B0','#F2B39C','#FBD3C0']),.45,coat=.3),(1.3,1,.6))
+    light('POINT',-.55,3.4,1.45,40,'#DDF4FF',.2)
+    cyl(1.5,3.6,.45,.42,.9,mat('#C8503E',.5),.04); cyl(1.5,3.6,.95,.36,.08,FR,.02); cyl(1.5,3.62,1.35,.26,.05,mat('#F4F4F0',.4),.02,(math.pi/2,0,0)); cyl(1.5,3.58,1.35,.2,.02,mat('#FFFFFF',.3,em=.6),.01,(math.pi/2,0,0)); cyl(1.5,3.6,1.1,.05,.3,FR)
+    plant(-2.6,3.7,0,1.2)
+    front('#F4F8FA','#C8503E'); box(-1.0,.5,1.0,.9,.55,.05,mat('#E8C08A',.6,bump=.2,bs=20),.03); box(1.05,.55,1.0,.5,.35,.04,mat('#FFFFFF',.3),.02); card('kreti',.3,-.44,.3,.3,.5); eye('#FFF8F0','#D8ECFF','#E8F2F4')
 go('_'+N,int(sys.argv[2]) if len(sys.argv)>2 and sys.argv[2].isdigit() else 24)
 if '--lo' not in sys.argv: from PIL import Image; Image.open(f'{HERE}/_{N}_r.png').convert('RGB').save(f'{HERE}/plates/{N}.jpg',quality=93)
