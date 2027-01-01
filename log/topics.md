@@ -19,7 +19,7 @@ Already made and scheduled: phone-rice 31 Dec, car-heater 1 Jan, burn 2 Jan (own
 
 **Owner, 1 Jan 2027: do not make everything about cooking. Follow the FORMULA of wash-chicken, not its topic.** One kitchen reel only besides the chicken part 2; the rest are family habits from other places in life.
 
-1. **4 Jan · Chicken part 2: answering your comments** (kitchen; rides the reel that passed 100,000 while people still argue)
+1. **(used 2027-01-04, s2-chicken-2) 4 Jan · Chicken part 2: answering your comments** (kitchen; rides the reel that passed 100,000 while people still argue)
    - First line: «گلتولي: الدجاج إذا ما ينغسل يبقى زفر! زين، خلي نشوف…»
    - First picture: the same kitchen and the same man of wash-chicken, phone in hand, comments flying around his head.
    - Answer the 3 objections from the comments, one each, with respect for the mothers: (a) the smell: a fresh chicken has a light smell that cooking with onion, spices or a lemon and yogurt marinade in a bowl takes away; a strong sour smell means it has gone off, and washing does not fix that, throw it; (b) the "blood": the pink liquid in the bag is mostly water the chicken took in while it was chilled, with a little meat pigment, not blood; (c) "vinegar or lemon wash": an acid may lower some bacteria but does not make it safe, and the splashes still happen. Close: «أمك مو غلطانة، هي تعلمت هيچ، وهسه احنا نعرف أكثر».
