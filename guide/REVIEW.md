@@ -20,6 +20,11 @@ Metricool brand/blog id: **7909822**, timezone Asia/Baghdad.
 5. **Decide and change (no approval needed for topics and writing).** Take the best reel of the last 14 days on each network.
    - If any reel passed 100,000 views: work out what it did (topic, first line, first picture, story shape, ending) and plan more of exactly that.
    - If not: rewrite `log/topics.md`. Drop the topic types and hook shapes that stayed under the median of their week twice, keep what beat it, and add new ones to test.
+
+**Standing rules from the owner (31 Dec 2026 and 1 Jan 2027):**
+- Judge a winner by its **formula, not its topic**. When a reel wins, write down what it did (the habit people defend, the first picture, the experiment number, the turn, the ending) and carry that formula to other parts of life. Do not fill the plan with the winner's category: at most 2 of the 7 reels in the same category (for example cooking).
+- When a reel gets many comments, ask the owner to read them (Metricool gives no texts), and plan a **part 2** that answers the strongest objections with respect, within the next few days.
+
    `log/topics.md` holds: `## This week's bet` (one sentence: what we are testing and why), `## Next 7 reels` (for each: topic, exact first line in light Iraqi, first picture, the reason a viewer would send it or comment, 2 sources), `## Dropped` (topic or hook, its numbers, the date) and `## Tests so far` (one line per week: the bet, best views, median views, verdict). About 4 of the 7 follow what already works and 3 are new tests. Change only one or two things a week, so the numbers can tell what worked. Never repeat something in `Dropped` or a topic in `log/posted.md`. Leave out reels that are already scheduled.
 6. **Look at the style too** (owner, 25 Dec 2026: keep developing it and find what is wrong). Take 8 frames from each reel of the week, enlarge hands, faces and captions, note mistakes, and see where people leave (average watch time against the scene at that second). Write the 3 most useful changes at the top of `log/style-notes.md`. The style itself stays style 2.
 7. Write `log/insights.md` (replace the previous content, keep a short "previous period" summary line at the bottom):

@@ -48,7 +48,8 @@ Style 2 did not lift the typical reel on Instagram and is watched less (12.2 s v
 
 ## Do more
 - **A family habit people defend** (owner's reading of the chicken comments): the argument is what spread it. Answer the objection with respect, never mock the habit.
-- **A food or kitchen habit that almost every Iraqi home has, and that is wrong**: wash-chicken (sends 4.52%) and tea-iron (sends 1.89%) are the only 2 style 2 reels over 1% sends, and the 2 best on IG and TikTok among style 2. This week's bet (log/topics.md).
+- **The formula, not the topic** (owner, 1 Jan 2027): carry the wash-chicken formula to other parts of life; at most 2 of 7 reels in cooking.
+- **A habit that almost every Iraqi home has and defends, and that is wrong** (the two examples so far are food habits, but the owner wants the formula, not the kitchen): wash-chicken (sends 4.52%) and tea-iron (sends 1.89%) are the only 2 style 2 reels over 1% sends, and the 2 best on IG and TikTok among style 2. This week's bet (log/topics.md).
 - **The damage already moving on screen in the first seconds** (bacteria flying onto the salad; the gunman with the gun): wash-chicken and celebration-bullet had the lowest skip (33.2%, 33.4%) and the longest watch (20.0 s, 17.4 s) of the week. The 4 reels that opened on a calm person or a riddle (tea, jathoom, yawn, bath) had 39–45% skip and 10.5–12.5 s watch.
 - **The ending names the person to send it to, a family member**: «إذا أمك تغسل الدجاج… دِزّلها» (4.52%) and «شارك الريل ويا اللي يصبّ چاي…» (1.89%). A friend in a bad role got 0 sends on IG (bullet: «إذا عندك صديق يرمي…»), so name a family member doing a normal habit, not someone accused of a crime.
 - **One experiment number in a plain sentence** (wash-chicken: «ستين بالمية… واحد من كل سبعة»; tea-iron: «سبعة وثلاثين بالمية»).
