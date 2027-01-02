@@ -69,15 +69,15 @@
     } },
     // 6 · abdominal thrusts: the son behind him, a fist above the belly button, in and up; then the phone calls the ambulance, and the kubba flies out
     { from: 'L4-0.1', enter: { type: 'morph' }, draw(lt, t) {
-      S.set('dining', camera([{ t: T.L4, x: 560, y: 960, z: 1.08 }, { t: T.pull, x: 560, y: 950, z: 1.12 }, { t: T.L5, x: 520, y: 1000, z: 1.1 }, { t: T.come, x: 540, y: 990, z: 1.08 }, { t: at('L6'), x: 540, y: 990, z: 1.08 }], t, E.inout));
+      S.set('dining', camera([{ t: T.L4, x: 560, y: 950, z: 1.06 }, { t: T.pull, x: 560, y: 940, z: 1.1 }, { t: T.L5, x: 520, y: 1000, z: 1.1 }, { t: T.come, x: 540, y: 990, z: 1.08 }, { t: at('L6'), x: 540, y: 990, z: 1.08 }], t, E.inout));
       const t0 = T.pull, pu = t > t0 && t < T.L5 ? beat(t - t0, 1.4) : (t > T.rep && t < T.come ? beat(t - T.rep, 1.4) : 0), out = S.ease(t, T.come - .2, T.come + .5, E.out), free = t > T.come - .2;
       if (t > T.L5 - .2 && !free) { const a = .35 + .3 * Math.sin(t * 9); ctx.save(); const g = ctx.createRadialGradient(150, 820, 20, 150, 820, 260); g.addColorStop(0, `rgba(${Math.sin(t * 9) > 0 ? '255,70,80' : '70,140,255'},${a})`); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(-120, 560, 540, 520); ctx.restore(); }
-      S.person(770, 850, .78, Object.assign({ h: 440, l: { x: -214, y: 560, r: 178 }, r: { x: 214, y: 560, r: -178 }, head: sonHead({ mouth: free ? 'grin' : 'flat', brow: .7, browA: .5, look: [-.5, .6], open: S.blink(t, 1) }),
+      S.person(770, 905, .78, Object.assign({ h: 440, l: { x: -214, y: 560, r: 178 }, r: { x: 214, y: 560, r: -178 }, head: sonHead({ mouth: free ? 'grin' : 'flat', brow: .7, browA: .5, look: [-.5, .6], open: S.blink(t, 1) }),
         mid() { // the father in front, in the son's frame (son at 690, 880, .78 -> father at 530, 985, .8)
-          G((530 - 770) / .78, (985 - 850) / .78 - pu * 14, 0, .8 / .78, .8 / .78, () => S.person(0, 0, 1, Object.assign({ h: 440, l: { x: -214, y: 520, r: 178 }, r: { x: 214, y: 520, r: -178 }, head: dadHead({ mouth: free ? 'grin' : 'wavy', brow: 1, browA: free ? 0 : .9, look: [0, -.2], open: free ? 1 : 1.12, sweat: free ? 0 : 1, blush: free ? 0 : .8 }) }, DAD)));
+          G((530 - 770) / .78, (985 - 905) / .78 - pu * 14, 0, .8 / .78, .8 / .78, () => S.person(0, 0, 1, Object.assign({ h: 440, l: { x: -214, y: 520, r: 178 }, r: { x: 214, y: 520, r: -178 }, head: dadHead({ mouth: free ? 'grin' : 'wavy', brow: 1, browA: free ? 0 : .9, look: [0, -.2], open: free ? 1 : 1.12, sweat: free ? 0 : 1, blush: free ? 0 : .8 }) }, DAD)));
         },
         after() { // his forearms come round the father's waist: a fist above the belly button and the other hand over it
-          if (free) return; const fx = (530 - 770) / .78, fy = (985 - 850) / .78 + 170 - pu * 40;
+          if (free) return; const fx = (530 - 770) / .78, fy = (985 - 905) / .78 + 170 - pu * 40;
           [[fx - 190, fy - 30], [fx + 190, fy - 30]].forEach(([sx, sy], i) => { const d = `M${sx} ${sy} C${sx + (i ? -60 : 60)} ${sy + 20} ${fx + (i ? 60 : -60)} ${fy + 10} ${fx + (i ? 30 : -30)} ${fy}`; L(d, 92); L(d, 66, SON.shirt); });
           S.hand(fx - 10, fy - 10, 90, 1, 'grip', 1, { cuffC: SON.shirtS }); S.hand(fx + 14, fy - 4, -96, 1, 'open', -1, { cuffC: SON.shirtS });
         } }, SON));
