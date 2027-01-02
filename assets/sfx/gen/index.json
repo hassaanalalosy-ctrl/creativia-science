@@ -1502,5 +1502,21 @@
     "seconds": 1.2,
     "made": "2026-12-24",
     "for": "s2-celebration-bullet"
+  },
+  {
+    "name": "man-cough-food",
+    "file": "gen/man-cough-food.mp3",
+    "prompt": "a man coughing hard several times at a dinner table after food went down the wrong way, close, no music, no speech",
+    "seconds": 3,
+    "made": "2027-01-02",
+    "for": "s2-choking"
+  },
+  {
+    "name": "back-slaps-hand",
+    "file": "gen/back-slaps-hand.mp3",
+    "prompt": "an open hand slapping a person's back firmly five times through a shirt, dull thumps, close, no music, no voices",
+    "seconds": 3,
+    "made": "2027-01-02",
+    "for": "s2-choking"
   }
 ]
