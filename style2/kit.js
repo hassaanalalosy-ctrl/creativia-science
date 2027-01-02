@@ -280,6 +280,10 @@
   // the front of the stage's podium: draw people first, then S.over('stage', S.PODIUM), so they stand behind it
   const PODIUM = 'M74 1412 A466 112 0 0 1 1006 1412 L1006 1930 L74 1930Z M172 1368 A368 84 0 0 1 908 1368 L908 1500 L172 1500Z';
   // ---- added 25 Dec 2026 for the second week
+  function bite(x, y, s, t, o = {}) { // a piece of kubba (a fried rice-and-meat bite): the thing that goes down the wrong way
+    G(x, y, (o.rot || 0) + wob(t, .8, o.ph || 0) * 4, s, s * (o.squash || 1), () => { const d = 'M-130 0 C-130 -70 -70 -104 0 -104 C70 -104 130 -70 130 0 C130 70 70 104 0 104 C-70 104 -130 70 -130 0Z';
+      fill(d, o.c || '#C8782E'); ctx.save(); ctx.clip(p2(d)); C(30, 80, 150, 'rgba(90,40,10,.3)', 0, 70); C(-50, -56, 34, 'rgba(255,230,180,.55)', 0, 18); [[-70, 30], [40, -40], [80, 40], [-20, 60], [-90, -30]].forEach(q => C(q[0], q[1], 9, '#9A5420', 0)); ctx.restore(); L(d, 13); G(0, -8, 0, .9, .9, () => face(Object.assign({ lid: o.c || '#C8782E', mouth: 'grin' }, o.face || {}))); });
+  }
   function germ(x, y, s, t, o = {}) { // a small green microbe
     const c = o.col || '#7DCB4E', n = 9; const path = new Path2D(), q = []; for (let i = 0; i < n; i++) { const a = i / n * 6.2832, r = 92 + 9 * Math.sin(t * 5 + i * 2.1 + (o.ph || 0)); q.push([Math.cos(a) * r, Math.sin(a) * r]); }
     q.forEach((v, i) => { const w = q[(i + 1) % n], l = q[n - 1]; if (!i) path.moveTo((l[0] + v[0]) / 2, (l[1] + v[1]) / 2); path.quadraticCurveTo(v[0] * 1.08, v[1] * 1.08, (v[0] + w[0]) / 2, (v[1] + w[1]) / 2); }); path.closePath();
@@ -381,5 +385,5 @@
     pain: t => { G(0, 0, wob(t, 6) * 2, 1, 1, () => { P('M20 -134 L-92 14 L-26 14 L-48 112 L88 -32 L24 -32 L60 -134Z', '#FFD23E', 13); fill('M44 -126 L10 -26 L70 -26 L-30 84 L-8 4 L-60 4Z', '#F0A83A', .45); }); return '#FFD23E'; } };
   function sense(k, x, y, s, t, o = {}) { G(x, y, (o.rot || 0) + wob(t, 1, x) * 2, s, s, () => { const c = SENSE[k](t); G(k === 'pain' ? -2 : 0, k === 'pain' ? -18 : 4, 0, k === 'pain' ? .72 : .88, k === 'pain' ? .72 : .88, () => face(Object.assign({ lid: c, brows: false }, o.face || {}))); }); }
   const ltr = s => `<span style="direction:ltr;display:inline-block">${s}</span>`;
-  CINE.S2 = { roach, sense, COUNTER, BAY, behindHold, grab, gun, thug, germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
+  CINE.S2 = { bite, roach, sense, COUNTER, BAY, behindHold, grab, gun, thug, germ, chicken, phone, bullet, engine, drop, thermo, firework, behind, inBed, tint, pt, brand, ltr, yawn: 0, PODIUM, legs, air, kreti, K, SK, SKS, PU, PUS, G, P, L, C, tube, limb, fill, soft, wob, hand, head, person, brain, shade, iron, thief, dog, istikan, plate, lemon, clock, lever, bubble, cloud, burst, word, tag, set, over, blink, shake, pop, ease, face };
 })();

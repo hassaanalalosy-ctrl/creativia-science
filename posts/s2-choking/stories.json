@@ -1,0 +1,25 @@
+{
+ "mode": "dark",
+ "category": "صحة",
+ "alert": {
+  "title": "هل تضرب ظهر من يغص بالطعام وهو يسعل؟",
+  "label": "ريل جديد"
+ },
+ "fact": {
+  "tag": "معلومة سريعة",
+  "category": "حيوانات",
+  "icon": "bolt",
+  "icon2": "brain",
+  "title": "الفيلة «تسمع» بأقدامها!",
+  "lines": 1,
+  "body": "أقدامها حساسة جداً، فتلتقط اهتزازات الأرض التي تصنعها نداءات فيلة بعيدة.",
+  "art": {
+   "row": [
+    {
+     "name": "elephant"
+    }
+   ]
+  },
+  "credit": "المصدر: Stanford Medicine · KQED Science"
+ }
+}

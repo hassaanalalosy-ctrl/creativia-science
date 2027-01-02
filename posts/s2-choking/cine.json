@@ -1,0 +1,143 @@
+{
+ "engine": 5,
+ "voice": true,
+ "voiceId": "sF6WikvVDXayF64N9CRT",
+ "kit": true,
+ "capStyle": "outline",
+ "title": "الغصة: لا تضربه وهو يكح",
+ "category": "صحة/إسعافات أولية",
+ "images": {
+  "dining": "style2/plates/dining.jpg",
+  "throat": "style2/plates/throat.jpg",
+  "hospital": "style2/plates/hospital.jpg",
+  "majlis": "style2/plates/majlis.jpg"
+ },
+ "lines": [
+  {
+   "say": "أبوك غص بالكبة ودا يكح؟ لا تضربه على ظهره… خليه يكح!",
+   "show": "أبوك غص {بالكبة|gold} وديكح؟ لا {تضربه|bad} على ظهره… خليه {يكح!|good}"
+  },
+  {
+   "say": "مادام يكح يعني الهوى دا يعبر، شجعه يكمل وخليك قريب منه.",
+   "show": "مادام يكح يعني {الهوى|cool} ديعبر، شجعه يكمل وخليك قريب منه."
+  },
+  {
+   "say": "بس إذا ما يكدر يكح ولا يتكلم ولا يتنفس، ويلزم رگبته، يعني الكبة سدت الطريق.",
+   "show": "بس إذا ما يكدر يكح ولا يتكلم ولا {يتنفس،|bad} ويلزم رقبته، يعني الكبة {سدت|bad} الطريق."
+  },
+  {
+   "say": "ميّله لگدام، واضربه بأسفل كفك بين كتافه لحد خمس ضربات.",
+   "show": "ميله لكدام، واضربه بأسفل كفك بين كتافه لحد {5|gold} ضربات."
+  },
+  {
+   "say": "وإذا بعده ما يتنفس، اوگف وراه وخلي قبضتك فوگ سرته، واسحب بقوة لجوا ولفوگ لحد خمس مرات.",
+   "show": "وإذا بعده ما يتنفس، اوكف وراه وخلي قبضتك فوك {سرته،|gold} واسحب بقوة لجوا ولفوك لحد {5|gold} مرات."
+  },
+  {
+   "say": "وإذا ما طلعت، اتصل بالإسعاف وكرر لحد ما يوصلون.",
+   "show": "وإذا ما طلعت، اتصل {بالإسعاف|bad} وكرر لحد ما يوصلون."
+  },
+  {
+   "say": "وبعد الضغط على البطن، لازم يشوفه طبيب حتى لو صار زين.",
+   "show": "وبعد الضغط على البطن، لازم يشوفه {طبيب|good} حتى لو صار زين."
+  },
+  {
+   "say": "أهلنا يضربون من خوفهم، بس أول شي خلوه يكح. دز الريل لگروب العائلة، وتابعنا على كريتيفيا ساينس!",
+   "show": "أهلنا يضربون من خوفهم، بس أول شي خلوه {يكح.|good} {دز|good} الريل لكروب العائلة، وتابعنا على كريتيفيا ساينس!"
+  }
+ ],
+ "duration": "L7:end+1.4",
+ "coverAt": "L0:تضربه+0.4",
+ "music": {
+  "file": "atlasaudio-upbeat-swing-625742.mp3",
+  "volume": 0.08
+ },
+ "sfxGen": [
+  {
+   "name": "man-cough-food",
+   "prompt": "a man coughing hard several times at a dinner table after food went down the wrong way, close, no music, no speech",
+   "seconds": 3
+  },
+  {
+   "name": "back-slaps-hand",
+   "prompt": "an open hand slapping a person's back firmly five times through a shirt, dull thumps, close, no music, no voices",
+   "seconds": 3
+  }
+ ],
+ "sfx": [
+  {
+   "file": "gen/man-cough-food.mp3",
+   "at": 0.05,
+   "vol": 0.35,
+   "dur": 3,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "gen/back-slaps-hand.mp3",
+   "at": 0.15,
+   "vol": 0.3,
+   "dur": 2.6,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/man-cough-food.mp3",
+   "at": "L1",
+   "vol": 0.25,
+   "dur": 3,
+   "fadeOut": 0.5
+  },
+  {
+   "file": "gen/heartbeat-slow.mp3",
+   "at": "L2:ويلزم-0.3",
+   "vol": 0.22,
+   "dur": 4,
+   "fadeOut": 0.6
+  },
+  {
+   "file": "gen/toon-stamp.mp3",
+   "at": "L2:سدت",
+   "vol": 0.25
+  },
+  {
+   "file": "gen/back-slaps-hand.mp3",
+   "at": "L3:واضربه",
+   "vol": 0.3,
+   "dur": 3,
+   "fadeOut": 0.3
+  },
+  {
+   "file": "gen/toon-thud-blanket.mp3",
+   "at": "L4:واسحب",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/ambulance-night.mp3",
+   "at": "L5:بالإسعاف-0.2",
+   "vol": 0.16,
+   "dur": 3.6,
+   "fadeOut": 0.8
+  },
+  {
+   "file": "gen/toon-poof.mp3",
+   "at": "L5:يوصلون-0.1",
+   "vol": 0.3
+  },
+  {
+   "file": "freesound_community-ding-80828.mp3",
+   "at": "L6:طبيب",
+   "vol": 0.2
+  },
+  {
+   "file": "gen/man-cough-food.mp3",
+   "at": "L7:يكح-0.2",
+   "vol": 0.18,
+   "dur": 1.4,
+   "fadeOut": 0.4
+  },
+  {
+   "file": "47313572-ui-pop-sound-316482.mp3",
+   "at": "L7:دز",
+   "vol": 0.26
+  }
+ ]
+}

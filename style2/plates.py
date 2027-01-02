@@ -335,5 +335,24 @@ if N=='butcher': # a poultry shop: a glass fridge of chicken behind the counter,
     cyl(1.5,3.6,.45,.42,.9,mat('#C8503E',.5),.04); cyl(1.5,3.6,.95,.36,.08,FR,.02); cyl(1.5,3.62,1.35,.26,.05,mat('#F4F4F0',.4),.02,(math.pi/2,0,0)); cyl(1.5,3.58,1.35,.2,.02,mat('#FFFFFF',.3,em=.6),.01,(math.pi/2,0,0)); cyl(1.5,3.6,1.1,.05,.3,FR)
     plant(-2.6,3.7,0,1.2)
     front('#F4F8FA','#C8503E'); box(-1.0,.5,1.0,.9,.55,.05,mat('#E8C08A',.6,bump=.2,bs=20),.03); box(1.05,.55,1.0,.5,.35,.04,mat('#FFFFFF',.3),.02); card('kreti',.3,-.44,.3,.3,.5); eye('#FFF8F0','#D8ECFF','#E8F2F4')
+if N=='throat': # a slice of the neck from the side: the throat on top splits into the food pipe (left) and the ringed windpipe (right); the mouth opens up-left
+    box(0,9,4,30,.1,20,W3('#8FD0DC',.02),0)
+    box(0,1.2,-1.0,9,4.4,7.6,mat('#F29A9A',.55,bump=.25,bs=5,coat=.2),.05)
+    for k in range(80):
+        x=R.uniform(-2.8,2.8); z=R.uniform(-3.8,1.4)
+        if (abs(x+.55)<.55 or abs(x-.6)<.55) and z<1.2: continue
+        if abs(x)<1.3 and z>.3: continue
+        sph(x,-1.0,z,R.uniform(.03,.08),mat(R.choice(['#F7B0A8','#E8807E','#FFC4B4']),.45,coat=.3),(1,.35,1))
+    rim=mat('#FFD0C0',.4,coat=.5); cav=mat('#9E3A52',.7,bump=.15,bs=12)
+    box(0,-1.02,.95,2.2,.2,1.05,rim,.4); box(0,-1.1,.95,1.96,.08,.84,cav,.34)
+    box(1.9,-1.02,1.2,2.2,.2,.62,rim,.26); box(2.3,-1.185,1.2,2.8,.07,.42,cav,.18)
+
+    sph(1.75,-1.24,1.08,.36,mat('#E8707E',.5,coat=.4),(1.5,.3,.36))
+    box(-.55,-1.02,-1.7,.74,.2,4.4,rim,.2); box(-.55,-1.1,-1.68,.54,.08,4.3,mat('#B04A60',.7,bump=.15,bs=12),.16)
+    box(.6,-1.02,-1.7,.78,.2,4.4,rim,.2); box(.6,-1.1,-1.68,.56,.08,4.3,mat('#C86A7C',.6,bump=.1,bs=12),.16)
+    for k in range(13): cyl(.6,-1.16,.32-k*.3,.055,.6,mat('#FFE6D8',.35,coat=.6),.02,(0,math.pi/2,0))
+    box(.38,-1.15,.55,.34,.06,.12,mat('#F4A0A8',.5,coat=.4),.05,(0,-.5,0))
+    card('kreti',2.1,-1.1,-2.3,.24,.5)
+    light('AREA',-3,-5,4,420,'#FFF4E8',2.5,(0,0,0)); light('AREA',3,-5,0,200,'#FFD8E0',3,(0,0,-1)); world('#CFECF2',.7); cam((0,-7.6,.4),(0,0,.1),50)
 go('_'+N,int(sys.argv[2]) if len(sys.argv)>2 and sys.argv[2].isdigit() else 24)
 if '--lo' not in sys.argv: from PIL import Image; Image.open(f'{HERE}/_{N}_r.png').convert('RGB').save(f'{HERE}/plates/{N}.jpg',quality=93)
