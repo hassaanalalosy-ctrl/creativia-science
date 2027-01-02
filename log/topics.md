@@ -27,7 +27,7 @@ Already made and scheduled: phone-rice 31 Dec, car-heater 1 Jan, burn 2 Jan (own
    - Check every fact in the sources before writing; use the exact USDA wording for (b) and (c).
    - Sources: USDA FSIS "Washing Food: Does it Promote Food Safety?" and "Water in Meat & Poultry" · USDA "Washing Raw Poultry: Our Science, Your Choice" (2019 study)
 
-2. **5 Jan · Choking: if they are coughing, do not slap their back** (family safety)
+2. **(used 2027-01-05, s2-choking) 5 Jan · Choking: if they are coughing, do not slap their back** (family safety)
    - First line: «واحد غص بالأكل ودا يكح؟ لا تضربه على ظهره… خليه يكح!»
    - First picture: a family table, someone coughing, a hand raised to hit his back.
    - Who gets it: the family group → «دزه لگروب العائلة».
